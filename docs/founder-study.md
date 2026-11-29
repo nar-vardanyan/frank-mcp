@@ -2,7 +2,7 @@
 # The primary button reads page.study_url. If the value starts with "#",
 # the page also shows a "Link opens soon" note so a placeholder is not a dead button.
 # Swap study_url to the interviewer link once the study is published (see founder-study-url-swap.md).
-study_url: "#"
+study_url: "https://app.hifrank.ai/research/7f655182-7c6d-4c90-b99c-c8dc475ef0b0/interview?botType=audio&utm_source=landing&utm_medium=founder-study&utm_campaign=founder-study-2026"
 # Deletion contact, used in both privacy versions below. Change it here only.
 privacy_email: "narek@tryfrank.ai"
 permalink: /founder-study/
@@ -14,6 +14,8 @@ schema_page: true
 # How Founders Actually Talk to Customers, 2026
 
 A ten minute voice interview about your last real customer conversation. Results public in mid-December.
+
+Complete the 10-minute voice interview and get a $25 Amazon gift card. First 100 completed interviews.
 
 ## What the study is
 
@@ -40,20 +42,21 @@ It is for founders, co-founders and CEOs with a live product or one in active bu
 
 ## What you get
 
+- Complete the 10-minute voice interview and get a $25 Amazon gift card. First 100 completed interviews. We send it by email within 7 days.
 - Early results, a couple of days before they go public.
 - Credit in the report, if you want it: named, anonymous, or not quoted at all.
 - A free Frank study set up for you if you want one.
 
 ## What happens to your answers
 
-A ten minute voice interview for a public study. It's recorded and transcribed. Your answers go into an open report and an anonymized dataset. You're only named if you choose that at the end, and you can be anonymous or not quoted at all. Want your interview deleted? Email {{ page.privacy_email }}. Frank is SOC 2 and GDPR compliant.
+A ten minute voice interview for a public study. It's recorded and transcribed. Your answers go into an open report and an anonymized dataset. You're only named if you choose that at the end, and you can be anonymous or not quoted at all. Want your interview deleted? Email {{ page.privacy_email }}. Complete the 10-minute voice interview and get a $25 Amazon gift card. First 100 completed interviews. Frank is SOC 2 and GDPR compliant.
 
 **Who runs this study.** Frank, a product of Prelaunch Group, Inc., 2055 Limestone RD STE 200-C, Wilmington, DE 19808, USA. For this study, Prelaunch Group, Inc. decides how your answers are used.
 
 **What we collect.**
 - Your voice conversation with Frank, recorded and transcribed.
 - What you tell us about your role and company size.
-- Your name, title, company and email, only if you give them at the end (to credit you, to check a quote with you, to send you the early results, or to set up the free study you asked for).
+- Your name, title, company and email, only if you give them at the end (to send your gift card, to credit you, to check a quote with you, to send you the early results, or to set up the free study you asked for).
 
 **What we publish.**
 - A report with counts and themes across all interviews.
@@ -64,7 +67,7 @@ A ten minute voice interview for a public study. It's recorded and transcribed. 
 
 **Quote check.** If you chose to be named, we email you your quote before it goes public. If we don't hear back within 3 working days, we use it anonymously instead.
 
-**What we don't do.** We never publish audio. We don't sell your data, and we don't add you to a mailing list. We only email you for the things you asked for at the end of the interview.
+**What we don't do.** We never publish audio. We don't sell your data, and we don't add you to a mailing list. We only email you to send your gift card and for the things you asked for at the end of the interview.
 
 **How long we keep it.** Recordings and transcripts are kept until the report is published and for up to 12 months afterwards, so we can answer questions about the data. Then we delete them. The anonymized dataset stays public.
 
