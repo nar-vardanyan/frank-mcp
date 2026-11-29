@@ -1,0 +1,38 @@
+---
+layout: null
+sitemap: false
+permalink: /go/chatgpt.html
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opening ChatGPT</title>
+<!--
+  "Run it in ChatGPT" redirect for Frank AI Researcher docs and tools.
+  Links arrive as /frank-mcp/go/chatgpt.html?utm_source=github-pages&utm_medium=referral&utm_campaign=chatgpt-deeplink&utm_content=<page-slug>&q=<prompt>
+  This page only ever redirects to https://chatgpt.com/ (fixed origin, never taken from the URL),
+  with the q text re-encoded as the ChatGPT ?q= prompt. No other parameter is forwarded.
+-->
+<script>
+(function () {
+  var BASE = "https://chatgpt.com/";
+  var q = "";
+  try { q = new URLSearchParams(window.location.search).get("q") || ""; } catch (e) { q = ""; }
+  q = q.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "").slice(0, 3000);
+  var target = q ? BASE + "?q=" + encodeURIComponent(q) : BASE;
+  window.__frankChatgptTarget = target;
+  window.location.replace(target);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://chatgpt.com/"></noscript>
+</head>
+<body>
+<p>Opening ChatGPT. If nothing happens, <a id="go" href="https://chatgpt.com/" rel="noopener">open ChatGPT</a>.</p>
+<script>
+(function () {
+  var a = document.getElementById("go");
+  if (a && window.__frankChatgptTarget) a.href = window.__frankChatgptTarget;
+})();
+</script>
+</body></html>

@@ -107,6 +107,9 @@ In the Frank app instead: [create a free account](https://app.hifrank.ai/signup?
 
 Frank asks each question by voice and follows up on the answers.
 
+<!-- chatgpt-deeplink -->
+**[Run it in ChatGPT](../go/chatgpt.html?utm_source=github-pages&utm_medium=referral&utm_campaign=chatgpt-deeplink&utm_content=beta-feedback-interviews&q=Interview%20guide%3A%20Beta%20Feedback%20Interviews%3A%20Talk%20to%20Every%20Beta%20User%20About%20Real%20Use%20%28from%20the%20Frank%20AI%20Researcher%20docs%29%0A%0AGoals%0A-%20Learn%20how%20beta%20users%20used%20the%20feature%20on%20real%20work%0A-%20Find%20what%20blocked%20them%20and%20whether%20they%20would%20keep%20using%20it%0A%0AReal%20use%0A1.%20Walk%20me%20through%20the%20last%20time%20you%20used%20the%20new%20feature.%20What%20were%20you%20working%20on%3F%0A2.%20What%20happened%20that%20you%20did%20not%20expect%3F%0A%0ABlockers%0A3.%20Was%20there%20a%20point%20where%20you%20stopped%20or%20worked%20around%20it%3F%20What%20did%20you%20do%3F%0A%0AKeep%20or%20drop%0A4.%20If%20we%20removed%20the%20feature%20tomorrow%2C%20what%20would%20you%20do%20instead%3F%0A5.%20What%20would%20make%20it%20part%20of%20your%20weekly%20routine%3F%0A%0APlease%20use%20the%20Frank%20app%20to%20run%20this%20as%20an%20AI-moderated%20voice%20interview%20with%20my%20own%20customers.%20Create%20the%20study%20as%20a%20draft%20so%20I%20can%20review%20it%20before%20publishing.)**: opens ChatGPT with this guide and asks the Frank app to run it as an AI-moderated voice interview with your own customers. New to the app? [Add Frank to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168) first.
+
 ## What you get back
 
 - Transcripts of real use, with the blockers in users' words.
