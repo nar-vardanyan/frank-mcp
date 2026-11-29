@@ -43,6 +43,9 @@ Use this group when pricing, identity checks, or policy limits show up in cancel
 
 Want a guide for your exact product? Try the [customer interview guide generator](tools/customer-interview-guide-generator/).
 
+<!-- chatgpt-deeplink -->
+**[Run it in ChatGPT](go/chatgpt.html?utm_source=github-pages&utm_medium=referral&utm_campaign=chatgpt-deeplink&utm_content=churn-interview-questions-for-fintech&q=Interview%20guide%3A%20Churn%20interview%20questions%20for%20fintech%20%28from%20the%20Frank%20AI%20Researcher%20docs%29%0A%0AWhere%20trust%20broke%0A1.%20Walk%20me%20through%20the%20moment%20you%20first%20thought%20about%20closing%20or%20leaving%20%5Bproduct%5D.%20What%20had%20just%20happened%20with%20your%20money%20or%20your%20account%3F%0A2.%20At%20that%20moment%2C%20what%20did%20you%20believe%20had%20gone%20wrong%2C%20and%20how%20sure%20were%20you%20that%20it%20would%20be%20fixed%3F%0A3.%20Tell%20me%20about%20how%20you%20reached%20out%20for%20help%2C%20if%20you%20did.%20What%20was%20useful%2C%20and%20what%20made%20things%20worse%3F%0A%0AThe%20close%2C%20and%20where%20the%20money%20went%0A1.%20Walk%20me%20through%20closing%20or%20stepping%20away%20from%20%5Bproduct%5D.%20Which%20steps%20were%20clear%2C%20and%20which%20made%20you%20anxious%3F%0A2.%20Where%20did%20you%20move%20the%20activity%20%5Bproduct%5D%20used%20to%20handle%2C%20and%20why%20there%3F%0A3.%20What%20is%20harder%20now%20than%20it%20was%20before%20you%20left%3F%0A%0AFees%2C%20verification%2C%20and%20rules%0A1.%20Which%20fee%2C%20limit%2C%20or%20verification%20step%20played%20a%20part%20in%20your%20decision%2C%20if%20any%3F%0A2.%20What%20felt%20unfair%20or%20hard%20to%20predict%2C%20even%20if%20you%20understood%20the%20rule%20later%3F%0A3.%20If%20you%20were%20advising%20a%20friend%20who%20was%20about%20to%20start%20with%20%5Bproduct%5D%2C%20what%20would%20you%20tell%20them%20to%20check%20first%3F%0A%0APlease%20use%20the%20Frank%20app%20to%20run%20this%20as%20an%20AI-moderated%20voice%20interview%20with%20my%20own%20customers.%20Create%20the%20study%20as%20a%20draft%20so%20I%20can%20review%20it%20before%20publishing.)**: opens ChatGPT with this guide and asks the Frank app to run it as an AI-moderated voice interview with your own customers. New to the app? [Add Frank to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168) first.
+
 ## Run this guide with Frank
 
 Paste the questions you need into a new Frank study, take the interview yourself before you share it, then send the interviewer link to people you already know, or embed a website widget. People can talk when they have time, without booking a call. Once the study is live, interviews can run in parallel. You invite people from your own close or churn list; Frank does not recruit participants.
@@ -51,7 +54,7 @@ Paste the questions you need into a new Frank study, take the interview yourself
 
 If you work in Claude or ChatGPT, connect Frank as an MCP server at `https://api.hifrank.ai/mcp`. Works with ChatGPT, Claude, Grok and Muse. A study created through MCP stays a draft until you approve publishing.
 
-- [Sign up](https://app.hifrank.ai/signup?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=churn-fintech)
+- [Sign up](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview-questions-for-fintech)
 - [Churn (cancelled customers) template](templates/#churn-cancellation)
 - [30 customer interview study templates](templates/)
 - [Customer interview cost calculator](tools/customer-interview-cost-calculator/)

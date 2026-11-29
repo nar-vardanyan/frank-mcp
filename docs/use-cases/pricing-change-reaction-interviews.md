@@ -86,7 +86,7 @@ Connect Frank first: add `https://api.hifrank.ai/mcp` as a remote MCP server and
 }
 ```
 
-In the Frank app instead: [create a free account](https://app.hifrank.ai/signup?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=pricing-change-reaction-interviews), create a study in the dashboard with the same goals and questions, publish it, and copy the interviewer link or the widget code from the Code tab.
+In the Frank app instead: [create a free account](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=pricing-change-reaction-interviews), create a study in the dashboard with the same goals and questions, publish it, and copy the interviewer link or the widget code from the Code tab.
 
 ## Sample interview guide (10 minutes)
 
@@ -111,6 +111,9 @@ In the Frank app instead: [create a free account](https://app.hifrank.ai/signup?
 6. What would make the new plan clearly worth it for you?
 
 Frank asks each question by voice and follows up on the answers.
+
+<!-- chatgpt-deeplink -->
+**[Run it in ChatGPT](../go/chatgpt.html?utm_source=github-pages&utm_medium=referral&utm_campaign=chatgpt-deeplink&utm_content=pricing-change-reaction-interviews&q=Interview%20guide%3A%20Pricing%20Change%20Reaction%20Interviews%3A%20Hear%20How%20Customers%20Respond%20Before%20You%20Announce%20%28from%20the%20Frank%20AI%20Researcher%20docs%29%0A%0AGoals%0A-%20Learn%20how%20customers%20use%20their%20current%20plan%20and%20what%20they%20value%20most%20in%20it%0A-%20Hear%20how%20customers%20would%20react%20to%20the%20planned%20change%2C%20and%20what%20would%20make%20them%20leave%20or%20upgrade%0A%0AHow%20you%20use%20the%20plan%20today%0A1.%20Which%20parts%20of%20the%20product%20do%20you%20use%20every%20week%3F%0A2.%20When%20did%20you%20last%20think%20about%20what%20you%20pay%20for%20it%3F%20What%20made%20you%20think%20about%20it%3F%0A%0AThe%20planned%20change%0A3.%20Here%20is%20the%20change%20we%20are%20considering%3A%20%5Bdescribe%20the%20change%20in%20one%20sentence%5D.%20What%20is%20your%20first%20reaction%3F%0A4.%20How%20would%20this%20change%20what%20you%20do%20next%20month%3F%0A%0AAlternatives%0A5.%20If%20this%20did%20not%20work%20for%20you%2C%20what%20would%20you%20do%20instead%3F%0A6.%20What%20would%20make%20the%20new%20plan%20clearly%20worth%20it%20for%20you%3F%0A%0APlease%20use%20the%20Frank%20app%20to%20run%20this%20as%20an%20AI-moderated%20voice%20interview%20with%20my%20own%20customers.%20Create%20the%20study%20as%20a%20draft%20so%20I%20can%20review%20it%20before%20publishing.)**: opens ChatGPT with this guide and asks the Frank app to run it as an AI-moderated voice interview with your own customers. New to the app? [Add Frank to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168) first.
 
 ## What you get back
 

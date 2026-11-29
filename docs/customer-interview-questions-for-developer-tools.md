@@ -21,6 +21,9 @@ Use this guide when you need to understand install, the first successful use, te
 
 Want a guide for your exact product? Try the [customer interview guide generator](tools/customer-interview-guide-generator/).
 
+<!-- chatgpt-deeplink -->
+**[Run it in ChatGPT](go/chatgpt.html?utm_source=github-pages&utm_medium=referral&utm_campaign=chatgpt-deeplink&utm_content=customer-interview-questions-for-developer-tools&q=Interview%20guide%3A%20Customer%20interview%20questions%20for%20developer%20tools%20%28from%20the%20Frank%20AI%20Researcher%20docs%29%0A%0A1.%20Tell%20me%20about%20the%20last%20time%20you%20installed%20or%20tried%20%5Bproduct%5D.%20What%20were%20you%20trying%20to%20get%20done%3F%0A2.%20Walk%20me%20through%20the%20first%20time%20you%20got%20it%20working.%20Where%20did%20you%20get%20stuck%3F%0A3.%20What%20docs%2C%20examples%2C%20or%20error%20messages%20did%20you%20use%2C%20and%20what%20was%20missing%3F%0A4.%20How%20does%20it%20fit%20into%20your%20existing%20stack%2C%20and%20what%20do%20you%20still%20do%20outside%20it%3F%0A5.%20Who%20else%20on%20the%20team%20had%20to%20agree%2C%20and%20what%20did%20they%20care%20about%3F%0A6.%20Tell%20me%20about%20a%20time%20you%20almost%20switched%20away%2C%20or%20did%20switch.%20What%20triggered%20that%3F%0A7.%20What%20would%20make%20you%20recommend%20this%20tool%20to%20another%20team%2C%20or%20warn%20them%20off%20it%3F%0A8.%20If%20you%20could%20change%20one%20thing%20about%20getting%20from%20install%20to%20daily%20use%2C%20what%20would%20it%20be%3F%0A%0APlease%20use%20the%20Frank%20app%20to%20run%20this%20as%20an%20AI-moderated%20voice%20interview%20with%20my%20own%20customers.%20Create%20the%20study%20as%20a%20draft%20so%20I%20can%20review%20it%20before%20publishing.)**: opens ChatGPT with this guide and asks the Frank app to run it as an AI-moderated voice interview with your own customers. New to the app? [Add Frank to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168) first.
+
 ## Run this guide with Frank
 
 Paste these eight questions into a new Frank study, take the interview yourself before you share it, then send the interviewer link to people you already know, or embed a website widget. People can talk when they have time, without booking a call. You invite developers you already have; Frank does not recruit participants.
@@ -29,7 +32,7 @@ Paste these eight questions into a new Frank study, take the interview yourself 
 
 If you work in Claude or ChatGPT, connect Frank as an MCP server at `https://api.hifrank.ai/mcp`. Works with ChatGPT, Claude, Grok and Muse. A study created through MCP stays a draft until you approve publishing.
 
-- [Sign up](https://app.hifrank.ai/signup?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=industry-developer-tools)
+- [Sign up](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=customer-interview-questions-for-developer-tools)
 - [Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=industry-developer-tools)
 - [MCP connector setup](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=industry-developer-tools)
 

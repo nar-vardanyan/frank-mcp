@@ -43,6 +43,9 @@ Use this group when people already pay for something in this category, or when y
 
 Want a guide for your exact product? Try the [customer interview guide generator](tools/customer-interview-guide-generator/).
 
+<!-- chatgpt-deeplink -->
+**[Run it in ChatGPT](go/chatgpt.html?utm_source=github-pages&utm_medium=referral&utm_campaign=chatgpt-deeplink&utm_content=customer-interview-questions-for-founders&q=Interview%20guide%3A%20Customer%20interview%20questions%20for%20founders%20%28from%20the%20Frank%20AI%20Researcher%20docs%29%0A%0AA%20recent%20problem%0A1.%20Walk%20me%20through%20the%20last%20time%20%5Bproblem%5D%20happened.%20What%20started%20it%3F%0A2.%20What%20did%20you%20do%20to%20deal%20with%20it%20that%20day%2C%20including%20any%20tool%2C%20workaround%2C%20or%20person%20you%20asked%20for%20help%3F%0A3.%20What%20have%20you%20already%20tried%2C%20and%20why%20did%20you%20stop%20or%20stay%20with%20it%3F%0A%0AEarly%20use%20and%20almost%20not%20starting%0A1.%20Walk%20me%20through%20the%20moment%20you%20first%20decided%20to%20try%20%5Bproduct%5D.%20What%20was%20going%20on%20that%20week%3F%0A2.%20After%20you%20started%2C%20when%20did%20you%20first%20get%20a%20useful%20result%2C%20and%20what%20was%20still%20confusing%3F%0A3.%20Tell%20me%20about%20a%20moment%20you%20almost%20stopped%20using%20%5Bproduct%5D.%20What%20triggered%20that%3F%0A%0AWillingness%20to%20pay%20and%20current%20spend%0A1.%20What%20do%20you%20pay%20today%2C%20if%20anything%2C%20to%20deal%20with%20%5Bproblem%5D%2C%20and%20what%20does%20that%20get%20you%3F%0A2.%20Think%20about%20the%20last%20time%20you%20paid%20for%20a%20new%20tool%20in%20this%20area.%20What%20convinced%20you%20it%20was%20worth%20it%3F%0A3.%20If%20%5Bproduct%5D%20went%20away%20tomorrow%2C%20how%20would%20that%20affect%20your%20week%2C%20and%20what%20would%20you%20replace%20it%20with%3F%0A%0APlease%20use%20the%20Frank%20app%20to%20run%20this%20as%20an%20AI-moderated%20voice%20interview%20with%20my%20own%20customers.%20Create%20the%20study%20as%20a%20draft%20so%20I%20can%20review%20it%20before%20publishing.)**: opens ChatGPT with this guide and asks the Frank app to run it as an AI-moderated voice interview with your own customers. New to the app? [Add Frank to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168) first.
+
 ## Run this guide with Frank
 
 Paste the questions you need into a new Frank study, take the interview yourself before you share it, then send the interviewer link to people you already know, or embed a website widget. People can talk when they have time, without booking a call. Once the study is live, interviews can run in parallel. You invite people you already know; Frank does not recruit participants.
@@ -51,7 +54,7 @@ Paste the questions you need into a new Frank study, take the interview yourself
 
 If you work in Claude or ChatGPT, connect Frank as an MCP server at `https://api.hifrank.ai/mcp`. Works with ChatGPT, Claude, Grok and Muse. A study created through MCP stays a draft until you approve publishing.
 
-- [Sign up](https://app.hifrank.ai/signup?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=role-founders)
+- [Sign up](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=customer-interview-questions-for-founders)
 - [Startup idea validation template](templates/#startup-idea-validation)
 - [Problem discovery template](templates/#problem-discovery)
 - [Product-market fit template](templates/#product-market-fit)

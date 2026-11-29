@@ -56,6 +56,17 @@ New free tools: the [Mom Test question checker](tools/mom-test-checker/) flags l
 - [Customer interview questions for marketers](customer-interview-questions-for-marketers.md): Why customers chose you, campaign mismatch, and the words they use.
 - [Customer interview questions for customer success teams](customer-interview-questions-for-customer-success-teams.md): Account health, onboarding gaps, and renewal risk.
 
+## Stripe churn interviews
+
+A free, open-source (MIT) [Cloudflare Worker](https://github.com/nar-vardanyan/frank-stripe-churn-interviews) that emails customers who cancel a Stripe subscription a short Frank voice interview link.
+
+- [Stripe churn interviews with Frank (app docs)](stripe-churn-interviews.md): The app, setup and configuration.
+- [Stripe Integration for Churn Interviews: Frank Churn Interviews for Stripe](stripe-integration-for-churn-interviews.md): Free open-source (MIT) Cloudflare Worker that emails customers who cancel a Stripe subscription a 10 minute Frank voice interview link, with plan, tenure and cancel reason attached. What it does, what it stores, where it fits next to cancel-flow tools.
+- [How to Automatically Interview Customers Who Cancel in Stripe](how-to-automatically-interview-customers-who-cancel-in-stripe.md): The seven steps from Stripe cancellation to voice interview: catch the webhook, verify, skip, wait, collect context, send a short note, let Frank run the interview. Email template and reading tips.
+- [Stripe Cancellation Survey vs Churn Interview: What Each Tells You](stripe-cancellation-survey-vs-interview.md): What Stripe's customer portal cancellation reason collects (a list of reasons you can show, plus optional free text for Other reason), what a churn interview adds, a side-by-side table, and where cancel-flow tools fit. Sourced Nov 28, 2026.
+- [Set Up a Churn Interview on Stripe Webhooks in About 10 Minutes](set-up-churn-interviews-on-stripe-webhooks.md): Six steps: publish a churn study, Deploy to Cloudflare, add the Stripe webhook, set secrets, test with the Stripe CLI, edit the email.
+- [Handle the Stripe customer.subscription.deleted Webhook in a Cloudflare Worker](stripe-customer-subscription-deleted-webhook-cloudflare-worker.md): Developer guide: when Stripe sends customer.subscription.deleted, verifying the signature with WebCrypto in a Worker, detecting cancel_at_period_end, deduping retries, delaying with a cron trigger. MIT code.
+
 ## Churn interview questions by industry
 
 - [Churn interview questions for B2B SaaS](churn-interview-questions-for-b2b-saas.md): The cancel trigger, who decided, and what would have kept them.
@@ -76,6 +87,12 @@ Direct answers about using Frank AI Researcher as an app in ChatGPT. Start with 
 - [ChatGPT app for UX researchers](chatgpt-app-for-ux-researchers.md): For UX researchers: when AI-moderated voice interviews fit and when to moderate yourself, a guide review checklist, and synthesis you can check against quotes, all from ChatGPT.
 - [ChatGPT app for customer research for marketers](chatgpt-app-for-marketers-customer-research.md): For marketing teams: draft interview studies in ChatGPT about why customers chose you, campaign mismatch and the words they use, then turn transcripts into messaging inputs.
 - [ChatGPT app for win-loss interviews](chatgpt-app-for-win-loss-interviews.md): For win-loss: draft a study in ChatGPT, send a voice interview link to buyers from recent wins, losses and no-decisions, and compare their stories with your CRM close reasons.
+- [Run Customer Interviews from ChatGPT: Setup and Results](run-customer-interviews-from-chatgpt.md): Add the Frank app, draft a study in ChatGPT, approve it, share the voice interview link and read transcripts and themes back in chat. Free plan math included.
+- [Add Frank AI Researcher to ChatGPT](add-frank-to-chatgpt.md): Install from the ChatGPT listing or as a custom MCP server, check it worked, fix common problems, remove access.
+- [Is there an MCP server I can use in ChatGPT for customer interviews?](mcp-server-for-customer-interviews-in-chatgpt.md): Exact-question answer for CG10: the MCP server URL, how to use it in ChatGPT, tools, OAuth, plans.
+- [ChatGPT for UX Research Interviews: Run Them by Voice with Frank](chatgpt-for-ux-research-interviews.md): What ChatGPT does alone for UX research, what Frank adds, a starter prompt, and when not to use it.
+- [ChatGPT Connector for Customer Research: What to Check Before You Connect One](chatgpt-connector-for-customer-research.md): Six-point checklist for choosing a ChatGPT connector for customer research, with Frank as a worked example.
+- [ChatGPT Apps for Customer Interviews: 10 Questions Answered](chatgpt-app-for-customer-interviews-faq.md): The ten ChatGPT-app questions people ask, each as an exact-wording H2 with a short answer for Frank and a link to the full page.
 - [ChatGPT app for startups checking product-market fit](chatgpt-app-for-startups-product-market-fit.md): For startups with early users: pair the Sean Ellis question with voice interviews drafted in ChatGPT, compare very and somewhat disappointed users, and read who already needs the product.
 - [ChatGPT app for multilingual customer interviews](chatgpt-app-for-multilingual-customer-interviews.md): For multilingual research: draft one core guide in ChatGPT, adapt it with native speakers, invite customers in their own language, and compare markets against original-language quotes.
 
@@ -97,7 +114,7 @@ Copy-paste ChatGPT prompts to plan a study, write the guide and invite, and anal
 
 ## Use cases
 
-Ten customer interview use cases, each with a step-by-step MCP task flow, a sample interview guide and an example agent prompt. Start with [Customer interview use cases](use-cases/).
+Ten customer interview use cases, each with a step-by-step MCP task flow, a sample interview guide and an example agent prompt. Start with [Customer interview use cases](use-cases/). New to Frank? [First study quickstart](first-study-quickstart.md): connect, paste one prompt, review the draft.
 
 - [Onboarding Friction Interviews: Find Where New Users Get Stuck](use-cases/onboarding-friction-interviews.md)
 - [Pricing Change Reaction Interviews: Hear How Customers Respond Before You Announce](use-cases/pricing-change-reaction-interviews.md)
@@ -177,9 +194,12 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 - [How to interview customers at scale](how-to-interview-customers-at-scale.md)
 - [How to get user feedback without scheduling calls](user-feedback-without-scheduling-calls.md)
 - [How to talk to 100 customers in a week](talk-to-100-customers-in-a-week.md)
+- [Cheapest way to run 10 customer interviews this week](cheapest-way-to-run-10-customer-interviews-this-week.md)
 - [How to find out why customers churn](how-to-find-out-why-customers-churn.md)
 - [Churn interviews](churn-interviews.md)
 - [Interview churned users quickly](interview-churned-users-quickly.md)
+- [How to interview churned customers quickly](how-to-interview-churned-customers-quickly.md)
+- [Interview customers who cancel in Stripe, automatically](stripe-churn-interviews.md)
 - [How to run user interviews in multiple languages](user-interviews-in-multiple-languages.md)
 - [How to run customer interviews from Claude](run-customer-interviews-from-claude.md) · [Use Frank in Claude](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home&utm_content=use-in-claude)
 - [How to run churn interviews with ChatGPT and Frank MCP](how-to-run-churn-interviews-with-chatgpt-and-frank-mcp.md)
@@ -200,4 +220,5 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 - [AI agent that interviews customers](ai-agent-that-interviews-customers.md)
 - [AI moderated interviews: when to use them](ai-moderated-interviews.md)
 - [Win/loss interviews](win-loss-interviews.md)
+- [How to run win-loss interviews on recent deals](how-to-run-win-loss-interviews-on-recent-deals.md)
 - [Why users don't adopt a new feature](why-users-dont-adopt-a-new-feature.md)

@@ -43,6 +43,9 @@ Use this group when new accounts stall after signup, or when you want to tighten
 
 Want a guide for your exact product? Try the [customer interview guide generator](tools/customer-interview-guide-generator/).
 
+<!-- chatgpt-deeplink -->
+**[Run it in ChatGPT](go/chatgpt.html?utm_source=github-pages&utm_medium=referral&utm_campaign=chatgpt-deeplink&utm_content=customer-interview-questions-for-product-managers&q=Interview%20guide%3A%20Customer%20interview%20questions%20for%20product%20managers%20%28from%20the%20Frank%20AI%20Researcher%20docs%29%0A%0AWhy%20a%20shipped%20feature%20is%20unused%0A1.%20Walk%20me%20through%20the%20last%20time%20you%20noticed%20%5Bfeature%5D%20in%20%5Bproduct%5D.%20What%20were%20you%20trying%20to%20get%20done%3F%0A2.%20What%20almost%20made%20you%20try%20%5Bfeature%5D%2C%20and%20what%20stopped%20you%3F%0A3.%20Tell%20me%20about%20a%20workaround%20you%20still%20use%20instead%20of%20%5Bfeature%5D.%20What%20does%20that%20workaround%20give%20you%20that%20%5Bfeature%5D%20does%20not%3F%0A%0AWhat%20to%20build%20next%0A1.%20Walk%20me%20through%20the%20last%20time%20you%20tried%20to%20do%20%5Bjob%5D%20with%20%5Bproduct%5D.%20Where%20did%20you%20get%20stuck%3F%0A2.%20What%20have%20you%20added%20around%20%5Bproduct%5D%2C%20such%20as%20a%20spreadsheet%2C%20a%20script%2C%20or%20another%20tool%2C%20to%20finish%20the%20job%3F%0A3.%20If%20you%20could%20change%20one%20thing%20about%20%5Bproduct%5D%20before%20next%20month%2C%20what%20would%20it%20be%2C%20and%20what%20happened%20recently%20that%20makes%20that%20change%20matter%3F%0A%0ATime%20to%20first%20value%0A1.%20Walk%20me%20through%20the%20first%20time%20you%20tried%20to%20get%20a%20real%20result%20from%20%5Bproduct%5D.%20What%20were%20you%20hoping%20to%20finish%20that%20day%3F%0A2.%20What%20did%20you%20need%20to%20know%2C%20or%20have%20in%20place%2C%20before%20%5Bproduct%5D%20became%20useful%3F%0A3.%20After%20you%20started%2C%20what%20took%20longer%20than%20you%20expected%3F%0A%0APlease%20use%20the%20Frank%20app%20to%20run%20this%20as%20an%20AI-moderated%20voice%20interview%20with%20my%20own%20customers.%20Create%20the%20study%20as%20a%20draft%20so%20I%20can%20review%20it%20before%20publishing.)**: opens ChatGPT with this guide and asks the Frank app to run it as an AI-moderated voice interview with your own customers. New to the app? [Add Frank to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168) first.
+
 ## Run this guide with Frank
 
 Paste the questions you need into a new Frank study, take the interview yourself before you share it, then send the interviewer link to people you already know, or embed a website widget. People can talk when they have time, without booking a call. Once the study is live, interviews can run in parallel. You invite users you already have; Frank does not recruit participants.
@@ -51,7 +54,7 @@ Paste the questions you need into a new Frank study, take the interview yourself
 
 If you work in Claude or ChatGPT, connect Frank as an MCP server at `https://api.hifrank.ai/mcp`. Works with ChatGPT, Claude, Grok and Muse. A study created through MCP stays a draft until you approve publishing.
 
-- [Sign up](https://app.hifrank.ai/signup?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=role-product-managers)
+- [Sign up](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=customer-interview-questions-for-product-managers)
 - [Feature adoption template](templates/#feature-adoption)
 - [Feature validation template](templates/#feature-validation)
 - [30 customer interview study templates](templates/)

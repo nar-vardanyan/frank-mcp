@@ -73,7 +73,7 @@ Connect Frank first: add `https://api.hifrank.ai/mcp` as a remote MCP server and
 }
 ```
 
-In the Frank app instead: [create a free account](https://app.hifrank.ai/signup?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=support-follow-up-interviews), create a study in the dashboard with the same goals and questions, publish it, and copy the interviewer link or the widget code from the Code tab.
+In the Frank app instead: [create a free account](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=support-follow-up-interviews), create a study in the dashboard with the same goals and questions, publish it, and copy the interviewer link or the widget code from the Code tab.
 
 ## Sample interview guide (5 minutes)
 
@@ -93,6 +93,9 @@ In the Frank app instead: [create a free account](https://app.hifrank.ai/signup?
 4. What would have helped you solve it on your own?
 
 Frank asks each question by voice and follows up on the answers.
+
+<!-- chatgpt-deeplink -->
+**[Run it in ChatGPT](../go/chatgpt.html?utm_source=github-pages&utm_medium=referral&utm_campaign=chatgpt-deeplink&utm_content=support-follow-up-interviews&q=Interview%20guide%3A%20Support%20Follow-up%20Interviews%3A%20Learn%20the%20Root%20Cause%20Behind%20Support%20Tickets%20%28from%20the%20Frank%20AI%20Researcher%20docs%29%0A%0AGoals%0A-%20Learn%20what%20the%20customer%20was%20trying%20to%20do%20when%20the%20problem%20started%0A-%20Learn%20what%20would%20have%20let%20them%20solve%20it%20without%20contacting%20support%0A%0ABefore%20the%20ticket%0A1.%20What%20were%20you%20trying%20to%20get%20done%20when%20you%20ran%20into%20the%20problem%3F%0A2.%20What%20did%20you%20try%20before%20you%20contacted%20us%3F%0A%0AGetting%20help%0A3.%20Where%20did%20you%20look%20for%20an%20answer%20first%3F%0A4.%20What%20would%20have%20helped%20you%20solve%20it%20on%20your%20own%3F%0A%0APlease%20use%20the%20Frank%20app%20to%20run%20this%20as%20an%20AI-moderated%20voice%20interview%20with%20my%20own%20customers.%20Create%20the%20study%20as%20a%20draft%20so%20I%20can%20review%20it%20before%20publishing.)**: opens ChatGPT with this guide and asks the Frank app to run it as an AI-moderated voice interview with your own customers. New to the app? [Add Frank to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168) first.
 
 ## What you get back
 

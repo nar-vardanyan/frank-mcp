@@ -82,7 +82,7 @@ Connect Frank first: add `https://api.hifrank.ai/mcp` as a remote MCP server and
 }
 ```
 
-In the Frank app instead: [create a free account](https://app.hifrank.ai/signup?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=signup-motivation-interviews), create a study in the dashboard with the same goals and questions, publish it, and copy the interviewer link or the widget code from the Code tab.
+In the Frank app instead: [create a free account](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=signup-motivation-interviews), create a study in the dashboard with the same goals and questions, publish it, and copy the interviewer link or the widget code from the Code tab.
 
 ## Sample interview guide (10 minutes)
 
@@ -106,6 +106,9 @@ In the Frank app instead: [create a free account](https://app.hifrank.ai/signup?
 5. A month from now, what would make you say this was worth it?
 
 Frank asks each question by voice and follows up on the answers.
+
+<!-- chatgpt-deeplink -->
+**[Run it in ChatGPT](../go/chatgpt.html?utm_source=github-pages&utm_medium=referral&utm_campaign=chatgpt-deeplink&utm_content=signup-motivation-interviews&q=Interview%20guide%3A%20Signup%20Motivation%20Interviews%3A%20Learn%20Why%20New%20Users%20Signed%20Up%20%28from%20the%20Frank%20AI%20Researcher%20docs%29%0A%0AGoals%0A-%20Learn%20what%20was%20happening%20in%20the%20new%20user%27s%20work%20or%20life%20when%20they%20decided%20to%20sign%20up%0A-%20Learn%20what%20else%20they%20considered%20and%20what%20made%20them%20pick%20this%20product%0A%0AThe%20trigger%0A1.%20What%20was%20going%20on%20that%20made%20you%20look%20for%20something%20like%20this%3F%0A2.%20What%20did%20you%20search%20for%2C%20or%20who%20told%20you%20about%20us%3F%0A%0AAlternatives%0A3.%20What%20else%20did%20you%20try%20or%20consider%3F%0A4.%20What%20made%20you%20sign%20up%20here%20instead%3F%0A%0ASuccess%0A5.%20A%20month%20from%20now%2C%20what%20would%20make%20you%20say%20this%20was%20worth%20it%3F%0A%0APlease%20use%20the%20Frank%20app%20to%20run%20this%20as%20an%20AI-moderated%20voice%20interview%20with%20my%20own%20customers.%20Create%20the%20study%20as%20a%20draft%20so%20I%20can%20review%20it%20before%20publishing.)**: opens ChatGPT with this guide and asks the Frank app to run it as an AI-moderated voice interview with your own customers. New to the app? [Add Frank to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168) first.
 
 ## What you get back
 

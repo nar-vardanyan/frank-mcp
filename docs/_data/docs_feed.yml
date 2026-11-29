@@ -4,6 +4,70 @@ entries:
     url: https://nar-vardanyan.github.io/frank-mcp/founder-study/
     updated: 2026-11-27T21:00:00Z
     summary: "An open study for founders and PMs: a ten minute voice interview about your last real customer conversation. Results go public in mid-December."
+  - title: "Interview customers who cancel in Stripe, automatically"
+    url: https://nar-vardanyan.github.io/frank-mcp/stripe-churn-interviews.html
+    updated: 2026-11-28T12:00:00Z
+    summary: "An open-source app that emails a Frank voice-interview link after a Stripe cancellation, and shows the interviewer the plan, tenure, and cancel reason."
+  - title: "Stripe Integration for Churn Interviews: Frank Churn Interviews for Stripe"
+    url: https://nar-vardanyan.github.io/frank-mcp/stripe-integration-for-churn-interviews.html
+    updated: 2026-11-28T16:00:00Z
+    summary: "Free open-source (MIT) Cloudflare Worker that emails customers who cancel a Stripe subscription a 10 minute Frank voice interview link, with plan, tenure and cancel reason attached. What it does, what it stores, where it fits next to cancel-flow tools."
+  - title: "How to Automatically Interview Customers Who Cancel in Stripe"
+    url: https://nar-vardanyan.github.io/frank-mcp/how-to-automatically-interview-customers-who-cancel-in-stripe.html
+    updated: 2026-11-28T16:00:00Z
+    summary: "The seven steps from Stripe cancellation to voice interview: catch the webhook, verify, skip, wait, collect context, send a short note, let Frank run the interview. Email template and reading tips."
+  - title: "Stripe Cancellation Survey vs Churn Interview: What Each Tells You"
+    url: https://nar-vardanyan.github.io/frank-mcp/stripe-cancellation-survey-vs-interview.html
+    updated: 2026-11-28T16:00:00Z
+    summary: "What Stripe's customer portal cancellation reason collects (a list of reasons you can show, plus optional free text for Other reason), what a churn interview adds, a side-by-side table, and where cancel-flow tools fit. Sourced Nov 28, 2026."
+  - title: "Set Up a Churn Interview on Stripe Webhooks in About 10 Minutes"
+    url: https://nar-vardanyan.github.io/frank-mcp/set-up-churn-interviews-on-stripe-webhooks.html
+    updated: 2026-11-28T16:00:00Z
+    summary: "Six steps: publish a churn study, Deploy to Cloudflare, add the Stripe webhook, set secrets, test with the Stripe CLI, edit the email."
+  - title: "Handle the Stripe customer.subscription.deleted Webhook in a Cloudflare Worker"
+    url: https://nar-vardanyan.github.io/frank-mcp/stripe-customer-subscription-deleted-webhook-cloudflare-worker.html
+    updated: 2026-11-28T16:00:00Z
+    summary: "Developer guide: when Stripe sends customer.subscription.deleted, verifying the signature with WebCrypto in a Worker, detecting cancel_at_period_end, deduping retries, delaying with a cron trigger. MIT code."
+  - title: "Run Customer Interviews from ChatGPT: Setup and Results"
+    url: https://nar-vardanyan.github.io/frank-mcp/run-customer-interviews-from-chatgpt.html
+    updated: 2026-11-28T14:00:00Z
+    summary: "Add the Frank app, draft a study in ChatGPT, approve it, share the voice interview link and read transcripts and themes back in chat. Free plan math included."
+  - title: "Add Frank AI Researcher to ChatGPT"
+    url: https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html
+    updated: 2026-11-28T14:00:00Z
+    summary: "Install from the ChatGPT listing or as a custom MCP server, check it worked, fix common problems, remove access."
+  - title: "Is there an MCP server I can use in ChatGPT for customer interviews?"
+    url: https://nar-vardanyan.github.io/frank-mcp/mcp-server-for-customer-interviews-in-chatgpt.html
+    updated: 2026-11-28T14:00:00Z
+    summary: "Exact-question answer for CG10: the MCP server URL, how to use it in ChatGPT, tools, OAuth, plans."
+  - title: "ChatGPT for UX Research Interviews: Run Them by Voice with Frank"
+    url: https://nar-vardanyan.github.io/frank-mcp/chatgpt-for-ux-research-interviews.html
+    updated: 2026-11-28T14:00:00Z
+    summary: "What ChatGPT does alone for UX research, what Frank adds, a starter prompt, and when not to use it."
+  - title: "ChatGPT Connector for Customer Research: What to Check Before You Connect One"
+    url: https://nar-vardanyan.github.io/frank-mcp/chatgpt-connector-for-customer-research.html
+    updated: 2026-11-28T14:00:00Z
+    summary: "Six-point checklist for choosing a ChatGPT connector for customer research, with Frank as a worked example."
+  - title: "ChatGPT Apps for Customer Interviews: 10 Questions Answered"
+    url: https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-customer-interviews-faq.html
+    updated: 2026-11-28T14:00:00Z
+    summary: "The ten ChatGPT-app questions people ask, each as an exact-wording H2 with a short answer for Frank and a link to the full page."
+  - title: "Cheapest Way to Run 10 Customer Interviews This Week"
+    url: https://nar-vardanyan.github.io/frank-mcp/cheapest-way-to-run-10-customer-interviews-this-week.html
+    updated: 2026-11-28T12:00:00Z
+    summary: "A one-week plan to run 10 interviews with customers you already have. On Frank's Free plan, keep each interview to about 5 minutes, or use a paid plan for longer ones. No panel and no live-call calendar required."
+  - title: "How to Interview Churned Customers Quickly"
+    url: https://nar-vardanyan.github.io/frank-mcp/how-to-interview-churned-customers-quickly.html
+    updated: 2026-11-28T12:00:00Z
+    summary: "A fast cancellation-interview loop: invite as soon as someone cancels, use a short voice interview, and read the transcripts twice a week."
+  - title: "How to Run Win-Loss Interviews on Recent Deals"
+    url: https://nar-vardanyan.github.io/frank-mcp/how-to-run-win-loss-interviews-on-recent-deals.html
+    updated: 2026-11-28T12:00:00Z
+    summary: "A method for small B2B teams to interview buyers after a deal is won, lost, or abandoned, while the decision is still fresh."
+  - title: "First Study Quickstart: Create a Frank Study From Your Assistant in 3 Steps"
+    url: https://nar-vardanyan.github.io/frank-mcp/first-study-quickstart.html
+    updated: 2026-11-28T01:00:00Z
+    summary: "Connect Frank's MCP server, paste one prompt, and your assistant creates a draft voice interview study with a 10-minute guide. Includes the exact create_research input and what to do next."
   - title: "Customer Interview Use Cases: 10 Task Flows for Frank"
     url: https://nar-vardanyan.github.io/frank-mcp/use-cases/
     updated: 2026-11-28T00:00:00Z

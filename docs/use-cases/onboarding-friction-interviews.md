@@ -86,7 +86,7 @@ Connect Frank first: add `https://api.hifrank.ai/mcp` as a remote MCP server and
 }
 ```
 
-In the Frank app instead: [create a free account](https://app.hifrank.ai/signup?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=onboarding-friction-interviews), create a study in the dashboard with the same goals and questions, publish it, and copy the interviewer link or the widget code from the Code tab.
+In the Frank app instead: [create a free account](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=onboarding-friction-interviews), create a study in the dashboard with the same goals and questions, publish it, and copy the interviewer link or the widget code from the Code tab.
 
 ## Sample interview guide (10 minutes)
 
@@ -111,6 +111,9 @@ In the Frank app instead: [create a free account](https://app.hifrank.ai/signup?
 6. What would have made the first day easier?
 
 Frank asks each question by voice and follows up on the answers.
+
+<!-- chatgpt-deeplink -->
+**[Run it in ChatGPT](../go/chatgpt.html?utm_source=github-pages&utm_medium=referral&utm_campaign=chatgpt-deeplink&utm_content=onboarding-friction-interviews&q=Interview%20guide%3A%20Onboarding%20Friction%20Interviews%3A%20Find%20Where%20New%20Users%20Get%20Stuck%20%28from%20the%20Frank%20AI%20Researcher%20docs%29%0A%0AGoals%0A-%20Find%20the%20step%20where%20new%20users%20slow%20down%20or%20stop%20in%20their%20first%20session%0A-%20Learn%20what%20new%20users%20expected%20to%20happen%20at%20that%20step%0A%0ABefore%20signing%20up%0A1.%20What%20were%20you%20hoping%20to%20get%20done%20when%20you%20signed%20up%3F%0A2.%20What%20were%20you%20using%20for%20this%20before%3F%0A%0AThe%20first%20session%0A3.%20Walk%20me%20through%20the%20first%20few%20minutes%20after%20you%20signed%20up.%20What%20did%20you%20do%20first%3F%0A4.%20Was%20there%20a%20moment%20you%20were%20unsure%20what%20to%20do%20next%3F%20What%20happened%3F%0A%0AExpectations%0A5.%20What%20did%20you%20expect%20to%20see%20that%20was%20not%20there%3F%0A6.%20What%20would%20have%20made%20the%20first%20day%20easier%3F%0A%0APlease%20use%20the%20Frank%20app%20to%20run%20this%20as%20an%20AI-moderated%20voice%20interview%20with%20my%20own%20customers.%20Create%20the%20study%20as%20a%20draft%20so%20I%20can%20review%20it%20before%20publishing.)**: opens ChatGPT with this guide and asks the Frank app to run it as an AI-moderated voice interview with your own customers. New to the app? [Add Frank to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168) first.
 
 ## What you get back
 
