@@ -107,6 +107,9 @@ In the Frank app instead: [create a free account](https://app.hifrank.ai/signup?
 
 Frank asks each question by voice and follows up on the answers.
 
+<!-- chatgpt-deeplink -->
+**[Run it in ChatGPT](../go/chatgpt.html?utm_source=github-pages&utm_medium=referral&utm_campaign=chatgpt-deeplink&utm_content=feature-prioritization-interviews&q=Interview%20guide%3A%20Feature%20Prioritization%20Interviews%3A%20Rank%20Requests%20by%20the%20Problem%20Behind%20Them%20%28from%20the%20Frank%20AI%20Researcher%20docs%29%0A%0AGoals%0A-%20Learn%20the%20problem%20behind%20each%20top%20feature%20request%0A-%20Learn%20how%20often%20that%20problem%20happens%20and%20what%20customers%20do%20about%20it%20today%0A%0AThe%20last%20time%20it%20happened%0A1.%20Tell%20me%20about%20the%20last%20time%20you%20needed%20something%20the%20product%20could%20not%20do.%20What%20were%20you%20trying%20to%20get%20done%3F%0A2.%20What%20did%20you%20do%20instead%3F%0A%0ACost%20of%20the%20problem%0A3.%20How%20often%20does%20that%20happen%3F%0A4.%20What%20does%20it%20cost%20you%20when%20it%20happens%3A%20time%2C%20money%2C%20or%20something%20else%3F%0A%0APriorities%0A5.%20If%20we%20could%20fix%20only%20one%20thing%20for%20you%20this%20quarter%2C%20what%20would%20it%20be%20and%20why%3F%0A%0APlease%20use%20the%20Frank%20app%20to%20run%20this%20as%20an%20AI-moderated%20voice%20interview%20with%20my%20own%20customers.%20Create%20the%20study%20as%20a%20draft%20so%20I%20can%20review%20it%20before%20publishing.)**: opens ChatGPT with this guide and asks the Frank app to run it as an AI-moderated voice interview with your own customers. New to the app? [Add Frank to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168) first.
+
 ## What you get back
 
 - Transcripts that tie each request to a real past event and a workaround.
