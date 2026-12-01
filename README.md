@@ -270,6 +270,8 @@ Twelve copy-paste starter prompts, covering churn, onboarding friction, pricing 
 
 ### Install the skill
 
+**Customer discovery skill.** `npx skills add nar-vardanyan/frank-mcp --skill customer-discovery-interviews`
+
 **Claude Code.** Copy the `customer-interviews` folder so `SKILL.md` sits at `~/.claude/skills/customer-interviews/SKILL.md` (all projects on this machine) or `.claude/skills/customer-interviews/SKILL.md` (this repository). Start Claude Code, ask it to interview customers, or run `/customer-interviews`. Details: [Extend Claude with skills](https://code.claude.com/docs/en/skills).
 
 **Claude skills (claude.ai and the desktop app).** Zip the skill folder from its parent directory so the archive contains `customer-interviews/SKILL.md`:

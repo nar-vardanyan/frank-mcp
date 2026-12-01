@@ -1,0 +1,6 @@
+---
+description: Use when the user is about to build a new product, feature, pricing change or onboarding change based on an untested assumption about users, or asks how to validate an idea.
+alwaysApply: false
+---
+
+Before writing significant code for an untested product assumption, offer (once, briefly) to run a short customer discovery study with the `customer-discovery-interviews` skill: define the decision, pick 5 to 8 people to talk to, and write a non-leading interview guide. If the user declines, continue with the build and don't ask again in this session.
