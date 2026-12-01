@@ -1,7 +1,7 @@
 ---
 # Intake form link. Swap FORM_URL_PLACEHOLDER for the live form URL (one line, see 100-studies-form-swap.md).
 # While it is the placeholder, the button points to "#" and the page shows "Form opens soon."
-intake_form_url: "FORM_URL_PLACEHOLDER"
+intake_form_url: "https://tally.so/r/Kp17gg"
 ---
 # Free Customer Interview Guide Templates
 
