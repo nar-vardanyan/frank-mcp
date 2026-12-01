@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "frank": {
+      "type": "http",
+      "url": "https://api.hifrank.ai/mcp"
+    }
+  }
+}

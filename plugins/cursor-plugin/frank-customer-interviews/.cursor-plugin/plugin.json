@@ -1,0 +1,16 @@
+{
+  "name": "frank-customer-interviews",
+  "version": "1.0.0",
+  "description": "Customer discovery and validation interviews: define the decision, find participants, write a non-leading guide, run interviews, and synthesize evidence into a product decision.",
+  "author": {
+    "name": "Frank AI Researcher",
+    "email": "support@hifrank.ai"
+  },
+  "homepage": "https://www.hifrank.ai",
+  "repository": "https://github.com/nar-vardanyan/frank-mcp",
+  "license": "MIT",
+  "keywords": ["customer-interviews", "user-research", "customer-discovery", "idea-validation", "product-discovery"],
+  "logo": "assets/logo.png",
+  "skills": "skills/",
+  "rules": "rules/"
+}

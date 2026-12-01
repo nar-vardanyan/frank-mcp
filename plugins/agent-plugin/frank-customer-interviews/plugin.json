@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "frank-customer-interviews",
+  "version": "1.0.0",
+  "description": "Customer discovery and validation interviews, start to finish, with optional voice interviews through Frank AI Researcher.",
+  "author": { "name": "Frank AI Researcher", "email": "support@hifrank.ai", "url": "https://www.hifrank.ai" },
+  "homepage": "https://www.hifrank.ai",
+  "repository": "https://github.com/nar-vardanyan/frank-mcp",
+  "license": "MIT",
+  "keywords": ["customer-interviews", "user-research", "customer-discovery", "idea-validation"]
+}
