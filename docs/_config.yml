@@ -829,3 +829,24 @@ defaults:
       seo_title: "First Study Quickstart: Create a Frank Study From Your Assistant in 3 Steps"
       description: "Connect Frank's MCP server, paste one prompt, and your assistant creates a draft voice interview study with a 10-minute guide. Includes the exact create_research input and what to do next."
       schema_page: true
+  # Gap-map answer pages, batches 1 and 2 (Nov 30, 2026): no competitor names
+  - scope:
+      path: how-to-interview-churned-customers-12-questions.md
+    values:
+      seo_title: "How to Interview Churned Customers: 12 Questions, a Free Guide and the Tools (2026)"
+      description: "A 12-question churn interview guide, how to invite cancelled customers without booking calls, and which tool fits each churn research job."
+  - scope:
+      path: focus-group-alternatives-for-startups.md
+    values:
+      seo_title: "Focus Group Alternatives for Startups: 20 One-on-One Interviews This Week, No Scheduling"
+      description: "When a focus group helps and when one-on-one interviews answer better. 6 focus group alternatives compared, plus a plan to run 20 voice interviews this week."
+  - scope:
+      path: alternatives-to-user-interviews.md
+    values:
+      seo_title: "Alternatives to User Interviews: 7 Options When Live Calls Don't Work (2026)"
+      description: "Can't schedule live user interviews? 7 alternatives, what each tells you, and how async voice interviews keep follow-up questions without the calendar."
+  - scope:
+      path: ai-interviewer-for-user-research.md
+    values:
+      seo_title: "AI Interviewer for User Research: When It Works, When It Doesn't (2026)"
+      description: "A fair summary of NN/g's study of AI interviewers, a fix or a 'use a human here' call for each limit, good-fit use cases, and a checklist for any tool."

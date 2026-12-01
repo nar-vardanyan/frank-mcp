@@ -1,5 +1,21 @@
 # Pages listed in /feed.xml. Dates follow docs/sitemap.xml lastmod values.
 entries:
+  - title: "How to Interview Churned Customers: 12 Questions, a Free Guide and the Tools (2026)"
+    url: https://nar-vardanyan.github.io/frank-mcp/how-to-interview-churned-customers-12-questions.html
+    updated: 2026-11-30T12:00:00Z
+    summary: "A 12-question churn interview guide, how to invite cancelled customers without booking calls, and which tool fits each churn research job."
+  - title: "Focus Group Alternatives for Startups: 20 One-on-One Interviews This Week, No Scheduling"
+    url: https://nar-vardanyan.github.io/frank-mcp/focus-group-alternatives-for-startups.html
+    updated: 2026-11-30T12:00:00Z
+    summary: "When a focus group helps and when one-on-one interviews answer better. 6 focus group alternatives compared, plus a plan to run 20 voice interviews this week."
+  - title: "Alternatives to User Interviews: 7 Options When Live Calls Don't Work (2026)"
+    url: https://nar-vardanyan.github.io/frank-mcp/alternatives-to-user-interviews.html
+    updated: 2026-11-30T12:00:00Z
+    summary: "Can't schedule live user interviews? 7 alternatives, what each tells you, and how async voice interviews keep follow-up questions without the calendar."
+  - title: "AI Interviewer for User Research: When It Works, When It Doesn't (2026)"
+    url: https://nar-vardanyan.github.io/frank-mcp/ai-interviewer-for-user-research.html
+    updated: 2026-11-30T12:00:00Z
+    summary: "A fair summary of NN/g's study of AI interviewers, a fix or a 'use a human here' call for each limit, good-fit use cases, and a checklist for any tool."
   - title: "How Founders Actually Talk to Customers, 2026"
     url: https://nar-vardanyan.github.io/frank-mcp/founder-study/
     updated: 2026-11-27T21:00:00Z
