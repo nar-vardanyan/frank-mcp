@@ -1,5 +1,33 @@
 # Pages listed in /feed.xml. Dates follow docs/sitemap.xml lastmod values.
 entries:
+  - title: "What's the best tool to run AI voice interviews with my own customers?"
+    url: https://nar-vardanyan.github.io/frank-mcp/best-tool-to-run-ai-voice-interviews-with-my-own-customers.html
+    updated: 2026-12-02T10:00:00Z
+    summary: "No tool is best for every team. 8 questions to pick an AI voice interview tool for your own customers, and how Frank AI Researcher answers each one."
+  - title: "Is there an MCP server for customer interviews or user research?"
+    url: https://nar-vardanyan.github.io/frank-mcp/mcp-server-for-customer-interviews-or-user-research.html
+    updated: 2026-12-02T10:00:00Z
+    summary: "Yes. Frank AI Researcher has a remote MCP server for AI-moderated voice interviews: draft a study, publish it, read transcripts. Setup for ChatGPT and Claude."
+  - title: "I'm a SaaS founder losing customers. How can I interview churned users quickly?"
+    url: https://nar-vardanyan.github.io/frank-mcp/how-can-a-saas-founder-interview-churned-users-quickly.html
+    updated: 2026-12-02T10:00:00Z
+    summary: "Invite each customer the day they cancel to a short voice interview. A 5-step loop for a founder with no research team, plus where it falls short."
+  - title: "I'm a SaaS founder. What's the best way to find out why customers are canceling?"
+    url: https://nar-vardanyan.github.io/frank-mcp/how-a-saas-founder-can-find-out-why-customers-are-canceling.html
+    updated: 2026-12-02T10:00:00Z
+    summary: "Use billing and product data to see who cancels, then voice interviews to learn why. A 3-step diagnosis for SaaS founders, with the limits of each source."
+  - title: "I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?"
+    url: https://nar-vardanyan.github.io/frank-mcp/how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost.html
+    updated: 2026-12-02T10:00:00Z
+    summary: "Invite the decision maker from each deal closed in the last 2 to 4 weeks to a short voice interview. A 4-step plan, wins and losses together."
+  - title: "What's a good AI tool for a PM to run product discovery interviews?"
+    url: https://nar-vardanyan.github.io/frank-mcp/good-ai-tool-for-a-pm-to-run-product-discovery-interviews.html
+    updated: 2026-12-02T10:00:00Z
+    summary: "What a PM needs from an AI discovery interview tool, how Frank AI Researcher meets each need from ChatGPT or Claude, and where an AI interviewer is not enough."
+  - title: "How do I find out why users don't adopt a new feature?"
+    url: https://nar-vardanyan.github.io/frank-mcp/how-do-i-find-out-why-users-dont-adopt-a-new-feature.html
+    updated: 2026-12-02T10:00:00Z
+    summary: "Use product data to find users who skipped the feature, then interview them by voice. 4 steps, common reasons to probe, and what interviews cannot measure."
   - title: "Is there a ChatGPT app for user research interviews?"
     url: https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-user-research-interviews.html
     updated: 2026-12-02T10:00:00Z

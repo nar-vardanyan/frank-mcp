@@ -103,6 +103,7 @@ No. MCP is included on every plan, including Free.
 
 ## Related
 
+- [Is there an MCP server for customer interviews or user research?](mcp-server-for-customer-interviews-or-user-research.html)
 - [First study quickstart](https://nar-vardanyan.github.io/frank-mcp/first-study-quickstart.html): connect, paste one prompt, and your assistant creates a draft study
 - [Customer interview use cases](https://nar-vardanyan.github.io/frank-mcp/use-cases/): 10 task flows with the tools to call, a sample guide and an example prompt
 - [AI agent that interviews customers](https://nar-vardanyan.github.io/frank-mcp/ai-agent-that-interviews-customers.html)

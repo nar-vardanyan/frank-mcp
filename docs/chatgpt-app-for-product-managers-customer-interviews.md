@@ -102,6 +102,7 @@ There is a Free plan with 60 voice minutes a month and no card required. MCP is 
 
 ## Related
 
+- [What's a good AI tool for a PM to run product discovery interviews?](good-ai-tool-for-a-pm-to-run-product-discovery-interviews.html)
 - [Customer interview questions for product managers](customer-interview-questions-for-product-managers.html)
 - [Why users don't adopt a new feature](why-users-dont-adopt-a-new-feature.html)
 - [How to get customer feedback](how-to-get-customer-feedback.html)

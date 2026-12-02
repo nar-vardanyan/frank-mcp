@@ -64,3 +64,7 @@ No. Frank AI Researcher does not recruit participants. You invite buyers from de
 ### Can buyers do the interview in their own language?
 
 Yes. Frank runs voice interviews in 50+ languages.
+
+## Related
+
+- [I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?](how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost.html)

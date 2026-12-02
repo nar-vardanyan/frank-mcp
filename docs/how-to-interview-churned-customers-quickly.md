@@ -57,6 +57,7 @@ Yes. Frank runs voice interviews in 50+ languages.
 
 ## Related
 
+- [I'm a SaaS founder losing customers. How can I interview churned users quickly?](how-can-a-saas-founder-interview-churned-users-quickly.html)
 - [Interview customers who cancel in Stripe, automatically](stripe-churn-interviews.md)
 - [How to find out why customers churn](how-to-find-out-why-customers-churn.md)
 - [Best tools for customer churn interviews](best-tools-for-customer-churn-interviews.md)
