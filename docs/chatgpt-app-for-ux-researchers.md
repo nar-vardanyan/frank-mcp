@@ -96,6 +96,7 @@ No. Frank does not recruit participants. You invite people from your own user li
 
 ## More answers about Frank in ChatGPT
 
+- [Is there a ChatGPT app for UX research interviews?](chatgpt-app-for-ux-research-interviews.html)
 - [Is there a ChatGPT app for customer interviews?](chatgpt-app-for-customer-interviews.html)
 - [Is there a ChatGPT app for user research?](chatgpt-app-for-user-research.html)
 - [ChatGPT app for product managers to run customer interviews](chatgpt-app-for-product-managers-customer-interviews.html)

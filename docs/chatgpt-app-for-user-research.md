@@ -96,6 +96,7 @@ Yes. Frank supports multilingual interviews. Have a native speaker check the gui
 
 ## More answers about Frank in ChatGPT
 
+- [Is there a ChatGPT app for user research interviews?](chatgpt-app-for-user-research-interviews.html)
 - [Is there a ChatGPT app for customer interviews?](chatgpt-app-for-customer-interviews.html)
 - [ChatGPT app for product managers to run customer interviews](chatgpt-app-for-product-managers-customer-interviews.html)
 - [ChatGPT app for churn interviews](chatgpt-app-for-churn-interviews.html)

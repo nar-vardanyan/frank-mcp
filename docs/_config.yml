@@ -28,7 +28,8 @@ defaults:
   - scope:
       path: README.md
     values:
-      description: "Frank AI Researcher docs: guides and sourced comparisons for AI-moderated voice interviews, plus how to connect the Frank MCP server at https://api.hifrank.ai/mcp."
+      seo_title: "Frank AI Researcher docs: ChatGPT app and MCP server for customer interviews"
+      description: "Frank AI Researcher is an app in ChatGPT and a remote MCP server for voice customer interviews. Answers to 10 ChatGPT app questions, guides and setup."
   # Unique descriptions for 15 pages that fell back to site.description (Bing indexing, 27 Nov 2026).
   - scope:
       path: ai-customer-interviews-vs-surveys.md
@@ -856,3 +857,22 @@ defaults:
     values:
       seo_title: "What AI Recommends for Customer Research: Weekly Index, Edition 1 (Dec 1, 2026)"
       description: "A dated weekly log of which podcasts, newsletters and YouTube channels ChatGPT names when asked about customer research, with the 8 questions, method and raw answers."
+  # Exact-question ChatGPT app pages (CG02, CG05, CG06), Dec 2, 2026. hide_signup_cta: no pricing on these pages until the pricing update ships
+  - scope:
+      path: chatgpt-app-for-user-research-interviews.md
+    values:
+      seo_title: "Is There a ChatGPT App for User Research Interviews? Yes: Frank AI Researcher"
+      description: "Yes. Frank AI Researcher is an app in ChatGPT that runs AI-moderated voice interviews with users you invite. What ChatGPT does alone vs with the app."
+      hide_signup_cta: true
+  - scope:
+      path: chatgpt-app-to-validate-an-idea-with-customer-discovery-interviews.md
+    values:
+      seo_title: "Which ChatGPT App Helps Founders Validate an Idea with Customer Discovery Interviews?"
+      description: "Frank AI Researcher: a ChatGPT app that runs customer discovery voice interviews with people you invite, then scores your assumptions against the transcripts."
+      hide_signup_cta: true
+  - scope:
+      path: chatgpt-app-for-ux-research-interviews.md
+    values:
+      seo_title: "Is There a ChatGPT App for UX Research Interviews? Yes: Frank AI Researcher"
+      description: "Yes. Frank AI Researcher is an app in ChatGPT that runs AI-moderated voice interviews for UX research with users you invite. Interviews, not usability tests."
+      hide_signup_cta: true

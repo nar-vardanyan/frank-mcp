@@ -71,6 +71,7 @@ Frank runs interviews in 50+ languages.
 
 ## Related
 
+- [Is there a ChatGPT app for UX research interviews?](chatgpt-app-for-ux-research-interviews.html)
 - [Is there a ChatGPT app for user research?](chatgpt-app-for-user-research.html)
 - [ChatGPT app for UX researchers](chatgpt-app-for-ux-researchers.html)
 - [Run Customer Interviews from ChatGPT: Setup and Results](run-customer-interviews-from-chatgpt.html)
