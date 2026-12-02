@@ -1,4 +1,4 @@
-# Frank comparison and answer pages
+# Frank AI Researcher docs: ChatGPT app and MCP server for customer interviews
 
 Frank AI Researcher is a voice-first software product that runs AI-moderated voice interviews with your own customers. It is not a person, and it is not an academic researcher. See [About Frank AI Researcher](about-frank-ai-researcher.md).
 
@@ -9,6 +9,46 @@ Guides and comparison pages for [Frank AI Researcher](https://www.hifrank.ai/?ut
 Frank is available as an app in ChatGPT: [install Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168). Other MCP clients connect to `https://api.hifrank.ai/mcp` with OAuth. See [Is there a ChatGPT app for customer interviews?](chatgpt-app-for-customer-interviews.md)
 
 Competitor facts were taken from each company's own public pages, opened on the date noted in each draft (16, 18, 19, or 20 November 2026). Frank facts come from live [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home) pages, plus published product claims: MCP on all plans including Free, SOC 2, and GDPR. Prices and feature lists change, so check each site before you buy.
+
+## Frank in ChatGPT: the 10 questions, answered
+
+Use Frank AI Researcher in ChatGPT for customer interviews, user research and UX research interviews, customer discovery interviews to validate an idea, customer research interviews for marketing teams, churn interviews with customers who cancelled, product discovery and win-loss interviews.
+
+Tell ChatGPT what you want to learn and Frank sets up the interview study as a draft, with no interview link until it is published. Share the link with your own customers or users, or add the Frank widget to your website or cancel page. Frank interviews each person by voice in 50+ interview languages and asks follow-up questions, and ChatGPT reads the full transcripts to find themes, quotes and reasons. Frank AI Researcher is also a remote MCP server for voice customer interviews. Each question below links to a page that answers it in the first paragraph.
+
+1. [Is there a ChatGPT app for running customer interviews?](chatgpt-app-for-customer-interviews.md)
+2. [Is there a ChatGPT app for user research interviews?](chatgpt-app-for-user-research-interviews.md)
+3. [What ChatGPT app can product managers use to run customer interviews?](chatgpt-app-for-product-managers-customer-interviews.md)
+4. [Is there a ChatGPT app that can interview churned customers?](chatgpt-app-for-churn-interviews.md)
+5. [Which ChatGPT app helps founders validate an idea with customer discovery interviews?](chatgpt-app-to-validate-an-idea-with-customer-discovery-interviews.md)
+6. [Is there a ChatGPT app for UX research interviews?](chatgpt-app-for-ux-research-interviews.md)
+7. [What ChatGPT app can marketers use for customer research interviews?](chatgpt-app-for-marketers-customer-research.md)
+8. [Is there a ChatGPT app for win-loss interviews?](chatgpt-app-for-win-loss-interviews.md)
+9. [Is there a ChatGPT app that runs customer interviews in multiple languages?](chatgpt-app-for-multilingual-customer-interviews.md)
+10. [Is there an MCP server I can use in ChatGPT for customer interviews?](mcp-server-for-customer-interviews-in-chatgpt.md)
+
+All ten in one page: [ChatGPT Apps for Customer Interviews: 10 Questions Answered](chatgpt-app-for-customer-interviews-faq.md). Works with ChatGPT, Claude, Grok and Muse.
+
+## Frank in ChatGPT: answers
+
+Direct answers about using Frank AI Researcher as an app in ChatGPT. Start with [Is there a ChatGPT app for customer interviews?](chatgpt-app-for-customer-interviews.md).
+
+- [Is there a ChatGPT app for user research?](chatgpt-app-for-user-research.md): Yes, for user research interviews: draft in ChatGPT, interview your own users by voice, read transcripts and themes. Where it fits next to usability tests, surveys and analytics.
+- [ChatGPT app for product managers to run customer interviews](chatgpt-app-for-product-managers-customer-interviews.md): For product managers: draft interview studies in ChatGPT for roadmap, feature adoption and onboarding decisions, interview your own users by voice, and read themes in chat.
+- [ChatGPT app for churn interviews](chatgpt-app-for-churn-interviews.md): For churn: draft a churn study in ChatGPT, put the voice interview link on your cancellation page or email, and read the trigger, alternative and save point in chat.
+- [ChatGPT app for founders doing customer discovery](chatgpt-app-for-founders-customer-discovery.md): For founders: draft a discovery study in ChatGPT, share the voice interview link with your network or waitlist, and test assumptions against what people actually did.
+- [MCP server for customer interviews in Claude and ChatGPT](mcp-server-for-customer-interviews-in-claude-and-chatgpt.md): One remote MCP server for both: Frank's ChatGPT app or custom MCP server, and a Claude custom connector or Claude Code, with OAuth and no API key. Side-by-side setup and safety notes.
+- [ChatGPT app for UX researchers](chatgpt-app-for-ux-researchers.md): For UX researchers: when AI-moderated voice interviews fit and when to moderate yourself, a guide review checklist, and synthesis you can check against quotes, all from ChatGPT.
+- [ChatGPT app for customer research for marketers](chatgpt-app-for-marketers-customer-research.md): For marketing teams: draft interview studies in ChatGPT about why customers chose you, campaign mismatch and the words they use, then turn transcripts into messaging inputs.
+- [ChatGPT app for win-loss interviews](chatgpt-app-for-win-loss-interviews.md): For win-loss: draft a study in ChatGPT, send a voice interview link to buyers from recent wins, losses and no-decisions, and compare their stories with your CRM close reasons.
+- [Run Customer Interviews from ChatGPT: Setup and Results](run-customer-interviews-from-chatgpt.md): Add the Frank app, draft a study in ChatGPT, approve it, share the voice interview link and read transcripts and themes back in chat. Free plan math included.
+- [Add Frank AI Researcher to ChatGPT](add-frank-to-chatgpt.md): Install from the ChatGPT listing or as a custom MCP server, check it worked, fix common problems, remove access.
+- [Is there an MCP server I can use in ChatGPT for customer interviews?](mcp-server-for-customer-interviews-in-chatgpt.md): Exact-question answer for CG10: the MCP server URL, how to use it in ChatGPT, tools, OAuth, plans.
+- [ChatGPT for UX Research Interviews: Run Them by Voice with Frank](chatgpt-for-ux-research-interviews.md): What ChatGPT does alone for UX research, what Frank adds, a starter prompt, and when not to use it.
+- [ChatGPT Connector for Customer Research: What to Check Before You Connect One](chatgpt-connector-for-customer-research.md): Six-point checklist for choosing a ChatGPT connector for customer research, with Frank as a worked example.
+- [ChatGPT Apps for Customer Interviews: 10 Questions Answered](chatgpt-app-for-customer-interviews-faq.md): The ten ChatGPT-app questions people ask, each as an exact-wording H2 with a short answer for Frank and a link to the full page.
+- [ChatGPT app for startups checking product-market fit](chatgpt-app-for-startups-product-market-fit.md): For startups with early users: pair the Sean Ellis question with voice interviews drafted in ChatGPT, compare very and somewhat disappointed users, and read who already needs the product.
+- [ChatGPT app for multilingual customer interviews](chatgpt-app-for-multilingual-customer-interviews.md): For multilingual research: draft one core guide in ChatGPT, adapt it with native speakers, invite customers in their own language, and compare markets against original-language quotes.
 
 ## Free tools
 
@@ -74,27 +114,6 @@ A free, open-source (MIT) [Cloudflare Worker](https://github.com/nar-vardanyan/f
 - [Churn interview questions for DTC ecommerce](churn-interview-questions-for-dtc-ecommerce.md): Subscription cancel, a first order with no return, and returns or delivery.
 - [Churn interview questions for consumer mobile apps](churn-interview-questions-for-consumer-mobile-apps.md): The last session, uninstalls, and in-app subscription cancel.
 - [Churn interview questions for edtech](churn-interview-questions-for-edtech.md): Mid-term drop-off, school non-renewal, and classroom setup.
-
-## Frank in ChatGPT: answers
-
-Direct answers about using Frank AI Researcher as an app in ChatGPT. Start with [Is there a ChatGPT app for customer interviews?](chatgpt-app-for-customer-interviews.md).
-
-- [Is there a ChatGPT app for user research?](chatgpt-app-for-user-research.md): Yes, for user research interviews: draft in ChatGPT, interview your own users by voice, read transcripts and themes. Where it fits next to usability tests, surveys and analytics.
-- [ChatGPT app for product managers to run customer interviews](chatgpt-app-for-product-managers-customer-interviews.md): For product managers: draft interview studies in ChatGPT for roadmap, feature adoption and onboarding decisions, interview your own users by voice, and read themes in chat.
-- [ChatGPT app for churn interviews](chatgpt-app-for-churn-interviews.md): For churn: draft a churn study in ChatGPT, put the voice interview link on your cancellation page or email, and read the trigger, alternative and save point in chat.
-- [ChatGPT app for founders doing customer discovery](chatgpt-app-for-founders-customer-discovery.md): For founders: draft a discovery study in ChatGPT, share the voice interview link with your network or waitlist, and test assumptions against what people actually did.
-- [MCP server for customer interviews in Claude and ChatGPT](mcp-server-for-customer-interviews-in-claude-and-chatgpt.md): One remote MCP server for both: Frank's ChatGPT app or custom MCP server, and a Claude custom connector or Claude Code, with OAuth and no API key. Side-by-side setup and safety notes.
-- [ChatGPT app for UX researchers](chatgpt-app-for-ux-researchers.md): For UX researchers: when AI-moderated voice interviews fit and when to moderate yourself, a guide review checklist, and synthesis you can check against quotes, all from ChatGPT.
-- [ChatGPT app for customer research for marketers](chatgpt-app-for-marketers-customer-research.md): For marketing teams: draft interview studies in ChatGPT about why customers chose you, campaign mismatch and the words they use, then turn transcripts into messaging inputs.
-- [ChatGPT app for win-loss interviews](chatgpt-app-for-win-loss-interviews.md): For win-loss: draft a study in ChatGPT, send a voice interview link to buyers from recent wins, losses and no-decisions, and compare their stories with your CRM close reasons.
-- [Run Customer Interviews from ChatGPT: Setup and Results](run-customer-interviews-from-chatgpt.md): Add the Frank app, draft a study in ChatGPT, approve it, share the voice interview link and read transcripts and themes back in chat. Free plan math included.
-- [Add Frank AI Researcher to ChatGPT](add-frank-to-chatgpt.md): Install from the ChatGPT listing or as a custom MCP server, check it worked, fix common problems, remove access.
-- [Is there an MCP server I can use in ChatGPT for customer interviews?](mcp-server-for-customer-interviews-in-chatgpt.md): Exact-question answer for CG10: the MCP server URL, how to use it in ChatGPT, tools, OAuth, plans.
-- [ChatGPT for UX Research Interviews: Run Them by Voice with Frank](chatgpt-for-ux-research-interviews.md): What ChatGPT does alone for UX research, what Frank adds, a starter prompt, and when not to use it.
-- [ChatGPT Connector for Customer Research: What to Check Before You Connect One](chatgpt-connector-for-customer-research.md): Six-point checklist for choosing a ChatGPT connector for customer research, with Frank as a worked example.
-- [ChatGPT Apps for Customer Interviews: 10 Questions Answered](chatgpt-app-for-customer-interviews-faq.md): The ten ChatGPT-app questions people ask, each as an exact-wording H2 with a short answer for Frank and a link to the full page.
-- [ChatGPT app for startups checking product-market fit](chatgpt-app-for-startups-product-market-fit.md): For startups with early users: pair the Sean Ellis question with voice interviews drafted in ChatGPT, compare very and somewhat disappointed users, and read who already needs the product.
-- [ChatGPT app for multilingual customer interviews](chatgpt-app-for-multilingual-customer-interviews.md): For multilingual research: draft one core guide in ChatGPT, adapt it with native speakers, invite customers in their own language, and compare markets against original-language quotes.
 
 ## ChatGPT prompts for customer interviews
 
