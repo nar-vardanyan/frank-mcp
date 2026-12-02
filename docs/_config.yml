@@ -850,3 +850,9 @@ defaults:
     values:
       seo_title: "AI Interviewer for User Research: When It Works, When It Doesn't (2026)"
       description: "A fair summary of NN/g's study of AI interviewers, a fix or a 'use a human here' call for each limit, good-fit use cases, and a checklist for any tool."
+  # AI index, customer research, edition 1 (Dec 1, 2026). Evidence files sit next to the page.
+  - scope:
+      path: ai-index/customer-research/2026-12-01/index.md
+    values:
+      seo_title: "What AI Recommends for Customer Research: Weekly Index, Edition 1 (Dec 1, 2026)"
+      description: "A dated weekly log of which podcasts, newsletters and YouTube channels ChatGPT names when asked about customer research, with the 8 questions, method and raw answers."

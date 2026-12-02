@@ -1,0 +1,209 @@
+Question 7 (asked verbatim): What are the best product discovery podcasts to follow?
+Engine: ChatGPT (chatgpt.com), logged out, fresh browser session. Captured Dec 1, 2026.
+Below: the answer text exactly as captured from the page, then every link in the answer in page order.
+
+=== ANSWER TEXT (verbatim) ===
+What are the best product discovery podcasts to follow?
+
+If you're interested in product discovery, customer research, understanding user problems, opportunity mapping, experimentation, and deciding what to build, I'd recommend starting with a focused set rather than following every general product management podcast.
+
+Here are my top recommendations, ranked by relevance to product discovery.
+
+Top 8 product discovery podcasts
+ 
+
+1. 
+All Things Product
+
+Best for discovery
+
+Hosts: Teresa Torres and Petra Wille
+
+Focus: Continuous discovery, customer interviews, product teams, opportunity mapping.
+
+Why listen: Practical, focused conversations from two experienced product practitioners.
+
+My take: Probably the first one I'd subscribe to if discovery is your main interest.
+
+ 
+
+2. 
+Lenny's Podcast
+
+Best overall
+
+Host: Lenny Rachitsky
+
+Focus: Product strategy, user research, growth, experimentation, product leadership.
+
+Why listen: Excellent interviews with people who've built products at companies like Airbnb, Stripe and Figma.
+
+My take: Great for learning how experienced product leaders approach ambiguous problems and make decisions.
+
+ 
+
+3. 
+The Product Experience
+
+Hosts: Lily Smith and Randy Silver
+
+Focus: Product discovery, customer insights, product strategy and delivery.
+
+Why listen: Practical discussions about the challenges product managers face every day.
+
+My take: Excellent for connecting discovery methods with the realities of product delivery.
+
+ 
+
+4. 
+Just Now Possible
+
+Host: Teresa Torres
+
+Focus: AI product discovery, experimentation, prototyping and evaluation.
+
+Why listen: Detailed case studies of teams building AI-powered products.
+
+My take: Particularly valuable if you're exploring how discovery changes when prototyping becomes much faster.
+
+ 
+
+5. 
+Product Thinking
+
+Host: Melissa Perri
+
+Focus: Product strategy, discovery, product operating models and avoiding feature factories.
+
+Why listen: Strong conceptual foundations for understanding how good product organizations work.
+
+My take: Its back catalog is particularly valuable. New episodes appear to have paused in June 2026.
+
+ 
+
+6. 
+In Depth
+
+Host: Brett Berson
+
+Focus: Product leadership, company building, customer understanding and decision-making.
+
+Why listen: Deep conversations with founders and product leaders.
+
+My take: Especially useful for understanding how successful teams think, not just which frameworks they use.
+
+ 
+
+7. 
+One Knight in Product
+
+Host: Jason Knight
+
+Focus: Product discovery, product leadership, strategy and product culture.
+
+Why listen: Thought-provoking conversations with practitioners and well-known product thinkers.
+
+My take: Good for challenging conventional product management thinking.
+
+ 
+
+8. 
+Product Mastery Now
+
+Host: Chad McAllister
+
+Focus: Innovation, customer needs, product development and market research.
+
+Why listen: Particularly interesting for understanding product discovery beyond digital products.
+
+My take: A good addition if you work in a more traditional or enterprise product environment.
+
+Sources for the shortlist: 
+Builders Camp
++2
+
+My recommended listening combination
+
+Rather than subscribing to all eight, I'd start with these four:
+
+Podcast
+
+	
+
+What you'll learn
+
+
+
+
+All Things Product
+
+	
+
+Continuous discovery practices
+
+
+
+
+Lenny's Podcast
+
+	
+
+Real-world product thinking
+
+
+
+
+The Product Experience
+
+	
+
+Practical discovery techniques
+
+
+
+
+Just Now Possible
+
+	
+
+Modern AI product discovery
+
+What topics should you look for?
+
+To get the most value from these podcasts, prioritize episodes about:
+
+Customer interviews – How to uncover underlying needs rather than collect feature requests.
+
+Opportunity solution trees – Connecting customer needs to potential solutions.
+
+Continuous discovery – Making discovery an ongoing team habit.
+
+Problem validation – Distinguishing real problems from assumptions.
+
+Experimentation – Testing hypotheses before investing in development.
+
+Product-market fit – Understanding whether you're solving a sufficiently important problem.
+
+One question to narrow the recommendations
+
+What kind of product discovery are you most interested in?
+
+1. Your main area of interest
+
+Digital products (SaaS, apps, platforms)
+Customer research and user interviews
+Product strategy and opportunity discovery
+AI product discovery
+Startups and new ventures
+
+2. Your experience level
+
+Beginner
+Intermediate
+Advanced
+Get tailored recommendations
+
+ChatGPT is AI and can make mistakes.
+
+=== LINKS IN THE ANSWER (page order, verbatim) ===
+(none captured)

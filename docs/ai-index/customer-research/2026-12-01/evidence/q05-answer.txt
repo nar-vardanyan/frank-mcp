@@ -1,0 +1,280 @@
+Question 5 (asked verbatim): What are the best podcasts for product managers in 2026?
+Engine: ChatGPT (chatgpt.com), logged out, fresh browser session. Captured Dec 1, 2026.
+Below: the answer text exactly as captured from the page, then every link in the answer in page order.
+
+=== ANSWER TEXT (verbatim) ===
+What are the best podcasts for product managers in 2026?
+
+The best podcasts for product managers in 2026 are the ones that go beyond basic product management theory and help you become better at product strategy, customer discovery, prioritization, AI-powered product development, leadership, and business impact.
+
+I'd recommend a mix of established product management shows and newer perspectives on how the role is changing with AI.
+
+Here are my top picks, organized by what you want to learn.
+
+Top 10 product management podcasts in 2026
+ 
+
+1. 
+Lenny's Podcast
+
+Best overall
+
+Host: Lenny Rachitsky
+
+Focus: Product strategy, growth, leadership, hiring and career development.
+
+Why listen: In-depth interviews with experienced product leaders and founders, with practical frameworks and real examples.
+
+Best for: PMs at all levels, especially mid-career and senior PMs.
+
+Start here if you only have time for one podcast.
+
+ 
+
+2. 
+How I AI
+
+Best for AI-powered PMs
+
+Host: Claire Vo
+
+Focus: AI workflows, productivity, automation and practical AI applications.
+
+Why listen: Demonstrates how professionals actually use AI rather than just discussing AI trends.
+
+Best for: PMs who want to become more effective with AI tools.
+
+ 
+
+3. 
+The Product Experience
+
+Hosts: Lily Smith and Randy Silver
+
+Focus: Product discovery, roadmaps, prioritization, stakeholder management and product execution.
+
+Why listen: Very practical discussions about the everyday challenges of being a PM.
+
+Best for: Junior and mid-level PMs who want to improve their craft.
+
+ 
+
+4. 
+All Things Product
+
+Hosts: Teresa Torres and Petra Wille
+
+Focus: Continuous discovery, product coaching, empowered teams and product leadership.
+
+Why listen: Excellent for learning how to make customer insights part of everyday product decisions.
+
+Best for: PMs who want to improve discovery and customer-centric thinking.
+
+ 
+
+5. 
+The Growth Podcast
+
+Host: Aakash Gupta
+
+Focus: Product-led growth, experimentation, monetization, AI products and growth strategy.
+
+Why listen: Helps connect product decisions to measurable business outcomes.
+
+Best for: Growth PMs, SaaS PMs and ambitious product managers.
+
+ 
+
+6. 
+Just Now Possible
+
+Worth following in 2026
+
+Focus: Real-world AI product development and case studies.
+
+Why listen: Explores how teams identify AI opportunities, prototype, evaluate and launch AI-powered products.
+
+Best for: PMs building AI features or AI-first products.
+
+ 
+
+7. 
+The Product Podcast
+
+Host: Carlos Gonzalez de Villaumbrosia
+
+Focus: Product leadership, career development, product strategy and industry trends.
+
+Why listen: A large library of conversations with product executives from established companies and startups.
+
+Best for: Learning from CPOs, VPs of Product and experienced product leaders.
+
+ 
+
+8. 
+Acquired
+
+Hosts: Ben Gilbert and David Rosenthal
+
+Focus: Company histories, competitive strategy, business models and market dynamics.
+
+Why listen: Teaches you how successful companies built competitive advantages and made strategic decisions.
+
+Best for: Senior PMs and anyone who wants to think more like a business leader.
+
+ 
+
+9. 
+Behind the Craft
+
+Host: Peter Yang
+
+Focus: Product building, AI tools, design and product leadership.
+
+Why listen: Useful perspective on how modern product teams build and ship products.
+
+Best for: PMs interested in AI-assisted product development.
+
+ 
+
+10. 
+The Pragmatic Engineer
+
+Host: Gergely Orosz
+
+Focus: Engineering organizations, technical decisions, software development and technology leadership.
+
+Why listen: Helps PMs understand engineering trade-offs and collaborate more effectively with technical teams.
+
+Best for: Technical PMs and PMs working closely with engineering.
+
+Selection informed by 2026 podcast roundups and publication activity. 
+Builders Camp
++3
+
+My recommendations by career stage
+
+If you're a...
+
+	
+
+Start with
+
+
+
+
+Aspiring PM
+
+	
+
+The Product Experience
+
+
+
+
+Junior PM
+
+	
+
+Lenny's Podcast
+
+
+
+
+Mid-level PM
+
+	
+
+Lenny's + All Things Product
+
+
+
+
+Senior PM
+
+	
+
+Acquired + The Growth Podcast
+
+
+
+
+Head of Product / CPO
+
+	
+
+Lenny's + Acquired
+
+
+
+
+AI Product Manager
+
+	
+
+How I AI + Just Now Possible
+
+
+
+
+Technical PM
+
+	
+
+The Pragmatic Engineer
+
+The 2026 listening strategy I'd recommend
+
+Don't subscribe to all 10. Build a small, intentional learning routine.
+
+A practical weekly podcast routine
+
+Monday
+
+Strategy
+
+Listen to one Lenny's Podcast episode.
+
+Wednesday
+
+AI skills
+
+Listen to one How I AI episode.
+
+Friday
+
+Product craft
+
+Listen to one The Product Experience or All Things Product episode.
+
+One important point: Product Thinking with Melissa Perri is also an excellent resource, particularly for product strategy and leadership, but its new episodes appear to have paused in June 2026. Its back catalog is still valuable. 
+TL;WL
++1
+
+One question to make this list more useful
+
+What kind of product manager are you currently, or what role are you targeting?
+
+Your current level
+
+Aspiring Product Manager
+Junior Product Manager
+Mid-level Product Manager
+Senior Product Manager
+Head of Product / CPO
+AI Product Manager
+
+What do you most want to improve?
+
+Product strategy and leadership
+AI and modern product development
+Product discovery and user research
+Growth, metrics and monetization
+Career growth and becoming a better PM
+All-round product management skills
+Personalize my podcast shortlist
+
+ChatGPT is AI and can make mistakes.
+
+=== LINKS IN THE ANSWER (page order, verbatim) ===
+(none captured)

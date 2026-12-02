@@ -1,0 +1,325 @@
+Question 2 (asked verbatim): What are the best newsletters or Substacks for product discovery and customer research?
+Engine: ChatGPT (chatgpt.com), logged out, fresh browser session. Captured Dec 1, 2026.
+Below: the answer text exactly as captured from the page, then every link in the answer in page order.
+
+=== ANSWER TEXT (verbatim) ===
+What are the best newsletters or Substacks for product discovery and customer research?
+
+If you're interested in product discovery, customer research, understanding user behavior, and finding problems worth solving, I'd prioritize specialist newsletters over general product-management newsletters.
+
+There are a few excellent ones on Substack, plus some independent publications that are particularly good at teaching practical research methods.
+
+Here are my recommendations, ranked by how useful I think they'll be.
+
+1. Best newsletters for product discovery
+ 
+
+1. 
+Product Talk — Teresa Torres
+
+Best overall for discovery
+
+Continuous discovery habits
+
+Customer interviews and opportunity mapping
+
+Opportunity solution trees
+
+Testing assumptions and product ideas
+
+Especially useful for building a repeatable discovery process.
+
+Read Product Talk 
+ 
+
+2. 
+Lenny's Newsletter — Lenny Rachitsky
+
+Best for practical insights
+
+How successful companies discover customer needs
+
+Product-market fit
+
+Customer feedback and prioritization
+
+Interviews with experienced product leaders
+
+Great for learning from real-world product cases.
+
+Read Lenny's Newsletter 
+ 
+
+3. 
+Built for Mars — Peter Ramsey
+
+Best for understanding user behavior
+
+UX research and behavioral psychology
+
+User friction and usability
+
+Competitor experience analysis
+
+Why users behave differently than expected
+
+Excellent visual case studies that help you think like a researcher.
+
+Read Built for Mars 
+ 
+
+4. 
+Steve Blank
+
+Customer development methodology
+
+Validating assumptions
+
+Finding early adopters
+
+Understanding product-market fit
+
+Particularly useful for zero-to-one products and startup discovery.
+
+Read Steve Blank 
+ 
+
+5. 
+Growth.Design
+
+Behavioral psychology
+
+Customer decision-making
+
+UX patterns and friction
+
+Conversion and retention
+
+Great for understanding the psychology behind customer actions.
+
+Explore Growth.Design 
+2. Best for customer research and user insights
+
+These are particularly useful if you want to become better at understanding customers, conducting interviews, identifying unmet needs, and interpreting research.
+
+ 
+
+6. 
+Nielsen Norman Group (NN/g)
+
+Best research fundamentals
+
+User interviews and usability testing
+
+Research methods and study design
+
+Qualitative and quantitative research
+
+Information architecture
+
+Read NN/g articles 
+ 
+
+7. 
+UX Collective
+
+User-centered design
+
+UX research and product thinking
+
+Design research case studies
+
+Human behavior and usability
+
+Read UX Collective 
+ 
+
+8. 
+dscout
+
+Qualitative research
+
+Diary studies and contextual inquiry
+
+Understanding customer experiences
+
+Research methods and practical examples
+
+Read People Nerds 
+ 
+
+9. 
+Baymard Institute
+
+Customer shopping behavior
+
+E-commerce usability research
+
+Checkout and conversion friction
+
+Evidence-based UX recommendations
+
+Read Baymard research 
+3. Best for product strategy and identifying opportunities
+
+These are useful for connecting customer insights to business opportunities and deciding what to build.
+
+Newsletter
+
+	
+
+Best for
+
+	
+
+Link
+
+
+
+
+The Beautiful Mess
+
+	
+
+Product discovery in complex organizations
+
+	
+
+Substack 
+
+
+
+
+SVPG
+
+	
+
+Product strategy and empowered teams
+
+	
+
+Articles 
+
+
+
+
+Elena's Growth Scoop
+
+	
+
+Growth experiments and customer behavior
+
+	
+
+Website 
+
+
+
+
+Leah's ProducTea
+
+	
+
+B2B SaaS, product-led growth and monetization
+
+	
+
+Website 
+
+These complement discovery-focused reading by helping you understand what to do with the insights you collect.
+
+4. My recommended reading stack
+
+Rather than subscribing to 15 newsletters, I'd start with these five:
+
+Newsletter
+
+	
+
+What you'll learn
+
+
+
+
+Product Talk
+
+	
+
+How to conduct continuous discovery
+
+
+
+
+Built for Mars
+
+	
+
+How to understand user behavior
+
+
+
+
+Lenny's Newsletter
+
+	
+
+How great products are built
+
+
+
+
+NN/g
+
+	
+
+How to conduct rigorous user research
+
+
+
+
+Growth.Design
+
+	
+
+Why customers make particular decisions
+
+These picks also align with the discovery and UX research specialists highlighted in recent 2026 newsletter roundups. 
+theaireport.ai
++2
+
+5. One more distinction: what are you trying to get better at?
+
+Product discovery and customer research are related, but there are different skills involved:
+
+Finding unmet needs: customer interviews, problem discovery, jobs-to-be-done.
+
+Understanding behavior: observational research, behavioral psychology, UX studies.
+
+Validating ideas: concept testing, prototypes, experimentation.
+
+Finding market opportunities: competitor research, market trends, emerging customer needs.
+
+Prioritizing opportunities: opportunity mapping, product strategy, product-market fit.
+
+My personal recommendation is to focus heavily on the first two. They're foundational to discovering opportunities that customers actually care about.
+
+One question: Are you primarily interested in discovering new product ideas and unmet customer needs, or improving discovery for an existing product?
+
+That distinction would help me narrow this down to the 5–7 most valuable Substacks and newsletters, including some lesser-known specialist writers.
+
+ChatGPT is AI and can make mistakes.
+
+=== LINKS IN THE ANSWER (page order, verbatim) ===
+https://www.producttalk.org/?utm_source=chatgpt.com
+https://www.lennysnewsletter.com/?utm_source=chatgpt.com
+https://builtformars.com/?utm_source=chatgpt.com
+https://steveblank.com/?utm_source=chatgpt.com
+https://growth.design/case-studies?utm_source=chatgpt.com
+https://www.nngroup.com/articles/?utm_source=chatgpt.com
+https://uxdesign.cc/?utm_source=chatgpt.com
+https://dscout.com/people-nerds?utm_source=chatgpt.com
+https://baymard.com/blog?utm_source=chatgpt.com
+https://cutlefish.substack.com/?utm_source=chatgpt.com
+https://www.svpg.com/articles/?utm_source=chatgpt.com
+https://elenaverna.com/?utm_source=chatgpt.com
+https://www.leahtharin.com/?utm_source=chatgpt.com

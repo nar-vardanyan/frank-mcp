@@ -129,6 +129,7 @@ Frank is available as an app in ChatGPT: https://chatgpt.com/plugins/plugin_asdk
 - [Focus Group Alternatives for Startups: 20 One-on-One Interviews This Week, No Scheduling](https://nar-vardanyan.github.io/frank-mcp/focus-group-alternatives-for-startups.html): When a focus group helps and when one-on-one interviews answer better, 6 alternatives compared, and a plan to run 20 voice interviews this week.
 - [Alternatives to User Interviews: 7 Options When Live Calls Don't Work (2026)](https://nar-vardanyan.github.io/frank-mcp/alternatives-to-user-interviews.html): 7 alternatives when live calls don't work, what each can and cannot tell you, and how async voice interviews keep the follow-ups.
 - [AI Interviewer for User Research: When It Works, When It Doesn't (2026)](https://nar-vardanyan.github.io/frank-mcp/ai-interviewer-for-user-research.html): What NN/g's study of AI interviewers found, a fix or a human for each limit, good-fit use cases, and a checklist for any tool.
+- [What AI Recommends for Customer Research: Weekly Index, Edition 1 (Dec 1, 2026)](https://nar-vardanyan.github.io/frank-mcp/ai-index/customer-research/2026-12-01/): A dated weekly log of which podcasts, newsletters and YouTube channels ChatGPT names when asked about customer research, with the 8 questions, method and raw answers.
 
 ## Use cases
 

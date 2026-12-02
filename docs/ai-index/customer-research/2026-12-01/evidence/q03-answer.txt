@@ -1,0 +1,240 @@
+Question 3 (asked verbatim): What are the best YouTube channels for learning product discovery and customer interviews?
+Engine: ChatGPT (chatgpt.com), logged out, fresh browser session. Captured Dec 1, 2026.
+Below: the answer text exactly as captured from the page, then every link in the answer in page order.
+
+=== ANSWER TEXT (verbatim) ===
+What are the best YouTube channels for learning product discovery and customer interviews?
+
+If you want to get genuinely good at product discovery and customer interviews, I'd recommend following a combination of practitioners who teach interview techniques, product discovery frameworks, and Jobs-to-be-Done (JTBD).
+
+These are my top recommendations, ranked by how useful I think they are.
+
+Top 8 YouTube channels
+ 
+
+1. 
+Product Talk — Teresa Torres
+
+Best overall
+
+Product discovery · Continuous discovery · Opportunity solution trees
+
+Probably the best starting point. Learn how to conduct story-based interviews, identify customer opportunities, map customer needs, and continuously discover what to build.
+
+YouTube channel 
+
+ 
+
+2. 
+Y Combinator
+
+Best for startup founders
+
+Customer discovery · Problem validation · Startup research
+
+Excellent practical advice on talking to potential customers, validating problems, and avoiding building something nobody wants.
+
+Look for Eric Migicovsky's How to Talk to Users.
+
+YouTube channel 
+
+ 
+
+3. 
+Lenny's Podcast
+
+Best expert interviews
+
+Product strategy · Discovery · Research practices
+
+Long-form conversations with experienced product leaders. Particularly useful episodes featuring Teresa Torres and other product discovery experts.
+
+Start with Build Better Products with Continuous Product Discovery .
+
+YouTube channel 
+
+ 
+
+4. 
+Steve Portigal
+
+Qualitative research · Interviewing techniques · Active listening
+
+Particularly valuable for learning how to conduct deeper interviews, ask follow-up questions, avoid bias, and understand what customers actually mean.
+
+Search YouTube for Steve Portigal Interviewing Users.
+
+ 
+
+5. 
+Bob Moesta
+
+Jobs-to-be-Done · Switch interviews · Customer motivation
+
+One of my favorite recommendations for learning how to uncover why customers make purchasing decisions and what causes them to switch from one solution to another.
+
+Search for Bob Moesta Switch Interview.
+
+ 
+
+6. 
+Rob Fitzpatrick
+
+Customer validation · Interview questions · Avoiding bias
+
+Great for learning how to avoid leading questions and false validation. His approach helps you distinguish genuine customer needs from people simply being nice.
+
+Search for Rob Fitzpatrick The Mom Test.
+
+ 
+
+7. 
+SVPG — Marty Cagan
+
+Product discovery · Product strategy · Product operating models
+
+Excellent for understanding how strong product teams discover valuable, usable, feasible, and viable solutions.
+
+YouTube channel 
+
+ 
+
+8. 
+Justin Wilcox — Customer Development Labs
+
+Customer development · Interview scripts · Problem validation
+
+Very practical material for founders and early-stage product people. Particularly useful for learning what questions to ask and what questions to avoid.
+
+Search for Justin Wilcox Customer Discovery.
+
+What I would watch first
+
+Rather than randomly consuming videos, I'd follow this learning sequence:
+
+Order
+
+	
+
+Topic
+
+	
+
+Recommended resource
+
+
+
+
+1
+
+	
+
+Customer interview fundamentals
+
+	
+
+Rob Fitzpatrick — The Mom Test
+
+
+
+
+2
+
+	
+
+How to talk to users
+
+	
+
+Eric Migicovsky — YC
+
+
+
+
+3
+
+	
+
+Story-based interviews
+
+	
+
+Teresa Torres — Product Talk
+
+
+
+
+4
+
+	
+
+Jobs-to-be-Done interviews
+
+	
+
+Bob Moesta
+
+
+
+
+5
+
+	
+
+Opportunity discovery
+
+	
+
+Teresa Torres
+
+
+
+
+6
+
+	
+
+Turning insights into product decisions
+
+	
+
+Marty Cagan — SVPG
+
+Five skills you should aim to develop
+
+Problem discovery: Understand customers' problems before thinking about solutions.
+
+Interviewing: Ask open-ended, non-leading questions that reveal actual behavior.
+
+Active listening: Follow interesting answers instead of mechanically following a script.
+
+Insight synthesis: Identify patterns across multiple customer interviews.
+
+Opportunity prioritization: Translate research findings into opportunities worth solving.
+
+My strongest recommendation
+
+If I could choose only three, I'd choose:
+
+Teresa Torres: For a complete product discovery methodology.
+
+Rob Fitzpatrick: For mastering customer interviews.
+
+Bob Moesta: For understanding customer motivations and Jobs-to-be-Done.
+
+One important principle to remember:
+
+Don't ask customers whether they like your idea. Ask them about the last time they experienced the problem you're trying to solve.
+
+That single shift can dramatically improve the quality of your customer research.
+
+I can also put together a 30-day YouTube learning curriculum for product discovery and customer interviews, with specific videos, exercises, and practical interview assignments for each week.
+
+ChatGPT is AI and can make mistakes.
+
+=== LINKS IN THE ANSWER (page order, verbatim) ===
+https://www.youtube.com/@ProductTalkVideos?utm_source=chatgpt.com
+https://www.youtube.com/@ycombinator?utm_source=chatgpt.com
+https://www.youtube.com/watch?v=9RFaz9ZBXpk&utm_source=chatgpt.com
+https://www.youtube.com/@LennysPodcast?utm_source=chatgpt.com
+https://www.youtube.com/@SVPG?utm_source=chatgpt.com
