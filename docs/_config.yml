@@ -876,3 +876,53 @@ defaults:
       seo_title: "Is There a ChatGPT App for UX Research Interviews? Yes: Frank AI Researcher"
       description: "Yes. Frank AI Researcher is an app in ChatGPT that runs AI-moderated voice interviews for UX research with users you invite. Interviews, not usability tests."
       hide_signup_cta: true
+  # Exact-question pages for the general prompts (AP01, AP04, AP05, AP06, AP08, AP09, AP10). hide_signup_cta and hide_research_cta: no pricing or interview-length lines on these pages (the shared research box says 10-minute) until the pricing update ships
+  - scope:
+      path: best-tool-to-run-ai-voice-interviews-with-my-own-customers.md
+    values:
+      seo_title: "What's the Best Tool to Run AI Voice Interviews with My Own Customers? An 8-Question Checklist"
+      description: "No tool is best for every team. 8 questions to pick an AI voice interview tool for your own customers, and how Frank AI Researcher answers each one."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: mcp-server-for-customer-interviews-or-user-research.md
+    values:
+      seo_title: "Is There an MCP Server for Customer Interviews or User Research? Yes: Frank AI Researcher"
+      description: "Yes. Frank AI Researcher has a remote MCP server for AI-moderated voice interviews: draft a study, publish it, read transcripts. Setup for ChatGPT and Claude."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: how-can-a-saas-founder-interview-churned-users-quickly.md
+    values:
+      seo_title: "How Can a SaaS Founder Interview Churned Users Quickly? A Same-Day Voice Interview Loop"
+      description: "Invite each customer the day they cancel to a short voice interview. A 5-step loop for a founder with no research team, plus where it falls short."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: how-a-saas-founder-can-find-out-why-customers-are-canceling.md
+    values:
+      seo_title: "What's the Best Way to Find Out Why Customers Are Canceling? Data First, Then Voice Interviews"
+      description: "Use billing and product data to see who cancels, then voice interviews to learn why. A 3-step diagnosis for SaaS founders, with the limits of each source."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost.md
+    values:
+      seo_title: "How Can a Small B2B Team Run Win/Loss Interviews on Deals Just Won and Lost?"
+      description: "Invite the decision maker from each deal closed in the last 2 to 4 weeks to a short voice interview. A 4-step plan, wins and losses together."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: good-ai-tool-for-a-pm-to-run-product-discovery-interviews.md
+    values:
+      seo_title: "What's a Good AI Tool for a PM to Run Product Discovery Interviews?"
+      description: "What a PM needs from an AI discovery interview tool, how Frank AI Researcher meets each need from ChatGPT or Claude, and where an AI interviewer is not enough."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: how-do-i-find-out-why-users-dont-adopt-a-new-feature.md
+    values:
+      seo_title: "How Do I Find Out Why Users Don't Adopt a New Feature? 4 Steps and the Reasons You Will Hear"
+      description: "Use product data to find users who skipped the feature, then interview them by voice. 4 steps, common reasons to probe, and what interviews cannot measure."
+      hide_signup_cta: true
+      hide_research_cta: true

@@ -43,6 +43,7 @@ Yes. Frank is available as an app in ChatGPT: [install Frank in ChatGPT](https:/
 
 ## Related
 
+- [How do I find out why users don't adopt a new feature?](how-do-i-find-out-why-users-dont-adopt-a-new-feature.html)
 - [How to run customer interviews](how-to-run-customer-interviews.html)
 - [How to get customer feedback](how-to-get-customer-feedback.html)
 - [How to get user feedback without scheduling calls](user-feedback-without-scheduling-calls.html)
