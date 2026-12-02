@@ -1,0 +1,367 @@
+Question 8 (asked verbatim): Which YouTube channels and podcasts should a startup founder follow to learn how to talk to customers?
+Engine: ChatGPT (chatgpt.com), logged out, fresh browser session. Captured Dec 1, 2026.
+Below: the answer text exactly as captured from the page, then every link in the answer in page order.
+
+=== ANSWER TEXT (verbatim) ===
+Which YouTube channels and podcasts should a startup founder follow to learn how to talk to customers?
+
+If your goal is to become genuinely good at talking to customers, I would focus less on general startup podcasts and more on customer discovery, customer interviews, Jobs to Be Done, product discovery, and founder-led sales.
+
+The most important skill is learning to ask questions that uncover what customers actually do, struggle with, and pay for — rather than questions that encourage them to compliment your idea.
+
+Here is the shortlist I would recommend.
+
+1. Best YouTube channels
+ 
+
+1. 
+Y Combinator
+
+Start here
+
+Best for learning the fundamentals of customer discovery.
+
+How to talk to users
+
+How to conduct customer interviews
+
+How to validate startup ideas
+
+How to find your first customers
+
+Start with: How to Talk to Users – Gustaf Alströmer .
+
+ 
+
+2. 
+Teresa Torres
+
+Best for learning how to ask better questions and systematically discover customer needs.
+
+Continuous discovery
+
+Customer interviews
+
+Opportunity mapping
+
+Avoiding biased questions
+
+Particularly useful for product founders.
+
+ 
+
+3. 
+Justin Wilcox
+
+Best for practical customer interview techniques.
+
+What questions to ask
+
+How to recruit interviewees
+
+How to validate a problem
+
+How to avoid leading questions
+
+Look for his Customer Development Labs videos.
+
+ 
+
+4. 
+SaaStr
+
+Best for B2B founders.
+
+Talking to enterprise buyers
+
+Understanding buying processes
+
+Customer objections
+
+Discovery calls and sales conversations
+
+ 
+
+5. 
+Lenny's Podcast
+
+Best for learning from experienced product leaders.
+
+Understanding customer behavior
+
+Product-market fit
+
+Product discovery
+
+Building products customers love
+
+2. Best podcasts to follow
+
+These are particularly useful because you can hear experienced founders, product leaders, and salespeople explain how they understand customers.
+
+ 
+
+1. 
+Lenny's Podcast
+
+Top recommendation
+
+Listen to conversations with Teresa Torres and product discovery experts.
+
+Focus: customer research, product-market fit, user interviews, and understanding customer needs.
+
+Podcast and episodes 
+ 
+
+2. 
+Jobs to Be Done Radio
+
+Focus: understanding why customers buy products, what triggers purchases, and what alternatives they consider.
+
+Particularly valuable for discovering the real problem behind a purchase.
+
+ 
+
+3. 
+30 Minutes to President's Club
+
+Focus: practical sales conversations.
+
+Asking better discovery questions
+
+Understanding buyer pain
+
+Handling objections
+
+Running effective sales calls
+
+Especially useful for B2B founders.
+
+ 
+
+4. 
+The Mom Test
+
+Technically a book, not a podcast, but I would put it on your essential learning list.
+
+It teaches you how to talk to customers without getting misleading positive feedback.
+
+The Mom Test 
+ 
+
+5. 
+The Neon Show
+
+Focus: real founder experiences, customer acquisition, business growth, and distribution.
+
+Useful for learning how founders actually built their businesses.
+
+For a particularly useful conversation, listen to Teresa Torres on customer interviews . It covers why asking about past experiences is much more valuable than asking hypothetical questions.
+
+3. The five topics you should master
+
+Don't just consume founder content randomly. Build your learning around these five skills:
+
+Skill
+
+	
+
+What you need to learn
+
+
+
+
+Customer discovery
+
+	
+
+Finding the right people to interview
+
+
+
+
+Problem discovery
+
+	
+
+Understanding customers' actual pain points
+
+
+
+
+Interviewing
+
+	
+
+Asking questions without influencing answers
+
+
+
+
+Jobs to Be Done
+
+	
+
+Understanding why customers switch or buy
+
+
+
+
+Customer validation
+
+	
+
+Determining whether customers will actually pay
+
+4. My recommended learning sequence
+
+If I were starting from scratch, I would follow this four-week plan:
+
+Week 1: Learn how to interview
+
+Watch YC's How to Talk to Users.
+
+Read The Mom Test.
+
+Learn to ask about past experiences instead of future intentions.
+
+Week 2: Understand customer problems
+
+Watch Teresa Torres.
+
+Listen to Jobs to Be Done Radio.
+
+Conduct 5 customer interviews.
+
+Week 3: Learn to sell
+
+Listen to 30 Minutes to President's Club.
+
+Learn discovery-call techniques.
+
+Conduct another 5 interviews.
+
+Week 4: Turn insights into a product
+
+Listen to Lenny's Podcast.
+
+Identify recurring customer problems.
+
+Determine which problems customers are willing to pay to solve.
+
+5. Five questions every founder should learn to ask
+
+These are examples of the kinds of questions worth practicing:
+
+"Tell me about the last time you experienced this problem."
+
+"How are you currently solving it?"
+
+"What is the most frustrating part of that process?"
+
+"What have you already tried to fix it?"
+
+"How much time or money does this problem cost you?"
+
+Avoid questions like:
+
+"Would you use my product?"
+
+"Do you think this is a good idea?"
+
+"Would you pay $50 for this?"
+
+People are naturally inclined to be supportive. Their actual behavior is much stronger evidence than their compliments.
+
+My final shortlist
+
+If you only have time to follow five resources, choose these:
+
+Priority
+
+	
+
+Resource
+
+	
+
+Main skill
+
+
+
+
+1
+
+	
+
+Y Combinator
+
+	
+
+Customer interviews
+
+
+
+
+2
+
+	
+
+Teresa Torres
+
+	
+
+Product discovery
+
+
+
+
+3
+
+	
+
+The Mom Test
+
+	
+
+Asking unbiased questions
+
+
+
+
+4
+
+	
+
+Jobs to Be Done Radio
+
+	
+
+Understanding buying behavior
+
+
+
+
+5
+
+	
+
+30 Minutes to President's Club
+
+	
+
+Sales conversations
+
+One final piece of advice: Spend 30% of your time learning and 70% actually talking to customers. Ten real conversations will often teach you more than 50 hours of startup podcasts.
+
+The objective isn't to become good at interviewing. It's to become exceptionally good at understanding people and discovering problems worth solving.
+
+This may take a while...
+
+ChatGPT is AI and can make mistakes.
+
+=== LINKS IN THE ANSWER (page order, verbatim) ===
+https://www.youtube.com/watch?v=z1iF1c8w5Lg&utm_source=chatgpt.com
+https://www.lennysnewsletter.com/?utm_source=chatgpt.com
+https://www.momtestbook.com/?utm_source=chatgpt.com
+https://echai.ventures/startingup/customer-research/what-questions-should-i-actually-ask-in-a-customer-interview?utm_source=chatgpt.com

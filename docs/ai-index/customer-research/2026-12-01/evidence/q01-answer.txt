@@ -1,0 +1,309 @@
+Question 1 (asked verbatim): What are the best podcasts about customer research and user interviews? Please cite sources.
+Engine: ChatGPT (chatgpt.com), logged out, fresh browser session. Captured Dec 1, 2026.
+Below: the answer text exactly as captured from the page, then every link in the answer in page order.
+
+=== ANSWER TEXT (verbatim) ===
+What are the best podcasts about customer research and user interviews? Please cite sources.
+
+If your goal is to get better at customer discovery, asking effective interview questions, understanding user behavior, and turning qualitative feedback into product decisions, there are several excellent podcasts worth following.
+
+I'd prioritize podcasts that discuss the actual practice of interviewing customers—not just general UX design or product management.
+
+Here are my recommendations, ranked by relevance to customer research and user interviews.
+
+Best podcasts for customer research and user interviews
+ 
+
+1. 
+Awkward Silences
+
+Best overall for user research
+
+Hosted by Erin May and Carol Guest.
+
+Covers interviewing users, qualitative research, research operations, research strategy, and understanding customer behavior.
+
+Features practitioners from companies such as Google, Netflix, Spotify, Amazon, and DoorDash.
+
+Why listen: Probably the closest match to your question. It's an excellent archive of practical conversations with people who conduct research professionally.
+
+Note: The show has concluded; its back catalog remains available.
+
+Listen to episodes  · Apple Podcasts 
+
+Awkward Silences
++2
+ 
+
+2. 
+Dollars to Donuts
+
+Best for learning from experienced researchers
+
+Hosted by Steve Portigal, author of Interviewing Users.
+
+Interviews heads of research and experienced UX researchers.
+
+Explores research methods, organizational research practices, ethnography, and communicating insights.
+
+Why listen: You'll hear how experienced researchers approach real-world research challenges, including how to make research useful to organizations.
+
+Start with: Conversations with research leaders from Airbnb, eBay, Pinterest, and Lyft.
+
+Official podcast and episode archive  · Apple Podcasts 
+
+Portigal Consulting
++1
+ 
+
+3. 
+Dear Nikki
+
+Best for practical interview skills
+
+Hosted by Nikki Anderson.
+
+Advice-column format addressing real questions from user researchers.
+
+Covers research methods, interviewing, career development, and working with stakeholders.
+
+Why listen: Particularly useful if you're learning how to ask better questions, avoid interviewer bias, and become more confident conducting customer conversations.
+
+Nikki Anderson's research resources  · Podcast overview 
+
+User Interviews
++1
+ 
+
+4. 
+NN/G UX Podcast
+
+From Nielsen Norman Group.
+
+Covers evidence-based UX, research methods, usability, design strategy, and research practice.
+
+Features interviews with experienced UX professionals.
+
+Why listen: Excellent for developing a more rigorous understanding of research methodology and avoiding common research mistakes.
+
+Listen on Apple Podcasts  · NN/g website 
+
+Apple Podcasts
++1
+ 
+
+5. 
+UX Research Geeks
+
+Interviews researchers and industry experts from different backgrounds.
+
+Explores research techniques, research careers, and practical challenges.
+
+Offers perspectives beyond the typical Silicon Valley product environment.
+
+Why listen: Good for discovering different approaches to understanding users and conducting research across industries.
+
+UXtweak website  · UXinsight podcast recommendations 
+
+UXinsight
++1
+ 
+
+6. 
+Insights Unlocked
+
+Covers customer experience, UX research, product development, and customer-centric business strategy.
+
+Features practitioners and business leaders.
+
+Connects customer insights to business outcomes.
+
+Why listen: Especially useful if you're interested in how research findings influence product decisions, customer experience, and business performance.
+
+Listen on Apple Podcasts  · UserTesting website 
+
+Apple Podcasts
++1
+More podcasts for customer discovery and product thinking
+
+These are slightly less focused on interview technique, but very valuable for understanding why customers buy, choose, use, or abandon products.
+
+7. 
+The Product Experience
+
+Hosted by Lily Smith and Randy Silver.
+
+Discusses product discovery, product strategy, customer needs, and building better products.
+
+Best for: Connecting customer research to product decisions.
+
+Podcast website  · 
+User Interviews
++1
+
+8. 
+This is HCD
+
+Focuses on human-centered design, design research, and understanding people's needs.
+
+Features conversations with researchers, designers, and practitioners.
+
+Best for: Learning ethnographic research and deeper customer empathy.
+
+Podcast website  · 
+Awesome User Research
+
+9. 
+The Optimal Path
+
+Explores how organizations use research to make better product decisions.
+
+Features conversations with product and UX leaders.
+
+Best for: Making customer research actionable and influencing stakeholders.
+
+Podcast overview  · 
+User Interviews
+
+My recommended listening order
+
+If I were building a learning path around customer research and interviewing, I'd prioritize them this way:
+
+Priority
+
+	
+
+Podcast
+
+	
+
+What to learn
+
+
+
+
+1
+
+	
+
+Awkward Silences
+
+	
+
+Research fundamentals
+
+
+
+
+2
+
+	
+
+Dear Nikki
+
+	
+
+Interviewing techniques
+
+
+
+
+3
+
+	
+
+Dollars to Donuts
+
+	
+
+Expert research practices
+
+
+
+
+4
+
+	
+
+NN/G UX Podcast
+
+	
+
+Research methodology
+
+
+
+
+5
+
+	
+
+The Product Experience
+
+	
+
+Applying insights to products
+
+
+
+
+6
+
+	
+
+This is HCD
+
+	
+
+Deep customer understanding
+
+One additional recommendation: pair podcasts with these books
+
+Podcasts are great for exposure to different perspectives, but these books are particularly useful for developing actual interviewing skills.
+
+ 
+
+1. 
+The Mom Test — Rob Fitzpatrick
+
+How to ask customers questions that reveal genuine problems and avoid misleading positive feedback.
+
+ 
+
+2. 
+Interviewing Users — Steve Portigal
+
+A practical guide to planning, conducting, and analyzing user interviews.
+
+ 
+
+3. 
+Continuous Discovery Habits — Teresa Torres
+
+How to build regular customer conversations into product development and continuously discover opportunities.
+
+Awesome User Research
++1
+
+My final verdict: Start with Awkward Silences, Dear Nikki, and Dollars to Donuts. Together, they provide a particularly strong foundation in understanding customers, asking better interview questions, and extracting meaningful insights.
+
+If your main objective is to become better at conducting customer discovery interviews for a startup or SaaS business, I'd put The Mom Test alongside these three at the top of your learning list.
+
+ChatGPT is AI and can make mistakes.
+
+=== LINKS IN THE ANSWER (page order, verbatim) ===
+https://podcast.userinterviews.com/?utm_source=chatgpt.com
+https://podcasts.apple.com/us/podcast/awkward-silences/id1444694886?utm_source=chatgpt.com
+https://portigal.com/dollars-to-donuts/?utm_source=chatgpt.com
+https://podcasts.apple.com/ca/podcast/dollars-to-donuts/id956673263?utm_source=chatgpt.com
+https://www.userresearchstrategist.com/?utm_source=chatgpt.com
+https://www.userinterviews.com/blog/best-ux-research-podcasts-list?utm_source=chatgpt.com
+https://podcasts.apple.com/us/podcast/nn-g-ux-podcast/id1527196035?utm_source=chatgpt.com
+https://www.nngroup.com/?utm_source=chatgpt.com
+https://www.uxtweak.com/?utm_source=chatgpt.com
+https://uxinsight.org/12-favourite-uxr-podcasts-to-start-listening-to/?utm_source=chatgpt.com
+https://podcasts.apple.com/us/podcast/insights-unlocked/id1624560671?utm_source=chatgpt.com
+https://www.usertesting.com/?utm_source=chatgpt.com
+https://www.mindtheproduct.com/the-product-experience-podcast/?utm_source=chatgpt.com
+https://thisishcd.com/?utm_source=chatgpt.com
+https://www.userinterviews.com/blog/best-ux-research-podcasts-list?utm_source=chatgpt.com

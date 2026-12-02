@@ -1,0 +1,688 @@
+Question 4 (asked verbatim): How do I do customer discovery interviews? Which experts, podcasts or newsletters should I follow?
+Engine: ChatGPT (chatgpt.com), logged out, fresh browser session. Captured Dec 1, 2026.
+Below: the answer text exactly as captured from the page, then every link in the answer in page order.
+
+=== ANSWER TEXT (verbatim) ===
+How do I do customer discovery interviews? Which experts, podcasts or newsletters should I follow?
+
+Customer discovery interviews are one of the most valuable skills you can develop as a founder, product manager, or entrepreneur.
+
+The goal is simple, but surprisingly easy to get wrong:
+
+Understand how customers experience a problem, what they currently do about it, and whether that problem is important enough for them to pay for a better solution.
+
+The biggest mistake is treating customer discovery as an opportunity to pitch your idea and get people to validate it.
+
+Instead, treat it as an investigation. You're trying to discover the truth, including reasons your idea might not work.
+
+1. How to conduct customer discovery interviews
+
+I'd recommend following a process inspired by The Mom Test and the Jobs to Be Done methodology.
+
+Step 1. Define your assumptions
+
+Before interviewing anyone, write down your hypotheses.
+
+For example, imagine you're building software for small e-commerce businesses.
+
+Assumption
+
+	
+
+What you need to learn
+
+
+
+
+They have a problem
+
+	
+
+What is their biggest operational frustration?
+
+
+
+
+The problem is frequent
+
+	
+
+How often does it happen?
+
+
+
+
+The problem is painful
+
+	
+
+What does it cost them in time or money?
+
+
+
+
+Existing solutions are inadequate
+
+	
+
+What do they currently use?
+
+
+
+
+They will pay for a solution
+
+	
+
+Have they already spent money addressing it?
+
+Don't start with: "Would you use my product?"
+
+Start with: "What do I need to learn to determine whether this is a real business opportunity?"
+
+Step 2. Find the right people
+
+Interview people who have actually experienced the problem.
+
+Prioritize:
+
+People who recently experienced the problem.
+
+People who experience it frequently.
+
+People who have tried to solve it.
+
+People who already spend money on alternatives.
+
+People who make purchasing decisions.
+
+Avoid interviewing only friends, family, and people who want to be supportive.
+
+A good initial target is 15–20 interviews within one narrowly defined customer segment.
+
+Step 3. Ask questions that reveal real behavior
+
+This is the most important part.
+
+Use questions about past experiences rather than hypothetical future behavior.
+
+Good customer discovery questions
+
+Use these
+
+Tell me about the last time you experienced [problem].
+
+What triggered the situation?
+
+What did you do to solve it?
+
+What was the most frustrating part?
+
+How much time or money did it cost you?
+
+Have you tried other solutions?
+
+What didn't work with those solutions?
+
+How frequently does this happen?
+
+Who else is involved in solving this problem?
+
+Have you paid for anything to address it?
+
+Questions to avoid
+
+Avoid these
+
+Would you use an app that solves this?
+
+Do you think this is a good idea?
+
+Would you pay $20 per month?
+
+Don't you think the current solutions are frustrating?
+
+What features would you like?
+
+Why?
+
+People are generally bad at predicting their future behavior. They're also naturally inclined to be polite and encouraging.
+
+Past behavior is much stronger evidence than hypothetical enthusiasm.
+
+Step 4. Learn to ask follow-up questions
+
+The most valuable insights often come from going deeper.
+
+For example:
+
+You: How do you currently manage inventory?
+
+Customer: Mostly spreadsheets.
+
+You: Tell me about the last time that caused a problem.
+
+Customer: Last month, we oversold a product.
+
+You: What happened next?
+
+Customer: We had to refund customers and apologize.
+
+You: How much did that cost you?
+
+Customer: Around $800, including refunds and lost sales.
+
+You: What did you do to prevent it from happening again?
+
+Now you're learning about an actual problem, its consequences, and existing attempts to solve it.
+
+The golden rule: Don't move to the next question when you've uncovered something interesting. Dig deeper.
+
+Step 5. Don't pitch your solution too early
+
+Ideally, spend the first 80–90% of the conversation understanding the customer's world.
+
+Only after understanding their problems should you explore reactions to potential solutions, if appropriate.
+
+Even then, don't confuse positive feedback with demand.
+
+Stronger evidence includes:
+
+They already pay for an alternative.
+
+They've built their own workaround.
+
+They have dedicated employees to address the problem.
+
+They've actively searched for a solution.
+
+They're willing to introduce you to the person responsible for purchasing.
+
+They're willing to commit time or money to testing a solution.
+
+Step 6. Analyze your interviews
+
+After every interview, document:
+
+Category
+
+	
+
+What to record
+
+
+
+
+Customer profile
+
+	
+
+Who they are
+
+
+
+
+Main problem
+
+	
+
+What they're struggling with
+
+
+
+
+Frequency
+
+	
+
+How often it happens
+
+
+
+
+Current workaround
+
+	
+
+How they solve it
+
+
+
+
+Cost of problem
+
+	
+
+Money, time, risk
+
+
+
+
+Alternatives
+
+	
+
+Competitors and substitutes
+
+
+
+
+Emotional intensity
+
+	
+
+How much they care
+
+
+
+
+Evidence
+
+	
+
+Specific stories and examples
+
+After 15–20 interviews, look for patterns.
+
+Ask yourself:
+
+Which problems appear repeatedly?
+
+Which customers experience the problem most intensely?
+
+Which customers already spend money solving it?
+
+Which problems are urgent rather than merely annoying?
+
+What did customers do that surprised me?
+
+Don't just count how many people mentioned something. Pay attention to the intensity and consequences of the problem.
+
+2. Experts you should follow
+
+There are several people whose work I'd prioritize. They approach customer discovery from slightly different angles.
+
+ 
+
+1. 
+Rob Fitzpatrick
+
+Start here
+
+Author of 
+The Mom Test.
+
+Teaches how to ask questions that avoid false validation.
+
+Especially useful for early-stage founders.
+
+Website: The Mom Test 
+
+ 
+
+2. 
+Teresa Torres
+
+Author of 
+Continuous Discovery Habits.
+
+Expert in continuous customer interviews.
+
+Her Opportunity Solution Tree framework helps connect customer needs to product decisions.
+
+Website: Product Talk 
+
+ 
+
+3. 
+Bob Moesta
+
+Co-creator of the Jobs to Be Done framework.
+
+Developed the Switch Interview approach.
+
+Particularly good at understanding why customers switch from one solution to another.
+
+Learn more: Jobs to Be Done 
+
+ 
+
+4. 
+Steve Blank
+
+Pioneer of the Customer Development methodology.
+
+Teaches how to test business hypotheses outside the building.
+
+Especially valuable for understanding the broader startup validation process.
+
+Website: Steve Blank 
+
+ 
+
+5. 
+Cindy Alvarez
+
+Author of 
+Lean Customer Development.
+
+Practical guidance on finding interview participants and identifying customer needs.
+
+Particularly useful for turning research into product decisions.
+
+ 
+
+6. 
+Eric Migicovsky
+
+His YC talk, How to Talk to Users, is an excellent practical introduction.
+
+Explains how to structure conversations and avoid pitching prematurely.
+
+Watch: How to Talk to Users 
+
+3. Podcasts worth following
+
+These are the ones I'd put in your regular listening rotation.
+
+ 
+
+1. 
+Lenny's Podcast
+
+Top recommendation
+
+Interviews with product leaders, founders, and growth experts.
+
+Look for episodes featuring Teresa Torres, Rob Fitzpatrick, and Bob Moesta.
+
+Listen to Lenny's Podcast 
+ 
+
+2. 
+Jobs to Be Done Radio
+
+Deep dives into why people buy products, what triggers purchasing decisions, and how to uncover unmet needs.
+
+Explore Jobs to Be Done 
+ 
+
+3. 
+Awkward Silences
+
+Focuses on user research, interviewing techniques, and understanding customers.
+
+Awkward Silences 
+ 
+
+4. 
+Dollars to Donuts
+
+Hosted by Steve Portigal. Conversations with research professionals about how they understand customers and turn insights into decisions.
+
+Dollars to Donuts 
+ 
+
+5. 
+How I Built This
+
+Not specifically about customer discovery, but excellent for understanding how founders discovered market opportunities, found initial customers, and built businesses.
+
+Listen to How I Built This 
+4. Newsletters and blogs
+
+I'd subscribe to these rather than trying to consume everything on the internet.
+
+Resource
+
+	
+
+What you'll learn
+
+	
+
+Link
+
+
+
+
+Product Talk – Teresa Torres
+
+	
+
+Continuous discovery, interviews, opportunity mapping
+
+	
+
+Read 
+
+
+
+
+Lenny's Newsletter
+
+	
+
+Product discovery, growth, product strategy
+
+	
+
+Read 
+
+
+
+
+First Round Review
+
+	
+
+Startup building, customer research, product strategy
+
+	
+
+Read 
+
+
+
+
+SVPG – Marty Cagan
+
+	
+
+Product discovery, empowered teams, product management
+
+	
+
+Read 
+
+
+
+
+Steve Blank's Blog
+
+	
+
+Customer development and startup validation
+
+	
+
+Read 
+
+My recommendation: Start with The Mom Test, Product Talk, and Lenny's Newsletter. Those three will give you a very strong foundation.
+
+5. The books I'd read (in order)
+ 
+
+1. 
+The Mom Test — Rob Fitzpatrick
+
+Read first
+
+How to ask questions and avoid misleading customer feedback.
+
+ 
+
+2. 
+Talking to Humans — Giff Constable
+
+A short, practical guide to finding people to interview and organizing discovery conversations.
+
+ 
+
+3. 
+Continuous Discovery Habits — Teresa Torres
+
+How to make customer discovery a continuous part of product development.
+
+ 
+
+4. 
+Competing Against Luck — Clayton Christensen
+
+A great introduction to Jobs to Be Done and understanding why customers choose particular products.
+
+ 
+
+5. 
+Lean Customer Development — Cindy Alvarez
+
+Practical methods for customer research, segmentation, and product development.
+
+These resources cover complementary approaches: interview technique, customer development, continuous discovery, and customer motivation. 
+eChai
++2
+
+6. A practical 30-day learning plan
+
+Rather than spending months consuming content, I'd combine learning with actual interviews.
+
+Your 30-day customer discovery challenge
+
+A practical weekly roadmap
+
+Week 1 — Learn the fundamentals
+
+Read The Mom Test.
+
+Watch Eric Migicovsky's YC talk.
+
+Define one customer segment.
+
+Write down your five biggest assumptions.
+
+Week 2 — Start interviewing
+
+Recruit 10 potential customers.
+
+Conduct 5 interviews.
+
+Don't pitch your solution.
+
+Document actual customer stories.
+
+Week 3 — Find patterns
+
+Conduct another 5–10 interviews.
+
+Compare problems and existing workarounds.
+
+Identify the most painful recurring problems.
+
+Explore who has the strongest motivation to solve them.
+
+Week 4 — Test your assumptions
+
+Identify your strongest customer segment.
+
+Test whether people are willing to take concrete next steps.
+
+Consider a paid pilot or prototype.
+
+Decide whether to build, change direction, or investigate further.
+
+7. My biggest piece of advice
+
+There is an important distinction between three types of customer conversations:
+
+Type
+
+	
+
+What you're trying to understand
+
+
+
+
+Problem discovery
+
+	
+
+Does the problem exist?
+
+
+
+
+Solution discovery
+
+	
+
+What would solve the problem?
+
+
+
+
+Demand validation
+
+	
+
+Will customers actually commit to buying it?
+
+Don't confuse them.
+
+Someone telling you they have a problem doesn't mean they'll buy your solution.
+
+Someone liking your prototype doesn't mean they'll pay for it.
+
+And someone saying they'd pay doesn't mean much until you see a real commitment.
+
+The strongest customer discovery is when you learn something that changes your original assumptions.
+
+8. One question so I can make this more useful
+
+Are you learning customer discovery primarily for:
+
+A. Building your own startup from scratch.
+
+B. Finding and validating a new business idea.
+
+C. Building a B2B SaaS product.
+
+D. Product management in an existing company.
+
+E. Consulting, market research, or innovation.
+
+The reason I ask is that the best interview techniques differ quite a bit between B2B, B2C, and early-stage startup discovery. I can put together a much more targeted learning path, including specific podcast episodes, interview scripts, and exercises.
+
+Log in for personalized, step-by-step guidance.
+
+Log in
+Sign up for free
+
+ChatGPT is AI and can make mistakes.
+
+=== LINKS IN THE ANSWER (page order, verbatim) ===
+https://www.momtestbook.com/?utm_source=chatgpt.com
+https://www.producttalk.org/?utm_source=chatgpt.com
+https://www.jobstobedone.org/?utm_source=chatgpt.com
+https://steveblank.com/?utm_source=chatgpt.com
+https://www.youtube.com/results?search_query=Eric+Migicovsky+How+to+Talk+to+Users&utm_source=chatgpt.com
+https://www.lennysnewsletter.com/podcast?utm_source=chatgpt.com
+https://www.jobstobedone.org/?utm_source=chatgpt.com
+https://www.userinterviews.com/awkward-silences?utm_source=chatgpt.com
+https://dollars-to-donuts.com/?utm_source=chatgpt.com
+https://www.npr.org/series/490248027/how-i-built-this?utm_source=chatgpt.com
+https://www.producttalk.org/?utm_source=chatgpt.com
+https://www.lennysnewsletter.com/?utm_source=chatgpt.com
+https://review.firstround.com/?utm_source=chatgpt.com
+https://www.svpg.com/articles/?utm_source=chatgpt.com
+https://steveblank.com/?utm_source=chatgpt.com

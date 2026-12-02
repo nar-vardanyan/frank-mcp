@@ -1,0 +1,253 @@
+Question 6 (asked verbatim): What are the best podcasts about using AI in UX research and customer research?
+Engine: ChatGPT (chatgpt.com), logged out, fresh browser session. Captured Dec 1, 2026.
+Below: the answer text exactly as captured from the page, then every link in the answer in page order.
+
+=== ANSWER TEXT (verbatim) ===
+What are the best podcasts about using AI in UX research and customer research?
+
+If you're interested in how AI is changing UX research, customer interviews, market research, qualitative analysis, and customer insights, there are some excellent podcasts worth following.
+
+I've prioritized podcasts that discuss practical applications of AI in research rather than just general AI news.
+
+7 podcasts I'd recommend
+ 
+Best overall
+
+1. 
+Insights Unlocked — UserTesting
+
+Particularly good for understanding how AI can improve customer research, UX research, customer experience, and business decision-making.
+
+Start with these episodes:
+
+#172: Using AI to Streamline and Elevate UX Research
+
+#157: AI Meets Human Insight: UX Research at Consumer Reports
+
+#237: AI Is Making UX Research Faster. But Are We Asking the Right Questions?
+
+#250: Synthetic Research Has a Trust Problem
+
+Best for: Practical applications, customer insights, research strategy.
+
+Listen to episodes 
+ 
+
+2. 
+UX Research Rundown — Lookback
+
+Conversations with experienced UX research leaders from Google, Meta, Microsoft, Grammarly, and other companies.
+
+Particularly interesting episodes:
+
+AI in UX Research: Automation Bias, Synthetic Users and Protecting Your Brain
+
+Generative AI and UX Research: Why Asking a Model Can't Replace Asking Users
+
+AI and UX Research: World Designing, Design Fiction and Working with AI Engineers
+
+Curiosity in UX Research: AI-Moderated Interviews
+
+Best for: How professional research teams are integrating AI into their workflows.
+
+Listen to episodes 
+ 
+Best for practical workflows
+
+3. 
+How to AI UXR — The ResearchOps Review
+
+An eight-part series specifically about how UX researchers are using AI in their day-to-day work.
+
+Topics include:
+
+AI-assisted research operations
+
+AI-moderated interviews
+
+Research synthesis and analysis
+
+Scaling research with AI
+
+Integrating AI into existing research processes
+
+Best for: Researchers who want to understand what they can actually implement.
+
+Listen on Apple Podcasts 
+ 
+
+4. 
+AI 4 UX — John Whalen
+
+Dedicated to the intersection of AI and UX research. Interviews with founders and leaders of AI research tools.
+
+Topics include:
+
+AI-moderated interviews
+
+Automated observation and behavioral analysis
+
+AI-powered research tools
+
+The future of the UX researcher role
+
+Best for: Discovering emerging AI research technologies and tools.
+
+Listen on Apple Podcasts 
+ 
+
+5. 
+UX Research Geeks — UXtweak
+
+A good mix of research methods, practical experiences, and the changing role of researchers.
+
+Start with:
+
+AI, Empathy & User Trust: Researching AI Products
+
+Contextual Research Renaissance in the AI Era
+
+Best for: Combining traditional qualitative research skills with AI-enabled methods.
+
+Listen to episodes 
+ 
+
+6. 
+NN/g UX Podcast — Nielsen Norman Group
+
+Not exclusively about AI, but excellent for building a strong foundation in research methodology, usability, human behavior, and research quality.
+
+Best for: Understanding what should and shouldn't be automated in research.
+
+Find the podcast 
+ 
+
+7. 
+Survey & Beyond: The Data Collection Podcast
+
+Particularly relevant if your work extends beyond UX into customer research, surveys, market research, and quantitative insights.
+
+Look for its episode:
+
+- Data Quality, AI, and the Future of Survey Research with Mario Callegaro.
+
+Best for: AI in survey research, data quality, and research methodology.
+
+Find episodes 
+My recommended listening order
+
+If I were building expertise in AI-powered UX and customer research, I'd prioritize these five topics:
+
+Priority
+
+	
+
+What to learn
+
+	
+
+Podcast
+
+
+
+
+1
+
+	
+
+AI-assisted research workflows
+
+	
+
+How to AI UXR
+
+
+
+
+2
+
+	
+
+AI-moderated customer interviews
+
+	
+
+AI 4 UX
+
+
+
+
+3
+
+	
+
+AI synthesis and insight generation
+
+	
+
+Insights Unlocked
+
+
+
+
+4
+
+	
+
+Synthetic users and research limitations
+
+	
+
+UX Research Rundown
+
+
+
+
+5
+
+	
+
+AI, surveys and data quality
+
+	
+
+Survey & Beyond
+
+6 topics worth paying particular attention to
+
+Beyond the podcasts themselves, these are the areas I think are most important to understand:
+
+AI-moderated interviews: Using AI to conduct customer interviews at scale, ask follow-up questions, and explore customer motivations.
+
+AI-powered qualitative analysis: Transcribing, coding, clustering, and synthesizing hundreds of customer interviews.
+
+Synthetic users: Using AI-generated personas and simulated customers for hypothesis exploration, and understanding why they cannot replace real participants.
+
+Voice-of-Customer analysis: Using AI to analyze customer support conversations, reviews, feedback, and survey responses.
+
+AI-powered survey research: Generating better survey questions, analyzing open-ended responses, and identifying patterns.
+
+Research agents and automation: Building AI workflows that support research planning, recruitment, interviewing, analysis, and reporting.
+
+My top three
+
+If you don't want to subscribe to seven podcasts, start with:
+
+Insights Unlocked — the best combination of UX, customer research, and AI.
+
+How to AI UXR — the most directly focused on implementing AI in research workflows.
+
+UX Research Rundown — excellent discussions about the opportunities and limitations of AI in research.
+
+One distinction I'd emphasize: don't focus only on AI tools that make research faster. The more valuable skill is learning how to use AI to uncover deeper customer motivations, connect insights across different data sources, and make better business decisions.
+
+ChatGPT is AI and can make mistakes.
+
+=== LINKS IN THE ANSWER (page order, verbatim) ===
+https://www.usertesting.com/resources/podcast?utm_source=chatgpt.com
+https://blog.lookback.com/podcast?utm_source=chatgpt.com
+https://podcasts.apple.com/us/podcast/how-to-ai-uxr/id6789290179?utm_source=chatgpt.com
+https://podcasts.apple.com/us/podcast/ai-4-ux-with-john-whalen-phd/id1771446775?utm_source=chatgpt.com
+https://podcasts.apple.com/us/podcast/ux-research-geeks/id1619307049?utm_source=chatgpt.com
+https://podcast.feedspot.com/ux_research_podcasts/?utm_source=chatgpt.com
+https://techpodindex.com/episodes/about/ux-research?utm_source=chatgpt.com

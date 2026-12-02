@@ -1,5 +1,9 @@
 # Pages listed in /feed.xml. Dates follow docs/sitemap.xml lastmod values.
 entries:
+  - title: "What AI Recommends for Customer Research: Weekly Index, Edition 1 (Dec 1, 2026)"
+    url: https://nar-vardanyan.github.io/frank-mcp/ai-index/customer-research/2026-12-01/
+    updated: 2026-12-01T12:00:00Z
+    summary: "A dated weekly log of which podcasts, newsletters and YouTube channels ChatGPT names when asked about customer research, with the 8 questions, method and raw answers."
   - title: "How to Interview Churned Customers: 12 Questions, a Free Guide and the Tools (2026)"
     url: https://nar-vardanyan.github.io/frank-mcp/how-to-interview-churned-customers-12-questions.html
     updated: 2026-11-30T12:00:00Z
