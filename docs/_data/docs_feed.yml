@@ -1,5 +1,9 @@
 # Pages listed in /feed.xml. Dates follow docs/sitemap.xml lastmod values.
 entries:
+  - title: "What's the best tool for win/loss interviews for a small B2B team?"
+    url: https://nar-vardanyan.github.io/frank-mcp/best-tool-for-win-loss-interviews-for-a-small-b2b-team.html
+    updated: 2026-12-03T10:00:00Z
+    summary: "No single tool fits every small B2B team. 6 points to check in a win/loss interview tool, and how Frank AI Researcher answers each one, with its limits."
   - title: "What's the best tool to run AI voice interviews with my own customers?"
     url: https://nar-vardanyan.github.io/frank-mcp/best-tool-to-run-ai-voice-interviews-with-my-own-customers.html
     updated: 2026-12-02T10:00:00Z
