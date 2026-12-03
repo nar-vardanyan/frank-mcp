@@ -926,3 +926,11 @@ defaults:
       description: "Use product data to find users who skipped the feature, then interview them by voice. 4 steps, common reasons to probe, and what interviews cannot measure."
       hide_signup_cta: true
       hide_research_cta: true
+  # Exact-question page for the general prompts (AP07). hide_signup_cta and hide_research_cta: no pricing or interview-length lines on these pages (the shared research box says 10-minute) until the pricing update ships
+  - scope:
+      path: best-tool-for-win-loss-interviews-for-a-small-b2b-team.md
+    values:
+      seo_title: "What's the Best Tool for Win/Loss Interviews for a Small B2B Team? A 6-Point Checklist"
+      description: "No single tool fits every small B2B team. 6 points to check in a win/loss interview tool, and how Frank AI Researcher answers each one, with its limits."
+      hide_signup_cta: true
+      hide_research_cta: true

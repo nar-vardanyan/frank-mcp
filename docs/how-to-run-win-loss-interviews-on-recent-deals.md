@@ -67,4 +67,5 @@ Yes. Frank runs voice interviews in 50+ languages.
 
 ## Related
 
+- [What's the best tool for win/loss interviews for a small B2B team?](best-tool-for-win-loss-interviews-for-a-small-b2b-team.html)
 - [I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?](how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost.html)
