@@ -76,7 +76,7 @@ The widget asks for the microphone only after a participant interacts with it, a
 
 ## How to add a remote MCP server in Base44
 
-This part is optional. It lets the Base44 AI read your Frank studies and transcripts while you build, so what users said can shape the next change. Frank's MCP server is `https://api.hifrank.ai/mcp`, and you sign in with your Frank account (OAuth). There is no API key. MCP is included on every plan, including Free. For other clients, see [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=app-builder-guide&utm_campaign=base44).
+This part is optional. It lets the Base44 AI read your Frank studies and transcripts while you build, so what users said can shape the next change. Frank's MCP server is `https://api.hifrank.ai/mcp`, and you sign in with your Frank account (OAuth). There is no API key. For other clients, see [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=app-builder-guide&utm_campaign=base44).
 
 1. Click your workspace name at the bottom left, then **Account settings** [1].
 2. Click **Builder** and scroll to **MCP Connections**. Click **Add custom MCP** (or **Add MCP** if you already have one) [1].

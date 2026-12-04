@@ -49,7 +49,7 @@ claude mcp add --transport http frank https://api.hifrank.ai/mcp
 
 Then sign in to Frank in the browser when prompted.
 
-MCP is included on every Frank plan, including Free. Works with ChatGPT, Claude, Grok and Muse. Anthropic notes that custom connectors let Claude access and act in services that Anthropic has not verified, so only connect servers you trust; you can revoke access by disconnecting the connector ([Claude Help Center](https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp)).
+Works with ChatGPT, Claude, Grok and Muse. Anthropic notes that custom connectors let Claude access and act in services that Anthropic has not verified, so only connect servers you trust; you can revoke access by disconnecting the connector ([Claude Help Center](https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp)).
 
 ## Step 2: Ask Claude to draft a discovery study
 
@@ -65,7 +65,7 @@ If you already ran a product-market fit survey, you can interview a segment from
 
 In Frank, new research created through MCP is a draft and is not published to participants until you approve it. Read every question for leading wording. Take the interview yourself. If a question sounds like a pitch, rewrite it around a past event.
 
-Set the time limit to fit your plan. As of 24 November 2026, the Free plan includes 225 signup credits plus 60 voice minutes a month (10-minute maximum interview length). Starter, which is $49 a month when billed yearly, has a 20-minute maximum. Paid plans above Starter allow 20 or 30 minutes. MCP is on every plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp). Check that page before you promise a length.
+Set the time limit to fit your plan. As of 24 November 2026, the Free plan includes 225 signup credits plus 60 voice minutes a month (10-minute maximum interview length). Starter, which is $49 a month when billed yearly, has a 20-minute maximum. Paid plans above Starter allow 20 or 30 minutes. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp). Check that page before you promise a length.
 
 When you are ready, approve publish in your own words. Publishing makes the study live and starts spending interview credits.
 
@@ -110,7 +110,7 @@ If the problem is messy and you do not yet know what to ask, interview a few peo
 
 ## When Frank is a fit
 
-Frank AI Researcher runs AI-moderated voice interviews with your own customers. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp). MCP is included on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher runs AI-moderated voice interviews with your own customers. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp). Works with ChatGPT, Claude, Grok and Muse.
 
 As of 24 November 2026, the Free plan includes 225 signup credits plus 60 voice minutes a month. Starter is $49 a month when billed yearly. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp).
 
@@ -128,7 +128,7 @@ Not on its own. Connect an AI interviewer such as Frank as a custom connector, a
 
 ### Does it work on Claude's Free plan?
 
-Anthropic says custom connectors are available on Free, Pro, Max, Ultra, Team and Enterprise plans, with Free users limited to one custom connector. Frank includes MCP on every plan, including Free.
+Anthropic says custom connectors are available on Free, Pro, Max, Ultra, Team and Enterprise plans, with Free users limited to one custom connector.
 
 ### Will Claude publish a study without asking me?
 

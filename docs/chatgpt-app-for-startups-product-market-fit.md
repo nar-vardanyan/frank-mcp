@@ -55,7 +55,7 @@ From Frank, compare the very disappointed and somewhat disappointed interviews i
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Install Frank in ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-startups-pmf). The Free plan includes 60 voice minutes a month, with no card required, and MCP is included on every plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-startups-pmf). Frank is voice-first, supports multilingual interviews, and is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-startups-pmf). The Free plan includes 60 voice minutes a month, with no card required. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-startups-pmf). Frank is voice-first, supports multilingual interviews, and is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
@@ -73,7 +73,7 @@ Recent active users, not people who only signed up. Interview the very disappoin
 
 ### Is it free?
 
-There is a Free plan with 60 voice minutes a month and no card required. MCP is included on every plan, including Free.
+There is a Free plan with 60 voice minutes a month and no card required.
 
 ## ChatGPT prompts for this
 

@@ -52,7 +52,7 @@ The apps we reviewed on Nov 27, 2026 that are listed in the ChatGPT app director
 
 | App (ChatGPT listing) | Interview format | Participants | Languages | Pricing |
 |---|---|---|---|---|
-| **[Frank AI Researcher](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168)** | AI-moderated voice interviews, drafted and read from ChatGPT. Studies stay drafts until you approve publishing. ([Frank docs](https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-customer-interviews.html)) | Your own customers, by link, email, in your product, or website widget. Frank does not recruit participants. ([Frank docs](https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-customer-interviews.html)) | Multilingual interviews ([Frank docs](https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-customer-interviews.html)) | The Free plan includes 225 signup credits plus 60 voice minutes a month, no card. MCP is included on every plan. ([Frank docs](https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-customer-interviews.html)) |
+| **[Frank AI Researcher](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168)** | AI-moderated voice interviews, drafted and read from ChatGPT. Studies stay drafts until you approve publishing. ([Frank docs](https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-customer-interviews.html)) | Your own customers, by link, email, in your product, or website widget. Frank does not recruit participants. ([Frank docs](https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-customer-interviews.html)) | Multilingual interviews ([Frank docs](https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-customer-interviews.html)) | The Free plan includes 225 signup credits plus 60 voice minutes a month, no card. ([Frank docs](https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-customer-interviews.html)) |
 | **[Usercall: User Interviews](https://chatgpt.com/plugins/plugin_asdk_app_6abde61cdafc8191b1257f676fed1018)** | AI-moderated interviews by voice, text or both ([usercall.co](https://www.usercall.co/)) | Share a link, trigger after a product moment, recruit through panel partners, or bring existing data ([usercall.co](https://www.usercall.co/)) | Multiple languages (per vendor site) ([usercall.co/pricing](https://www.usercall.co/pricing)) | Published self-serve plans. First interview or analysis free. ([usercall.co/pricing](https://www.usercall.co/pricing)) |
 | **[Listen Labs](https://chatgpt.com/plugins/plugin_asdk_app_6a0765f330f08191a2e5d95f075948a9)** | AI-moderated interviews with follow-up questions ([listenlabs.com](https://listenlabs.com/)) | Its global participant network, or your own contact list ([listenlabs.com](https://listenlabs.com/)) | Multiple languages (per vendor site) ([listenlabs.com](https://listenlabs.com/)) | Contact vendor (per vendor site) ([listenlabs.com](https://listenlabs.com/)) |
 | **[Strella](https://chatgpt.com/plugins/plugin_asdk_app_69bd87a9820081919a9bdbbac64c05ba)** | AI-moderated and human-moderated interviews ([strella.io](https://www.strella.io/)) | Your own customers, or its participant panel ([strella.io](https://www.strella.io/)) | Multiple languages (per vendor site) ([strella.io](https://www.strella.io/)) | Contact vendor (per vendor site) ([strella.io](https://www.strella.io/)) |
@@ -77,7 +77,7 @@ These tools document a ChatGPT connection through MCP. We did not find them in t
 
 ## Where each kind of tool fits
 
-- **You want to hear from customers you already have, by voice, started from a chat.** Frank fits here: ChatGPT drafts the study, you approve it, and Frank interviews the customers you invite. The Free plan includes 225 signup credits plus 60 voice minutes a month, and MCP is included on every plan.
+- **You want to hear from customers you already have, by voice, started from a chat.** Frank fits here: ChatGPT drafts the study, you approve it, and Frank interviews the customers you invite. The Free plan includes 225 signup credits plus 60 voice minutes a month.
 - **You need participants recruited for you.** Pick a tool whose page documents a panel or recruiting, and check how recruiting is billed. Frank does not recruit participants.
 - **You need video, screen recording, or prototype and website tasks.** Pick a tool that documents those formats. Frank runs voice interviews only and does not show designs or prototypes.
 - **You mostly want to search research you already ran.** A repository-style connection may be enough.
@@ -93,7 +93,7 @@ If the app isn't available in your workspace, or you prefer to add the server yo
 3. Choose OAuth, then sign in to Frank in your browser and approve access. There is no API key.
 4. Install the plugin, then ask: "@Frank list my Frank studies."
 
-MCP is included on every Frank plan, including Free. Works with ChatGPT, Claude, Grok and Muse. See [hifrank.ai/mcp](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-for-customer-research-interviews).
+Works with ChatGPT, Claude, Grok and Muse. See [hifrank.ai/mcp](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-for-customer-research-interviews).
 
 ## A study from ChatGPT, start to finish
 
@@ -128,9 +128,6 @@ OpenAI's docs say ChatGPT supports both read and write tools from MCP servers. W
 
 ### How do I add Frank to ChatGPT?
 Install the Frank app from the ChatGPT app directory: [install Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168), then sign in to Frank and approve access. If the app isn't available in your workspace, on ChatGPT on the web add a custom MCP server with the URL `https://api.hifrank.ai/mcp`, choose OAuth, sign in to Frank and approve access, then install it and mention it with @.
-
-### Does it cost extra to use Frank in ChatGPT?
-MCP is included on every Frank plan, including Free.
 
 ### Does Frank find people to interview?
 No. Frank does not recruit participants. You share the interview link with your own customers.

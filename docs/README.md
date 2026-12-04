@@ -8,7 +8,7 @@ Guides and comparison pages for [Frank AI Researcher](https://www.hifrank.ai/?ut
 
 Frank is available as an app in ChatGPT: [install Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168). Other MCP clients connect to `https://api.hifrank.ai/mcp` with OAuth. See [Is there a ChatGPT app for customer interviews?](chatgpt-app-for-customer-interviews.md)
 
-Competitor facts were taken from each company's own public pages, opened on the date noted in each draft (16, 18, 19, or 20 November 2026). Frank facts come from live [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home) pages, plus published product claims: MCP on all plans including Free, SOC 2, and GDPR. Prices and feature lists change, so check each site before you buy.
+Competitor facts were taken from each company's own public pages, opened on the date noted in each draft (16, 18, 19, or 20 November 2026). Frank facts come from live [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home) pages, plus published product claims: SOC 2 and GDPR. Prices and feature lists change, so check each site before you buy.
 
 ## Frank in ChatGPT: the 10 questions, answered
 

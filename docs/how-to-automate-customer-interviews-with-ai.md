@@ -72,11 +72,11 @@ A practical planning range, consistent with our [how many customer interviews do
 
 ## If you already work in an AI assistant
 
-If you already work in an AI assistant, you can also set up the study and read transcripts from there. Frank is available as an [MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai) server on every plan, including Free, and works with ChatGPT, Claude, Grok and Muse.
+If you already work in an AI assistant, you can also set up the study and read transcripts from there. Frank is available as an [MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai) server, and works with ChatGPT, Claude, Grok and Muse.
 
 ## When Frank is a fit
 
-Frank runs AI-moderated voice interviews with your own customers. Participants join from a [shareable interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai), so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai), and MCP is included on every plan, including Free.
+Frank runs AI-moderated voice interviews with your own customers. Participants join from a [shareable interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai), so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai).
 
 Frank fits when you want many consistent voice conversations with customers you can already reach. It is a weaker fit if you need a recruited panel, a live screen-share, or a relationship conversation you should hold yourself.
 
@@ -100,7 +100,7 @@ Keep going until new interviews stop adding themes. In one widely cited study, s
 Long enough for a few open questions with follow-ups, short enough that people finish. Ten to fifteen minutes covers 6 to 8 questions for many studies. Match the length to your plan: Frank's Free plan allows interviews up to 10 minutes, and paid plans allow 20 or 30.
 
 ### Can I do this from Claude or ChatGPT instead of the Frank dashboard?
-Yes. Frank is available as an MCP server on every plan, including Free, and works with ChatGPT, Claude, Grok and Muse. [Use Frank in Claude](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai&utm_content=use-in-claude). Connect Frank and ask the assistant to help draft the study or summarize transcripts. Publishing should still wait on your approval.
+Yes. Frank is available as an MCP server, and works with ChatGPT, Claude, Grok and Muse. [Use Frank in Claude](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai&utm_content=use-in-claude). Connect Frank and ask the assistant to help draft the study or summarize transcripts. Publishing should still wait on your approval.
 
 ### Is this secure enough for customer conversations?
 Frank is SOC 2 and GDPR compliant. Interviews, transcripts, and insights are encrypted and access-controlled. You still choose who on your team can see the data.

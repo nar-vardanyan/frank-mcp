@@ -78,7 +78,7 @@ The widget asks for the microphone only after a participant interacts with it, a
 
 **Not working yet.** Connecting Frank's MCP server from Replit does not work today. When we tried it on 27 November 2026, **Test & save** returned "Failed to initialize connection. Please try again later." and Frank's sign-in page never opened. To use Frank in a Replit app today, use the widget above. Replit's steps for adding a custom MCP server are below for reference [1].
 
-Once it works, this would let the Replit AI read your Frank studies and transcripts while you build. Frank's MCP server is `https://api.hifrank.ai/mcp`, and you sign in with your Frank account (OAuth). There is no API key. MCP is included on every plan, including Free. For other clients, see [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=app-builder-guide&utm_campaign=replit).
+Once it works, this would let the Replit AI read your Frank studies and transcripts while you build. Frank's MCP server is `https://api.hifrank.ai/mcp`, and you sign in with your Frank account (OAuth). There is no API key. For other clients, see [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=app-builder-guide&utm_campaign=replit).
 
 1. Open **Settings**, then **Integrations**, then **Your integrations**. Select **Add custom**, then **Add personal MCP server** [1]. To share it with your workspace, choose **Add workspace MCP server**, which needs permission to manage workspace integrations [1].
 2. Set the display name to `Frank AI Researcher` [1].

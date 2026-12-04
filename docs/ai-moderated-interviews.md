@@ -57,13 +57,13 @@ An AI moderator does not replace your judgment.
 - You invite your own customers. Frank does not recruit participants.
 - You check summaries and themes against exact quotes before you act.
 
-If you already work in an AI assistant, you can also draft the study and read transcripts there. MCP is included on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse. See [AI agent that interviews customers](ai-agent-that-interviews-customers.html), [MCP server for customer interviews](mcp-server-for-customer-interviews.html), and [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews).
+If you already work in an AI assistant, you can also draft the study and read transcripts there. Works with ChatGPT, Claude, Grok and Muse. See [AI agent that interviews customers](ai-agent-that-interviews-customers.html), [MCP server for customer interviews](mcp-server-for-customer-interviews.html), and [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews).
 
 ## When Frank is a fit
 
 Frank AI Researcher is a fit when you can already reach the people you want to hear from, and you want AI-moderated voice interviews joined from a link or website widget, without a calendar. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews).
 
-As of 24 November 2026: the Free plan includes 225 signup credits plus 60 voice minutes a month, with a 10-minute maximum interview length, and no credit card. Starter is $49 a month when billed yearly. MCP is included on every plan, including Free. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews).
+As of 24 November 2026: the Free plan includes 225 signup credits plus 60 voice minutes a month, with a 10-minute maximum interview length, and no credit card. Starter is $49 a month when billed yearly. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews).
 
 Frank is not a fit when you need the vendor to recruit a panel, when you need image or prototype testing, or when you need a live on-camera interview. In those cases, use a tool that publishes those capabilities, and confirm them in a trial.
 
@@ -91,7 +91,7 @@ No. Frank does not recruit participants. You invite people you can already reach
 
 ### What does the Free plan include?
 
-The Free plan includes 225 signup credits plus 60 voice minutes a month, with interviews up to 10 minutes, and no credit card required. MCP is included on every plan, including Free. Starter is $49 a month when billed yearly.
+The Free plan includes 225 signup credits plus 60 voice minutes a month, with interviews up to 10 minutes, and no credit card required. Starter is $49 a month when billed yearly.
 
 {% include industry-interview-guides.md %}
 

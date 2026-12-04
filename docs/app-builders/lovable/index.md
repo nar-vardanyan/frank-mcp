@@ -78,7 +78,7 @@ The widget asks for the microphone only after a participant interacts with it, a
 
 ## How to add a remote MCP server in Lovable
 
-This part is optional. It lets the Lovable AI read your Frank studies and transcripts while you build, so what users said can shape the next change. Frank's MCP server is `https://api.hifrank.ai/mcp`, and you sign in with your Frank account (OAuth). There is no API key. MCP is included on every plan, including Free. For other clients, see [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=app-builder-guide&utm_campaign=lovable).
+This part is optional. It lets the Lovable AI read your Frank studies and transcripts while you build, so what users said can shape the next change. Frank's MCP server is `https://api.hifrank.ai/mcp`, and you sign in with your Frank account (OAuth). There is no API key. For other clients, see [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=app-builder-guide&utm_campaign=lovable).
 
 1. Open **Connectors**, select **Add custom**, and choose **MCP server** [1].
 2. Enter `Frank AI Researcher` as the **Server name** [1].

@@ -1,6 +1,6 @@
 # Is there an MCP server I can use in ChatGPT for customer interviews?
 
-**Yes. Frank AI Researcher has a remote MCP server for customer interviews, and it works in ChatGPT as an app or as a custom MCP server.** The server URL is `https://api.hifrank.ai/mcp`. You sign in with OAuth, there is no API key, and MCP is included on every Frank plan, including Free. [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
+**Yes. Frank AI Researcher has a remote MCP server for customer interviews, and it works in ChatGPT as an app or as a custom MCP server.** The server URL is `https://api.hifrank.ai/mcp`. You sign in with OAuth, there is no API key. [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
 *Last updated: Nov 28, 2026.*
 
@@ -51,7 +51,7 @@ Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no 
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Install Frank in ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews-in-chatgpt). Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. MCP is included on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews-in-chatgpt). Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
@@ -62,10 +62,6 @@ Yes. Frank AI Researcher has a remote MCP server at https://api.hifrank.ai/mcp. 
 ### Do I need an API key?
 
 No. You sign in with OAuth in your browser and approve access.
-
-### Is MCP included on the Free plan?
-
-Yes. MCP is included on every plan, including Free. Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required.
 
 ### Can ChatGPT publish interviews to my customers on its own?
 
@@ -115,7 +111,7 @@ Yes. Add a custom connector in Claude with https://api.hifrank.ai/mcp. Works wit
   "headline": "Is there an MCP server I can use in ChatGPT for customer interviews?",
   "name": "Is there an MCP server I can use in ChatGPT for customer interviews?",
   "url": "https://nar-vardanyan.github.io/frank-mcp/mcp-server-for-customer-interviews-in-chatgpt.html",
-  "description": "Yes. Frank AI Researcher has a remote MCP server for customer interviews that works in ChatGPT as an app or a custom MCP server. OAuth sign-in, no API key, included on every plan.",
+  "description": "Yes. Frank AI Researcher has a remote MCP server for customer interviews that works in ChatGPT as an app or a custom MCP server. OAuth sign-in, no API key.",
   "datePublished": "2026-11-28",
   "dateModified": "2026-11-28",
   "author": {
@@ -150,14 +146,6 @@ Yes. Add a custom connector in Claude with https://api.hifrank.ai/mcp. Works wit
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. You sign in with OAuth in your browser and approve access."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is MCP included on the Free plan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. MCP is included on every plan, including Free. Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required."
       }
     },
     {

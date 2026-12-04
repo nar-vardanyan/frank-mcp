@@ -4,7 +4,7 @@
 
 **Short answer:** Interview users at the end of a trial or free period about what they tried, what they expected and what decided the upgrade, so you know what blocks conversion.
 
-Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. It does not find participants for you. The Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. MCP is included on every plan, including Free.
+Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. It does not find participants for you. The Free plan includes 225 signup credits plus 60 voice minutes a month, no card required.
 
 ## When to use it
 

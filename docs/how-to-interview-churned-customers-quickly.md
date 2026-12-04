@@ -25,7 +25,7 @@ Quick is also not a substitute for fixing billing bugs or broken access. If the 
 
 ## How Frank fits this loop
 
-Frank runs AI-moderated voice interviews with customers you already have and returns transcripts and themes. Works with ChatGPT, Claude, Grok and Muse. A founder can draft the study from a chat. MCP is included on every plan, including Free, at `https://api.hifrank.ai/mcp`.
+Frank runs AI-moderated voice interviews with customers you already have and returns transcripts and themes. Works with ChatGPT, Claude, Grok and Muse. A founder can draft the study from a chat. , at `https://api.hifrank.ai/mcp`.
 
 Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. Those 60 minutes cover about six 10-minute interviews or ten 5-minute ones, not an unlimited cancellation stream. For a larger loop, keep interviews closer to 5 minutes or move to a paid plan. Check the [pricing page](https://www.hifrank.ai/pricing?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-to-interview-churned-customers-quickly) if your volume is high.
 

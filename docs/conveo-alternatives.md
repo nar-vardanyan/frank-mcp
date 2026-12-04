@@ -2,13 +2,13 @@
 
 **Short answer**
 
-Frank AI Researcher is a voice-first alternative to Conveo for interviewing your own customers. Share a link or website widget; Frank runs AI-moderated voice interviews and returns transcripts and themes. It has a Free plan (225 signup credits plus 60 voice minutes a month), published prices from $49/month billed yearly, and MCP on every plan. Conveo is a video-first AI interview platform; a public price list is not documented.
+Frank AI Researcher is a voice-first alternative to Conveo for interviewing your own customers. Share a link or website widget; Frank runs AI-moderated voice interviews and returns transcripts and themes. It has a Free plan (225 signup credits plus 60 voice minutes a month), published prices from $49/month billed yearly, and MCP. Conveo is a video-first AI interview platform; a public price list is not documented.
 
 **Last checked:** 2026-11-20.
 
 | Tool | Interview format | Who you talk to | Languages | Public pricing | MCP |
 |---|---|---|---|---|---|
-| **Frank AI Researcher** | AI-moderated voice interviews. ([hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives), 20 Nov 2026) | Your own customers. Frank does not recruit. Share an interviewer link or website widget. | Multilingual interviews | Free plan: 225 signup credits plus 60 voice minutes/month, no credit card. Starter $49/month billed yearly. ([Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives), 20 Nov 2026) | Included on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse. ([MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives), 20 Nov 2026) |
+| **Frank AI Researcher** | AI-moderated voice interviews. ([hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives), 20 Nov 2026) | Your own customers. Frank does not recruit. Share an interviewer link or website widget. | Multilingual interviews | Free plan: 225 signup credits plus 60 voice minutes/month, no credit card. Starter $49/month billed yearly. ([Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives), 20 Nov 2026) | Works with ChatGPT, Claude, Grok and Muse. ([MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives), 20 Nov 2026) |
 | **Conveo** | "AI-led video interviews" and "video-first asynchronous interviews," and also "AI-moderated voice or video interviews." ([Product](https://conveo.ai/product), 20 Nov 2026) | Upload CSVs, public links, QR codes, WhatsApp invites, or panels such as Respondent.io. The product-page FAQ also describes integrated recruitment via Respondent.io, typically a $6 recruitment fee per participant plus incentives of usually $1 per interview minute, or your own panel or recruiter with a respondent link. ([Product](https://conveo.ai/product), 20 Nov 2026; fee detail as reviewed 20 Nov 2026) | "Across languages," globally. A specific language count is not documented on the product page. ([Product](https://conveo.ai/product), 20 Nov 2026) | No public interview-platform price list. https://www.conveo.ai/pricing redirected to the book-a-demo page on 20 Nov 2026. The product page has a "Start for free" CTA; what that includes is not documented. ([Product](https://conveo.ai/product), 20 Nov 2026) | Conveo documents an MCP server. Plan-by-plan inclusion is not documented. ([MCP docs](https://conveo.ai/docs/api-reference/mcp), 20 Nov 2026) |
 | **Listen Labs** | Listen's user guide describes Listen running each "video interview" with dynamic follow-ups. ([User guide](https://userguide.listenlabs.ai/), 20 Nov 2026) | Can recruit, or you can use your own list. Homepage: "50m+ Possible respondents for studies." ([Homepage](https://listenlabs.com/), 20 Nov 2026) | Homepage: "120+ Languages spoken." Other Listen pages used 100+ or 110+ on earlier checks; this cell uses the homepage figure. ([Homepage](https://listenlabs.com/), 20 Nov 2026) | No public dollar price list (https://listenlabs.com/pricing returned 404 on 20 Nov 2026). User guide: platform fee (priced by commitment) plus interview credits per complete (1 for self-recruited, 5 to 8 for general consumers, 10 to 20 for niche segments, 40+ for targeted decision-makers). ([User guide](https://userguide.listenlabs.ai/), 20 Nov 2026) | Listen MCP is documented. Docs name ChatGPT, Claude, and Codex. The product blog says existing customers should "reach out to your account team to get access." Plan-by-plan inclusion is not documented. ([Connect](https://docs.listenlabs.com/mcp-docs/connect), [Listen MCP](https://listenlabs.com/blog/listen-mcp), 20 Nov 2026) |
 | **Outset** | Text, voice, video, and voice-to-voice responses. ([Pricing](https://outset.ai/pricing), 20 Nov 2026) | Outset can recruit, or you can bring your own list or panel. Recruit page: 25+ native panel integrations and "over 1.1 billion global participants in over 85 countries." ([Recruit](https://outset.ai/platform/recruit), 20 Nov 2026) | 40+ languages, with automatic translation of transcripts and synthesis. ([Pricing](https://outset.ai/pricing), [Multilingual](https://outset.ai/platform/multilingual), 20 Nov 2026) | Custom pricing. The pricing page says "Get custom pricing" and "Access varies by your custom plan and add-ons." No public starting dollar price. ([Pricing](https://outset.ai/pricing), 20 Nov 2026) | Outset documents MCP support to launch studies, analyze results, or chat with digital twins, and names Claude, ChatGPT, Figma, Notion, and Glean. Help docs say directory connectors currently work with the US deployment only. Plan-by-plan inclusion is not documented. ([MCP changelog](https://outset.ai/resources/changeblog/outset-mcp), [Using Outset's MCP](https://help.outset.ai/articles/2997399296-using-outset-s-mcp), 20 Nov 2026) |
@@ -29,7 +29,7 @@ Teams usually look for an alternative for one of four reasons:
 - **They don't need video.** Many customer conversations, especially B2B, work fine by voice, and some participants prefer not to be on camera.
 - **They want a published price.** A self-serve plan is easier to start than a sales process.
 - **They already have customers to talk to.** Built-in recruiting matters less when your users are the audience.
-- **They want to work from an AI assistant.** An MCP server lets you run studies from an assistant. For Frank, MCP is on every plan, including Free.
+- **They want to work from an AI assistant.** An MCP server lets you run studies from an assistant.
 
 ## The alternatives, one by one
 
@@ -37,7 +37,7 @@ Teams usually look for an alternative for one of four reasons:
 
 Frank is voice-first. You create a study, share an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives) or embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives), and customers talk with the AI interviewer when they have time. Every interview gets a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. It is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives).
 
-MCP is included on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse.
+Works with ChatGPT, Claude, Grok and Muse.
 
 **Choose Frank over Conveo** when you don't need video, you already have customers to invite, and you want to start on a free plan. **Stay with Conveo** if you need video-first interviews or integrated recruiting through Respondent.io; Frank does not recruit participants.
 
@@ -66,7 +66,7 @@ Strella combines AI moderation and live human moderation, and lets participants 
 1. **Do you need video?** If yes, compare Conveo, Outset and Strella. If voice is enough, Frank, Koji and Usercall are lighter to start.
 2. **Do you need recruiting?** If you have no audience, choose a tool with a panel. If you have customers, a link-based tool is simpler; Frank does not recruit participants.
 3. **Do you need a published price?** Frank, Usercall and Koji publish plan prices. Conveo publishes typical Respondent.io recruiting costs but not a platform price list (the pricing URL redirected to book-a-demo on 20 November 2026). Listen Labs, Outset and Strella did not publish dollar prices on the pages reviewed.
-4. **Will you run research from an AI assistant?** Check MCP support and which clients have been tested. Frank includes MCP on every plan, including Free.
+4. **Will you run research from an AI assistant?** Check MCP support and which clients have been tested.
 
 ## When Frank is a fit
 
@@ -87,10 +87,6 @@ No. Frank is voice-first: it runs AI-moderated voice interviews. Conveo's produc
 ### Does Frank recruit participants?
 
 No. Frank does not recruit participants. You invite your own customers with a link or website widget. Conveo documents recruitment via CSV lists, links, QR codes, WhatsApp invites, or panels such as Respondent.io.
-
-### Is MCP included on Frank's Free plan?
-
-Yes. MCP is included on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse.
 
 ### What should I compare if Conveo is not the right fit?
 
@@ -127,14 +123,6 @@ Frank has a Free plan with 225 signup credits plus 60 voice minutes a month and 
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Frank does not recruit participants. You invite your own customers with a link or website widget. Conveo documents recruitment via CSV lists, links, QR codes, WhatsApp invites, or panels such as Respondent.io."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is MCP included on Frank's Free plan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. MCP is included on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse."
       }
     }
   ]
