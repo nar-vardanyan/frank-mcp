@@ -28,6 +28,7 @@ If minutes are exceeded: You can keep interviewing at the overage rate for your 
 MCP is included on every plan, including Free.
 
 Setup: Connect Frank through MCP at https://api.hifrank.ai/mcp. Approve access once in the browser. There is no API key to paste. Docs: https://www.hifrank.ai/docs/frank-mcp-connector
+To connect: if you have no Frank account yet, create one at https://app.hifrank.ai/signup first, then add the MCP server https://api.hifrank.ai/mcp and sign in. After connecting, ask "List my Frank studies."
 
 ## Billing, cancellation and refunds
 

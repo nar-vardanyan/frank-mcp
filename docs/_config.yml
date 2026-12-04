@@ -133,8 +133,10 @@ defaults:
   - scope:
       path: mcp-server-for-customer-interviews.md
     values:
-      description: "MCP server for customer interviews: connect https://api.hifrank.ai/mcp with OAuth. Works with ChatGPT, Claude, Grok and Muse. MCP is on every plan, including Free."
+      description: "MCP server for customer interviews: server URL, OAuth setup steps and the full tool list. Works with ChatGPT, Claude, Grok and Muse."
       schema_page: true
+      hide_signup_cta: true
+      hide_research_cta: true
   - scope:
       path: frank-vs-survey-tools-for-founders.md
     values:
@@ -446,6 +448,8 @@ defaults:
       seo_title: "Churn Interview for SaaS Founders (2026)"
       description: "A churn interview with customers who cancelled, downgraded, or stopped using a product. A playbook for a SaaS founder, plus a comparison of live calls, exit surveys, and AI-moderated voice interviews."
       schema_page: true
+      hide_signup_cta: true
+      hide_research_cta: true
   - scope:
       path: glossary/win-loss-interview.md
     values:

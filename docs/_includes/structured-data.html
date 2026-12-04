@@ -316,9 +316,9 @@
   "headline": "MCP Server for Customer Interviews",
   "name": "MCP Server for Customer Interviews",
   "url": "https://nar-vardanyan.github.io/frank-mcp/mcp-server-for-customer-interviews.html",
-  "description": "MCP server for customer interviews: connect https://api.hifrank.ai/mcp with OAuth. Works with ChatGPT, Claude, Grok and Muse. MCP is on every plan, including Free.",
+  "description": "MCP server for customer interviews: server URL, OAuth setup steps and the full tool list. Works with ChatGPT, Claude, Grok and Muse.",
   "datePublished": "2026-11-19",
-  "dateModified": "2026-11-23",
+  "dateModified": "2026-12-04",
   "author": {
     "@type": "Organization",
     "name": "Frank AI Researcher",
@@ -329,78 +329,6 @@
     "name": "Frank AI Researcher",
     "url": "https://www.hifrank.ai"
   }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is an MCP server for customer interviews?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "An MCP server for customer interviews lets your assistant create interview studies and read transcripts in the same chat, through the Model Context Protocol. Frank AI Researcher’s server is https://api.hifrank.ai/mcp. It is a remote server: you add that URL in a client that supports remote servers with OAuth, then sign in."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Which MCP clients work with Frank?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Works with ChatGPT, Claude, Grok and Muse."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is Frank available as a ChatGPT app?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Frank is available as an app in ChatGPT: install Frank in ChatGPT at https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168. You can also add https://api.hifrank.ai/mcp as a custom MCP server with OAuth, which is also how other MCP clients connect."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is MCP included on the Free plan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. MCP is included on every plan, including Free. MCP Registry name: ai.hifrank/frank."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is there an MCP server for user research?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Frank’s MCP server is for user research that takes the form of AI-moderated voice interviews with your own customers. You can create studies and read transcripts from a connected assistant. It does not recruit participants and it does not run prototype tests."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is there a user research MCP server for Claude Code?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Add Frank with claude mcp add --transport http frank https://api.hifrank.ai/mcp, sign in, and you can draft studies and read transcripts from Claude Code. MCP is included on every plan, including Free."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does Frank work in Muse?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Muse connects to Frank as a custom connector: ask Muse to create a Custom Connector for Frank at https://api.hifrank.ai/mcp. If Muse asks for a client ID, paste https://api.hifrank.ai/.well-known/mcp/clients/muse.json and leave the client secret empty (Frank uses PKCE). Then sign in to your Frank account (OAuth). MCP is included on every plan, including Free."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does it cost extra to use MCP?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. MCP is included on every plan, including Free."
-      }
-    }
-  ]
 }
 </script>
 
