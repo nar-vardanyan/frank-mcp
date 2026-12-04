@@ -4,7 +4,7 @@
 
 **Short answer:** Before you change a plan or a price, interview current customers about how they use the plan today and how they would react to the change, so you see the risk in their own words.
 
-Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. It does not find participants for you. The Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. MCP is included on every plan, including Free.
+Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. It does not find participants for you. The Free plan includes 225 signup credits plus 60 voice minutes a month, no card required.
 
 ## When to use it
 

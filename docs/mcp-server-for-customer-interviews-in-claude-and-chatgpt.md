@@ -69,7 +69,7 @@ You grant only the scopes you approve during OAuth, and you can disconnect an as
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Install Frank in ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-mcp-claude-chatgpt). The Free plan includes 60 voice minutes a month, with no card required, and MCP is included on every plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-mcp-claude-chatgpt). Frank is voice-first, supports multilingual interviews, and is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-mcp-claude-chatgpt). The Free plan includes 60 voice minutes a month, with no card required. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-mcp-claude-chatgpt). Frank is voice-first, supports multilingual interviews, and is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
@@ -83,15 +83,11 @@ Yes. Frank is available as an app in ChatGPT, and Claude connects to the same se
 
 ### Does it work on Claude's Free plan?
 
-Anthropic says custom connectors are available on Free, Pro, Max, Ultra, Team and Enterprise plans, with Free users limited to one custom connector. Frank includes MCP on every plan, including Free.
+Anthropic says custom connectors are available on Free, Pro, Max, Ultra, Team and Enterprise plans, with Free users limited to one custom connector.
 
 ### Will the assistant publish a study without asking me?
 
 No. In Frank, new research created through MCP is a draft and is not published to participants until you approve it.
-
-### Is MCP included on Frank's Free plan?
-
-Yes. MCP is included on every plan, including Free. The Free plan includes 60 voice minutes a month with no card required.
 
 ## ChatGPT prompts for this
 

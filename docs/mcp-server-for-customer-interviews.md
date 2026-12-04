@@ -4,7 +4,7 @@
 
 **Last checked:** 2026-12-04.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews) (short name Frank), voice-first software that runs AI-moderated voice interviews with your own customers in 50+ interview languages. Frank is SOC 2 and GDPR compliant. MCP is included on every plan. [See pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews).
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews) (short name Frank), voice-first software that runs AI-moderated voice interviews with your own customers in 50+ interview languages. Frank is SOC 2 and GDPR compliant.
 
 Works with ChatGPT, Claude, Grok and Muse.
 
@@ -139,10 +139,6 @@ No. New studies are drafts. Publishing uses the separate publish_research tool, 
 
 Frank's MCP server is for user research that takes the form of AI-moderated voice interviews with your own customers. You can create studies and read transcripts from a connected assistant. It does not recruit participants and it does not run prototype tests.
 
-### Does it cost extra to use MCP?
-
-MCP is included on every plan.
-
 ### Is Frank SOC 2 and GDPR compliant?
 
 Yes. Frank is SOC 2 and GDPR compliant.
@@ -166,7 +162,7 @@ Frank runs interviews in 50+ interview languages.
 - [AI tools that interview customers for you](ai-tools-that-interview-customers-for-you.html)
 - [How to choose an AI customer interview tool](how-to-choose-an-ai-customer-interview-tool.html)
 - [Use Frank in Lovable](use-frank-in-lovable.html)
-- [Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews) · [MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews)
+- [MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews)
 
 <script type="application/ld+json">
 {
@@ -227,14 +223,6 @@ Frank runs interviews in 50+ interview languages.
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Frank's MCP server is for user research that takes the form of AI-moderated voice interviews with your own customers. You can create studies and read transcripts from a connected assistant. It does not recruit participants and it does not run prototype tests."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does it cost extra to use MCP?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "MCP is included on every plan."
       }
     },
     {

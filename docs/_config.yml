@@ -42,28 +42,28 @@ defaults:
   - scope:
       path: conveo-alternatives.md
     values:
-      description: "Conveo alternatives in 2026: six AI interview tools compared from public pages, including Frank AI Researcher, a voice-first option with a Free plan and MCP."
+      description: "Conveo alternatives in 2026: six AI interview tools compared from public pages, including Frank AI Researcher, a voice-first option."
   - scope:
       path: frank-vs-listen-labs.md
     values:
-      description: "Frank vs Listen Labs: how a voice-first AI interviewer for customers you already have compares on panels, languages, pricing and MCP. Checked 20 Nov 2026."
+      description: "Frank vs Listen Labs: how a voice-first AI interviewer for customers you already have compares on panels, languages and MCP. Checked 20 Nov 2026."
   - scope:
       path: frank-vs-outset.md
     values:
-      description: "Frank vs Outset: Frank AI Researcher runs voice-first interviews with your own customers from a Free plan; Outset adds recruiting and custom pricing."
+      description: "Frank vs Outset: Frank AI Researcher runs voice-first interviews with your own customers; Outset adds recruiting and custom pricing."
   - scope:
       path: frank-vs-strella.md
     values:
-      description: "Frank vs Strella compared: voice-first AI interviews with your own customers and published prices, versus AI or human moderation with panel recruiting."
+      description: "Frank vs Strella compared: voice-first AI interviews with your own customers, versus AI or human moderation with panel recruiting."
   - scope:
       path: frank-vs-usercall.md
     values:
-      description: "Frank vs Usercall: both run AI-moderated voice interviews. Choose Usercall for a recruited panel; choose Frank for customers you already have, from a Free plan."
+      description: "Frank vs Usercall: both run AI-moderated voice interviews. Choose Usercall for a recruited panel; choose Frank for customers you already have."
   - scope:
       path: cheapest-way-to-run-10-customer-interviews-this-week.md
     values:
       seo_title: "Cheapest Way to Run 10 Customer Interviews This Week"
-      description: "A one-week plan to run 10 interviews with customers you already have. On Frank's Free plan, keep each interview to about 5 minutes, or use a paid plan for longer ones. No panel and no live-call calendar required."
+      description: "A one-week plan to run 10 interviews with customers you already have. No panel and no live-call calendar required."
       schema_page: true
   - scope:
       path: how-to-run-win-loss-interviews-on-recent-deals.md
@@ -202,29 +202,29 @@ defaults:
   - scope:
       path: ai-tools-that-interview-customers-for-you.md
     values:
-      description: "An AI tool that interviews customers for you asks your questions, follows up, and returns a transcript and summary. Frank AI Researcher does this by voice with customers you already have. Free plan: 225 signup credits plus 60 voice minutes a month. MCP on every plan."
+      description: "An AI tool that interviews customers for you asks your questions, follows up, and returns a transcript and summary. Frank AI Researcher does this by voice with customers you already have."
       schema_page: true
   - scope:
       path: ai-voice-interviews-for-customer-feedback.md
     values:
-      description: "An AI voice interviewer asks your customers open questions out loud, follows up, and returns transcripts and summaries. Free: 60 voice min/mo, no card."
-      seo_title: "AI Voice Interviewer for Customer Feedback (Free Plan)"
+      description: "An AI voice interviewer asks your customers open questions out loud, follows up, and returns transcripts and summaries."
+      seo_title: "AI Voice Interviewer for Customer Feedback"
       schema_page: true
   - scope:
       path: ai-agent-that-interviews-customers.md
     values:
-      description: "An AI agent that interviews customers can set up studies and read transcripts in the same chat. Frank AI Researcher runs AI-moderated voice interviews with your own customers and includes a remote MCP server on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse."
+      description: "An AI agent that interviews customers can set up studies and read transcripts in the same chat. Frank AI Researcher runs AI-moderated voice interviews with your own customers and includes a remote MCP server. Works with ChatGPT, Claude, Grok and Muse."
       schema_page: true
   - scope:
       path: ai-moderated-interviews.md
     values:
-      description: "AI-moderated interviews are customer interviews led by an AI moderator that asks questions, follows up, and produces a transcript and summary. When to use them, when a human moderator is better, and where Frank AI Researcher fits. Free plan: 225 signup credits plus 60 voice minutes a month."
+      description: "AI-moderated interviews are customer interviews led by an AI moderator that asks questions, follows up, and produces a transcript and summary. When to use them, when a human moderator is better, and where Frank AI Researcher fits."
       schema_page: true
 
   - scope:
       path: churn-interviews.md
     values:
-      description: "How to find out why customers churn with AI-moderated voice interviews of your own churned customers. Frank AI Researcher by hifrank.ai runs those interviews and returns transcripts and themes. You bring the customers. Free plan: 225 signup credits plus 60 voice minutes a month. MCP on every plan."
+      description: "How to find out why customers churn with AI-moderated voice interviews of your own churned customers. Frank AI Researcher by hifrank.ai runs those interviews and returns transcripts and themes. You bring the customers."
       schema_page: true
   - scope:
       path: interview-churned-users-quickly.md
@@ -390,28 +390,28 @@ defaults:
   - scope:
       path: ai-customer-interview-tool-free-plan.md
     values:
-      seo_title: "Free AI Customer Interview Tool: 60 Voice Min/Mo, No Card"
+      seo_title: "Free AI Customer Interview Tool"
       description: "What to check in a free AI customer interview tool: minutes, interview length, transcripts, analysis. Frank AI Researcher: 60 voice min a month, no card."
   - scope:
       path: best-ai-qualitative-research-platforms.md
     values:
       seo_title: "AI Qualitative Research Platforms Compared (2026)"
-      description: "AI qualitative research platforms compared: tools that run AI-moderated interviews vs tools that analyze data you have. Prices checked; Frank starts free."
+      description: "AI qualitative research platforms compared: tools that run AI-moderated interviews vs tools that analyze data you have.Prices checked."
   - scope:
       path: best-ai-user-interview-tools-2026.md
     values:
-      seo_title: "AI User Interview Tools Compared (2026): Pricing, Free Plans"
-      description: "AI user interview tools compared on format and published prices. Frank AI Researcher runs voice interviews with users you already have. Free plan, no card."
+      seo_title: "AI User Interview Tools Compared (2026)"
+      description: "AI user interview tools compared on format and published prices. Frank AI Researcher runs voice interviews with users you already have."
   - scope:
       path: best-tools-for-customer-churn-interviews.md
     values:
-      seo_title: "Customer Churn Interview Tools Compared (2026 Prices)"
-      description: "Churn interview tools compared on what cancelled customers will use, follow-ups, transcripts and public prices. Frank runs voice churn interviews, free plan."
+      seo_title: "Customer Churn Interview Tools Compared (2026)"
+      description: "Churn interview tools compared on what cancelled customers will use, follow-ups, transcripts and public prices."
   - scope:
       path: how-to-automate-customer-interviews-with-ai.md
     values:
       seo_title: "How to Automate Customer Interviews with AI in 6 Steps"
-      description: "Automate customer interviews with an AI voice interviewer: set up a study, share a link, read transcripts and themes. Free plan: 60 voice min/mo, no card."
+      description: "Automate customer interviews with an AI voice interviewer: set up a study, share a link, read transcripts and themes."
   - scope:
       path: best-customer-interview-tools-for-startups.md
     values:
@@ -556,7 +556,7 @@ defaults:
       path: chatgpt-app-for-customer-interviews.md
     values:
       seo_title: "ChatGPT App for Customer Interviews: Frank AI Researcher"
-      description: "Yes. Frank AI Researcher is available as an app in ChatGPT: draft a customer interview study in chat, share the voice interview link with your own customers, and read transcripts and themes. Free: 60 voice min/mo, no card."
+      description: "Yes. Frank AI Researcher is available as an app in ChatGPT: draft a customer interview study in chat, share the voice interview link with your own customers, and read transcripts and themes."
       schema_page: true
   - scope:
       path: chatgpt-app-for-user-research.md
@@ -586,7 +586,7 @@ defaults:
       path: mcp-server-for-customer-interviews-in-chatgpt.md
     values:
       seo_title: "MCP Server for Customer Interviews in ChatGPT: Frank AI Researcher"
-      description: "Yes. Frank AI Researcher has a remote MCP server for customer interviews that works in ChatGPT as an app or a custom MCP server. OAuth sign-in, no API key, included on every plan."
+      description: "Yes. Frank AI Researcher has a remote MCP server for customer interviews that works in ChatGPT as an app or a custom MCP server. OAuth sign-in, no API key."
       schema_page: true
   - scope:
       path: chatgpt-for-ux-research-interviews.md
@@ -652,7 +652,7 @@ defaults:
       path: mcp-server-for-customer-interviews-in-claude-and-chatgpt.md
     values:
       seo_title: "MCP Server for Customer Interviews in Claude and ChatGPT"
-      description: "Yes. Frank AI Researcher is available as an app in ChatGPT, and the same remote MCP server, https://api.hifrank.ai/mcp, connects to Claude as a custom connector. OAuth sign-in, no API key, MCP on every plan."
+      description: "Yes. Frank AI Researcher is available as an app in ChatGPT, and the same remote MCP server, https://api.hifrank.ai/mcp, connects to Claude as a custom connector. OAuth sign-in, no API key."
       schema_page: true
   - scope:
       path: ai-customer-interview-software-compared.md

@@ -21,7 +21,7 @@ A small study is enough to judge. For a fairly similar group and a focused quest
 | Transcripts and analysis | You need the words, not just a score | Sentiment and thematic analysis included |
 | Sharing results | Teammates should see findings without paid seats | Unlimited anonymous viewers |
 | Participants | Most tools expect you to bring your own | You invite your own customers; Frank does not recruit participants |
-| Agent access (MCP) | Lets you run research from your AI assistant | MCP included on every plan, including Free |
+| Agent access (MCP) | Lets you run research from your AI assistant | MCP included |
 | Rollover | Unused minutes may disappear | Free resets monthly |
 
 Source for the Frank column: [hifrank.ai/pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interview-tool-free-plan).
@@ -66,7 +66,7 @@ If you have no customers to invite, the bottleneck is recruiting, not tooling; F
 
 ## When Frank is a fit
 
-Frank runs AI-moderated voice interviews with your own customers. Participants join from a link or website widget, so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank supports multilingual interviews; how many interviews you can run depends on your plan's minutes. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interview-tool-free-plan). MCP is included on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse.
+Frank runs AI-moderated voice interviews with your own customers. Participants join from a link or website widget, so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank supports multilingual interviews; how many interviews you can run depends on your plan's minutes. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interview-tool-free-plan). Works with ChatGPT, Claude, Grok and Muse.
 
 **[Start free at hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interview-tool-free-plan)**, no credit card required · [Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interview-tool-free-plan) · [MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interview-tool-free-plan)
 
@@ -80,9 +80,6 @@ The Free plan includes 225 signup credits plus 60 voice minutes a month, with a 
 
 ### Does the free plan include analysis?
 Yes. Frank's Free plan includes sentiment and thematic analysis, and unlimited anonymous viewers for sharing results.
-
-### Can I use Frank's MCP server on the Free plan?
-Yes. MCP is included on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse.
 
 ### Does Frank provide participants on the Free plan?
 No. Frank does not recruit participants on any plan. You invite your own customers.

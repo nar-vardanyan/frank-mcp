@@ -4,7 +4,7 @@
 
 **Short answer:** Connect `https://api.hifrank.ai/mcp` in your assistant with OAuth, paste the prompt below, and your assistant creates a draft voice interview study in Frank with a 10-minute guide. Nothing goes live and no credits are spent until you ask it to publish.
 
-Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. It does not find participants for you. The Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. MCP is included on every plan, including Free.
+Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. It does not find participants for you. The Free plan includes 225 signup credits plus 60 voice minutes a month, no card required.
 
 ## Step 1: Connect Frank
 

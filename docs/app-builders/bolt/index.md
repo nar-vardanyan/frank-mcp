@@ -76,7 +76,7 @@ The widget asks for the microphone only after a participant interacts with it, a
 
 ## How to add a remote MCP server in Bolt
 
-This part is optional. It lets the Bolt AI read your Frank studies and transcripts while you build, so what users said can shape the next change. Frank's MCP server is `https://api.hifrank.ai/mcp`, and you sign in with your Frank account (OAuth). There is no API key. MCP is included on every plan, including Free. For other clients, see [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=app-builder-guide&utm_campaign=bolt).
+This part is optional. It lets the Bolt AI read your Frank studies and transcripts while you build, so what users said can shape the next change. Frank's MCP server is `https://api.hifrank.ai/mcp`, and you sign in with your Frank account (OAuth). There is no API key. For other clients, see [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=app-builder-guide&utm_campaign=bolt).
 
 1. From the Bolt homepage, click the plus icon in the chatbox, click **Connectors**, then **Manage connectors** [1].
 2. On the **Connectors (MCP)** page, click **Custom MCP server** [1].

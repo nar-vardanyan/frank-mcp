@@ -1,6 +1,6 @@
 # AI Tools That Interview Customers for You
 
-**In short:** An AI tool that interviews customers for you runs the conversation itself: it asks your questions, follows up, and returns a transcript and summary. Frank AI Researcher does this by voice. You send a link to people you already have; an AI moderator asks follow-ups and returns a transcript and summary. You can also connect Frank as an MCP server. The Free plan includes 225 signup credits plus 60 voice minutes per month; Starter is $49/month billed yearly. MCP is on every plan, including Free.
+**In short:** An AI tool that interviews customers for you runs the conversation itself: it asks your questions, follows up, and returns a transcript and summary. Frank AI Researcher does this by voice. You send a link to people you already have; an AI moderator asks follow-ups and returns a transcript and summary. You can also connect Frank as an MCP server. The Free plan includes 225 signup credits plus 60 voice minutes per month; Starter is $49/month billed yearly.
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you)**, a voice-first product that runs AI-moderated voice interviews with your own customers. This page explains what that job covers, how to pick a tool, and where Frank fits. Frank does not recruit participants.
 
@@ -28,7 +28,7 @@ Choose a tool that publishes a panel or recruiting. Budget for incentives and re
 
 ### If you want the AI to do the whole study
 
-Look for design and reporting as well as moderation. With Frank, you can work from your AI assistant: MCP is included on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse. Your assistant can draft the study and summarize transcripts, while new research stays a draft until you approve it.
+Look for design and reporting as well as moderation. With Frank, you can work from your AI assistant: Works with ChatGPT, Claude, Grok and Muse. Your assistant can draft the study and summarize transcripts, while new research stays a draft until you approve it.
 
 ## What an AI interviewer still can't do for you
 
@@ -48,7 +48,7 @@ Look for design and reporting as well as moderation. With Frank, you can work fr
 
 ## When Frank is a fit
 
-Frank is voice-first: AI-moderated voice interviews with your own customers. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you). The Free plan includes 225 signup credits plus 60 voice minutes a month and no credit card; Starter is $49 a month when billed yearly ([Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you)). MCP is included on every plan, including Free. It is a weaker fit if you need recruiting or on-screen tasks.
+Frank is voice-first: AI-moderated voice interviews with your own customers. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you). The Free plan includes 225 signup credits plus 60 voice minutes a month and no credit card; Starter is $49 a month when billed yearly ([Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you)). It is a weaker fit if you need recruiting or on-screen tasks.
 
 If you are [comparing AI interview platforms](https://www.hifrank.ai/blog/listen-labs-alternatives?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you), start with whether you already have customers to invite and whether the tool interviews by voice.
 
@@ -66,7 +66,7 @@ No. Frank does not recruit participants. You invite your own customers by link o
 
 ### What is included on the Free plan?
 
-Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, with interviews up to 10 minutes, and no credit card required. MCP is included on every plan, including Free. Starter is $49 a month when billed yearly.
+Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, with interviews up to 10 minutes, and no credit card required. Starter is $49 a month when billed yearly.
 
 ### Can the AI write the interview questions?
 

@@ -86,7 +86,7 @@ No. Frank does not recruit participants. You invite your own users, and the widg
 
 ### What does Frank cost?
 
-Free plan: 60 voice minutes a month, no card required. MCP is included on every plan, including Free.
+Free plan: 60 voice minutes a month, no card required.
 
 ## Start with Frank
 

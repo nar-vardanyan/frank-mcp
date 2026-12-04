@@ -4,7 +4,7 @@
 
 **Short answer:** Interview your most active customers about their role, their work and the job your product does for them, so your personas come from evidence instead of guesses.
 
-Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. It does not find participants for you. The Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. MCP is included on every plan, including Free.
+Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. It does not find participants for you. The Free plan includes 225 signup credits plus 60 voice minutes a month, no card required.
 
 ## When to use it
 

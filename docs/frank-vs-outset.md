@@ -2,13 +2,13 @@
 
 **Short answer**
 
-Frank AI Researcher is a voice-first alternative to Outset for interviewing your own customers. Share a link or website widget; Frank runs AI-moderated voice interviews and returns transcripts and themes. It has a Free plan (225 signup credits plus 60 voice minutes a month), published prices from $49/month billed yearly, and MCP on every plan. Outset runs video, voice or text interviews, can recruit participants, and offers custom pricing.
+Frank AI Researcher is a voice-first alternative to Outset for interviewing your own customers. Share a link or website widget; Frank runs AI-moderated voice interviews and returns transcripts and themes. It has a Free plan (225 signup credits plus 60 voice minutes a month), published prices from $49/month billed yearly, and MCP. Outset runs video, voice or text interviews, can recruit participants, and offers custom pricing.
 
 **Last checked:** 2026-11-20.
 
 | Tool | Interview format | Who you talk to | Languages | Public pricing | MCP |
 |---|---|---|---|---|---|
-| **Frank AI Researcher** | AI-moderated voice interviews. ([hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset), 20 Nov 2026) | Your own customers. Frank does not recruit. Share an interviewer link or website widget. | Multilingual interviews | Free plan: 225 signup credits plus 60 voice minutes/month, no credit card. Starter $49/month billed yearly. ([Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset), 20 Nov 2026) | Included on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse. ([MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset), 20 Nov 2026) |
+| **Frank AI Researcher** | AI-moderated voice interviews. ([hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset), 20 Nov 2026) | Your own customers. Frank does not recruit. Share an interviewer link or website widget. | Multilingual interviews | Free plan: 225 signup credits plus 60 voice minutes/month, no credit card. Starter $49/month billed yearly. ([Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset), 20 Nov 2026) | Works with ChatGPT, Claude, Grok and Muse. ([MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset), 20 Nov 2026) |
 | **Outset** | Text, voice, video, and voice-to-voice responses. ([Pricing](https://outset.ai/pricing), 20 Nov 2026) | Outset can recruit, or you can bring your own list or panel. Recruit page: 25+ native panel integrations and "over 1.1 billion global participants in over 85 countries." ([Recruit](https://outset.ai/platform/recruit), 20 Nov 2026) | 40+ languages, with automatic translation of transcripts and synthesis. ([Pricing](https://outset.ai/pricing), [Multilingual](https://outset.ai/platform/multilingual), 20 Nov 2026) | Custom pricing. The pricing page says "Get custom pricing" and "Access varies by your custom plan and add-ons." No public starting dollar price. ([Pricing](https://outset.ai/pricing), 20 Nov 2026) | Outset documents MCP support to launch studies, analyze results, or chat with digital twins, and names Claude, ChatGPT, Figma, Notion, and Glean. Help docs say directory connectors currently work with the US deployment only (EU-hosted orgs should use a custom connector). Plan-by-plan inclusion is not documented. ([MCP changelog](https://outset.ai/resources/changeblog/outset-mcp), [Using Outset's MCP](https://help.outset.ai/articles/2997399296-using-outset-s-mcp), 20 Nov 2026) |
 
 The attribute table later on this page was re-opened on 20 November 2026. It keeps extra rows on security, interview length, on-screen testing, digital twins, and live interviews.
@@ -19,13 +19,13 @@ We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&
 
 **Choose Outset** when you need people you do not already have. Outset recruits through 25+ native panel integrations, and its recruit page says you can reach over 1.1 billion global participants in over 85 countries, or you can bring your own list. It is also the better pick when the interview itself has to be video, text, or voice-to-voice, when a researcher needs to run on-screen usability or prototype tests (including Figma files, live websites, or mobile apps, with picture-in-picture screen sharing), when you want to interview digital twins grounded in prior human interviews, or when you want to lead a human interview yourself in the same platform, with a backroom for teammates. Outset also states HIPAA compliance and ISO 42001 certification alongside SOC 2 Type II and GDPR, and it offers custom pricing plus optional managed support for study setup and recruitment.
 
-**Choose Frank** when you already have customers to invite and you do not need a panel. Frank does not recruit participants. You share an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset), let voice conversations run, and read the transcripts and themes. Frank publishes a Free plan with monthly voice minutes and no credit card, and MCP is included on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset). Frank also supports multilingual interviews; Outset lists 40+ languages. If you want many consistent voice conversations with your own customers, rather than a recruited or multimodal study, that is the fit.
+**Choose Frank** when you already have customers to invite and you do not need a panel. Frank does not recruit participants. You share an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset), let voice conversations run, and read the transcripts and themes. Frank publishes a Free plan with monthly voice minutes and no credit card. Works with ChatGPT, Claude, Grok and Muse. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset). Frank also supports multilingual interviews; Outset lists 40+ languages. If you want many consistent voice conversations with your own customers, rather than a recruited or multimodal study, that is the fit.
 
 **Either tool can work** if you need to share a link with people you already know, run interviews without a calendar, and read themes linked back to quotes. Both document an MCP connector, and both state SOC 2 and GDPR compliance. Those overlaps are why the choice usually comes down to recruiting, interview format (Frank is voice-first; Outset also runs video, text, and on-screen testing), plan structure, and how much security documentation you need, not to whether both can run an AI-moderated interview.
 
 ## Frank vs Outset at a glance
 
-Cells below are from Outset's own pages and from [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset), or from Frank's published product claims (MCP on all plans including Free, SOC 2, and GDPR). The cells below were checked on 20 November 2026. If a fact was not on the pages reviewed, it is marked as not documented, not assumed to be absent from the product.
+Cells below are from Outset's own pages and from [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset), or from Frank's published product claims (SOC 2 and GDPR). The cells below were checked on 20 November 2026. If a fact was not on the pages reviewed, it is marked as not documented, not assumed to be absent from the product.
 
 | | Frank | Outset |
 |---|---|---|
@@ -38,7 +38,7 @@ Cells below are from Outset's own pages and from [hifrank.ai](https://www.hifran
 | Languages | Multilingual interviews | 40+ languages, with automatic translation of transcripts and synthesis ([Multilingual](https://outset.ai/platform/multilingual), [Pricing](https://outset.ai/pricing), 20 Nov 2026) |
 | Interview length | Free: up to 10 minutes. Starter and Growth: up to 20 minutes. Business: up to 30 minutes ([Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset), 20 Nov 2026) | Not documented on the Outset pages reviewed |
 | What you get back | Transcripts and thematic analysis, with insights tied back to the source conversations ([Transparency & Security](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset), 20 Nov 2026) | The synthesis page describes AI-generated highlight reels ([Synthesis](https://outset.ai/platform/synthesis), 20 Nov 2026). Export formats such as CSV, PPT, or PDF are not documented on the Outset pages opened 20 Nov 2026. |
-| MCP / use from an AI assistant | Works with ChatGPT, Claude, Grok and Muse. MCP is included on all plans, including Free. New research is created as a draft and is not published to participants without separate approval ([MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset), 20 Nov 2026; plan inclusion is an approved claim) | Outset documents native MCP support to launch studies, analyze results, or chat with digital twins, and names Claude, ChatGPT, Figma, Notion, and Glean. Help docs say directory connectors currently work with the US deployment only (EU-hosted orgs should use a custom connector). Plan-by-plan inclusion is not documented. ([Platform](https://outset.ai/platform), [Outset MCP](https://outset.ai/resources/changeblog/outset-mcp), [Using Outset's MCP](https://help.outset.ai/articles/2997399296-using-outset-s-mcp), 20 Nov 2026) |
+| MCP / use from an AI assistant | Works with ChatGPT, Claude, Grok and Muse. New research is created as a draft and is not published to participants without separate approval ([MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset), 20 Nov 2026) | Outset documents native MCP support to launch studies, analyze results, or chat with digital twins, and names Claude, ChatGPT, Figma, Notion, and Glean. Help docs say directory connectors currently work with the US deployment only (EU-hosted orgs should use a custom connector). Plan-by-plan inclusion is not documented. ([Platform](https://outset.ai/platform), [Outset MCP](https://outset.ai/resources/changeblog/outset-mcp), [Using Outset's MCP](https://help.outset.ai/articles/2997399296-using-outset-s-mcp), 20 Nov 2026) |
 | Security and privacy | SOC 2. GDPR compliant. AES-256 at rest and TLS 1.2+ in transit ([Transparency & Security](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset), 20 Nov 2026) | SOC 2 Type II certified, GDPR compliant, ISO 42001 certified, and HIPAA compliant. Encrypted at rest; TLS 1.3+ in transit; SSO. Outset says it does not train on customer data ([Trust & Safety](https://outset.ai/trust-safety), [Company information](https://outset.ai/official-outset-company-information), [Pricing](https://outset.ai/pricing), 20 Nov 2026) |
 | Starting price (24 Nov 2026) | Free plan: 225 signup credits plus 60 voice minutes/month, no credit card. Starter $49/month billed yearly ([Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset), 20 Nov 2026). Prices change. | No public starting price on the pages reviewed. Outset offers custom pricing based on the research team, research needs, and support needs, and invites teams to get a quote or book a demo ([Pricing](https://outset.ai/pricing), 20 Nov 2026). Prices change. |
 
@@ -69,7 +69,7 @@ Prices below are quoted as they appeared on each company's live pricing page on 
 - **Free:** 225 signup credits plus 60 voice minutes a month. No credit card required.
 - **Starter:** $49/month billed yearly.
 
-MCP is included on all Frank plans, including Free.
+
 
 **Outset**, from [outset.ai/pricing](https://outset.ai/pricing):
 
@@ -85,7 +85,7 @@ A like-for-like monthly cost is hard to state because Outset does not publish pl
 
 ### Is Frank an Outset alternative for interviewing my own customers?
 
-Yes, if you already have customers to invite and you want voice interviews. Frank AI Researcher runs AI-moderated voice interviews from a shareable link or website widget and returns transcripts and themes. It has a Free plan (225 signup credits plus 60 voice minutes a month), published paid prices, and MCP on every plan, including Free.
+Yes, if you already have customers to invite and you want voice interviews. Frank AI Researcher runs AI-moderated voice interviews from a shareable link or website widget and returns transcripts and themes. It has a Free plan (225 signup credits plus 60 voice minutes a month), published paid prices, and MCP.
 
 ### Does Outset recruit participants?
 
@@ -95,21 +95,17 @@ Yes. Outset's recruit page describes 25+ native panel integrations and over 1.1 
 
 No public starting dollar price. Outset's pricing page offers custom pricing. Frank publishes a Free plan (225 signup credits plus 60 voice minutes a month) and paid plans starting at $49/month billed yearly.
 
-### Is MCP included on Frank's Free plan?
-
-Yes. MCP is included on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse.
-
 ### What is the difference between Frank and Outset?
-Both run AI-moderated interviews and return transcripts and themes. The main difference is the job each one is set up to do. Outset can recruit participants, run video and on-screen usability or prototype tests, offer digital twins and researcher-led live interviews, and sells through custom pricing. Frank is built for voice interviews with customers you already have, with a free plan and MCP on every plan, including Free. Frank does not recruit.
+Both run AI-moderated interviews and return transcripts and themes. The main difference is the job each one is set up to do. Outset can recruit participants, run video and on-screen usability or prototype tests, offer digital twins and researcher-led live interviews, and sells through custom pricing. Frank is built for voice interviews with customers you already have, with a free plan and MCP. Frank does not recruit.
 
 ### When should I choose Outset?
 Choose Outset when you need a recruited panel, when interviews must be video, text, or voice-to-voice, when people must react to a prototype, Figma file, or live site during the session, when you want digital twins or researcher-led live interviews in the same platform, or when you need the HIPAA and ISO 42001 documentation Outset publishes. Those capabilities are documented on Outset's own site and are the cases where Outset is the more specific fit.
 
 ### When should I choose Frank?
-Choose Frank when you can already reach the customers you want to hear from and you want AI-moderated voice interviews from a link or website widget. Frank publishes a Free plan, includes MCP on every plan, including Free, supports multilingual interviews, and states SOC 2 and GDPR compliance. It is a weaker fit if you need recruiting, video or on-screen prototype testing, digital twins, researcher-led live interviews, or the additional HIPAA and ISO 42001 claims Outset lists.
+Choose Frank when you can already reach the customers you want to hear from and you want AI-moderated voice interviews from a link or website widget. Frank publishes a Free plan,, supports multilingual interviews, and states SOC 2 and GDPR compliance. It is a weaker fit if you need recruiting, video or on-screen prototype testing, digital twins, researcher-led live interviews, or the additional HIPAA and ISO 42001 claims Outset lists.
 
 ### Do both tools work with AI assistants like Claude?
-Yes. Frank is available as an [MCP server](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset) on all plans, including Free, and works with ChatGPT, Claude, Grok and Muse. New Frank research is created as a draft and is not published to participants without your approval. Outset documents native MCP support for launching studies, analyzing results, and chatting with digital twins, and names Claude or any MCP-compatible tool (the MCP changelog also names ChatGPT, Figma, Notion, and Glean). Plan-by-plan inclusion for Outset MCP is not documented. Help docs opened 20 November 2026 say directory connectors currently work with the US deployment only.
+Yes. Frank is available as an [MCP server](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset), and works with ChatGPT, Claude, Grok and Muse. New Frank research is created as a draft and is not published to participants without your approval. Outset documents native MCP support for launching studies, analyzing results, and chatting with digital twins, and names Claude or any MCP-compatible tool (the MCP changelog also names ChatGPT, Figma, Notion, and Glean). Plan-by-plan inclusion for Outset MCP is not documented. Help docs opened 20 November 2026 say directory connectors currently work with the US deployment only.
 
 ### How do Frank and Outset handle security?
 Frank is SOC 2 and GDPR compliant. The live security page also states AES-256 encryption at rest and TLS 1.2+ in transit, with access controls you manage. Outset is SOC 2 Type II certified and GDPR compliant, and also states ISO 42001 and HIPAA compliance, encryption at rest, TLS 1.3+ in transit, and SSO. Outset says it does not train on customer data. Both companies document these claims on their own live pages as of 20 November 2026.
@@ -124,7 +120,7 @@ Frank is SOC 2 and GDPR compliant. The live security page also states AES-256 en
       "name": "Is Frank an Outset alternative for interviewing my own customers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, if you already have customers to invite and you want voice interviews. Frank AI Researcher runs AI-moderated voice interviews from a shareable link or website widget and returns transcripts and themes. It has a Free plan (225 signup credits plus 60 voice minutes a month), published paid prices, and MCP on every plan, including Free."
+        "text": "Yes, if you already have customers to invite and you want voice interviews. Frank AI Researcher runs AI-moderated voice interviews from a shareable link or website widget and returns transcripts and themes. It has a Free plan (225 signup credits plus 60 voice minutes a month), published paid prices, and MCP."
       }
     },
     {
@@ -141,14 +137,6 @@ Frank is SOC 2 and GDPR compliant. The live security page also states AES-256 en
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No public starting dollar price. Outset's pricing page offers custom pricing. Frank publishes a Free plan (225 signup credits plus 60 voice minutes a month) and paid plans starting at $49/month billed yearly."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is MCP included on Frank's Free plan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. MCP is included on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse."
       }
     }
   ]

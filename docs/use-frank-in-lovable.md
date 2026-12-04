@@ -4,7 +4,7 @@
 
 **Short answer:** You can connect Frank AI Researcher to Lovable as a custom MCP server. In Lovable, open **Connectors**, select **Add custom**, choose **MCP server**, and enter Server name `Frank`, Server URL `https://api.hifrank.ai/mcp` and Authentication **OAuth**. After you sign in to Frank and click **Allow**, Lovable shows Frank as **Connected** with 14 tools, so the Lovable chat can create a voice interview study, add Frank's interview widget to your app, and read the interviews back.
 
-Frank runs AI-moderated voice interviews with your own users. It does not recruit participants. MCP is included on every plan, including Free ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=use-frank-in-lovable)).
+Frank runs AI-moderated voice interviews with your own users. It does not recruit participants. ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=use-frank-in-lovable)).
 
 ## Connect Frank in Lovable
 
@@ -75,7 +75,7 @@ Yes. Add Frank as a custom MCP server in Lovable: open Connectors, select Add cu
 
 ### Do I need an API key to connect Frank to Lovable?
 
-No. Choose OAuth as the authentication method. Lovable opens Frank's sign-in page, and you approve access on the consent page. MCP is included on every Frank plan, including Free.
+No. Choose OAuth as the authentication method. Lovable opens Frank's sign-in page, and you approve access on the consent page.
 
 ### Will Lovable publish a study without asking me?
 
@@ -131,7 +131,7 @@ Works with ChatGPT, Claude, Grok and Muse. Lovable connects the same way, as a c
       "name": "Do I need an API key to connect Frank to Lovable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Choose OAuth as the authentication method. Lovable opens Frank's sign-in page, and you approve access on the consent page. MCP is included on every Frank plan, including Free."
+        "text": "No. Choose OAuth as the authentication method. Lovable opens Frank's sign-in page, and you approve access on the consent page. "
       }
     },
     {

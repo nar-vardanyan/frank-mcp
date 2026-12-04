@@ -91,7 +91,7 @@ The widget asks for the microphone only after a participant interacts with it, a
 
 ## How to add a remote MCP server in v0
 
-This part is optional. It lets the v0 AI read your Frank studies and transcripts while you build, so what users said can shape the next change. Frank's MCP server is `https://api.hifrank.ai/mcp`, and you sign in with your Frank account (OAuth). There is no API key. MCP is included on every plan, including Free. For other clients, see [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=app-builder-guide&utm_campaign=v0).
+This part is optional. It lets the v0 AI read your Frank studies and transcripts while you build, so what users said can shape the next change. Frank's MCP server is `https://api.hifrank.ai/mcp`, and you sign in with your Frank account (OAuth). There is no API key. For other clients, see [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=app-builder-guide&utm_campaign=v0).
 
 1. Open the **+** menu in the prompt form and select **MCPs** [1].
 2. Choose to configure a custom MCP server instead of a preset [1].

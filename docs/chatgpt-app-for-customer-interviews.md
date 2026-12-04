@@ -49,7 +49,7 @@ For more, see the [ChatGPT prompt pages](#chatgpt-prompts-for-customer-interview
 
 ## Plans
 
-The Free plan includes 60 voice minutes a month, with no card required. MCP, which is how ChatGPT connects to Frank, is included on every plan, including Free. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-answer) for current plan details.
+The Free plan includes 60 voice minutes a month, with no card required. MCP is how ChatGPT connects to Frank. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-answer) for current plan details.
 
 ## Who it is for
 
@@ -96,7 +96,7 @@ Yes. Works with ChatGPT, Claude, Grok and Muse. In other MCP clients, connect to
 
 ### Is it free?
 
-There is a Free plan with 60 voice minutes a month and no card required. MCP, which is how ChatGPT connects to Frank, is included on every plan, including Free.
+There is a Free plan with 60 voice minutes a month and no card required. MCP is how ChatGPT connects to Frank.
 
 ### Does Frank recruit participants?
 

@@ -4,7 +4,7 @@
 
 **Short answer:** After an NPS or satisfaction survey, invite detractors and passives to a short voice interview about the reason for their score, so you get the story behind the number.
 
-Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. It does not find participants for you. The Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. MCP is included on every plan, including Free.
+Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. It does not find participants for you. The Free plan includes 225 signup credits plus 60 voice minutes a month, no card required.
 
 ## When to use it
 

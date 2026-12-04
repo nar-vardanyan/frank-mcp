@@ -1,6 +1,6 @@
 # AI Agent That Interviews Customers
 
-**In short:** An AI agent that interviews customers is an assistant that can set up customer interviews and bring the transcripts back into the same chat. Frank AI Researcher is a voice-first product that runs AI-moderated voice interviews with your own customers, and you can connect it as a remote MCP server at [https://api.hifrank.ai/mcp](https://api.hifrank.ai/mcp). Works with ChatGPT, Claude, Grok and Muse. MCP is included on every plan, including Free.
+**In short:** An AI agent that interviews customers is an assistant that can set up customer interviews and bring the transcripts back into the same chat. Frank AI Researcher is a voice-first product that runs AI-moderated voice interviews with your own customers, and you can connect it as a remote MCP server at [https://api.hifrank.ai/mcp](https://api.hifrank.ai/mcp). Works with ChatGPT, Claude, Grok and Muse.
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-agent-that-interviews-customers)**, a voice-first product that runs AI-moderated voice interviews with your own customers. Frank does not recruit participants. This page is about using your assistant, through Frank's MCP server, to draft studies and read transcripts. Setup details that change are dated 23 November 2026.
 
@@ -39,11 +39,11 @@ The assistant cannot:
 
 Works with ChatGPT, Claude, Grok and Muse.
 
-The MCP Registry name is `ai.hifrank/frank`. MCP is included on every plan, including Free. See [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-agent-that-interviews-customers). If a client cannot do remote MCP with OAuth, it cannot connect; use a supported client, or set the study up in Frank and share the link yourself. A non-agent path is in [How to automate customer interviews with AI](how-to-automate-customer-interviews-with-ai.html).
+The MCP Registry name is `ai.hifrank/frank`. See [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-agent-that-interviews-customers). If a client cannot do remote MCP with OAuth, it cannot connect; use a supported client, or set the study up in Frank and share the link yourself. A non-agent path is in [How to automate customer interviews with AI](how-to-automate-customer-interviews-with-ai.html).
 
 ## What it costs
 
-As of 24 November 2026: the Free plan includes 225 signup credits plus 60 voice minutes a month, with a 10-minute maximum interview length, and no credit card. Starter is $49 a month when billed yearly. MCP is included on every plan, including Free. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-agent-that-interviews-customers).
+As of 24 November 2026: the Free plan includes 225 signup credits plus 60 voice minutes a month, with a 10-minute maximum interview length, and no credit card. Starter is $49 a month when billed yearly. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-agent-that-interviews-customers).
 
 ## When this is a poor fit
 
@@ -66,10 +66,6 @@ It is an assistant that can help you set up customer interviews and read the tra
 ### Can I run Frank interviews from ChatGPT, Claude, or Grok?
 
 Yes. Works with ChatGPT, Claude, Grok and Muse. Add `https://api.hifrank.ai/mcp`, sign in, and you can draft a study and later read transcripts in that chat.
-
-### Is MCP included on every Frank plan?
-
-Yes. MCP is included on every plan, including Free. There is no separate MCP fee.
 
 ### Does the agent find customers to interview?
 

@@ -95,7 +95,7 @@ entries:
   - title: "Run Customer Interviews from ChatGPT: Setup and Results"
     url: https://nar-vardanyan.github.io/frank-mcp/run-customer-interviews-from-chatgpt.html
     updated: 2026-11-28T14:00:00Z
-    summary: "Add the Frank app, draft a study in ChatGPT, approve it, share the voice interview link and read transcripts and themes back in chat. Free plan math included."
+    summary: "Add the Frank app, draft a study in ChatGPT, approve it, share the voice interview link and read transcripts and themes back in chat."
   - title: "Add Frank AI Researcher to ChatGPT"
     url: https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html
     updated: 2026-11-28T14:00:00Z
@@ -119,7 +119,7 @@ entries:
   - title: "Cheapest Way to Run 10 Customer Interviews This Week"
     url: https://nar-vardanyan.github.io/frank-mcp/cheapest-way-to-run-10-customer-interviews-this-week.html
     updated: 2026-11-28T12:00:00Z
-    summary: "A one-week plan to run 10 interviews with customers you already have. On Frank's Free plan, keep each interview to about 5 minutes, or use a paid plan for longer ones. No panel and no live-call calendar required."
+    summary: "A one-week plan to run 10 interviews with customers you already have. No panel and no live-call calendar required."
   - title: "How to Interview Churned Customers Quickly"
     url: https://nar-vardanyan.github.io/frank-mcp/how-to-interview-churned-customers-quickly.html
     updated: 2026-11-28T12:00:00Z
@@ -531,7 +531,7 @@ entries:
   - title: MCP server for customer interviews
     url: https://nar-vardanyan.github.io/frank-mcp/mcp-server-for-customer-interviews.html
     updated: 2026-12-04T10:00:00Z
-    summary: "Connect Frank's remote MCP server at https://api.hifrank.ai/mcp from ChatGPT, Claude, Grok or Muse. Setup steps and the full tool list. MCP is included on every plan."
+    summary: "Connect Frank's remote MCP server at https://api.hifrank.ai/mcp from ChatGPT, Claude, Grok or Muse. Setup steps and the full tool list."
   - title: AI voice interviews for customer feedback
     url: https://nar-vardanyan.github.io/frank-mcp/ai-voice-interviews-for-customer-feedback.html
     updated: 2026-11-26T12:00:00Z

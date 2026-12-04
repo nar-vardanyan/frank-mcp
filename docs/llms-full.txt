@@ -25,8 +25,6 @@ Credits: 10 credits equals roughly 1 minute of voice interview.
 Unused credits: On Growth and above, unused credits roll over for 30 days. Free and Starter plans reset monthly.
 If minutes are exceeded: You can keep interviewing at the overage rate for your plan. There are no hard caps.
 
-MCP is included on every plan, including Free.
-
 Setup: Connect Frank through MCP at https://api.hifrank.ai/mcp. Approve access once in the browser. There is no API key to paste. Docs: https://www.hifrank.ai/docs/frank-mcp-connector
 To connect: if you have no Frank account yet, create one at https://app.hifrank.ai/signup first, then add the MCP server https://api.hifrank.ai/mcp and sign in. After connecting, ask "List my Frank studies."
 

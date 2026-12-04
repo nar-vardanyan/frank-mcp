@@ -4,7 +4,7 @@
 
 Each page below is one use case with a real task flow: the Frank MCP tools to call in order, the `create_research` input, a sample interview guide, what you get back and an example prompt for your assistant.
 
-Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. The Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. MCP is included on every plan, including Free. Connect Frank first: [MCP server for customer interviews](../mcp-server-for-customer-interviews.md).
+Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. The Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. Connect Frank first: [MCP server for customer interviews](../mcp-server-for-customer-interviews.md).
 
 ## Use cases
 

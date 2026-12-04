@@ -69,13 +69,13 @@ Frank is SOC 2 and GDPR compliant. The [transparency and security page](https://
 
 If a price is not published, you cannot budget a study without a sales call. That is not automatically a reason to reject the tool; it is a fact to plan for.
 
-Frank, as of 23 November 2026: the Free plan includes 225 signup credits plus 60 voice minutes a month, with a 10-minute maximum interview length. Starter is $49 a month when billed yearly. MCP is included on every plan, including Free. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool).
+Frank, as of 23 November 2026: the Free plan includes 225 signup credits plus 60 voice minutes a month, with a 10-minute maximum interview length. Starter is $49 a month when billed yearly. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool).
 
 ### 7. Integrations and MCP
 
 If your team already works in an AI assistant, ask whether the tool has an MCP server, which plans include it, and which clients are supported.
 
-Frank includes MCP on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse. The server URL is `https://api.hifrank.ai/mcp`. You sign in with OAuth; there is no API key. A study created through MCP stays a draft until you approve publishing. Setup: [Frank MCP connector docs](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool) and [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool).
+Frank. Works with ChatGPT, Claude, Grok and Muse. The server URL is `https://api.hifrank.ai/mcp`. You sign in with OAuth; there is no API key. A study created through MCP stays a draft until you approve publishing. Setup: [Frank MCP connector docs](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool) and [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool).
 
 ### 8. Moderation quality
 
@@ -96,7 +96,7 @@ Frank AI Researcher is a fit when:
 
 - You can already reach the people you want to hear from.
 - You want AI-moderated voice interviews, joined from a link or website widget, without a calendar.
-- You want published pricing, including a Free plan, and an MCP server on every plan.
+- You want published pricing, including a Free plan, and an MCP server.
 - You will check transcripts and themes before you act.
 
 Frank is not a fit when:
@@ -117,7 +117,7 @@ There is no single best AI customer interview tool. The better fit depends on th
 
 - Need a recruited sample across markets? Look for a tool that publishes a panel or recruiting, and confirm the audience you actually need.
 - Need more than one interview format, or interviews next to surveys, prototype tests, scheduling, and a repository? Look for a tool that publishes those capabilities.
-- Already have customers, and you want voice interviews with a published Free plan and MCP on every plan? Start with [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool).
+- Already have customers, and you want voice interviews with a published Free plan and MCP? Start with [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool).
 
 None of those is a ranking. Re-check each site before you buy.
 
@@ -149,7 +149,7 @@ No. Frank does not recruit participants, and it does not run image or prototype 
 
 ### What does Frank cost, and what is the MCP server URL?
 
-As of 24 November 2026, the Free plan includes 225 signup credits plus 60 voice minutes a month. Starter is $49 a month when billed yearly. MCP is included on every plan. The server URL is `https://api.hifrank.ai/mcp`. You sign in with OAuth; there is no API key. Setup: [Frank MCP connector docs](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool).
+As of 24 November 2026, the Free plan includes 225 signup credits plus 60 voice minutes a month. Starter is $49 a month when billed yearly. The server URL is `https://api.hifrank.ai/mcp`. You sign in with OAuth; there is no API key. Setup: [Frank MCP connector docs](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool).
 
 ## Related
 
