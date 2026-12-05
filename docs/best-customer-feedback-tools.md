@@ -81,7 +81,7 @@ Pick by job. Typeform, Survicate or Zonka Feedback for surveys; Canny for featur
 Nielsen Norman Group describes quantitative questions as how many or how much, and qualitative ones as why something occurs. Surveys measure the first; interviews explain the second.
 
 ### Is there a free customer feedback tool?
-Yes. Canny has a Free plan (25 tracked users), Survicate and Zonka Feedback offer free trials (10 and 14 days), and Frank's Free plan includes 225 signup credits plus 60 voice minutes a month with no credit card, per each company's pricing page.
+Plan and trial details for Canny, Survicate and Zonka Feedback are on each company's pricing page. For Frank, see the [pricing page](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-feedback-tools) for current plan details.
 
 ### Does Frank recruit participants?
 No. Frank does not recruit participants. You invite your own customers by link or website widget.

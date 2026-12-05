@@ -60,6 +60,7 @@ New free tools: the [Mom Test question checker](tools/mom-test-checker/) flags l
 - [Customer Interview Guide Generator (free, no login)](tools/customer-interview-guide-generator/): pick a goal (churn, win-loss, discovery or pricing) and a product type, and get 8 open interview questions with follow-ups. Copy or download as Markdown or text.
 - [Customer Interview Cost Calculator (free)](tools/customer-interview-cost-calculator/): enter your own hours for recruiting, scheduling, interviewing and analysis, plus your hourly cost, and compare a manual study with AI-moderated voice interviews in Frank, including whether the Free plan covers it.
 - [Survey to Interview Question Converter (free, no login)](tools/survey-to-interview-converter/): paste survey questions (NPS, rating, yes/no, multiple choice, hypothetical) and get open interview questions about real past events, each with a follow-up and the reason for the change.
+- [Customer Interview Question Grader (free, no login)](tools/question-grader/): paste your interview questions and get a score out of 100, with flags for leading, yes/no, hypothetical, pitching and double-barrelled wording, and a past-behaviour rewrite for each problem
 - [Mom Test Question Checker (free, no login)](tools/mom-test-checker/): paste your interview questions and see which are leading, hypothetical, future-tense, yes/no, compliment-seeking or pitching, with a plain reason and a past-behaviour rewrite for each.
 - [Cancel-page churn survey widget (free, open source)](tools/churn-interview-widget/): a small MIT-licensed script for your cancel button that asks why the customer is leaving, then lets the cancel continue. Copy-paste snippets for Stripe and Paddle.
 - [JTBD Switch Interview Question Generator (free, no login)](tools/jtbd-interview-question-generator/): enter your product and what customers used before, and get a Jobs to Be Done switch interview guide with a probe for every question, each tagged push, pull, anxiety or habit. Works for churned customers too.
@@ -130,6 +131,10 @@ Copy-paste ChatGPT prompts to plan a study, write the guide and invite, and anal
 - [ChatGPT prompts for feature prioritization interviews](chatgpt-prompts-for-feature-prioritization-interviews.md): 12 prompts to turn feature requests into problems, interview the people behind them, and rank problems by evidence.
 - [ChatGPT prompts for usability testing and UX interviews](chatgpt-prompts-for-usability-testing-and-ux-interviews.md): 12 prompts to plan usability test tasks, write follow-up UX interview guides, and analyze sessions and transcripts.
 - [ChatGPT prompts for jobs-to-be-done interviews](chatgpt-prompts-for-jobs-to-be-done-interviews.md): 12 prompts to plan a JTBD switch study, write a timeline guide, and code pushes, pulls, anxieties and habits.
+
+## AI answer data
+
+- [Which tools do AI assistants recommend for customer interviews? (Dec 3, 2026 data)](ai-index/recommendation-index/2026-12-03/): 30 answers from ChatGPT, Perplexity and Gemini to 10 customer-interview questions, with the tools named, the sources cited and raw counts
 
 ## Use cases
 

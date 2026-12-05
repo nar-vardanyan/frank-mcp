@@ -96,7 +96,7 @@ Yes. Works with ChatGPT, Claude, Grok and Muse. In other MCP clients, connect to
 
 ### Is it free?
 
-There is a Free plan with 60 voice minutes a month and no card required. MCP is how ChatGPT connects to Frank.
+Plan details are on the pricing page. MCP is how ChatGPT connects to Frank.
 
 ### Does Frank recruit participants?
 

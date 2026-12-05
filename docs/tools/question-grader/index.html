@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Interview Question Grader (Free, Score out of 100) | Frank AI Researcher docs</title>
+<meta name="description" content="Paste your customer interview questions and get a score out of 100. The grader flags leading, yes/no, hypothetical, pitching and double-barrelled questions, and suggests a past-behaviour rewrite. Runs in your browser. No account needed.">
+<link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/tools/question-grader/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#F3EEE6">
+<meta name="msvalidate.01" content="0934CBE7F208035205BDF5ED1E6C5E58">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Frank AI Researcher docs">
+<meta property="og:title" content="Customer Interview Question Grader">
+<meta property="og:description" content="Paste your interview questions. Get a score out of 100, a flag on each problem, and a better way to ask about past behaviour.">
+<meta property="og:url" content="https://nar-vardanyan.github.io/frank-mcp/tools/question-grader/">
+<meta property="og:image" content="https://raw.githubusercontent.com/nar-vardanyan/frank-mcp/main/assets/logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Customer Interview Question Grader">
+<meta name="twitter:description" content="Score your customer interview questions in the browser. Flags leading, yes/no, hypothetical, pitching and double-barrelled wording.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B6E4F'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='16' font-weight='700' fill='%23F3EEE6'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/question-grader/#app",
+      "name": "Customer Interview Question Grader",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/tools/question-grader/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires JavaScript to grade your own questions. A worked example and the scoring rules are readable without JavaScript.",
+      "isAccessibleForFree": true,
+      "description": "A browser-based grader for customer interview questions. Rule-based heuristics, inspired by the book The Mom Test by Rob Fitzpatrick, score each question out of 100, flag leading, closed yes/no, hypothetical or future-tense, pitching and double-barrelled wording, mark past-behaviour questions as strong, and suggest a rewrite pattern. No account. Nothing is sent to a server.",
+      "featureList": [
+        "Overall score out of 100",
+        "Per-question score",
+        "Flags leading questions",
+        "Flags closed yes/no questions",
+        "Flags hypothetical and future-tense questions",
+        "Flags pitching questions",
+        "Flags double-barrelled questions",
+        "Marks past-behaviour questions as strong",
+        "Plain reason and rewrite pattern for each problem",
+        "Shareable score summary"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.hifrank.ai/#organization",
+        "name": "Frank AI Researcher",
+        "url": "https://www.hifrank.ai"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Frank docs", "item": "https://nar-vardanyan.github.io/frank-mcp/" },
+        { "@type": "ListItem", "position": 2, "name": "Customer Interview Question Grader", "item": "https://nar-vardanyan.github.io/frank-mcp/tools/question-grader/" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --paper: #F3EEE6;
+    --paper-2: #EBE4D8;
+    --card: #FFFBF5;
+    --ink: #161310;
+    --ink-2: #3C372F;
+    --muted: #6F675E;
+    --line: #D8CFC2;
+    --line-2: #C4B9A8;
+    --green: #0B6E4F;
+    --green-2: #08553D;
+    --green-soft: #E3F2EB;
+    --amber: #8A5A10;
+    --amber-soft: #F6EBD3;
+    --red: #9B2C2C;
+    --red-soft: #F8E7E5;
+    --clay: #9C4A2B;
+    --ring: 326.73;
+    --serif: Fraunces, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: "IBM Plex Sans", Geist, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--paper);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body::before {
+    content: "";
+    display: block;
+    height: 4px;
+    background: var(--green);
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 20px 22px 80px; }
+  a { color: var(--green-2); text-underline-offset: 3px; }
+  a:hover { color: var(--green); }
+  .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 8px 0 36px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--ink);
+    text-decoration: none;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 20px;
+    letter-spacing: -0.02em;
+  }
+  .brand:hover { color: var(--green-2); }
+  .mark {
+    width: 28px; height: 28px;
+    border-radius: 7px;
+    background: var(--green);
+    color: var(--paper);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 1;
+  }
+  .top-link {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .top-link:hover { color: var(--ink); text-decoration: underline; }
+  h1 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(34px, 6vw, 52px);
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    margin: 0 0 14px;
+  }
+  .lede {
+    font-size: 18px;
+    color: var(--ink-2);
+    max-width: 38em;
+    margin: 0 0 28px;
+  }
+  .panel {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 1px 0 rgba(22,19,16,0.03), 0 12px 32px -24px rgba(22,19,16,0.25);
+  }
+  label[for="q"] {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 8px;
+  }
+  textarea {
+    width: 100%;
+    min-height: 220px;
+    resize: vertical;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: #fff;
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.55;
+    padding: 14px 14px;
+    outline: none;
+    box-shadow: inset 0 1px 2px rgba(22,19,16,0.04);
+  }
+  textarea:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(11,110,79,0.15);
+  }
+  .hint { margin: 8px 2px 0; font-size: 13px; color: var(--muted); }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+    align-items: center;
+  }
+  .btn {
+    appearance: none;
+    border: 0;
+    cursor: pointer;
+    font-family: var(--sans);
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 1;
+    border-radius: 999px;
+    padding: 13px 20px;
+    transition: background 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  }
+  .btn:focus-visible { outline: 3px solid rgba(11,110,79,0.45); outline-offset: 2px; }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary {
+    background: var(--green);
+    color: #fff;
+    box-shadow: 0 1px 0 rgba(8,85,61,0.3);
+  }
+  .btn-primary:hover { background: var(--green-2); }
+  .btn-ghost {
+    background: transparent;
+    color: var(--ink-2);
+    border: 1px solid var(--line-2);
+  }
+  .btn-ghost:hover { background: var(--paper-2); color: var(--ink); }
+  .btn[disabled] { opacity: 0.55; cursor: not-allowed; }
+  .status { font-size: 13px; color: var(--muted); min-height: 1em; }
+  .results { margin-top: 28px; }
+  .results[hidden] { display: none; }
+  .hero-score {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 22px;
+    align-items: center;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 22px 22px;
+    margin-bottom: 18px;
+  }
+  .ring-wrap {
+    position: relative;
+    width: 132px;
+    height: 132px;
+    flex: none;
+  }
+  .ring-wrap svg { width: 132px; height: 132px; transform: rotate(-90deg); display: block; }
+  .ring-wrap .track { fill: none; stroke: var(--paper-2); stroke-width: 8; }
+  .ring-wrap .value {
+    fill: none;
+    stroke: var(--green);
+    stroke-width: 8;
+    stroke-linecap: round;
+    stroke-dasharray: var(--ring);
+    stroke-dashoffset: var(--ring);
+    transition: stroke-dashoffset 0.8s ease, stroke 0.3s ease;
+  }
+  .ring-wrap.excellent .value { stroke: var(--green); }
+  .ring-wrap.strong .value { stroke: var(--green); }
+  .ring-wrap.mixed .value { stroke: #B8860B; }
+  .ring-wrap.weak .value { stroke: var(--clay); }
+  .ring-wrap.poor .value { stroke: var(--red); }
+  .score-num {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 42px;
+    letter-spacing: -0.03em;
+    font-variant-numeric: lining-nums tabular-nums;
+    line-height: 1;
+  }
+  .hero-copy h2 {
+    font-family: var(--serif);
+    font-size: 28px;
+    font-weight: 600;
+    margin: 0 0 4px;
+    letter-spacing: -0.02em;
+  }
+  .hero-copy .sub { margin: 0 0 10px; color: var(--ink-2); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--ink-2);
+    background: var(--paper-2);
+    border-radius: 999px;
+    padding: 4px 10px;
+  }
+  .chip strong { font-weight: 600; color: var(--ink); }
+  .trunc { margin: 0 0 12px; font-size: 14px; color: var(--amber); }
+  .q-list { display: flex; flex-direction: column; gap: 12px; }
+  .q-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px 16px 14px 16px;
+    border-left: 4px solid var(--line-2);
+  }
+  .q-card.excellent, .q-card.strong { border-left-color: var(--green); }
+  .q-card.mixed { border-left-color: #B8860B; }
+  .q-card.weak { border-left-color: var(--clay); }
+  .q-card.poor { border-left-color: var(--red); }
+  .q-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .badge {
+    flex: none;
+    min-width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 18px;
+    font-variant-numeric: lining-nums tabular-nums;
+    background: var(--paper-2);
+    color: var(--ink);
+  }
+  .q-card.excellent .badge, .q-card.strong .badge { background: var(--green-soft); color: var(--green-2); }
+  .q-card.mixed .badge { background: var(--amber-soft); color: var(--amber); }
+  .q-card.weak .badge, .q-card.poor .badge { background: var(--red-soft); color: var(--red); }
+  .q-text {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.45;
+    overflow-wrap: break-word;
+  }
+  .mark-good {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--green-2);
+    text-transform: uppercase;
+  }
+  .mark-note {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--amber);
+  }
+  .flags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
+  .flag {
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 999px;
+    padding: 3px 9px;
+    background: var(--red-soft);
+    color: var(--red);
+  }
+  .flag.future { background: var(--amber-soft); color: var(--amber); }
+  .reasons { margin: 10px 0 0; padding: 0; list-style: none; }
+  .reasons li { font-size: 14px; color: var(--ink-2); margin: 0 0 4px; }
+  .reasons li strong { color: var(--ink); font-weight: 600; }
+  .rewrite {
+    margin: 10px 0 0;
+    padding: 10px 12px;
+    background: var(--green-soft);
+    border-radius: 10px;
+    font-size: 14px;
+    color: var(--green-2);
+  }
+  .rewrite strong { color: var(--green-2); }
+  .share-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    margin: 16px 0 0;
+  }
+  .prose { margin-top: 56px; }
+  .prose h2 {
+    font-family: var(--serif);
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin: 36px 0 12px;
+  }
+  .prose h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 22px 0 6px;
+  }
+  .prose p, .prose li { color: var(--ink-2); }
+  .prose ul, .prose ol { padding-left: 1.2em; }
+  .prose li { margin: 0 0 8px; }
+  .rules {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin: 16px 0;
+  }
+  @media (min-width: 640px) {
+    .rules { grid-template-columns: 1fr 1fr; }
+  }
+  .rule {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 12px 14px;
+  }
+  .rule h3 { margin: 0 0 4px; font-size: 15px; }
+  .rule p { margin: 0; font-size: 14px; }
+  .rule .pts {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+  .rule.good .pts { color: var(--green-2); }
+  .worked {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin: 14px 0 0;
+  }
+  .worked ol { margin: 8px 0 0; padding-left: 1.2em; }
+  .worked li { font-size: 14px; }
+  .cta {
+    margin: 40px 0 0;
+    background: var(--green);
+    color: #F3EEE6;
+    border-radius: 16px;
+    padding: 28px 26px;
+  }
+  .cta h2 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 30px;
+    letter-spacing: -0.02em;
+    margin: 0 0 8px;
+    color: #fff;
+  }
+  .cta p { margin: 0 0 16px; color: rgba(243,238,230,0.9); max-width: 36em; }
+  .cta a.btn-primary {
+    display: inline-block;
+    background: #fff;
+    color: var(--green-2);
+    text-decoration: none;
+    box-shadow: none;
+  }
+  .cta a.btn-primary:hover { background: var(--paper); color: var(--green-2); }
+  footer {
+    margin-top: 36px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    font-size: 13px;
+    color: var(--muted);
+  }
+  footer p { margin: 0 0 6px; }
+  footer a { color: var(--ink-2); }
+  .js-only { }
+  noscript .ns {
+    margin: 0 0 16px;
+    padding: 10px 12px;
+    background: var(--amber-soft);
+    border-radius: 10px;
+    color: var(--amber);
+    font-size: 14px;
+  }
+  @media (max-width: 560px) {
+    .wrap { padding: 16px 16px 72px; }
+    .hero-score { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+    .hero-copy .sub, .chips { justify-content: center; }
+    .actions .btn { flex: 1 1 auto; text-align: center; }
+    .share-row .btn { flex: 1 1 auto; text-align: center; }
+    h1 { font-size: 34px; }
+    .cta { padding: 22px 18px; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="https://www.hifrank.ai">
+        <span class="mark" aria-hidden="true">F</span>
+        Frank
+      </a>
+      <a class="top-link" href="https://nar-vardanyan.github.io/frank-mcp/">Docs</a>
+    </header>
+
+    <h1>Customer Interview Question Grader</h1>
+    <p class="lede">Paste the questions you plan to ask customers. The grader scores each one in your browser, flags the usual traps, and suggests a better way to ask. Nothing you type is sent anywhere.</p>
+
+    <noscript><p class="ns">JavaScript is off, so the grader itself cannot run. The scoring rules and a worked example are below.</p></noscript>
+
+    <form class="panel" id="form" action="#" method="get">
+      <label for="q">Your interview questions</label>
+      <textarea id="q" name="q" spellcheck="true" placeholder="One question per line, for example:&#10;&#10;Would you use an app that tracks team expenses?&#10;Tell me about the last time you filed an expense report."></textarea>
+      <p class="hint">One question per line. Numbered lists and bullets are fine. Shortcut: Ctrl or Cmd + Enter.</p>
+      <div class="actions">
+        <button class="btn btn-primary" type="submit" id="grade">Grade my questions</button>
+        <button class="btn btn-ghost" type="button" id="example">Try an example</button>
+        <button class="btn btn-ghost" type="button" id="clear">Clear</button>
+      </div>
+    </form>
+
+    <section class="results" id="results" hidden aria-live="polite"></section>
+
+    <div class="prose">
+      <h2 id="how-the-score-works">How the score works</h2>
+      <p>Each question starts at 100. Problems subtract points. A question that asks about a real past event, or how someone works today, keeps a high score when it stays clean. The overall score is the average of the question scores, rounded to the nearest whole number. The rules are fixed pattern checks, so the same wording always gets the same score.</p>
+      <div class="rules">
+        <div class="rule">
+          <div class="pts">Minus 30</div>
+          <h3>Pitching</h3>
+          <p>The question describes your product or idea, so people react to the pitch instead of talking about their own life.</p>
+        </div>
+        <div class="rule">
+          <div class="pts">Minus 25</div>
+          <h3>Leading</h3>
+          <p>The wording hints at the answer you want, or asks people to compliment your idea. Kindness then looks like evidence.</p>
+        </div>
+        <div class="rule">
+          <div class="pts">Minus 25</div>
+          <h3>Hypothetical or future tense</h3>
+          <p>It asks what someone would, will, or might do, or invites them to imagine a situation. Those answers are guesses.</p>
+        </div>
+        <div class="rule">
+          <div class="pts">Minus 20</div>
+          <h3>Closed yes/no</h3>
+          <p>It can be answered with yes, no, a choice, or a number on a scale, so you get no story and no detail.</p>
+        </div>
+        <div class="rule">
+          <div class="pts">Minus 20</div>
+          <h3>Double-barrelled</h3>
+          <p>It asks two things at once. People usually answer only one, and you cannot tell which part they meant.</p>
+        </div>
+        <div class="rule good">
+          <div class="pts">Keeps 100, if clean</div>
+          <h3>Past behaviour</h3>
+          <p>It asks about a real event, the current process, or what they already tried or spent. These questions usually get a real story. A clean question with no past-behaviour mark scores 85.</p>
+        </div>
+      </div>
+      <p>Bands: 90 to 100 Excellent, 75 to 89 Strong, 60 to 74 Mixed, 40 to 59 Weak, 0 to 39 Poor. Two flags in the same category, such as future tense and a hypothetical price, only subtract once. The floor is 0.</p>
+
+      <h2 id="how-to-ask-better-interview-questions">How to ask better customer interview questions</h2>
+      <p>Good customer interview questions collect facts about a person's life, not opinions about your idea. The Customer Interview Question Grader by Frank AI Researcher, at hifrank.ai, is built around that difference. People are polite about products that do not exist yet. They are accurate about what they did last week, what they already pay for, and what they tried that failed.</p>
+      <ul>
+        <li><strong>Ask about their life, not your idea.</strong> The moment you describe your product, the interview becomes a pitch review. Leave the product out of the question.</li>
+        <li><strong>Ask about the past, not the future.</strong> "Tell me about the last time..." gets a real story. "Would you use this?" gets a guess, often an optimistic one.</li>
+        <li><strong>Ask what they already spend.</strong> Money and time already spent on a problem show how much it matters. A price they might pay for something imaginary does not.</li>
+        <li><strong>Ask one thing, and keep it open.</strong> A yes/no question, or two questions joined by "and", ends the story before it starts.</li>
+        <li><strong>Do not lead.</strong> If the question contains the feeling you hope to hear ("How frustrating is..."), people will usually agree with you.</li>
+      </ul>
+      <p>A simple test: if a stranger could answer without inventing a future, and without being kind to you, you are probably asking a useful question.</p>
+
+      <h2>A worked example</h2>
+      <p>Here is a short script a founder might paste, and how this grader reads it. The script scores 78 out of 100, in the Strong band. The first five questions lose points. The last three are strong, because they ask about a real process or a past event.</p>
+      <div class="worked">
+        <ol>
+          <li>"Would you use an app that tracks team expenses?" Flagged as hypothetical or future tense, and as closed yes/no.</li>
+          <li>"How much would you pay for it?" Flagged as a hypothetical price.</li>
+          <li>"Don't you think expense reports are a pain?" Flagged as leading, and as closed yes/no.</li>
+          <li>"What do you think of our idea?" Flagged as leading, because it seeks a compliment.</li>
+          <li>"Do you track expenses in a spreadsheet, and why did you pick that tool?" Flagged as closed yes/no, and as double-barrelled.</li>
+          <li>"Tell me about the last time you filed an expense report." Past behaviour. Clean. Scores 100.</li>
+          <li>"What did you try before your current process?" Past behaviour. Clean. Scores 100.</li>
+          <li>"How do you handle invoices today?" Current process. Clean. Scores 100.</li>
+        </ol>
+      </div>
+
+      <h2>About these rules</h2>
+      <p>The checks are simple heuristics, inspired by Rob Fitzpatrick's book <a href="https://www.momtestbook.com/" rel="noopener"><cite>The Mom Test</cite></a>, which explains how to talk to customers without getting misled by polite answers. The rules on this page are our own wording and pattern matching. They are not taken from the book, and the tool is not affiliated with or endorsed by the author. Read the book for the full method.</p>
+      <p>Pattern matching can be wrong in both directions. A flagged question can be fine in context, and a clean result does not prove a question is good. Use the score as a second look, then edit by hand. Polite openers such as "Can you walk me through..." are not counted as yes/no questions. Rewrites use [brackets] where you fill in your own topic.</p>
+
+      <h2>Related free tools</h2>
+      <ul>
+        <li><a href="https://nar-vardanyan.github.io/frank-mcp/tools/mom-test-checker/">Mom Test question checker</a>: a plain reason and a past-behaviour rewrite for each question, without a score</li>
+        <li><a href="https://nar-vardanyan.github.io/frank-mcp/tools/survey-to-interview-converter/">Survey to interview question converter</a>: turn survey questions into open interview questions</li>
+        <li><a href="https://nar-vardanyan.github.io/frank-mcp/tools/customer-interview-question-bank/">Customer interview question bank</a>: open questions filtered by goal</li>
+        <li><a href="https://nar-vardanyan.github.io/frank-mcp/glossary/leading-question.html">Leading question (glossary)</a></li>
+        <li><a href="https://nar-vardanyan.github.io/frank-mcp/">All Frank AI Researcher docs</a></li>
+      </ul>
+
+      <h2>FAQ</h2>
+      <h3>Does this use an AI model?</h3>
+      <p>No. It uses fixed rules that look for common wording patterns. The same input always gives the same result. Your questions stay in your browser.</p>
+      <h3>Do I need an account?</h3>
+      <p>No. The grader runs on this page. Nothing you paste is sent to a server or stored.</p>
+      <h3>What is Frank AI Researcher?</h3>
+      <p>Frank AI Researcher is a voice-first, AI-moderated customer interview tool at <a href="https://www.hifrank.ai">hifrank.ai</a>. You invite people you already know, from your product or your email list. Frank does not recruit participants. Frank is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.</p>
+    </div>
+
+    <section class="cta" id="try-frank">
+      <h2>When the questions are ready</h2>
+      <p>Frank AI Researcher runs voice-first, AI-moderated customer interviews with people you invite. Write a stronger script here, then run the interviews in Frank.</p>
+      <a class="btn btn-primary" href="https://hifrank.ai/?utm_source=frank-mcp-docs&amp;utm_medium=tool&amp;utm_campaign=question-grader">Try Frank AI Researcher</a>
+    </section>
+
+    <footer>
+      <p><a href="https://hifrank.ai/?utm_source=frank-mcp-docs&amp;utm_medium=tool&amp;utm_campaign=question-grader">Frank AI Researcher</a> · voice-first, AI-moderated customer interviews · SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.</p>
+      <p>A tool from Frank AI Researcher. This page is for scoring interview questions. It is not legal, research-ethics or investment advice.</p>
+    </footer>
+  </div>
+
+<script id="grader-core">
+var QG = (function () {
+  var MAX_IN = 40;
+  var START = 100;
+  var OPEN_CAP = 85;
+  var PUBLIC_URL = "https://nar-vardanyan.github.io/frank-mcp/tools/question-grader/";
+  var DEDUCT = { pitch: 30, leading: 25, future: 25, closed: 20, double: 20 };
+  var CAT_ORDER = ["pitch", "leading", "future", "closed", "double"];
+  var LABELS = {
+    pitch: "Pitching",
+    leading: "Leading",
+    compliment: "Leading (seeks a compliment)",
+    price: "Hypothetical price",
+    future: "Hypothetical / future tense",
+    hypothetical: "Hypothetical / future tense",
+    closed: "Closed yes/no",
+    double: "Double-barrelled"
+  };
+  var CATEGORY = {
+    pitch: "pitch",
+    leading: "leading",
+    compliment: "leading",
+    price: "future",
+    future: "future",
+    hypothetical: "future",
+    closed: "closed",
+    double: "double"
+  };
+  var AUX = "(?:do|does|did|is|are|was|were|am|have|has|had|can|could|will|would|should|shall|may|might|must|don't|doesn't|didn't|isn't|aren't|wasn't|weren't|haven't|hasn't|won't|wouldn't|can't|couldn't|shouldn't)";
+  var RE = {
+    pitch: [
+      /\b(?:we(?:'re| are)|i(?:'m| am)) (?:building|making|creating|launching|developing|working on)\b/i,
+      /\bwe(?:'ve| have)? (?:built|made|created|launched|developed)\b/i,
+      /\bour (?:new |upcoming )?(?:product|app|tool|platform|solution|service|feature|software|startup|idea|prototype|plugin|extension)s? (?:that|which|lets|helps|will|can|makes|gives|automatically)\b/i,
+      /\b(?:imagine|picture) (?:a|an|our) (?:app|tool|product|platform|service)\b/i
+    ],
+    compliment: [
+      /\b(?:do|did|would|will) you (?:like|love|enjoy) (?:our|my|the|this|it)\b/i,
+      /\bwhat do you think (?:of|about) (?:our|my|this|the idea|the product|the app|the design|the feature|it)\b/i,
+      /\bhow do you feel about (?:our|my|this)\b/i,
+      /\b(?:is|was) (?:this|it|that|our|my) (?:\w+ )?(?:a )?(?:good|great|cool|useful|helpful|nice) (?:idea|product|app|tool|feature|design)?\b/i,
+      /\bhow (?:much do you like|good is (?:our|my|this))\b/i,
+      /\b(?:our|my) (?:idea|product|app|tool|design)\b.*\b(?:good|great|useful|cool)\b/i
+    ],
+    price: [
+      /\bhow much (?:would|will|might|could) you (?:pay|spend)\b/i,
+      /\b(?:would|will|might|could) you (?:pay|spend|subscribe)\b/i,
+      /\b(?:willing|be willing|ready) to (?:pay|spend|buy)\b/i,
+      /\bwhat (?:would|will) you (?:pay|spend)\b/i,
+      /\bwhat price (?:would|will)\b/i
+    ],
+    future: [
+      /\b(?:would|will|might|could|wouldn't|won't) you\b/i,
+      /\b(?:are|were) you (?:going|planning|likely) to\b/i,
+      /\bdo you (?:plan|intend|expect|think you(?:'ll| will)) to\b/i,
+      /\bdo you think you (?:would|will|might)\b/i,
+      /\b(?:would|will) (?:it|this|that|they|your team)\b/i,
+      /\bin the future\b/i,
+      /\bnext (?:year|month|quarter)\b/i
+    ],
+    hypothetical: [
+      /^(?:if|imagine|suppose|assuming|say)\b/i,
+      /\bwhat if\b/i,
+      /\bif (?:you|we|there) (?:could|had|were|was|built|offered|added|made|launched|gave|got)\b/i,
+      /\b(?:imagine|suppose|pretend|hypothetically|ideally)\b/i,
+      /\bmagic wand\b/i,
+      /\byour (?:ideal|dream|perfect)\b/i
+    ],
+    leading: [
+      new RegExp("^(?:don't|doesn't|didn't|isn't|aren't|wasn't|weren't|wouldn't|won't|haven't|hasn't|can't|shouldn't) ", "i"),
+      /\b(?:wouldn't you agree|do you agree|would you agree|don't you think|isn't it true|right\?\s*$|correct\?\s*$)/i,
+      /\bhow (?:much|often) do you (?:hate|struggle|suffer)\b/i,
+      /\bhow (?:frustrating|annoying|painful|hard|difficult|great|easy|amazing|helpful|useful|bad|terrible|awful|confusing|good) (?:is|was|are|were|would|will|has|does|did)\b/i,
+      /\b(?:obviously|surely|clearly|of course)\b/i,
+      /\b(?:most|many|all|other) (?:people|users|customers|teams|founders) (?:say|tell us|find|agree|love|hate)\b/i,
+      /\b(?:frustrat|annoy|pain(?:ful)?|struggl|hate)\w* (?:with|about|by|when)\b.*\?$/i
+    ],
+    past: [
+      /\blast time\b/i,
+      /\blast (?:week|month|quarter|year|night|sprint)\b/i,
+      /\b(?:yesterday|recently)\b/i,
+      /\bwhat happened\b/i,
+      /\bwalk me through\b/i,
+      /\btell me about\b/i,
+      /\bhow do you\b[\s\S]{0,80}\b(?:today|currently|now|usually|right now)\b/i,
+      /\bwhat do you (?:use|do|spend|pay|handle)\b[\s\S]{0,80}\b(?:today|currently|now)\b/i,
+      /\b(?:what|how|when|where|why) did you\b/i,
+      /\bwhen did (?:this|that|it)\b/i,
+      /\bwhat have you\b/i,
+      /\bwho (?:else )?(?:was|were|did)\b/i,
+      /\bhow much did you (?:spend|pay)\b/i,
+      /\bwhy was (?:that|it|this)\b/i,
+      /\byour current (?:process|tool|workflow|setup|stack|system)\b/i,
+      /\balready tried\b/i
+    ]
+  };
+  var POLITE = /^(?:can|could|would|will) you (?:please )?(?:walk|tell|talk|describe|show|share|explain|take|give|help me understand|recall|remember|think back)\b|^would you mind\b/i;
+  var CLOSED_START = new RegExp("^" + AUX + "\\b", "i");
+  var CHOICE = /\b(?:or not|which (?:one|of (?:these|the following|them)))\b|\b\w+ or \w+\?$/i;
+  var SCALE = /\bon a scale\b|\b(?:1|one) (?:to|-) (?:5|10|five|ten)\b|\brate\b/i;
+  var REASONS = {
+    pitch: "It describes your product, so people react to your pitch instead of telling you about their own life.",
+    compliment: "It asks for an opinion of your idea. People are polite, so you mostly hear compliments, not facts.",
+    leading: "The wording hints at the answer you want, so people tend to agree.",
+    price: "Asking what someone would pay for something that does not exist gets a guess. What they already spend is real.",
+    future: "It asks about the future. Answers about what people would or will do are predictions, often optimistic.",
+    hypothetical: "It asks people to imagine a situation. Imagined answers are guesses, not evidence.",
+    closed: "It can be answered with yes, no or a pick from a list, so you get no story and no detail.",
+    double: "It asks two things at once, so the answer is hard to interpret and usually incomplete."
+  };
+  var EXAMPLE = [
+    "Would you use an app that tracks team expenses?",
+    "How much would you pay for it?",
+    "Don't you think expense reports are a pain?",
+    "What do you think of our idea?",
+    "Do you track expenses in a spreadsheet, and why did you pick that tool?",
+    "Tell me about the last time you filed an expense report.",
+    "What did you try before your current process?",
+    "How do you handle invoices today?"
+  ].join("\n");
+
+  function clean(line) {
+    return String(line).replace(/^\s*(?:[-*\u2022>]+|\(?\d{1,3}[.)\]:]|[a-z][.)])\s*/i, "")
+      .replace(/^["'\u201c\u2018]+|["'\u201d\u2019]+$/g, "").replace(/\s+/g, " ").trim();
+  }
+  function any(list, s) {
+    for (var i = 0; i < list.length; i++) if (list[i].test(s)) return true;
+    return false;
+  }
+  function isDouble(q) {
+    if ((q.match(/\?/g) || []).length >= 2) return true;
+    if (/\band also\b|\bas well as\b/i.test(q)) return true;
+    if (/\b(?:do|did|can|would|will|have) you\b.+\band (?:also )?(?:do|did|can|would|will|have) you\b/i.test(q)) return true;
+    if (/\bhow\b.+\band\s+why\b/i.test(q)) return true;
+    if (/\bwhat\b.+\band\s+why\b/i.test(q)) return true;
+    if (/\b(?:do|did|would|will|can|have) you\b.+\band\s+(?:how|why|what|when|where)\b/i.test(q)) return true;
+    if (/\b(?:how|what|why)\b.+\band\s+(?:do|did|would|will) you\b/i.test(q)) return true;
+    return false;
+  }
+  function doYouRewrite(q) {
+    var m = q.match(/^do you (?!think|feel|like|love|agree|want|need|plan|intend|expect)([a-z][a-z' -]{2,60}?)\??$/i);
+    if (!m) return null;
+    var rest = m[1].replace(/\b(?:ever|usually|often|currently|regularly|really|still|now)\b\s*/gi, "").trim();
+    if (!rest || /\b(?:our|my)\b/i.test(rest)) return null;
+    return "Walk me through how you " + rest + " today. When was the last time?";
+  }
+  function rewriteFor(flag, q) {
+    switch (flag) {
+      case "pitch": return "Leave your product out of the question. Ask: What is the hardest part of [the task] for you today? Tell me about the last time it came up.";
+      case "compliment": return "Tell me about the last time you needed to [do the job your product does]. What did you use, and what was missing?";
+      case "leading": return "Drop the hint and ask about a real event: Tell me about the last time you [did this]. How did it go?";
+      case "price": return "What do you spend on [this problem] today, in money or time? How did you decide that was worth it?";
+      case "future": return "Tell me about the last time you [ran into this problem]. What did you do about it?";
+      case "hypothetical": return "Tell me about a recent time [this situation] actually happened. What did you do?";
+      case "closed": return doYouRewrite(q) || "Tell me about the last time [this happened]. What happened, step by step?";
+      case "double": return "Split this into two questions. Ask the first, hear the answer, then ask the second.";
+    }
+    return "";
+  }
+  function band(score) {
+    if (score >= 90) return { id: "excellent", label: "Excellent" };
+    if (score >= 75) return { id: "strong", label: "Strong" };
+    if (score >= 60) return { id: "mixed", label: "Mixed" };
+    if (score >= 40) return { id: "weak", label: "Weak" };
+    return { id: "poor", label: "Poor" };
+  }
+  function grade(raw) {
+    var q = clean(raw);
+    if (!q) return null;
+    var flags = [];
+    function add(id) { if (flags.indexOf(id) < 0) flags.push(id); }
+    if (any(RE.pitch, q)) add("pitch");
+    if (any(RE.compliment, q)) add("compliment");
+    if (any(RE.price, q)) add("price");
+    var polite = POLITE.test(q);
+    var rest = polite ? q.replace(POLITE, "") : q;
+    if (any(RE.future, rest) && flags.indexOf("price") < 0) add("future");
+    if (any(RE.hypothetical, q)) add("hypothetical");
+    if (any(RE.leading, q)) add("leading");
+    var sentences = q.replace(/([.!?])\s+/g, "$1\n").split("\n");
+    var closedStart = sentences.some(function (x, i) {
+      return (i === 0 ? !polite : !POLITE.test(x)) && CLOSED_START.test(x) && (i === 0 || /\?$/.test(x));
+    });
+    if (closedStart || CHOICE.test(q) || SCALE.test(q)) add("closed");
+    if (isDouble(q)) add("double");
+    var cats = {};
+    flags.forEach(function (id) { cats[CATEGORY[id]] = true; });
+    var deduct = 0;
+    CAT_ORDER.forEach(function (c) { if (cats[c]) deduct += DEDUCT[c]; });
+    var past = any(RE.past, q);
+    var score = Math.max(0, START - deduct);
+    if (flags.length === 0 && !past) score = OPEN_CAP;
+    var ordered = ["pitch", "leading", "compliment", "price", "future", "hypothetical", "double", "closed"];
+    flags.sort(function (a, b) { return ordered.indexOf(a) - ordered.indexOf(b); });
+    var primary = flags[0] || null;
+    return {
+      q: q,
+      score: score,
+      band: band(score),
+      ok: flags.length === 0,
+      past: past,
+      flags: flags.map(function (id) {
+        return { id: id, category: CATEGORY[id], label: LABELS[id], reason: REASONS[id], rewrite: rewriteFor(id, q) };
+      }),
+      rewrite: primary ? rewriteFor(primary, q) : ""
+    };
+  }
+  function gradeAll(text) {
+    var lines = String(text || "").split(/\r?\n/).map(clean).filter(function (l) { return l.length > 1; });
+    var truncated = lines.length > MAX_IN;
+    lines = lines.slice(0, MAX_IN);
+    var rows = lines.map(grade).filter(Boolean);
+    var counts = {};
+    CAT_ORDER.forEach(function (id) { counts[id] = 0; });
+    var sum = 0;
+    var strong = 0;
+    rows.forEach(function (r) {
+      sum += r.score;
+      if (r.score >= 90) strong++;
+      var seen = {};
+      r.flags.forEach(function (f) {
+        if (!seen[f.category]) { counts[f.category]++; seen[f.category] = true; }
+      });
+    });
+    var overall = rows.length ? Math.round(sum / rows.length) : 0;
+    return {
+      rows: rows,
+      overall: overall,
+      band: band(overall),
+      good: rows.filter(function (r) { return r.ok; }).length,
+      strong: strong,
+      flagged: rows.filter(function (r) { return !r.ok; }).length,
+      counts: counts,
+      truncated: truncated
+    };
+  }
+  function catLabel(id) {
+    return ({
+      pitch: "Pitching",
+      leading: "Leading",
+      future: "Hypothetical / future",
+      closed: "Closed yes/no",
+      double: "Double-barrelled"
+    })[id] || id;
+  }
+  function summaryText(res) {
+    if (!res.rows.length) return "";
+    var parts = CAT_ORDER.filter(function (id) { return res.counts[id]; })
+      .map(function (id) { return catLabel(id).toLowerCase() + ": " + res.counts[id]; });
+    return "Overall score: " + res.overall + "/100 (" + res.band.label + "). " +
+      res.rows.length + " question" + (res.rows.length === 1 ? "" : "s") + ", " +
+      res.strong + " scored 90 or above, " + res.flagged + " need work" +
+      (res.flagged ? " (" + parts.join(", ") + ")." : ".");
+  }
+  function shareText(res) {
+    if (!res.rows.length) return "";
+    var lines = [
+      "I graded my customer interview questions with Frank's Question Grader.",
+      "",
+      "Overall score: " + res.overall + "/100 (" + res.band.label + ")",
+      res.rows.length + " questions · " + res.strong + " scored 90 or above · " + res.flagged + " need work"
+    ];
+    var issues = CAT_ORDER.filter(function (id) { return res.counts[id]; })
+      .map(function (id) { return "- " + catLabel(id) + ": " + res.counts[id]; });
+    if (issues.length) {
+      lines.push("", "Issues flagged:");
+      lines = lines.concat(issues);
+    }
+    lines.push("", PUBLIC_URL);
+    return lines.join("\n");
+  }
+  return {
+    MAX_IN: MAX_IN, OPEN_CAP: OPEN_CAP, START: START, DEDUCT: DEDUCT, PUBLIC_URL: PUBLIC_URL,
+    EXAMPLE: EXAMPLE, LABELS: LABELS, REASONS: REASONS, CAT_ORDER: CAT_ORDER,
+    clean: clean, grade: grade, gradeAll: gradeAll, band: band,
+    summaryText: summaryText, shareText: shareText, catLabel: catLabel
+  };
+})();
+if (typeof module !== "undefined" && module.exports) module.exports = QG;
+</script>
+<script>
+(function () {
+  var q = document.getElementById("q");
+  var form = document.getElementById("form");
+  var results = document.getElementById("results");
+  var exampleBtn = document.getElementById("example");
+  var clearBtn = document.getElementById("clear");
+  var RING = 326.73;
+
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+  function render(res) {
+    if (!res.rows.length) {
+      results.hidden = false;
+      results.innerHTML = "<p class=\"hint\">Add at least one interview question, then grade again.</p>";
+      return;
+    }
+    var offset = (RING * (1 - res.overall / 100)).toFixed(2);
+    var chips = QG.CAT_ORDER.filter(function (id) { return res.counts[id]; })
+      .map(function (id) {
+        return "<span class=\"chip\"><strong>" + res.counts[id] + "</strong> " + esc(QG.catLabel(id)) + "</span>";
+      }).join("");
+    var cards = res.rows.map(function (r, i) {
+      var flags = r.flags.map(function (f) {
+        var cls = f.category === "future" ? " flag future" : "";
+        return "<span class=\"flag" + cls + "\">" + esc(f.label) + "</span>";
+      }).join("");
+      var reasons = r.flags.map(function (f) {
+        return "<li><strong>" + esc(f.label) + ".</strong> " + esc(f.reason) + "</li>";
+      }).join("");
+      var past = r.past && r.ok ? "<div class=\"mark-good\">Past behaviour</div>" : (r.past && !r.ok ? "<div class=\"mark-note\">Mentions the past, but still has problems</div>" : "");
+      var rewrite = r.rewrite ? "<p class=\"rewrite\"><strong>Try instead:</strong> " + esc(r.rewrite) + "</p>" : "";
+      return "<article class=\"q-card " + r.band.id + "\" data-i=\"" + i + "\">" +
+        "<div class=\"q-head\"><div class=\"badge\" aria-label=\"Score " + r.score + "\">" + r.score + "</div>" +
+        "<div><p class=\"q-text\">" + esc(r.q) + "</p>" + past + "</div></div>" +
+        (flags ? "<div class=\"flags\">" + flags + "</div>" : "") +
+        (reasons ? "<ul class=\"reasons\">" + reasons + "</ul>" : "") +
+        rewrite + "</article>";
+    }).join("");
+    var trunc = res.truncated ? "<p class=\"trunc\">This grader reads the first " + QG.MAX_IN + " questions. The rest were not scored.</p>" : "";
+    results.hidden = false;
+    results.innerHTML =
+      "<div class=\"hero-score\">" +
+        "<div class=\"ring-wrap " + res.band.id + "\" id=\"ring-wrap\">" +
+          "<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\">" +
+            "<circle class=\"track\" cx=\"60\" cy=\"60\" r=\"52\"></circle>" +
+            "<circle class=\"value\" id=\"ring-value\" cx=\"60\" cy=\"60\" r=\"52\"></circle>" +
+          "</svg>" +
+          "<div class=\"score-num\" id=\"score-num\">0</div>" +
+        "</div>" +
+        "<div class=\"hero-copy\">" +
+          "<h2>" + esc(res.band.label) + "</h2>" +
+          "<p class=\"sub\">" + res.rows.length + " question" + (res.rows.length === 1 ? "" : "s") +
+            " · " + res.strong + " scored 90 or above · " + res.flagged + " need work</p>" +
+          (chips ? "<div class=\"chips\">" + chips + "</div>" : "") +
+        "</div>" +
+      "</div>" +
+      trunc +
+      "<div class=\"q-list\">" + cards + "</div>" +
+      "<div class=\"share-row\">" +
+        "<button class=\"btn btn-ghost\" type=\"button\" id=\"copy-score\">Copy my score</button>" +
+        "<span class=\"status\" id=\"copy-status\" role=\"status\" aria-live=\"polite\"></span>" +
+      "</div>";
+
+    var ring = document.getElementById("ring-value");
+    var num = document.getElementById("score-num");
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) {
+      ring.style.strokeDashoffset = offset;
+      num.textContent = String(res.overall);
+    } else {
+      requestAnimationFrame(function () { ring.style.strokeDashoffset = offset; });
+      var start = performance.now();
+      var from = 0;
+      var to = res.overall;
+      function tick(now) {
+        var t = Math.min(1, (now - start) / 700);
+        var eased = 1 - Math.pow(1 - t, 3);
+        num.textContent = String(Math.round(from + (to - from) * eased));
+        if (t < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    }
+    document.getElementById("copy-score").addEventListener("click", function () {
+      var text = QG.shareText(res);
+      var status = document.getElementById("copy-status");
+      function ok() { status.textContent = "Copied. Paste it anywhere."; }
+      function fail() { status.textContent = "Copy failed. Select the text below and copy it yourself."; showFallback(text); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(ok).catch(fail);
+      } else {
+        try {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.left = "-9999px";
+          document.body.appendChild(ta);
+          ta.select();
+          var worked = document.execCommand("copy");
+          document.body.removeChild(ta);
+          if (worked) ok(); else fail();
+        } catch (e) { fail(); }
+      }
+    });
+    results.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+  }
+  function showFallback(text) {
+    var pre = document.createElement("pre");
+    pre.style.whiteSpace = "pre-wrap";
+    pre.style.marginTop = "10px";
+    pre.style.fontSize = "13px";
+    pre.textContent = text;
+    results.appendChild(pre);
+  }
+  function run() {
+    render(QG.gradeAll(q.value));
+  }
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    run();
+  });
+  exampleBtn.addEventListener("click", function () {
+    q.value = QG.EXAMPLE;
+    run();
+  });
+  clearBtn.addEventListener("click", function () {
+    q.value = "";
+    results.hidden = true;
+    results.innerHTML = "";
+    q.focus();
+  });
+  q.addEventListener("keydown", function (e) {
+    if ((e.metaKey || e.ctrlKey) && e.key === "Enter") {
+      e.preventDefault();
+      run();
+    }
+  });
+})();
+</script>
+</body>
+</html>

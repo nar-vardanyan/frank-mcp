@@ -73,7 +73,7 @@ Recent active users, not people who only signed up. Interview the very disappoin
 
 ### Is it free?
 
-There is a Free plan with 60 voice minutes a month and no card required.
+Plan details are on the pricing page.
 
 ## ChatGPT prompts for this
 

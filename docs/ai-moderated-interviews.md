@@ -91,7 +91,7 @@ No. Frank does not recruit participants. You invite people you can already reach
 
 ### What does the Free plan include?
 
-The Free plan includes 225 signup credits plus 60 voice minutes a month, with interviews up to 10 minutes, and no credit card required. Starter is $49 a month when billed yearly.
+See the [pricing page](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews) for current plan details.
 
 {% include industry-interview-guides.md %}
 

@@ -69,10 +69,10 @@ Nielsen Norman Group found AI interviewers work best as a complement to human mo
 ## FAQ
 
 ### Which Dovetail alternative fits which job?
-It depends on the reason. For a lower published starting price, Condens Lite is 15€ per month and Looppanel lists $49 per month. Marvin has a free plan. For a broader suite, Great Question. For collecting new interviews by voice, Frank is a fit.
+It depends on the reason. For current prices of Condens, Looppanel and Marvin, see each company's pricing page. For a broader suite, Great Question. For collecting new interviews by voice, Frank is a fit.
 
 ### Is there a free alternative to Dovetail?
-Marvin lists a free plan, Condens and Looppanel offer free trials (15 days each), and Frank's Free plan includes 225 signup credits plus 60 voice minutes a month with no credit card. Dovetail offers a 30-day free trial of Gold, per each company's pricing page.
+Plan and trial details for Marvin, Condens, Looppanel and Dovetail are on each company's pricing page. For Frank, see the [pricing page](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives) for current plan details.
 
 ### Is Frank a Dovetail alternative?
 For collection, Frank runs AI-moderated voice interviews and returns transcripts and themes. It is not a repository for calls, tickets and reviews. Many teams use Frank to collect and a repository to organize.

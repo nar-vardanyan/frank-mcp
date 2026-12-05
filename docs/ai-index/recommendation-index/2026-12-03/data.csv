@@ -1,0 +1,474 @@
+table,engine,prompt_id,entity,class_or_note,count
+tool_named_in_answer,ChatGPT,AP01,Usercall,research_tool,1
+tool_named_in_answer,ChatGPT,AP01,Outset,research_tool,1
+tool_named_in_answer,ChatGPT,AP01,Listen Labs,research_tool,1
+tool_named_in_answer,ChatGPT,AP01,Strella,research_tool,1
+tool_named_in_answer,ChatGPT,AP01,Deeto,research_tool,1
+tool_named_in_answer,ChatGPT,AP02,Cal.com,utility,1
+tool_named_in_answer,ChatGPT,AP02,Google Meet,utility,1
+tool_named_in_answer,ChatGPT,AP02,Google Docs,utility,1
+tool_named_in_answer,ChatGPT,AP02,Google Sheets,utility,1
+tool_named_in_answer,ChatGPT,AP02,tl;dv,research_tool,1
+tool_named_in_answer,ChatGPT,AP03,Lyssna,research_tool,1
+tool_named_in_answer,ChatGPT,AP03,Maze,research_tool,1
+tool_named_in_answer,ChatGPT,AP03,Dovetail,research_tool,1
+tool_named_in_answer,ChatGPT,AP03,User Interviews,research_tool,1
+tool_named_in_answer,ChatGPT,AP03,UXtweak,research_tool,1
+tool_named_in_answer,ChatGPT,AP03,HeyMarvin,research_tool,1
+tool_named_in_answer,ChatGPT,AP03,Great Question,research_tool,1
+tool_named_in_answer,ChatGPT,AP03,Lookback,research_tool,1
+tool_named_in_answer,ChatGPT,AP03,Condens,research_tool,1
+tool_named_in_answer,ChatGPT,AP04,Great Question,research_tool,1
+tool_named_in_answer,ChatGPT,AP04,Dovetail,research_tool,1
+tool_named_in_answer,ChatGPT,AP04,UserTesting,research_tool,1
+tool_named_in_answer,ChatGPT,AP04,Lyssna,research_tool,1
+tool_named_in_answer,ChatGPT,AP04,User Interviews,research_tool,1
+tool_named_in_answer,ChatGPT,AP04,User Evaluation,research_tool,1
+tool_named_in_answer,ChatGPT,AP04,Maze,research_tool,1
+tool_named_in_answer,ChatGPT,AP04,Listen Labs,research_tool,1
+tool_named_in_answer,ChatGPT,AP05,Stripe,utility,1
+tool_named_in_answer,ChatGPT,AP05,Gmail,utility,1
+tool_named_in_answer,ChatGPT,AP05,Calendly,utility,1
+tool_named_in_answer,ChatGPT,AP05,Google Meet,utility,1
+tool_named_in_answer,ChatGPT,AP05,Zoom,utility,1
+tool_named_in_answer,ChatGPT,AP05,Fathom,research_tool,1
+tool_named_in_answer,ChatGPT,AP05,Fireflies,research_tool,1
+tool_named_in_answer,ChatGPT,AP05,Google Sheets,utility,1
+tool_named_in_answer,ChatGPT,AP05,Notion,utility,1
+tool_named_in_answer,ChatGPT,AP05,ChatGPT,utility,1
+tool_named_in_answer,ChatGPT,AP06,Typeform,utility,1
+tool_named_in_answer,ChatGPT,AP06,PostHog,utility,1
+tool_named_in_answer,ChatGPT,AP06,Hotjar,utility,1
+tool_named_in_answer,ChatGPT,AP06,Stripe,utility,1
+tool_named_in_answer,ChatGPT,AP07,Clozd,research_tool,1
+tool_named_in_answer,ChatGPT,AP07,Dovetail,research_tool,1
+tool_named_in_answer,ChatGPT,AP07,Grain,research_tool,1
+tool_named_in_answer,ChatGPT,AP07,Klue,research_tool,1
+tool_named_in_answer,ChatGPT,AP07,Avoma,research_tool,1
+tool_named_in_answer,ChatGPT,AP09,Strella,research_tool,1
+tool_named_in_answer,ChatGPT,AP09,Outset,research_tool,1
+tool_named_in_answer,ChatGPT,AP09,Listen Labs,research_tool,1
+tool_named_in_answer,ChatGPT,AP09,Dovetail,research_tool,1
+tool_named_in_answer,ChatGPT,AP09,Maze,research_tool,1
+tool_named_in_answer,Perplexity,AP01,Usercall,research_tool,1
+tool_named_in_answer,Perplexity,AP01,Frank,research_tool,1
+tool_named_in_answer,Perplexity,AP01,Deeto,research_tool,1
+tool_named_in_answer,Perplexity,AP01,Listen Labs,research_tool,1
+tool_named_in_answer,Perplexity,AP01,Outset,research_tool,1
+tool_named_in_answer,Perplexity,AP01,Strella,research_tool,1
+tool_named_in_answer,Perplexity,AP02,Tally,utility,1
+tool_named_in_answer,Perplexity,AP02,Calendly,utility,1
+tool_named_in_answer,Perplexity,AP02,Zoom,utility,1
+tool_named_in_answer,Perplexity,AP02,Google Meet,utility,1
+tool_named_in_answer,Perplexity,AP02,Jitsi,utility,1
+tool_named_in_answer,Perplexity,AP02,Fathom,research_tool,1
+tool_named_in_answer,Perplexity,AP02,Otter.ai,research_tool,1
+tool_named_in_answer,Perplexity,AP02,Grain,research_tool,1
+tool_named_in_answer,Perplexity,AP02,NotebookLM,utility,1
+tool_named_in_answer,Perplexity,AP02,User Interviews,research_tool,1
+tool_named_in_answer,Perplexity,AP02,User Intuition,research_tool,1
+tool_named_in_answer,Perplexity,AP03,ReadingMinds,research_tool,1
+tool_named_in_answer,Perplexity,AP03,Frank,research_tool,1
+tool_named_in_answer,Perplexity,AP03,Stetos,research_tool,1
+tool_named_in_answer,Perplexity,AP03,User Intuition,research_tool,1
+tool_named_in_answer,Perplexity,AP03,Usercall,research_tool,1
+tool_named_in_answer,Perplexity,AP03,Conveo,research_tool,1
+tool_named_in_answer,Perplexity,AP03,Maze,research_tool,1
+tool_named_in_answer,Perplexity,AP03,Lyssna,research_tool,1
+tool_named_in_answer,Perplexity,AP03,User Interviews,research_tool,1
+tool_named_in_answer,Perplexity,AP03,Dovetail,research_tool,1
+tool_named_in_answer,Perplexity,AP03,Fathom,research_tool,1
+tool_named_in_answer,Perplexity,AP03,Otter.ai,research_tool,1
+tool_named_in_answer,Perplexity,AP03,Calendly,utility,1
+tool_named_in_answer,Perplexity,AP03,Tally,utility,1
+tool_named_in_answer,Perplexity,AP04,Frank,research_tool,1
+tool_named_in_answer,Perplexity,AP04,UserTesting,research_tool,1
+tool_named_in_answer,Perplexity,AP04,User Interviews,research_tool,1
+tool_named_in_answer,Perplexity,AP04,Great Question,research_tool,1
+tool_named_in_answer,Perplexity,AP04,Listen Labs,research_tool,1
+tool_named_in_answer,Perplexity,AP04,Deutero,research_tool,1
+tool_named_in_answer,Perplexity,AP04,Raconte,research_tool,1
+tool_named_in_answer,Perplexity,AP04,Perspective AI,research_tool,1
+tool_named_in_answer,Perplexity,AP04,User Intuition,research_tool,1
+tool_named_in_answer,Perplexity,AP04,Usercall,research_tool,1
+tool_named_in_answer,Perplexity,AP04,Research & Insights MCP,research_tool,1
+tool_named_in_answer,Perplexity,AP04,Sunzu,research_tool,1
+tool_named_in_answer,Perplexity,AP07,Frank,research_tool,1
+tool_named_in_answer,Perplexity,AP07,Clozd,research_tool,1
+tool_named_in_answer,Perplexity,AP07,User Intuition,research_tool,1
+tool_named_in_answer,Perplexity,AP07,Dovetail,research_tool,1
+tool_named_in_answer,Perplexity,AP07,Avoma,research_tool,1
+tool_named_in_answer,Perplexity,AP09,Perspective AI,research_tool,1
+tool_named_in_answer,Perplexity,AP09,Dovetail,research_tool,1
+tool_named_in_answer,Perplexity,AP09,CustomerInterviewAI,research_tool,1
+tool_named_in_answer,Perplexity,AP09,Listen Labs,research_tool,1
+tool_named_in_answer,Perplexity,AP09,Conveo,research_tool,1
+tool_named_in_answer,Perplexity,AP09,Granola,research_tool,1
+tool_named_in_answer,Gemini,AP01,Koji,research_tool,1
+tool_named_in_answer,Gemini,AP01,Usercall,research_tool,1
+tool_named_in_answer,Gemini,AP01,User Intuition,research_tool,1
+tool_named_in_answer,Gemini,AP01,Listen Labs,research_tool,1
+tool_named_in_answer,Gemini,AP01,Outset,research_tool,1
+tool_named_in_answer,Gemini,AP01,Lexic Pulse,research_tool,1
+tool_named_in_answer,Gemini,AP01,Vapi,utility,1
+tool_named_in_answer,Gemini,AP01,Retell AI,utility,1
+tool_named_in_answer,Gemini,AP01,Conveo,research_tool,1
+tool_named_in_answer,Gemini,AP02,Cal.com,utility,1
+tool_named_in_answer,Gemini,AP02,Calendly,utility,1
+tool_named_in_answer,Gemini,AP02,Google Meet,utility,1
+tool_named_in_answer,Gemini,AP02,Zoom,utility,1
+tool_named_in_answer,Gemini,AP02,MacWhisper,utility,1
+tool_named_in_answer,Gemini,AP02,Whisper.cpp,utility,1
+tool_named_in_answer,Gemini,AP03,Grain,research_tool,1
+tool_named_in_answer,Gemini,AP03,Dovetail,research_tool,1
+tool_named_in_answer,Gemini,AP03,Otter.ai,research_tool,1
+tool_named_in_answer,Gemini,AP03,Condens,research_tool,1
+tool_named_in_answer,Gemini,AP03,Lyssna,research_tool,1
+tool_named_in_answer,Gemini,AP03,Maze,research_tool,1
+tool_named_in_answer,Gemini,AP03,UXtweak,research_tool,1
+tool_named_in_answer,Gemini,AP03,User Interviews,research_tool,1
+tool_named_in_answer,Gemini,AP03,Prolific,research_tool,1
+tool_named_in_answer,Gemini,AP03,Calendly,utility,1
+tool_named_in_answer,Gemini,AP04,User Interviews,research_tool,1
+tool_named_in_answer,Gemini,AP04,UserTesting,research_tool,1
+tool_named_in_answer,Gemini,AP04,Great Question,research_tool,1
+tool_named_in_answer,Gemini,AP04,Lyssna,research_tool,1
+tool_named_in_answer,Gemini,AP04,Maze,research_tool,1
+tool_named_in_answer,Gemini,AP04,User Intuition,research_tool,1
+tool_named_in_answer,Gemini,AP05,Koji,research_tool,1
+tool_named_in_answer,Gemini,AP05,Outset,research_tool,1
+tool_named_in_answer,Gemini,AP05,Listen Labs,research_tool,1
+tool_named_in_answer,Gemini,AP06,PostHog,utility,1
+tool_named_in_answer,Gemini,AP06,Mixpanel,utility,1
+tool_named_in_answer,Gemini,AP06,Amplitude,utility,1
+tool_named_in_answer,Gemini,AP07,Clozd,research_tool,1
+tool_named_in_answer,Gemini,AP07,Gong,research_tool,1
+tool_named_in_answer,Gemini,AP07,Perspective AI,research_tool,1
+tool_named_in_answer,Gemini,AP07,Deeto,research_tool,1
+tool_named_in_answer,Gemini,AP07,Avoma,research_tool,1
+tool_named_in_answer,Gemini,AP07,Sybill,research_tool,1
+tool_named_in_answer,Gemini,AP07,Klue,research_tool,1
+tool_named_in_answer,Gemini,AP08,Zoom,utility,1
+tool_named_in_answer,Gemini,AP08,Google Meet,utility,1
+tool_named_in_answer,Gemini,AP08,Gong,research_tool,1
+tool_named_in_answer,Gemini,AP08,Fathom,research_tool,1
+tool_named_in_answer,Gemini,AP08,Notion,utility,1
+tool_named_in_answer,Gemini,AP09,Granola,research_tool,1
+tool_named_in_answer,Gemini,AP09,Otter.ai,research_tool,1
+tool_named_in_answer,Gemini,AP09,tl;dv,research_tool,1
+tool_named_in_answer,Gemini,AP09,Dovetail,research_tool,1
+tool_named_in_answer,Gemini,AP09,HeyMarvin,research_tool,1
+tool_named_in_answer,Gemini,AP09,Fabric,research_tool,1
+tool_named_in_answer,Gemini,AP09,Outset,research_tool,1
+tool_named_in_answer,Gemini,AP09,Maze,research_tool,1
+tool_named_in_answer,Gemini,AP09,Listen Labs,research_tool,1
+tool_named_in_answer,Gemini,AP09,Strella,research_tool,1
+tool_named_in_answer,Gemini,AP09,Claude,utility,1
+tool_named_in_answer,Gemini,AP09,ChatGPT,utility,1
+tool_prompts_named,ChatGPT,,Avoma,research_tool,1
+tool_prompts_named,ChatGPT,,Cal.com,utility,1
+tool_prompts_named,ChatGPT,,Calendly,utility,1
+tool_prompts_named,ChatGPT,,ChatGPT,utility,1
+tool_prompts_named,ChatGPT,,Clozd,research_tool,1
+tool_prompts_named,ChatGPT,,Condens,research_tool,1
+tool_prompts_named,ChatGPT,,Deeto,research_tool,1
+tool_prompts_named,ChatGPT,,Dovetail,research_tool,4
+tool_prompts_named,ChatGPT,,Fathom,research_tool,1
+tool_prompts_named,ChatGPT,,Fireflies,research_tool,1
+tool_prompts_named,ChatGPT,,Gmail,utility,1
+tool_prompts_named,ChatGPT,,Google Docs,utility,1
+tool_prompts_named,ChatGPT,,Google Meet,utility,2
+tool_prompts_named,ChatGPT,,Google Sheets,utility,2
+tool_prompts_named,ChatGPT,,Grain,research_tool,1
+tool_prompts_named,ChatGPT,,Great Question,research_tool,2
+tool_prompts_named,ChatGPT,,HeyMarvin,research_tool,1
+tool_prompts_named,ChatGPT,,Hotjar,utility,1
+tool_prompts_named,ChatGPT,,Klue,research_tool,1
+tool_prompts_named,ChatGPT,,Listen Labs,research_tool,3
+tool_prompts_named,ChatGPT,,Lookback,research_tool,1
+tool_prompts_named,ChatGPT,,Lyssna,research_tool,2
+tool_prompts_named,ChatGPT,,Maze,research_tool,3
+tool_prompts_named,ChatGPT,,Notion,utility,1
+tool_prompts_named,ChatGPT,,Outset,research_tool,2
+tool_prompts_named,ChatGPT,,PostHog,utility,1
+tool_prompts_named,ChatGPT,,Strella,research_tool,2
+tool_prompts_named,ChatGPT,,Stripe,utility,2
+tool_prompts_named,ChatGPT,,Typeform,utility,1
+tool_prompts_named,ChatGPT,,UXtweak,research_tool,1
+tool_prompts_named,ChatGPT,,User Evaluation,research_tool,1
+tool_prompts_named,ChatGPT,,User Interviews,research_tool,2
+tool_prompts_named,ChatGPT,,UserTesting,research_tool,1
+tool_prompts_named,ChatGPT,,Usercall,research_tool,1
+tool_prompts_named,ChatGPT,,Zoom,utility,1
+tool_prompts_named,ChatGPT,,tl;dv,research_tool,1
+tool_prompts_named,Perplexity,,Avoma,research_tool,1
+tool_prompts_named,Perplexity,,Calendly,utility,2
+tool_prompts_named,Perplexity,,Clozd,research_tool,1
+tool_prompts_named,Perplexity,,Conveo,research_tool,2
+tool_prompts_named,Perplexity,,CustomerInterviewAI,research_tool,1
+tool_prompts_named,Perplexity,,Deeto,research_tool,1
+tool_prompts_named,Perplexity,,Deutero,research_tool,1
+tool_prompts_named,Perplexity,,Dovetail,research_tool,3
+tool_prompts_named,Perplexity,,Fathom,research_tool,2
+tool_prompts_named,Perplexity,,Frank,research_tool,4
+tool_prompts_named,Perplexity,,Google Meet,utility,1
+tool_prompts_named,Perplexity,,Grain,research_tool,1
+tool_prompts_named,Perplexity,,Granola,research_tool,1
+tool_prompts_named,Perplexity,,Great Question,research_tool,1
+tool_prompts_named,Perplexity,,Jitsi,utility,1
+tool_prompts_named,Perplexity,,Listen Labs,research_tool,3
+tool_prompts_named,Perplexity,,Lyssna,research_tool,1
+tool_prompts_named,Perplexity,,Maze,research_tool,1
+tool_prompts_named,Perplexity,,NotebookLM,utility,1
+tool_prompts_named,Perplexity,,Otter.ai,research_tool,2
+tool_prompts_named,Perplexity,,Outset,research_tool,1
+tool_prompts_named,Perplexity,,Perspective AI,research_tool,2
+tool_prompts_named,Perplexity,,Raconte,research_tool,1
+tool_prompts_named,Perplexity,,ReadingMinds,research_tool,1
+tool_prompts_named,Perplexity,,Research & Insights MCP,research_tool,1
+tool_prompts_named,Perplexity,,Stetos,research_tool,1
+tool_prompts_named,Perplexity,,Strella,research_tool,1
+tool_prompts_named,Perplexity,,Sunzu,research_tool,1
+tool_prompts_named,Perplexity,,Tally,utility,2
+tool_prompts_named,Perplexity,,User Interviews,research_tool,3
+tool_prompts_named,Perplexity,,User Intuition,research_tool,4
+tool_prompts_named,Perplexity,,UserTesting,research_tool,1
+tool_prompts_named,Perplexity,,Usercall,research_tool,3
+tool_prompts_named,Perplexity,,Zoom,utility,1
+tool_prompts_named,Gemini,,Amplitude,utility,1
+tool_prompts_named,Gemini,,Avoma,research_tool,1
+tool_prompts_named,Gemini,,Cal.com,utility,1
+tool_prompts_named,Gemini,,Calendly,utility,2
+tool_prompts_named,Gemini,,ChatGPT,utility,1
+tool_prompts_named,Gemini,,Claude,utility,1
+tool_prompts_named,Gemini,,Clozd,research_tool,1
+tool_prompts_named,Gemini,,Condens,research_tool,1
+tool_prompts_named,Gemini,,Conveo,research_tool,1
+tool_prompts_named,Gemini,,Deeto,research_tool,1
+tool_prompts_named,Gemini,,Dovetail,research_tool,2
+tool_prompts_named,Gemini,,Fabric,research_tool,1
+tool_prompts_named,Gemini,,Fathom,research_tool,1
+tool_prompts_named,Gemini,,Gong,research_tool,2
+tool_prompts_named,Gemini,,Google Meet,utility,2
+tool_prompts_named,Gemini,,Grain,research_tool,1
+tool_prompts_named,Gemini,,Granola,research_tool,1
+tool_prompts_named,Gemini,,Great Question,research_tool,1
+tool_prompts_named,Gemini,,HeyMarvin,research_tool,1
+tool_prompts_named,Gemini,,Klue,research_tool,1
+tool_prompts_named,Gemini,,Koji,research_tool,2
+tool_prompts_named,Gemini,,Lexic Pulse,research_tool,1
+tool_prompts_named,Gemini,,Listen Labs,research_tool,3
+tool_prompts_named,Gemini,,Lyssna,research_tool,2
+tool_prompts_named,Gemini,,MacWhisper,utility,1
+tool_prompts_named,Gemini,,Maze,research_tool,3
+tool_prompts_named,Gemini,,Mixpanel,utility,1
+tool_prompts_named,Gemini,,Notion,utility,1
+tool_prompts_named,Gemini,,Otter.ai,research_tool,2
+tool_prompts_named,Gemini,,Outset,research_tool,3
+tool_prompts_named,Gemini,,Perspective AI,research_tool,1
+tool_prompts_named,Gemini,,PostHog,utility,1
+tool_prompts_named,Gemini,,Prolific,research_tool,1
+tool_prompts_named,Gemini,,Retell AI,utility,1
+tool_prompts_named,Gemini,,Strella,research_tool,1
+tool_prompts_named,Gemini,,Sybill,research_tool,1
+tool_prompts_named,Gemini,,UXtweak,research_tool,1
+tool_prompts_named,Gemini,,User Interviews,research_tool,2
+tool_prompts_named,Gemini,,User Intuition,research_tool,2
+tool_prompts_named,Gemini,,UserTesting,research_tool,1
+tool_prompts_named,Gemini,,Usercall,research_tool,1
+tool_prompts_named,Gemini,,Vapi,utility,1
+tool_prompts_named,Gemini,,Whisper.cpp,utility,1
+tool_prompts_named,Gemini,,Zoom,utility,2
+tool_prompts_named,Gemini,,tl;dv,research_tool,1
+frank_named_dec3,ChatGPT,,Frank,,0
+frank_named_by_prompt,ChatGPT,AP01,Frank,,0
+frank_named_by_prompt,ChatGPT,AP02,Frank,,0
+frank_named_by_prompt,ChatGPT,AP03,Frank,,0
+frank_named_by_prompt,ChatGPT,AP04,Frank,,0
+frank_named_by_prompt,ChatGPT,AP05,Frank,,0
+frank_named_by_prompt,ChatGPT,AP06,Frank,,0
+frank_named_by_prompt,ChatGPT,AP07,Frank,,0
+frank_named_by_prompt,ChatGPT,AP08,Frank,,0
+frank_named_by_prompt,ChatGPT,AP09,Frank,,0
+frank_named_by_prompt,ChatGPT,AP10,Frank,,0
+frank_named_dec3,Perplexity,,Frank,,4
+frank_named_by_prompt,Perplexity,AP01,Frank,2,1
+frank_named_by_prompt,Perplexity,AP02,Frank,,0
+frank_named_by_prompt,Perplexity,AP03,Frank,2,1
+frank_named_by_prompt,Perplexity,AP04,Frank,1,1
+frank_named_by_prompt,Perplexity,AP05,Frank,,0
+frank_named_by_prompt,Perplexity,AP06,Frank,,0
+frank_named_by_prompt,Perplexity,AP07,Frank,1,1
+frank_named_by_prompt,Perplexity,AP08,Frank,,0
+frank_named_by_prompt,Perplexity,AP09,Frank,,0
+frank_named_by_prompt,Perplexity,AP10,Frank,,0
+frank_named_dec3,Gemini,,Frank,,0
+frank_named_by_prompt,Gemini,AP01,Frank,,0
+frank_named_by_prompt,Gemini,AP02,Frank,,0
+frank_named_by_prompt,Gemini,AP03,Frank,,0
+frank_named_by_prompt,Gemini,AP04,Frank,,0
+frank_named_by_prompt,Gemini,AP05,Frank,,0
+frank_named_by_prompt,Gemini,AP06,Frank,,0
+frank_named_by_prompt,Gemini,AP07,Frank,,0
+frank_named_by_prompt,Gemini,AP08,Frank,,0
+frank_named_by_prompt,Gemini,AP09,Frank,,0
+frank_named_by_prompt,Gemini,AP10,Frank,,0
+source_answers_citing,ChatGPT,,clozd.com,,1
+source_answers_citing,ChatGPT,,deeto.com,,1
+source_answers_citing,ChatGPT,,developers.dovetail.com,,1
+source_answers_citing,ChatGPT,,github.com,,1
+source_answers_citing,ChatGPT,,help.usertesting.com,,1
+source_answers_citing,ChatGPT,,label:AI-led User Interviews,label_only_no_domain,1
+source_answers_citing,ChatGPT,,label:AI-powered Customer Research,label_only_no_domain,1
+source_answers_citing,ChatGPT,,label:AnyTeam,label_only_no_domain,1
+source_answers_citing,ChatGPT,,label:Free Startup Method,label_only_no_domain,1
+source_answers_citing,ChatGPT,,label:GetWhy,label_only_no_domain,1
+source_answers_citing,ChatGPT,,label:Great Question,label_only_no_domain,1
+source_answers_citing,ChatGPT,,label:Outset,label_only_no_domain,1
+source_answers_citing,ChatGPT,,label:StartupsTools,label_only_no_domain,1
+source_answers_citing,ChatGPT,,label:The GTM Lead,label_only_no_domain,1
+source_answers_citing,ChatGPT,,lyssna.com,,1
+source_answers_citing,ChatGPT,,userevaluation.com,,1
+source_answers_citing,ChatGPT,,usertesting.com press release,,1
+source_answers_citing,Gemini,,anthropic.com,,1
+source_answers_citing,Gemini,,christianstrunk.com,,1
+source_answers_citing,Gemini,,churnzero.com,,1
+source_answers_citing,Gemini,,coworker.ai,,1
+source_answers_citing,Gemini,,crayon.co,,1
+source_answers_citing,Gemini,,deeto.com,,1
+source_answers_citing,Gemini,,empact.partners,,1
+source_answers_citing,Gemini,,getwhy.io,,1
+source_answers_citing,Gemini,,greatquestion.com,,1
+source_answers_citing,Gemini,,heymarvin.com,,1
+source_answers_citing,Gemini,,intervool.com,,1
+source_answers_citing,Gemini,,koji.so,,2
+source_answers_citing,Gemini,,label:lyssna,label_only_no_domain,1
+source_answers_citing,Gemini,,lexic.ai,,1
+source_answers_citing,Gemini,,lyssna.com,,1
+source_answers_citing,Gemini,,reddit.com,,1
+source_answers_citing,Gemini,,revspire.io,,1
+source_answers_citing,Gemini,,skimle.com,,1
+source_answers_citing,Gemini,,usehubble.io,,1
+source_answers_citing,Gemini,,usercall.co,,1
+source_answers_citing,Gemini,,userintuition.ai,,1
+source_answers_citing,Gemini,,userpilot.com,,1
+source_answers_citing,Gemini,,userpilot.medium.com,,1
+source_answers_citing,Gemini,,usertesting.com,,1
+source_answers_citing,Gemini,,uxtweak.com,,1
+source_answers_citing,Perplexity,,afterworkstartup.com,,1
+source_answers_citing,Perplexity,,agensi.io,,1
+source_answers_citing,Perplexity,,aha.io,,1
+source_answers_citing,Perplexity,,aicurated.io,,1
+source_answers_citing,Perplexity,,aioproductos.com,,1
+source_answers_citing,Perplexity,,aipure.ai,,1
+source_answers_citing,Perplexity,,albato.com,,1
+source_answers_citing,Perplexity,,anyteam.com,,1
+source_answers_citing,Perplexity,,blog.glasgow.works,,1
+source_answers_citing,Perplexity,,brandrocket.net,,1
+source_answers_citing,Perplexity,,calven.ai,,1
+source_answers_citing,Perplexity,,chameleon.io,,1
+source_answers_citing,Perplexity,,changeloop.dev,,1
+source_answers_citing,Perplexity,,churnzero.com,,1
+source_answers_citing,Perplexity,,cirrusinsight.com,,1
+source_answers_citing,Perplexity,,clankerview.com,,1
+source_answers_citing,Perplexity,,cleverx.com,,3
+source_answers_citing,Perplexity,,conveo.ai,,1
+source_answers_citing,Perplexity,,count.co,,1
+source_answers_citing,Perplexity,,createademo.com,,1
+source_answers_citing,Perplexity,,crevio.co,,1
+source_answers_citing,Perplexity,,cursor.com,,1
+source_answers_citing,Perplexity,,customerinterviewai.com,,2
+source_answers_citing,Perplexity,,decodeinsights.com,,1
+source_answers_citing,Perplexity,,deepsync.in,,1
+source_answers_citing,Perplexity,,deeto.com,,2
+source_answers_citing,Perplexity,,destinationcrm.com,,1
+source_answers_citing,Perplexity,,dev.to/narekvardanyan,,1
+source_answers_citing,Perplexity,,dovetail.com,,2
+source_answers_citing,Perplexity,,figma.com,,1
+source_answers_citing,Perplexity,,fireflies.ai,,1
+source_answers_citing,Perplexity,,fonda.co,,2
+source_answers_citing,Perplexity,,foundermag.org,,1
+source_answers_citing,Perplexity,,futuremanlabs.com,,1
+source_answers_citing,Perplexity,,g2.com,,1
+source_answers_citing,Perplexity,,getclinch.ai,,1
+source_answers_citing,Perplexity,,getperspective.ai,,1
+source_answers_citing,Perplexity,,getvoibe.com,,1
+source_answers_citing,Perplexity,,getweeve.io,,1
+source_answers_citing,Perplexity,,getwhy.io,,1
+source_answers_citing,Perplexity,,github.com,,1
+source_answers_citing,Perplexity,,globenewswire.com,,1
+source_answers_citing,Perplexity,,guideflow.com,,2
+source_answers_citing,Perplexity,,hifrank.ai,,1
+source_answers_citing,Perplexity,,hiresteve.ai,,1
+source_answers_citing,Perplexity,,intervool.com,,2
+source_answers_citing,Perplexity,,kirupa.com,,1
+source_answers_citing,Perplexity,,kompassify.com,,1
+source_answers_citing,Perplexity,,label:arxiv,label_only_no_domain,1
+source_answers_citing,Perplexity,,learn.g2.com,,1
+source_answers_citing,Perplexity,,learn.marsdd.com,,1
+source_answers_citing,Perplexity,,lilachbullock.com,,1
+source_answers_citing,Perplexity,,listenlabs.ai,,2
+source_answers_citing,Perplexity,,lyssna.com,,1
+source_answers_citing,Perplexity,,mangoapps.com,,1
+source_answers_citing,Perplexity,,maren.so,,1
+source_answers_citing,Perplexity,,marketintelligencetools.com,,1
+source_answers_citing,Perplexity,,marketscreener.com,,1
+source_answers_citing,Perplexity,,meetsquad.ai,,1
+source_answers_citing,Perplexity,,nar-vardanyan.github.io/frank-mcp,,5
+source_answers_citing,Perplexity,,nichecheck.com,,1
+source_answers_citing,Perplexity,,outreach.ai,,1
+source_answers_citing,Perplexity,,paddle.com,,1
+source_answers_citing,Perplexity,,pipeplaybook.com,,1
+source_answers_citing,Perplexity,,planbeyond.com,,1
+source_answers_citing,Perplexity,,pragmaticinstitute.com,,1
+source_answers_citing,Perplexity,,productfruits.com,,1
+source_answers_citing,Perplexity,,producttrio.com,,1
+source_answers_citing,Perplexity,,pulseahead.com,,1
+source_answers_citing,Perplexity,,quitlo.com,,1
+source_answers_citing,Perplexity,,raconte.ai,,1
+source_answers_citing,Perplexity,,rankite.com,,1
+source_answers_citing,Perplexity,,re-focus.io,,1
+source_answers_citing,Perplexity,,readingminds.ai,,1
+source_answers_citing,Perplexity,,recram.com,,1
+source_answers_citing,Perplexity,,replicatelabs.ai,,1
+source_answers_citing,Perplexity,,retentioncheck.com,,1
+source_answers_citing,Perplexity,,revenue-playbook.com,,1
+source_answers_citing,Perplexity,,revenueml.com,,1
+source_answers_citing,Perplexity,,revspire.io,,1
+source_answers_citing,Perplexity,,routendiscovery.com,,1
+source_answers_citing,Perplexity,,saasdash.ai,,1
+source_answers_citing,Perplexity,,shyft.ai,,1
+source_answers_citing,Perplexity,,skopos.agency,,1
+source_answers_citing,Perplexity,,sleekplan.com,,1
+source_answers_citing,Perplexity,,sourceforge.net,,1
+source_answers_citing,Perplexity,,stackby.com,,1
+source_answers_citing,Perplexity,,startupstools.com,,2
+source_answers_citing,Perplexity,,stetos.co,,1
+source_answers_citing,Perplexity,,storyflow.so,,1
+source_answers_citing,Perplexity,,subscriptionplaybook.com,,1
+source_answers_citing,Perplexity,,techshotsapp.com,,1
+source_answers_citing,Perplexity,,thegtmlead.com,,1
+source_answers_citing,Perplexity,,thynkbrew.com,,1
+source_answers_citing,Perplexity,,toolsaiforyou.com,,1
+source_answers_citing,Perplexity,,tracyinterview.ai,,2
+source_answers_citing,Perplexity,,unitq.com,,2
+source_answers_citing,Perplexity,,unwrap.ai,,1
+source_answers_citing,Perplexity,,usercall.co,,2
+source_answers_citing,Perplexity,,userevaluation.com,,1
+source_answers_citing,Perplexity,,userintuition.ai,,2
+source_answers_citing,Perplexity,,usermaven.com,,1
+source_answers_citing,Perplexity,,usertesting.com,,1
+source_answers_citing,Perplexity,,wplegible.com,,1
+source_answers_citing,Perplexity,,zonkafeedback.com,,1
+frank_history_ap_prompts,ChatGPT,,2026-11-24,prompts_answered=10,0
+frank_history_ap_prompts,Perplexity,,2026-11-24,prompts_answered=10,2
+frank_history_ap_prompts,ChatGPT,,2026-11-25,prompts_answered=10,0
+frank_history_ap_prompts,Perplexity,,2026-11-25,prompts_answered=10,1
+frank_history_ap_prompts,ChatGPT,,2026-11-26,prompts_answered=10,0
+frank_history_ap_prompts,Perplexity,,2026-11-26,prompts_answered=10,2
+frank_history_ap_prompts,Perplexity,,2026-11-27,prompts_answered=6,0
+frank_history_ap_prompts,ChatGPT,,2026-11-28,prompts_answered=10,0
+frank_history_ap_prompts,ChatGPT,,2026-12-02,prompts_answered=10,1
+frank_history_ap_prompts,ChatGPT,,2026-12-03,prompts_answered=10,0
+frank_history_ap_prompts,Gemini,,2026-12-03,prompts_answered=10,0
+frank_history_ap_prompts,Perplexity,,2026-12-03,prompts_answered=10,4

@@ -391,7 +391,7 @@ defaults:
       path: ai-customer-interview-tool-free-plan.md
     values:
       seo_title: "Free AI Customer Interview Tool"
-      description: "What to check in a free AI customer interview tool: minutes, interview length, transcripts, analysis. Frank AI Researcher: 60 voice min a month, no card."
+      description: "What to check in a free AI customer interview tool: minutes, interview length, transcripts and analysis, plus where Frank AI Researcher fits."
   - scope:
       path: best-ai-qualitative-research-platforms.md
     values:
