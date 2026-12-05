@@ -94,7 +94,7 @@ Frank's AI voice interviewer is for customer interviews, not hiring. You invite 
 
 ### Can I try Frank's AI voice interviewer for free?
 
-Yes. The Free plan includes 225 signup credits plus 60 voice minutes a month, with interviews up to 10 minutes, and no credit card required. Starter is $49 a month when billed yearly.
+See the [pricing page](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback) for current plan details.
 
 ### Are AI voice interviews better than surveys?
 

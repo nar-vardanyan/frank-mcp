@@ -1,5 +1,13 @@
 # Pages listed in /feed.xml. Dates follow docs/sitemap.xml lastmod values.
 entries:
+  - title: "Which tools do AI assistants recommend for customer interviews? (Dec 3, 2026 data)"
+    url: https://nar-vardanyan.github.io/frank-mcp/ai-index/recommendation-index/2026-12-03/
+    updated: 2026-12-05T10:00:00Z
+    summary: "Original data: 30 answers from ChatGPT, Perplexity and Gemini to 10 customer-interview questions, with the tools named, the sources cited, method and raw counts."
+  - title: Customer Interview Question Grader
+    url: https://nar-vardanyan.github.io/frank-mcp/tools/question-grader/
+    updated: 2026-12-05T10:00:00Z
+    summary: A free, no-login tool that scores customer interview questions out of 100 and flags leading, yes/no, hypothetical, pitching and double-barrelled wording.
   - title: "What's the best tool for win/loss interviews for a small B2B team?"
     url: https://nar-vardanyan.github.io/frank-mcp/best-tool-for-win-loss-interviews-for-a-small-b2b-team.html
     updated: 2026-12-03T10:00:00Z
