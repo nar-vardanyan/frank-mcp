@@ -1,31 +1,17 @@
 ---
-# Intake form link. Swap FORM_URL_PLACEHOLDER for the live form URL (one line, see 100-studies-form-swap.md).
-# While it is the placeholder, the button points to "#" and the page shows "Form opens soon."
-intake_form_url: "https://tally.so/r/Kp17gg"
+# The intake form closed on Dec 6, 2026, so its link and section were removed on Dec 7.
 ---
 # Free Customer Interview Guide Templates
 
-**Last updated:** Nov 28, 2026.
+**Last updated:** Dec 7, 2026.
 
 Six free interview guides for startups that want to hear from their own customers. Each one has five open questions, a welcome and a closing message. The questions take about eight minutes, so they fit a 10-minute interview, the Free plan cap. Use them as AI-moderated voice interviews in Frank AI Researcher, or with any interview setup you already have.
-
-{% assign form_is_placeholder = false %}{% if page.intake_form_url == "FORM_URL_PLACEHOLDER" %}{% assign form_is_placeholder = true %}{% endif %}
-{% capture intake_href %}{% if form_is_placeholder %}#{% else %}{{ page.intake_form_url }}?utm_source=frank-mcp-docs&utm_campaign=100-studies{% endif %}{% endcapture %}
 
 ## Set up a study in three steps
 
 1. **Connect Frank or sign up.** [Create a free Frank account](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=free-customer-interview-guide-templates), or connect Frank's MCP server `https://api.hifrank.ai/mcp` in your AI assistant ([MCP setup](mcp-server-for-customer-interviews.md)). Works with ChatGPT, Claude, Grok and Muse. Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required.
 2. **Pick a template.** Choose the one below that matches your decision. Replace `{product}`, `{customer}` and `{company}`, put your own question in as question 3 (asked about something that already happened), set the interview length to 10 minutes, set every question to 1-2 follow-ups (the default is none), set the interview language, and publish the study.
 3. **Share the interview link.** Paste the invite copy below into an email or in-app message with your interview link, or add Frank's website widget (floating, inline or popup) from your Frank dashboard. Frank does not recruit participants, so you invite your own customers or users.
-
-## Want a guide written for your study?
-
-Tell us about your product and the decision you need to make in the intake form. We turn your answers into a paste-ready guide based on these templates, and you create and publish the study in your own Frank account.
-
-<p class="docs-study-cta-wrap"><a class="docs-study-cta" href="{{ intake_href | strip | escape }}">Fill in the intake form</a></p>
-{% if form_is_placeholder %}
-<p class="docs-study-cta-note">Form opens soon.</p>
-{% endif %}
 
 ## How to use these templates
 

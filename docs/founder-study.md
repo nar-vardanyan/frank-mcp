@@ -45,7 +45,7 @@ It is for founders, co-founders and CEOs with a live product or one in active bu
 - Complete the 10-minute voice interview and get a $25 Amazon gift card. First 100 completed interviews. We send it by email within 7 days.
 - Early results, a couple of days before they go public.
 - Credit in the report, if you want it: named, anonymous, or not quoted at all.
-- [A free Frank study set up for you](https://tally.so/r/Kp17gg?utm_source=founderstudy&utm_campaign=100-studies) if you want one.
+- [Free customer interview guide templates](https://nar-vardanyan.github.io/frank-mcp/free-customer-interview-guide-templates.html) if you want to run your own study in a free Frank account.
 
 ## What happens to your answers
 
