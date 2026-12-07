@@ -65,7 +65,7 @@ Frank is voice-first, supports multilingual interviews, and is SOC 2 and GDPR co
 ## What it does not do
 
 - **No participant recruiting.** Frank does not recruit participants or provide a panel. You invite people you already have.
-- **Voice interviews only.** Frank does not run video, WhatsApp, or text chat interviews.
+- **Voice-first.** Frank runs AI-moderated voice interviews. Participants can turn on their camera, and the researcher gets the full video interview with sentiment and emotion analysis. Frank does not run text chat interviews.
 - **No prototype or image tests.** Frank does not show designs, prototypes, or images, and it does not run usability tests.
 - **No automatic publishing.** A study drafted from ChatGPT stays a draft until you approve it.
 - **Not a replacement for judgment.** AI summaries can over-generalize. Check themes against the quotes, and use a survey or product data when you need to know how many people feel a certain way.

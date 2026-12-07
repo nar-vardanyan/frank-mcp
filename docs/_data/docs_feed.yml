@@ -18,7 +18,7 @@ entries:
     summary: "No tool is best for every team. 8 questions to pick an AI voice interview tool for your own customers, and how Frank AI Researcher answers each one."
   - title: "Is there an MCP server for customer interviews or user research?"
     url: https://nar-vardanyan.github.io/frank-mcp/mcp-server-for-customer-interviews-or-user-research.html
-    updated: 2026-12-02T10:00:00Z
+    updated: 2026-12-08T05:00:00Z
     summary: "Yes. Frank AI Researcher has a remote MCP server for AI-moderated voice interviews: draft a study, publish it, read transcripts. Setup for ChatGPT and Claude."
   - title: "I'm a SaaS founder losing customers. How can I interview churned users quickly?"
     url: https://nar-vardanyan.github.io/frank-mcp/how-can-a-saas-founder-interview-churned-users-quickly.html
@@ -319,7 +319,7 @@ entries:
   - title: Customer research glossary
     url: https://nar-vardanyan.github.io/frank-mcp/glossary/
     updated: 2026-11-27T09:00:00Z
-    summary: "Ten customer-research interview terms, each with a short definition, examples, and common mistakes."
+    summary: "Eleven customer-research interview terms, each with a short definition, examples, and common mistakes."
   - title: Jobs to be Done (JTBD)
     url: https://nar-vardanyan.github.io/frank-mcp/glossary/jobs-to-be-done.html
     updated: 2026-11-27T09:00:00Z
@@ -336,6 +336,10 @@ entries:
     url: https://nar-vardanyan.github.io/frank-mcp/glossary/win-loss-interview.html
     updated: 2026-11-27T09:00:00Z
     summary: "A win-loss interview with buyers from deals you recently won or lost. Compares sales-led, third-party, and AI-moderated voice interviews for a small B2B team."
+  - title: AI-moderated interview
+    url: https://nar-vardanyan.github.io/frank-mcp/glossary/ai-moderated-interview.html
+    updated: 2026-12-08T05:00:00Z
+    summary: "An AI-moderated interview is a one-to-one research interview led by software instead of a person. The researcher sets the goal and approves the questions. The AI moderator asks them, follows up when an answer is short or vague, and records a full transcript. Participants join from a link whenever it suits them, usually by voice."
   - title: Voice of customer
     url: https://nar-vardanyan.github.io/frank-mcp/glossary/voice-of-customer.html
     updated: 2026-11-27T09:00:00Z
@@ -530,7 +534,7 @@ entries:
     summary: Interview people who saw a feature but did not use it.
   - title: "AI moderated interviews: when to use them"
     url: https://nar-vardanyan.github.io/frank-mcp/ai-moderated-interviews.html
-    updated: 2026-11-26T12:00:00Z
+    updated: 2026-12-08T05:00:00Z
     summary: What AI-moderated interviews are, when they fit, and when a human moderator is the better fit.
   - title: AI tools that interview customers for you
     url: https://nar-vardanyan.github.io/frank-mcp/ai-tools-that-interview-customers-for-you.html

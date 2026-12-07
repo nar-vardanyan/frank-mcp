@@ -32,7 +32,7 @@ The assistant cannot:
 
 - Recruit a panel. Frank does not recruit participants.
 - Publish a study without your approval. New research stays a draft until `publish_research` runs, because publishing makes the study live and spends credits.
-- Run video, WhatsApp, or chat interviews. Frank is voice-first.
+- Run text chat interviews. Frank is voice-first; participants can turn on their camera, and the researcher gets the full video interview with sentiment and emotion analysis.
 - Run image or prototype tests, or watch someone use a product on a screen.
 
 ## Which clients work

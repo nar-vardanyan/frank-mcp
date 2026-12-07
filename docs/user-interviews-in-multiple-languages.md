@@ -2,7 +2,7 @@
 
 **In short:** To run user interviews in multiple languages, write one core guide, adapt it (not just translate it) for each language with a native speaker, and let people answer in their own language. An AI interviewer can run the conversations in each language without a bilingual moderator, but a native speaker should still check the guide and key quotes.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages)**, a voice-first product that runs AI-moderated voice interviews with your own customers in multiple languages. The method below works with human moderators or any AI interviewer; we note where Frank is one option. Frank does not recruit participants.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages)**, a voice-first product that runs AI-moderated voice interviews with your own customers in 50+ languages. The method below works with human moderators or any AI interviewer; we note where Frank is one option. Frank does not recruit participants.
 
 ## Why language matters in interviews
 
@@ -75,7 +75,7 @@ Write one core guide, adapt it with a native speaker for each language, and let 
 Yes. Nielsen Norman Group lists multilingual interviews without translators as a good use of AI-moderated interviews. Have a native speaker review the guide and check the key quotes.
 
 ### How many languages does Frank support?
-Frank supports multilingual interviews.
+Frank runs voice interviews in 50+ languages, so participants can answer in the language they use every day.
 
 ### Should I translate transcripts before analysis?
 Translate to compare across markets, but check every quote you will act on in the original language. Translations can lose tone and nuance.

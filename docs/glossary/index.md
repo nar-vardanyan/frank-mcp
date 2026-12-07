@@ -1,8 +1,8 @@
 # Customer research glossary
 
-This glossary defines ten common customer-research terms used in interviews. Each page starts with a short definition, then explains how the idea is used, with examples and common mistakes. Frank AI Researcher is a voice-first product that runs AI-moderated voice interviews with customers you already have. Frank does not recruit participants.
+This glossary defines eleven common customer-research terms used in interviews. Each page starts with a short definition, then explains how the idea is used, with examples and common mistakes. Frank AI Researcher is a voice-first product that runs AI-moderated voice interviews with customers you already have. Frank does not recruit participants.
 
-Updated November 27, 2026.
+Updated December 7, 2026.
 
 ## Terms
 
@@ -10,6 +10,7 @@ Updated November 27, 2026.
 - [The Mom Test](the-mom-test.html): The Mom Test is a set of rules for customer interviews from Rob Fitzpatrick's book The Mom Test.
 - [Churn interview](churn-interview.html): A churn interview is a conversation with a customer who cancelled, downgraded, or stopped using a product, held to learn what triggered that decision and what they did instead.
 - [Win-loss interview](win-loss-interview.html): A win-loss interview is a conversation with a buyer from a deal you recently won or lost.
+- [AI-moderated interview](ai-moderated-interview.html): An AI-moderated interview is a one-to-one research interview led by software instead of a person. The researcher sets the goal and approves the questions. The AI moderator asks them, follows up when an answer is short or vague, and records a full transcript. Participants join from a link whenever it suits them, usually by voice.
 - [Voice of customer](voice-of-customer.html): Voice of customer (VoC) is the practice of collecting and organizing what customers say about their needs, the words they use, and their experience, then using that evidence in product and messaging decisions.
 - [Discovery interview](discovery-interview.html): A discovery interview is a conversation meant to understand a problem, a workflow, or a job someone already has, before you shape a product.
 - [Usability test vs customer interview](usability-test-vs-customer-interview.html): A usability test watches someone try a specific task in a product or design so you can see where they get stuck.

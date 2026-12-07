@@ -46,7 +46,7 @@ More question help: [how to ask better customer interview questions](https://www
 
 ### 3. Set up the study
 
-In your interview tool, create the study, add the goal and questions, and set a time limit people can finish. Test the interviewer yourself before you share it. In Frank, you can set a time limit of up to 10 minutes on the Free plan, and 20 or 30 minutes on paid plans (see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai)).
+In your interview tool, create the study, add the goal and questions, and set a time limit people can finish. Test the interviewer yourself before you share it. In Frank, you set the time limit when you create the study; the [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai)).
 
 ### 4. Share the interviewer link or a website widget
 
@@ -97,7 +97,7 @@ No. For most product decisions, invite your own customers: people who recently s
 Keep going until new interviews stop adding themes. In one widely cited study, saturation occurred within the first 12 interviews for a relatively homogeneous group, with the basic elements of themes present as early as 6. Broader questions or mixed audiences often need more.
 
 ### How long should an AI-moderated interview be?
-Long enough for a few open questions with follow-ups, short enough that people finish. Ten to fifteen minutes covers 6 to 8 questions for many studies. Match the length to your plan: Frank's Free plan allows interviews up to 10 minutes, and paid plans allow 20 or 30.
+Long enough for a few open questions with follow-ups, short enough that people finish. Ten to fifteen minutes covers 6 to 8 questions for many studies. Match the length to your plan: Frank's pricing page lists the interview length each plan allows.
 
 ### Can I do this from Claude or ChatGPT instead of the Frank dashboard?
 Yes. Frank is available as an MCP server, and works with ChatGPT, Claude, Grok and Muse. [Use Frank in Claude](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai&utm_content=use-in-claude). Connect Frank and ask the assistant to help draft the study or summarize transcripts. Publishing should still wait on your approval.
