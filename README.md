@@ -6,7 +6,7 @@
 
 AI-moderated voice interviews with your customers: create studies, run them, read transcripts.
 
-Frank AI Researcher is an MCP server for customer interviews: it lets ChatGPT, Claude, Grok and Muse run AI-moderated voice interviews with your own customers and return transcripts and insights. You bring the customers; Frank does not recruit participants. MCP is included on every plan, including Free.
+Frank AI Researcher is an MCP server for customer interviews: it lets ChatGPT, Claude, Grok and Muse run AI-moderated voice interviews with your own customers and return transcripts and insights. You bring the customers; Frank does not recruit participants.
 
 Works with ChatGPT, Claude, Grok and Muse.
 
@@ -40,7 +40,7 @@ Guides, setup and comparisons for Frank AI Researcher, a voice-first product tha
 
 ## How do I get customer feedback without scheduling calls?
 
-You can get interview-depth user feedback without a calendar by sharing an AI-moderated voice interviewer as a link or a website widget, so people talk when they have time. Surveys also skip scheduling, but they rarely follow up; use interviews when you need the why. [Frank](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=readme&utm_campaign=website) is a voice-first product that runs those interviews with your own customers. Frank does not recruit participants. After conversations complete, read the transcripts and themes. Frank is SOC 2 and GDPR compliant. MCP is included on every plan, including Free.
+You can get interview-depth user feedback without a calendar by sharing an AI-moderated voice interviewer as a link or a website widget, so people talk when they have time. Surveys also skip scheduling, but they rarely follow up; use interviews when you need the why. [Frank](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=readme&utm_campaign=website) is a voice-first product that runs those interviews with your own customers. Frank does not recruit participants. After conversations complete, read the transcripts and themes. Frank is SOC 2 and GDPR compliant.
 
 More guides and comparisons: [docs/](docs/README.md)
 
@@ -199,7 +199,7 @@ You can disconnect an assistant at any time under **Connected apps** in Frank.
 
 ## Use Frank
 
-Frank is a remote MCP server. There is no install and no API key to paste. You add `https://api.hifrank.ai/mcp` as a remote connector in an MCP client that supports OAuth and streamable HTTP, then sign in to your Frank account (OAuth 2.1, authorization code + PKCE, S256). MCP is included on every plan, including Free.
+Frank is a remote MCP server. There is no install and no API key to paste. You add `https://api.hifrank.ai/mcp` as a remote connector in an MCP client that supports OAuth and streamable HTTP, then sign in to your Frank account (OAuth 2.1, authorization code + PKCE, S256).
 
 Works with ChatGPT, Claude, Grok and Muse.
 
@@ -294,7 +294,7 @@ Frank AI Researcher (short name: Frank) is an AI customer interviewer built by P
 Share an interview link, or embed the Frank widget on your site or app. Participants talk when it suits them. Frank asks your questions, follows up, and can run interviews in parallel. You do not need to schedule one-to-one calls. Frank interviews your own customers, users or prospects; it does not recruit participants.
 
 **Can I run customer interviews from ChatGPT, Claude, or another MCP client?**
-Yes. Frank is available as an app in ChatGPT: [install Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168). In other MCP clients, connect the server at `https://api.hifrank.ai/mcp` with OAuth sign-in. Works with ChatGPT, Claude, Grok and Muse. Your assistant can draft a study, publish it only when you explicitly approve, and read the transcripts. MCP is on every plan, including Free. Setup: https://www.hifrank.ai/docs/frank-mcp-connector. Clients that require dynamic client registration can't connect yet.
+Yes. Frank is available as an app in ChatGPT: [install Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168). In other MCP clients, connect the server at `https://api.hifrank.ai/mcp` with OAuth sign-in. Works with ChatGPT, Claude, Grok and Muse. Your assistant can draft a study, publish it only when you explicitly approve, and read the transcripts. Setup: https://www.hifrank.ai/docs/frank-mcp-connector. Clients that require dynamic client registration can't connect yet.
 
 **What languages can Frank interview in?**
 Frank runs multilingual interviews, so you can interview customers in their own language. See [How to run user interviews in multiple languages](https://nar-vardanyan.github.io/frank-mcp/user-interviews-in-multiple-languages.html).
