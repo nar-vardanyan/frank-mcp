@@ -390,8 +390,8 @@ defaults:
   - scope:
       path: ai-customer-interview-tool-free-plan.md
     values:
-      seo_title: "Free AI Customer Interview Tool"
-      description: "What to check in a free AI customer interview tool: minutes, interview length, transcripts and analysis, plus where Frank AI Researcher fits."
+      seo_title: "Which Customer Interview Tools Have a Free Plan? Nine Compared (Dec 2026)"
+      description: "Which customer interview tools have a free plan? Each free plan or trial quoted from the vendor's own pricing page, plus which ones run the interview for you."
   - scope:
       path: best-ai-qualitative-research-platforms.md
     values:
@@ -428,7 +428,7 @@ defaults:
       path: glossary/index.md
     values:
       seo_title: "Customer Research Glossary: 10 Interview Terms"
-      description: "A customer research glossary of ten interview terms, including Jobs to be Done, The Mom Test, churn interviews, win-loss, and leading questions, with examples."
+      description: "A customer research glossary of eleven interview terms, including Jobs to be Done, The Mom Test, churn interviews, win-loss, and leading questions, with examples."
       schema_page: true
   - scope:
       path: glossary/jobs-to-be-done.md
@@ -447,6 +447,14 @@ defaults:
     values:
       seo_title: "Churn Interview for SaaS Founders (2026)"
       description: "A churn interview with customers who cancelled, downgraded, or stopped using a product. A playbook for a SaaS founder, plus a comparison of live calls, exit surveys, and AI-moderated voice interviews."
+      schema_page: true
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: glossary/ai-moderated-interview.md
+    values:
+      seo_title: "AI-Moderated Interview: Definition and When to Use One"
+      description: "An AI-moderated interview is a one-to-one research interview led by software. How it works, how it differs from surveys and human-moderated interviews, and when not to use one."
       schema_page: true
       hide_signup_cta: true
       hide_research_cta: true
@@ -891,8 +899,8 @@ defaults:
   - scope:
       path: mcp-server-for-customer-interviews-or-user-research.md
     values:
-      seo_title: "Is There an MCP Server for Customer Interviews or User Research? Yes: Frank AI Researcher"
-      description: "Yes. Frank AI Researcher has a remote MCP server for AI-moderated voice interviews: draft a study, publish it, read transcripts. Setup for ChatGPT and Claude."
+      seo_title: "Is There an MCP Server for Customer Interviews or User Research? Seven Compared (Dec 2026)"
+      description: "Yes. Some research MCP servers read stored research; Frank AI Researcher's runs voice interviews. Seven servers compared on what each does, with sources."
       hide_signup_cta: true
       hide_research_cta: true
   - scope:

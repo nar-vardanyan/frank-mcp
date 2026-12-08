@@ -173,11 +173,12 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 
 ## Customer research glossary
 
-- [Customer research glossary](glossary/): Ten interview terms, each with a short definition, examples, and common mistakes.
+- [Customer research glossary](glossary/): Eleven interview terms, each with a short definition, examples, and common mistakes.
 - [Jobs to be Done (JTBD)](glossary/jobs-to-be-done.md): Jobs to be Done (JTBD) is a way of understanding why someone hires a product to make progress in a particular situation.
 - [The Mom Test](glossary/the-mom-test.md): The Mom Test is a set of rules for customer interviews from Rob Fitzpatrick's book The Mom Test.
 - [Churn interview](glossary/churn-interview.md): A churn interview is a conversation with a customer who cancelled, downgraded, or stopped using a product, held to learn what triggered that decision and what they did instead.
 - [Win-loss interview](glossary/win-loss-interview.md): A win-loss interview is a conversation with a buyer from a deal you recently won or lost.
+- [AI-moderated interview](glossary/ai-moderated-interview.md): An AI-moderated interview is a one-to-one research interview led by software instead of a person. The researcher sets the goal and approves the questions. The AI moderator asks them, follows up when an answer is short or vague, and records a full transcript. Participants join from a link whenever it suits them, usually by voice.
 - [Voice of customer](glossary/voice-of-customer.md): Voice of customer (VoC) is the practice of collecting and organizing what customers say about their needs, the words they use, and their experience, then using that evidence in product and messaging decisions.
 - [Discovery interview](glossary/discovery-interview.md): A discovery interview is a conversation meant to understand a problem, a workflow, or a job someone already has, before you shape a product.
 - [Usability test vs customer interview](glossary/usability-test-vs-customer-interview.md): A usability test watches someone try a specific task in a product or design so you can see where they get stuck.
@@ -232,7 +233,7 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 - [Run post-Black-Friday buyer interviews with Frank via MCP](run-post-black-friday-buyer-interviews-with-frank-via-mcp.md)
 - [MCP server for customer interviews](mcp-server-for-customer-interviews.md)
 - [AI voice interviews for customer feedback](ai-voice-interviews-for-customer-feedback.md)
-- [AI customer interview tool with a free plan](ai-customer-interview-tool-free-plan.md)
+- [Which customer interview tools have a free plan?](ai-customer-interview-tool-free-plan.md)
 - [How to get customer feedback](how-to-get-customer-feedback.md)
 - [How to run customer interviews](how-to-run-customer-interviews.md)
 - [Get your first 5 interviews with Frank](get-your-first-5-interviews-with-frank.md)

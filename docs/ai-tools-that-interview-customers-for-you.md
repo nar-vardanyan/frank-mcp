@@ -74,7 +74,7 @@ Several tools draft guides. With Frank, your AI assistant can draft the study ov
 
 ### Does Frank interview by video?
 
-No. Frank is voice-first. It runs voice interviews, not video, WhatsApp, or chat interviews.
+Frank is voice-first. It runs AI-moderated voice interviews, and participants can turn on their camera, so the researcher gets the full video interview with sentiment and emotion analysis. It does not run text chat interviews.
 
 {% include industry-interview-guides.md %}
 
