@@ -71,7 +71,7 @@ This is a made-up example, not a real interview:
 5. If you could change one thing, what would it be?
 6. Is there anything I did not ask that I should have?
 
-Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse.
 
 **[Try this guide with your own customers on Frank AI Researcher](https://hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=ai-interviewer-for-user-research)**
 
@@ -103,7 +103,7 @@ No. You invite your own customers by link or website widget.
 
 ### Is there a free AI interviewer for user research?
 
-Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
 
 ## Sources and notes
 

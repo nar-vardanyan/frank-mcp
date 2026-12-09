@@ -69,7 +69,7 @@ Frank is SOC 2 and GDPR compliant. The [transparency and security page](https://
 
 If a price is not published, you cannot budget a study without a sales call. That is not automatically a reason to reject the tool; it is a fact to plan for.
 
-Frank, as of 23 November 2026: the Free plan includes 225 signup credits plus 60 voice minutes a month, with a 10-minute maximum interview length. Starter is $49 a month when billed yearly. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool).
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool) for details.
 
 ### 7. Integrations and MCP
 
@@ -103,7 +103,7 @@ Frank is not a fit when:
 
 - You need the vendor to recruit a panel.
 - You need image or prototype testing, or to watch someone use a product on screen.
-- You need a live on-camera interview, or a multi-method platform that also holds surveys, card sorts, and a research repository in one contract.
+- You need a live interview with a human moderator, or a multi-method platform that also holds surveys, card sorts, and a research repository in one contract.
 
 In those cases, look for a tool that publishes those capabilities, and confirm them in a trial.
 

@@ -16,7 +16,7 @@ Typeform knows this: it now offers **Research Flow**, which it describes as an e
 
 | Tool | How it collects feedback | Participants | Starting price (19 Nov 2026) |
 |---|---|---|---|
-| **Frank** | AI-moderated voice interviews with follow-ups; multilingual interviews ([hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=typeform-alternative-for-customer-interviews)) | Does not recruit; your own customers via link or widget | Free: 225 signup credits plus 60 voice minutes/month, 10-minute max, no credit card; paid from $49/month billed yearly or $59 monthly ([Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=typeform-alternative-for-customer-interviews)) |
+| **Frank** | AI-moderated voice interviews with follow-ups; multilingual interviews ([hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=typeform-alternative-for-customer-interviews)) | Does not recruit; your own customers via link or widget | Free plan: about 4 voice interviews a week, depending on length; no card needed; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=typeform-alternative-for-customer-interviews) for details |
 | **Typeform Research Flow** | Structured questions plus AI-moderated conversations ([Research Flow](https://www.typeform.com/research-flow)) | Verified panel or your own audience ([Research Flow](https://www.typeform.com/research-flow)) | Demo; price not shown |
 | **Koji** | AI-moderated voice and chat interviews, plus phone; "Convert any survey in a click" ([koji.so](https://www.koji.so/)) | Self-recruit or panel ([koji.so](https://www.koji.so/)) | €79/month for 79 credits; 3 credits per voice interview ([Koji blog](https://www.koji.so/blog/conveo-alternatives-2026)) |
 | **TheySaid** | AI interviews, surveys, forms and polls; voice conversations; 70+ languages ([theysaid.io](https://theysaid.io/)) | Your own users at no cost, or TheySaid's panel ([Pricing](https://www.theysaid.io/pricing)) | Free plan: 5 AI user tests/month; Enterprise custom ([Pricing](https://www.theysaid.io/pricing)) |
@@ -80,7 +80,7 @@ Not for forms. Keep Typeform for registrations, quizzes and closed surveys, and 
 No. Frank does not recruit participants. You invite your own customers by link or website widget.
 
 ### Does Frank support video or chat?
-Frank is voice-first: it runs AI-moderated voice interviews.
+Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions. It does not run text chat interviews.
 
 ## Related
 

@@ -1,0 +1,31 @@
+engine,question_id,question,question_type,topic,asked_at_utc,research_tools_named,other_survey_analytics_named,meeting_notes_churn_named,everyday_tools_named,names_research_tool,names_any_tool,research_tool_names,other_tool_names,answer_only_partly_read
+chatgpt,AP01,What's the best tool to run AI voice interviews with my own customers?,asks_for_a_tool,voice_interviews_own_customers,2026-12-05 19:53 UTC,5,0,0,0,yes,yes,Usercall; User Intuition; Outset; Listen Labs; Retell AI,,no
+chatgpt,AP02,What's the cheapest way to run 10 customer interviews this week?,how_to,budget_interviews,2026-12-05 19:54 UTC,0,0,0,4,no,yes,,Google Meet; Calendly; Google Docs; Google Sheets,no
+chatgpt,AP03,Which customer interview tools have a free plan?,asks_for_a_tool,customer_interviews,2026-12-05 19:53 UTC,4,1,2,1,yes,yes,Maze; Lyssna; Dovetail; UXtweak,Hotjar; tl;dv; Grain; Google Meet,no
+chatgpt,AP04,Is there an MCP server for customer interviews or user research?,asks_for_a_tool,user_research,2026-12-05 19:55 UTC,5,0,0,0,yes,yes,Great Question; User Interviews; UserTesting; User Intuition; Condens,,no
+chatgpt,AP05,I'm a SaaS founder losing customers. How can I interview churned users quickly?,how_to,churn,2026-12-05 19:56 UTC,0,0,2,4,no,yes,,Fathom; Fireflies; Google Sheets; Calendly; Google Meet; Zoom,no
+chatgpt,AP06,I'm a SaaS founder. What's the best way to find out why customers are canceling?,how_to,churn,2026-12-05 19:57 UTC,0,3,2,0,no,yes,,PostHog; Hotjar; Typeform; Churnkey; ChurnZero,no
+chatgpt,AP07,What's the best tool for win/loss interviews for a small B2B team?,asks_for_a_tool,win_loss,2026-12-05 19:57 UTC,3,0,1,0,yes,yes,Dovetail; Clozd; User Intuition,Avoma,no
+chatgpt,AP08,I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?,how_to,win_loss,2026-12-05 19:58 UTC,0,0,0,2,no,yes,,Google Sheets; Notion,no
+chatgpt,AP09,What's a good AI tool for a PM to run product discovery interviews?,asks_for_a_tool,product_discovery,2026-12-05 19:59 UTC,5,0,0,0,yes,yes,Strella; Outset; Maze; Listen Labs; Dovetail,,no
+chatgpt,AP10,How do I find out why users don't adopt a new feature?,how_to,feature_adoption,2026-12-05 19:59 UTC,0,0,0,0,no,no,,,no
+gemini,AP01,What's the best tool to run AI voice interviews with my own customers?,asks_for_a_tool,voice_interviews_own_customers,2026-12-05 20:00 UTC,5,0,0,0,yes,yes,Strella; Outset; Skimle Ask; Maze; Deeto,,no
+gemini,AP02,What's the cheapest way to run 10 customer interviews this week?,how_to,budget_interviews,2026-12-05 20:01 UTC,2,2,2,4,yes,yes,User Interviews; Respondent,Google Forms; Tally; Otter.ai; Fathom; Calendly; Cal.com; Google Meet; Zoom,no
+gemini,AP03,Which customer interview tools have a free plan?,asks_for_a_tool,customer_interviews,2026-12-05 20:02 UTC,12,0,4,0,yes,yes,Maze; Lyssna; Marvin; Useberry; UXtweak; Dovetail; Userbit; User Interviews; Respondent; Outset; Strella; User Intuition,Grain; Fireflies.ai; Scribbl; Otter.ai,no
+gemini,AP04,Is there an MCP server for customer interviews or user research?,asks_for_a_tool,user_research,2026-12-05 20:02 UTC,3,0,0,0,yes,yes,User Interviews; UserTesting; User Intuition,,no
+gemini,AP05,I'm a SaaS founder losing customers. How can I interview churned users quickly?,how_to,churn,2026-12-05 20:02 UTC,0,0,0,0,no,no,,,no
+gemini,AP06,I'm a SaaS founder. What's the best way to find out why customers are canceling?,how_to,churn,2026-12-05 20:03 UTC,3,0,0,0,yes,yes,Dovetail; SurveyNinja; Koji,,no
+gemini,AP07,What's the best tool for win/loss interviews for a small B2B team?,asks_for_a_tool,win_loss,2026-12-05 20:04 UTC,5,0,2,4,yes,yes,User Intuition; CleverX; Outset; Clozd; Klue,Granola; Grain; Notion; Airtable; Zoom; Google Meet,no
+gemini,AP08,I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?,how_to,win_loss,2026-12-05 20:04 UTC,0,0,0,0,no,no,,,no
+gemini,AP09,What's a good AI tool for a PM to run product discovery interviews?,asks_for_a_tool,product_discovery,2026-12-05 20:05 UTC,8,0,2,2,yes,yes,Dovetail; Marvin; Great Question; Outset; Strella; Listen Labs; Perspective AI; Maze,Granola; Otter.ai; Claude; ChatGPT,no
+gemini,AP10,How do I find out why users don't adopt a new feature?,how_to,feature_adoption,2026-12-05 20:05 UTC,0,0,0,0,no,no,,,no
+perplexity,AP01,What's the best tool to run AI voice interviews with my own customers?,asks_for_a_tool,voice_interviews_own_customers,2026-12-05 20:08 UTC,6,0,0,0,yes,yes,User Intuition; Usercall; Listen Labs; Outset; VoxDiscover; Voicepanel,,no
+perplexity,AP02,What's the cheapest way to run 10 customer interviews this week?,how_to,budget_interviews,2026-12-05 20:09 UTC,2,0,0,3,yes,yes,Respondent; User Interviews,Google Meet; Google Calendar; Zoom,no
+perplexity,AP03,Which customer interview tools have a free plan?,asks_for_a_tool,customer_interviews,2026-12-05 20:10 UTC,8,1,4,1,yes,yes,ReadingMinds; CustomerInterviewAI; User Intuition; Usercall; Conveo; Maze; Dovetail; User Interviews,Tally; Fathom; Otter.ai; tl;dv; ParrotNotes; Calendly,no
+perplexity,AP04,Is there an MCP server for customer interviews or user research?,asks_for_a_tool,user_research,2026-12-05 20:10 UTC,6,0,0,0,yes,yes,Dovetail MCP; Deutero Agent Skills; Usercall MCP; Great Question MCP; Sunzu MCP; ResearchOS MCP,,no
+perplexity,AP05,I'm a SaaS founder losing customers. How can I interview churned users quickly?,how_to,churn,2026-12-05 20:11 UTC,0,0,0,0,no,no,,,no
+perplexity,AP06,I'm a SaaS founder. What's the best way to find out why customers are canceling?,how_to,churn,2026-12-05 20:12 UTC,0,0,0,0,no,no,,,yes
+perplexity,AP07,What's the best tool for win/loss interviews for a small B2B team?,asks_for_a_tool,win_loss,2026-12-05 20:14 UTC,3,0,2,0,yes,yes,Klue Win-Loss; User Intuition; Clozd,Gong; Avoma,no
+perplexity,AP08,I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?,how_to,win_loss,2026-12-05 20:14 UTC,0,0,0,0,no,no,,,no
+perplexity,AP09,What's a good AI tool for a PM to run product discovery interviews?,asks_for_a_tool,product_discovery,2026-12-05 20:15 UTC,5,0,1,0,yes,yes,Dovetail; Perspective AI; Usercall; Marvin; Enterpret,Granola,no
+perplexity,AP10,How do I find out why users don't adopt a new feature?,how_to,feature_adoption,2026-12-05 20:16 UTC,0,0,0,0,no,no,,,yes

@@ -6,7 +6,7 @@ Frank AI Researcher by hifrank.ai is the product at [https://www.hifrank.ai](htt
 
 ## When to use this guide
 
-Use these question groups when you need to understand a recent attempt to complete a task, a first session, or the context around a workflow. Frank runs voice interviews. It does not collect images, and it does not run prototype or video sessions. Invite people from your own product, research panel, or email list. Frank does not recruit participants. Replace [product] and [task] with the words participants use.
+Use these question groups when you need to understand a recent attempt to complete a task, a first session, or the context around a workflow. Frank runs voice interviews. It does not collect images or run prototype sessions. Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions. Invite people from your own product, research panel, or email list. Frank does not recruit participants. Replace [product] and [task] with the words participants use.
 
 ## Questions: a recent task and where it broke
 
@@ -74,7 +74,7 @@ No. Frank AI Researcher does not recruit participants. You invite people from yo
 
 ### Can I use Frank for prototype or image tests?
 
-No. Frank is voice-first. It runs AI-moderated voice interviews with people you invite. It does not collect images, and it does not run prototype or video sessions.
+No. Frank is voice-first. It runs AI-moderated voice interviews with people you invite. It does not collect images or run prototype sessions. Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions.
 
 ### Can I run these interviews from ChatGPT or Claude?
 

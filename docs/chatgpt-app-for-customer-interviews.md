@@ -49,7 +49,7 @@ For more, see the [ChatGPT prompt pages](#chatgpt-prompts-for-customer-interview
 
 ## Plans
 
-The Free plan includes 60 voice minutes a month, with no card required. MCP is how ChatGPT connects to Frank. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-answer) for current plan details.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. MCP is how ChatGPT connects to Frank. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-answer) for current plan details.
 
 ## Who it is for
 

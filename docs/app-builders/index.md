@@ -1,6 +1,6 @@
 # Add customer interviews to your AI-built app
 
-**Frank is an AI user researcher that runs short voice interviews. If you built your app with Replit, Lovable, Bolt, v0 or Base44, the next step is hearing from the people who use it. Add Frank's website widget and your users can talk to Frank right inside your app.** Free plan: 60 voice minutes a month, no card required.
+**Frank is an AI user researcher that runs short voice interviews. If you built your app with Replit, Lovable, Bolt, v0 or Base44, the next step is hearing from the people who use it. Add Frank's website widget and your users can talk to Frank right inside your app.** Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
 
 Builder docs checked 27 November 2026. Each guide cites the builder's own docs.
 
@@ -86,11 +86,11 @@ No. Frank does not recruit participants. You invite your own users, and the widg
 
 ### What does Frank cost?
 
-Free plan: 60 voice minutes a month, no card required.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
 
 ## Start with Frank
 
-Frank is an AI user researcher that runs short voice interviews. Free plan: 60 voice minutes a month, no card required. Frank is SOC 2 and GDPR compliant and runs multilingual interviews.
+Frank is an AI user researcher that runs short voice interviews. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Frank is SOC 2 and GDPR compliant and runs multilingual interviews.
 
 [Create a free Frank account](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=app-builders). Want a free tool for your blog or docs site instead? See the [free customer interview embeds](../embeds/).
 

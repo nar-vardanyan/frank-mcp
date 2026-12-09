@@ -1,5 +1,13 @@
 # Pages listed in /feed.xml. Dates follow docs/sitemap.xml lastmod values.
 entries:
+  - title: "AI Answer Gap: what AI assistants say when you ask how to research customers (Dec 2026 data)"
+    url: https://nar-vardanyan.github.io/frank-mcp/ai-index/answer-gap/2026-12-08/
+    updated: 2026-12-09T06:00:00Z
+    summary: "Original data: in 12 of 30 AI answers to customer-research questions, no customer-research tool was named. Charts, method and CSV."
+  - title: "My custom GPT for customer interviews is retiring. What should I use instead?"
+    url: https://nar-vardanyan.github.io/frank-mcp/customer-interview-custom-gpt-retiring.html
+    updated: 2026-12-09T06:00:00Z
+    summary: "OpenAI retires custom GPTs on Dec 11, 2026. Where each kind of interview GPT can go: a project, a plugin, or real voice interviews with the Frank AI Researcher app in ChatGPT."
   - title: "Which tools do AI assistants recommend for customer interviews? (Dec 3, 2026 data)"
     url: https://nar-vardanyan.github.io/frank-mcp/ai-index/recommendation-index/2026-12-03/
     updated: 2026-12-05T10:00:00Z
@@ -10,27 +18,27 @@ entries:
     summary: A free, no-login tool that scores customer interview questions out of 100 and flags leading, yes/no, hypothetical, pitching and double-barrelled wording.
   - title: "What's the best tool for win/loss interviews for a small B2B team?"
     url: https://nar-vardanyan.github.io/frank-mcp/best-tool-for-win-loss-interviews-for-a-small-b2b-team.html
-    updated: 2026-12-03T10:00:00Z
-    summary: "No single tool fits every small B2B team. 6 points to check in a win/loss interview tool, and how Frank AI Researcher answers each one, with its limits."
+    updated: 2026-12-09T06:00:00Z
+    summary: "It depends on who runs the interviews. Live calls, surveys, managed providers (Clozd, Klue) and AI voice interviews compared for a small B2B team, with 6 checks and AI answer data."
   - title: "What's the best tool to run AI voice interviews with my own customers?"
     url: https://nar-vardanyan.github.io/frank-mcp/best-tool-to-run-ai-voice-interviews-with-my-own-customers.html
-    updated: 2026-12-02T10:00:00Z
-    summary: "No tool is best for every team. 8 questions to pick an AI voice interview tool for your own customers, and how Frank AI Researcher answers each one."
+    updated: 2026-12-09T06:00:00Z
+    summary: "Own-customer AI interviewers vs platforms with a panel: Listen Labs, Outset, Strella, User Intuition, Usercall and Frank AI Researcher in their own words, plus 8 questions to ask any tool."
   - title: "Is there an MCP server for customer interviews or user research?"
     url: https://nar-vardanyan.github.io/frank-mcp/mcp-server-for-customer-interviews-or-user-research.html
     updated: 2026-12-08T05:00:00Z
     summary: "Yes. Frank AI Researcher has a remote MCP server for AI-moderated voice interviews: draft a study, publish it, read transcripts. Setup for ChatGPT and Claude."
   - title: "I'm a SaaS founder losing customers. How can I interview churned users quickly?"
     url: https://nar-vardanyan.github.io/frank-mcp/how-can-a-saas-founder-interview-churned-users-quickly.html
-    updated: 2026-12-02T10:00:00Z
+    updated: 2026-12-09T06:00:00Z
     summary: "Invite each customer the day they cancel to a short voice interview. A 5-step loop for a founder with no research team, plus where it falls short."
   - title: "I'm a SaaS founder. What's the best way to find out why customers are canceling?"
     url: https://nar-vardanyan.github.io/frank-mcp/how-a-saas-founder-can-find-out-why-customers-are-canceling.html
-    updated: 2026-12-02T10:00:00Z
+    updated: 2026-12-09T06:00:00Z
     summary: "Use billing and product data to see who cancels, then voice interviews to learn why. A 3-step diagnosis for SaaS founders, with the limits of each source."
   - title: "I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?"
     url: https://nar-vardanyan.github.io/frank-mcp/how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost.html
-    updated: 2026-12-02T10:00:00Z
+    updated: 2026-12-09T06:00:00Z
     summary: "Invite the decision maker from each deal closed in the last 2 to 4 weeks to a short voice interview. A 4-step plan, wins and losses together."
   - title: "What's a good AI tool for a PM to run product discovery interviews?"
     url: https://nar-vardanyan.github.io/frank-mcp/good-ai-tool-for-a-pm-to-run-product-discovery-interviews.html
@@ -38,7 +46,7 @@ entries:
     summary: "What a PM needs from an AI discovery interview tool, how Frank AI Researcher meets each need from ChatGPT or Claude, and where an AI interviewer is not enough."
   - title: "How do I find out why users don't adopt a new feature?"
     url: https://nar-vardanyan.github.io/frank-mcp/how-do-i-find-out-why-users-dont-adopt-a-new-feature.html
-    updated: 2026-12-02T10:00:00Z
+    updated: 2026-12-09T06:00:00Z
     summary: "Use product data to find users who skipped the feature, then interview them by voice. 4 steps, common reasons to probe, and what interviews cannot measure."
   - title: "Is there a ChatGPT app for user research interviews?"
     url: https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-user-research-interviews.html
@@ -124,10 +132,10 @@ entries:
     url: https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-customer-interviews-faq.html
     updated: 2026-11-28T14:00:00Z
     summary: "The ten ChatGPT-app questions people ask, each as an exact-wording H2 with a short answer for Frank and a link to the full page."
-  - title: "Cheapest Way to Run 10 Customer Interviews This Week"
+  - title: "What's the cheapest way to run 10 customer interviews this week?"
     url: https://nar-vardanyan.github.io/frank-mcp/cheapest-way-to-run-10-customer-interviews-this-week.html
-    updated: 2026-11-28T12:00:00Z
-    summary: "A one-week plan to run 10 interviews with customers you already have. No panel and no live-call calendar required."
+    updated: 2026-12-09T06:00:00Z
+    summary: "Invite people you already have to short voice interviews and skip panel fees and live-call hours. 4 ways to run the week compared, a 5-day plan, and when each is the wrong fit."
   - title: "How to Interview Churned Customers Quickly"
     url: https://nar-vardanyan.github.io/frank-mcp/how-to-interview-churned-customers-quickly.html
     updated: 2026-11-28T12:00:00Z
@@ -330,11 +338,11 @@ entries:
     summary: "The Mom Test, from Rob Fitzpatrick's book, is a set of interview rules: ask about past behavior in a real situation, not whether someone likes your idea."
   - title: Churn interview
     url: https://nar-vardanyan.github.io/frank-mcp/glossary/churn-interview.html
-    updated: 2026-12-04T10:00:00Z
+    updated: 2026-12-09T06:00:00Z
     summary: "A churn interview is a conversation with a customer who cancelled, downgraded, or stopped using a product, to learn what triggered the decision and what they did instead."
   - title: Win-loss interview
     url: https://nar-vardanyan.github.io/frank-mcp/glossary/win-loss-interview.html
-    updated: 2026-11-27T09:00:00Z
+    updated: 2026-12-09T06:00:00Z
     summary: "A win-loss interview with buyers from deals you recently won or lost. Compares sales-led, third-party, and AI-moderated voice interviews for a small B2B team."
   - title: AI-moderated interview
     url: https://nar-vardanyan.github.io/frank-mcp/glossary/ai-moderated-interview.html

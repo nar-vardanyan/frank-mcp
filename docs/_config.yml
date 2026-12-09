@@ -62,9 +62,11 @@ defaults:
   - scope:
       path: cheapest-way-to-run-10-customer-interviews-this-week.md
     values:
-      seo_title: "Cheapest Way to Run 10 Customer Interviews This Week"
-      description: "A one-week plan to run 10 interviews with customers you already have. No panel and no live-call calendar required."
+      seo_title: "What's the Cheapest Way to Run 10 Customer Interviews This Week? Options Compared (Dec 2026)"
+      description: "Invite people you already have to short voice interviews and skip panel fees and live-call hours. 4 ways to run the week compared, a 5-day plan, and when each is the wrong fit."
       schema_page: true
+      hide_signup_cta: true
+      hide_research_cta: true
   - scope:
       path: how-to-run-win-loss-interviews-on-recent-deals.md
     values:
@@ -464,6 +466,7 @@ defaults:
       seo_title: "Win-Loss Interview for a Small B2B Team (2026)"
       description: "A win-loss interview with buyers from deals you recently won or lost. A playbook for a small B2B team, plus a comparison of live calls, surveys, and AI-moderated voice interviews."
       schema_page: true
+      hide_research_cta: true
   - scope:
       path: glossary/voice-of-customer.md
     values:
@@ -608,6 +611,13 @@ defaults:
       seo_title: "ChatGPT Connector for Customer Research: What to Check Before You Connect"
       description: "A short checklist for evaluating a ChatGPT connector or app for customer research interviews, with Frank AI Researcher as a worked example: drafts, approvals, scopes, participants, languages and price."
       schema_page: true
+  - scope:
+      path: customer-interview-custom-gpt-retiring.md
+    values:
+      seo_title: "Customer Interview Custom GPT Retiring Dec 11: What to Use Instead"
+      description: "Custom GPTs retire on Dec 11, 2026. What to do with a customer interview GPT: migrate to a plugin, move to a project, or run real voice interviews with the Frank AI Researcher app."
+      hide_signup_cta: true
+      hide_research_cta: true
   - scope:
       path: chatgpt-app-for-customer-interviews-faq.md
     values:
@@ -892,8 +902,8 @@ defaults:
   - scope:
       path: best-tool-to-run-ai-voice-interviews-with-my-own-customers.md
     values:
-      seo_title: "What's the Best Tool to Run AI Voice Interviews with My Own Customers? An 8-Question Checklist"
-      description: "No tool is best for every team. 8 questions to pick an AI voice interview tool for your own customers, and how Frank AI Researcher answers each one."
+      seo_title: "What's the Best Tool to Run AI Voice Interviews with My Own Customers? Options Compared (Dec 2026)"
+      description: "Own-customer AI interviewers vs platforms with a panel: Listen Labs, Outset, Strella, User Intuition, Usercall and Frank AI Researcher in their own words, plus 8 questions to ask any tool."
       hide_signup_cta: true
       hide_research_cta: true
   - scope:
@@ -942,7 +952,7 @@ defaults:
   - scope:
       path: best-tool-for-win-loss-interviews-for-a-small-b2b-team.md
     values:
-      seo_title: "What's the Best Tool for Win/Loss Interviews for a Small B2B Team? A 6-Point Checklist"
-      description: "No single tool fits every small B2B team. 6 points to check in a win/loss interview tool, and how Frank AI Researcher answers each one, with its limits."
+      seo_title: "What's the Best Tool for Win/Loss Interviews for a Small B2B Team? Options Compared (Dec 2026)"
+      description: "It depends on who runs the interviews. Live calls, surveys, managed providers (Clozd, Klue) and AI voice interviews compared for a small B2B team, with 6 checks and AI answer data."
       hide_signup_cta: true
       hide_research_cta: true

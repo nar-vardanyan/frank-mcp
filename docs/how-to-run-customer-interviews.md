@@ -64,7 +64,7 @@ A longer note: [How many customer interviews do you need](https://www.hifrank.ai
 
 Frank AI Researcher runs AI-moderated voice interviews with your own customers. Participants join from a [shareable interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-interviews) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-interviews), so they do not have to book a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-interviews). Works with ChatGPT, Claude, Grok and Muse.
 
-As of 24 November 2026, the Free plan includes 225 signup credits plus 60 voice minutes a month, with a 10-minute maximum interview length. Starter is $49 a month when billed yearly, with a 20-minute maximum. Paid plans above Starter allow 20 or 30 minutes. Check [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-interviews) before you promise a length.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. The maximum interview length depends on your plan, so check [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-interviews) before you promise a length.
 
 Frank fits when you want consistent voice conversations with customers you can already reach. Choose a live interview for a relationship conversation or a shared screen. Frank does not recruit participants. If you have no customers to invite yet, a recruiting service or your network is a better first step.
 
@@ -86,7 +86,7 @@ Interview live when you need a relationship conversation or a shared screen. Use
 
 ### How long should an AI-moderated customer interview be?
 
-Long enough for a few open questions with follow-ups, short enough that people finish. Ten minutes covers 6 to 8 questions for many studies. Match the length to your plan: Frank's Free plan allows interviews up to 10 minutes, and paid plans allow 20 or 30.
+Long enough for a few open questions with follow-ups, short enough that people finish. Ten minutes covers 6 to 8 questions for many studies. Match the length to your plan: the maximum interview length differs by Frank plan, so check the pricing page first.
 
 ### What is the Frank MCP server URL?
 

@@ -61,7 +61,7 @@ If you cannot name a recent job, you are still at the pitch stage. If you have n
 
 Frank AI Researcher runs AI-moderated voice interviews with your own customers. If you already have people who will take a link, you can run a consistent discovery guide without scheduling each call. Participants join from a [shareable interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=validate-a-startup-idea-with-customer-interviews) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=validate-a-startup-idea-with-customer-interviews). Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=validate-a-startup-idea-with-customer-interviews). Works with ChatGPT, Claude, Grok and Muse.
 
-Frank has a Free plan, no card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=validate-a-startup-idea-with-customer-interviews).
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=validate-a-startup-idea-with-customer-interviews).
 
 Frank does not recruit participants and does not test prototypes or images. Use it when you can already invite people and you want voice interviews about a job they already do.
 

@@ -4,7 +4,7 @@
 
 **Short answer:** Before you change a plan or a price, interview current customers about how they use the plan today and how they would react to the change, so you see the risk in their own words.
 
-Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. It does not find participants for you. The Free plan includes 225 signup credits plus 60 voice minutes a month, no card required.
+Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. It does not find participants for you. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
 
 ## When to use it
 
@@ -140,7 +140,7 @@ Describe the change in one plain sentence and ask for a reaction. Do not ask "Wo
 
 ## Pricing and security
 
-The Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. Free interviews are up to 10 minutes long. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=pricing-change-reaction-interviews) for paid plans. Frank is SOC 2 and GDPR compliant.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=pricing-change-reaction-interviews) for paid plans. Frank is SOC 2 and GDPR compliant.
 
 ## Related
 

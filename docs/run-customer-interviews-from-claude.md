@@ -44,7 +44,7 @@ A good guide has 6 to 8 open questions about recent behavior, each with a follow
 
 ## Step 3: Review, test and approve
 
-In Frank, new research created through MCP is a draft and is not published to participants until you approve it. Read the questions, take the interview yourself, and fix anything confusing. Set the time limit to fit your plan: up to 10 minutes on Free, and 20 or 30 minutes on paid plans ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude)).
+In Frank, new research created through MCP is a draft and is not published to participants until you approve it. Read the questions, take the interview yourself, and fix anything confusing. Set the time limit to fit your plan; the maximum interview length differs by plan ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude)).
 
 ## Step 4: Invite your own customers
 

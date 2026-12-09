@@ -1,6 +1,6 @@
 # AI Tools That Interview Customers for You
 
-**In short:** An AI tool that interviews customers for you runs the conversation itself: it asks your questions, follows up, and returns a transcript and summary. Frank AI Researcher does this by voice. You send a link to people you already have; an AI moderator asks follow-ups and returns a transcript and summary. You can also connect Frank as an MCP server. The Free plan includes 225 signup credits plus 60 voice minutes per month; Starter is $49/month billed yearly.
+**In short:** An AI tool that interviews customers for you runs the conversation itself: it asks your questions, follows up, and returns a transcript and summary. Frank AI Researcher does this by voice. You send a link to people you already have; an AI moderator asks follow-ups and returns a transcript and summary. You can also connect Frank as an MCP server. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you)**, a voice-first product that runs AI-moderated voice interviews with your own customers. This page explains what that job covers, how to pick a tool, and where Frank fits. Frank does not recruit participants.
 
@@ -48,7 +48,7 @@ Look for design and reporting as well as moderation. With Frank, you can work fr
 
 ## When Frank is a fit
 
-Frank is voice-first: AI-moderated voice interviews with your own customers. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you). The Free plan includes 225 signup credits plus 60 voice minutes a month and no credit card; Starter is $49 a month when billed yearly ([Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you)). It is a weaker fit if you need recruiting or on-screen tasks.
+Frank is voice-first: AI-moderated voice interviews with your own customers. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you) for details. It is a weaker fit if you need recruiting or on-screen tasks.
 
 If you are [comparing AI interview platforms](https://www.hifrank.ai/blog/listen-labs-alternatives?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you), start with whether you already have customers to invite and whether the tool interviews by voice.
 

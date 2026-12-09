@@ -23,7 +23,7 @@ So voice tends to buy depth, and can cost completion. Two practical lessons foll
 
 | Tool | Type | Languages | Recruiting | Starting price (19 Nov 2026) |
 |---|---|---|---|---|
-| **Frank** | Conversational AI voice interviews ([hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools)) | Multilingual interviews | Does not recruit; invite your own customers by link or widget | Free: 225 signup credits plus 60 voice minutes/month, 10-minute max, no credit card; paid from $49/month billed yearly or $59 monthly ([Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools)) |
+| **Frank** | Conversational AI voice interviews ([hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools)) | Multilingual interviews | Does not recruit; invite your own customers by link or widget | Free plan: about 4 voice interviews a week, depending on length; no card needed; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools) for details |
 | **Voiceform** | Voice and video interviews and surveys; pick voice or video responses, AI follow-ups ([voiceform.com](https://www.voiceform.com/)) | 50 languages ([voiceform.com](https://www.voiceform.com/)) | Share a link, embed, or use Voiceform's pre-vetted respondents ([voiceform.com](https://www.voiceform.com/)) | Lite plan with a free trial: 200 answers/month, 40 AI follow-ups/month, 2:30 per-question recording limit; price not shown in the page text ([Pricing](https://www.voiceform.com/pricing)) |
 | **Raconte** | Conversational AI voice interviews ([raconte.ai](https://raconte.ai/en)) | English or French ([raconte.ai](https://raconte.ai/en)) | Email and link invitations ([Pricing](https://raconte.ai/en/pricing)) | Free: 60 interview minutes/month, no credit card; then $0.12 per minute of active speech ([Pricing](https://raconte.ai/en/pricing)) |
 | **Koji** | AI interviews by voice, chat or phone ([koji.so](https://www.koji.so/)) | 30+ languages ([koji.so](https://www.koji.so/)) | Self-recruit or panel ([koji.so](https://www.koji.so/)) | €79/month for 79 credits; 3 credits per voice interview ([Koji blog](https://www.koji.so/blog/conveo-alternatives-2026)) |
@@ -80,7 +80,7 @@ It depends on whether you need follow-ups. For conversational voice interviews w
 They get longer answers. One randomized smartphone study found oral answers had about three times as many words, but four to five times more nonresponse. Keep voice studies short and easy to start.
 
 ### Is there a free AI voice survey tool?
-Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no credit card. Raconte offers 60 free minutes a month.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Raconte offers 60 free minutes a month.
 
 ### Does Frank support video answers?
 Frank is voice-first: it runs AI-moderated voice interviews.

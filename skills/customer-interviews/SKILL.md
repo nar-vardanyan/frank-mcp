@@ -26,7 +26,7 @@ Works with ChatGPT, Claude, Grok and Muse.
 
 This skill always produces a study plan and a guide. When the Frank MCP is connected, it also creates the study, and publishes a voice interview after the user explicitly approves. Frank does not recruit participants. The user shares the interviewer link or website widget with customers they can already reach.
 
-Video, WhatsApp and chat interviews are Coming soon. Do not set `botTypes` to `video` or `chat`, and do not pass `prompts.video` or `prompts.chat`. This skill does not run image tests, prototype tests, or live video interviews.
+Video and chat interviews are Coming soon. Do not set `botTypes` to `video` or `chat`, and do not pass `prompts.video` or `prompts.chat`. This skill does not run image tests, prototype tests, or live video interviews.
 
 Starter briefs live in `prompts/`. If the user pasted one, treat it as the brief.
 
@@ -60,7 +60,7 @@ Shape:
 - For each question, a probe the interviewer uses when the answer is thin: what happened next, what they tried, who else decided. Probes stay non-leading.
 - A short close that thanks them and does not pitch.
 
-On the Free plan, interviews are up to 10 minutes (225 signup credits plus 60 voice minutes a month). Paid plans allow longer interviews, including 20 or 30 minutes. Check https://www.hifrank.ai/pricing before you promise a length. Write the guide so a participant can finish inside the plan they are on. When you store that length, `duration` on `edit_research`, `publish_research`, and `get_research` is in minutes. Completed interviews are different: `list_interviews` and `get_interview` return `duration` in seconds. Convert those seconds before you report a length.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. The maximum interview length depends on the plan, and paid plans allow longer interviews. Check https://www.hifrank.ai/pricing before you promise a length. Write the guide so a participant can finish inside the plan they are on. When you store that length, `duration` on `edit_research`, `publish_research`, and `get_research` is in minutes. Completed interviews are different: `list_interviews` and `get_interview` return `duration` in seconds. Convert those seconds before you report a length.
 
 Show the plan and the full guide in the chat. Wait for the user to confirm the goal and the questions before you create anything in Frank.
 

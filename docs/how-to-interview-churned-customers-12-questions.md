@@ -78,7 +78,7 @@ Start with 10 to 15 churned customers from the last 60 days. Stop when new inter
 
 ## Run it free
 
-Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. Frank AI Researcher runs voice-first, AI-moderated voice interviews in 50+ interview languages and is SOC 2 compliant. Works with ChatGPT, Claude, Grok and Muse. You can also [run churn interviews from ChatGPT](how-to-run-churn-interviews-with-chatgpt-and-frank-mcp.html).
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Frank AI Researcher runs voice-first, AI-moderated voice interviews in 50+ interview languages and is SOC 2 compliant. Works with ChatGPT, Claude, Grok and Muse. You can also [run churn interviews from ChatGPT](how-to-run-churn-interviews-with-chatgpt-and-frank-mcp.html).
 
 **[Start your churn interviews with Frank AI Researcher](https://hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-to-interview-churned-customers-12-questions)**
 
@@ -106,7 +106,7 @@ Yes, for structured guides like this one. Frank AI Researcher runs AI-moderated 
 
 ### Is there a free way to run churn interviews?
 
-Yes. Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required.
+Yes. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
 
 ## Sources and notes
 

@@ -8,7 +8,7 @@ We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium
 
 ## What do you need before you start?
 
-- A Frank account. Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required.
+- A Frank account. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
 - A Stripe account (test mode is fine to start).
 - A Cloudflare account.
 - A Resend API key, or an SMTP server.
@@ -85,7 +85,7 @@ The [n8n churn interview template](integrations/n8n-churn-interview/) does a sim
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://deploy.workers.cloudflare.com/?url=https://github.com/nar-vardanyan/frank-stripe-churn-interviews">Deploy to Cloudflare</a></p>
 
-Create the study first at [hifrank.ai](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=set-up-churn-interviews-on-stripe-webhooks). Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. Works with ChatGPT, Claude, Grok and Muse.
+Create the study first at [hifrank.ai](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=set-up-churn-interviews-on-stripe-webhooks). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 

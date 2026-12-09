@@ -2,14 +2,14 @@
 
 **Short answer**
 
-Frank AI Researcher is a voice-first alternative to Conveo for interviewing your own customers. Share a link or website widget; Frank runs AI-moderated voice interviews and returns transcripts and themes. It has a Free plan (225 signup credits plus 60 voice minutes a month), published prices from $49/month billed yearly, and MCP. Conveo is a video-first AI interview platform; a public price list is not documented.
+Frank AI Researcher is a voice-first alternative to Conveo for interviewing your own customers. Share a link or website widget; Frank runs AI-moderated voice interviews and returns transcripts and themes. It works with MCP. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Conveo is a video-first AI interview platform; a public price list is not documented.
 
 **Last checked:** 2026-11-20.
 
 | Tool | Interview format | Who you talk to | Languages | Public pricing | MCP |
 |---|---|---|---|---|---|
-| **Frank AI Researcher** | AI-moderated voice interviews. ([hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives), 20 Nov 2026) | Your own customers. Frank does not recruit. Share an interviewer link or website widget. | Multilingual interviews | Free plan: 225 signup credits plus 60 voice minutes/month, no credit card. Starter $49/month billed yearly. ([Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives), 20 Nov 2026) | Works with ChatGPT, Claude, Grok and Muse. ([MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives), 20 Nov 2026) |
-| **Conveo** | "AI-led video interviews" and "video-first asynchronous interviews," and also "AI-moderated voice or video interviews." ([Product](https://conveo.ai/product), 20 Nov 2026) | Upload CSVs, public links, QR codes, WhatsApp invites, or panels such as Respondent.io. The product-page FAQ also describes integrated recruitment via Respondent.io, typically a $6 recruitment fee per participant plus incentives of usually $1 per interview minute, or your own panel or recruiter with a respondent link. ([Product](https://conveo.ai/product), 20 Nov 2026; fee detail as reviewed 20 Nov 2026) | "Across languages," globally. A specific language count is not documented on the product page. ([Product](https://conveo.ai/product), 20 Nov 2026) | No public interview-platform price list. https://www.conveo.ai/pricing redirected to the book-a-demo page on 20 Nov 2026. The product page has a "Start for free" CTA; what that includes is not documented. ([Product](https://conveo.ai/product), 20 Nov 2026) | Conveo documents an MCP server. Plan-by-plan inclusion is not documented. ([MCP docs](https://conveo.ai/docs/api-reference/mcp), 20 Nov 2026) |
+| **Frank AI Researcher** | AI-moderated voice interviews. ([hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives), 20 Nov 2026) | Your own customers. Frank does not recruit. Share an interviewer link or website widget. | Multilingual interviews | Free plan: about 4 voice interviews a week, depending on length; no card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives) for details. | Works with ChatGPT, Claude, Grok and Muse. ([MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives), 20 Nov 2026) |
+| **Conveo** | "AI-led video interviews" and "video-first asynchronous interviews," and also "AI-moderated voice or video interviews." ([Product](https://conveo.ai/product), 20 Nov 2026) | Upload CSVs, public links, QR codes, or panels such as Respondent.io. The product-page FAQ also describes integrated recruitment via Respondent.io, typically a $6 recruitment fee per participant plus incentives of usually $1 per interview minute, or your own panel or recruiter with a respondent link. ([Product](https://conveo.ai/product), 20 Nov 2026; fee detail as reviewed 20 Nov 2026) | "Across languages," globally. A specific language count is not documented on the product page. ([Product](https://conveo.ai/product), 20 Nov 2026) | No public interview-platform price list. https://www.conveo.ai/pricing redirected to the book-a-demo page on 20 Nov 2026. The product page has a "Start for free" CTA; what that includes is not documented. ([Product](https://conveo.ai/product), 20 Nov 2026) | Conveo documents an MCP server. Plan-by-plan inclusion is not documented. ([MCP docs](https://conveo.ai/docs/api-reference/mcp), 20 Nov 2026) |
 | **Listen Labs** | Listen's user guide describes Listen running each "video interview" with dynamic follow-ups. ([User guide](https://userguide.listenlabs.ai/), 20 Nov 2026) | Can recruit, or you can use your own list. Homepage: "50m+ Possible respondents for studies." ([Homepage](https://listenlabs.com/), 20 Nov 2026) | Homepage: "120+ Languages spoken." Other Listen pages used 100+ or 110+ on earlier checks; this cell uses the homepage figure. ([Homepage](https://listenlabs.com/), 20 Nov 2026) | No public dollar price list (https://listenlabs.com/pricing returned 404 on 20 Nov 2026). User guide: platform fee (priced by commitment) plus interview credits per complete (1 for self-recruited, 5 to 8 for general consumers, 10 to 20 for niche segments, 40+ for targeted decision-makers). ([User guide](https://userguide.listenlabs.ai/), 20 Nov 2026) | Listen MCP is documented. Docs name ChatGPT, Claude, and Codex. The product blog says existing customers should "reach out to your account team to get access." Plan-by-plan inclusion is not documented. ([Connect](https://docs.listenlabs.com/mcp-docs/connect), [Listen MCP](https://listenlabs.com/blog/listen-mcp), 20 Nov 2026) |
 | **Outset** | Text, voice, video, and voice-to-voice responses. ([Pricing](https://outset.ai/pricing), 20 Nov 2026) | Outset can recruit, or you can bring your own list or panel. Recruit page: 25+ native panel integrations and "over 1.1 billion global participants in over 85 countries." ([Recruit](https://outset.ai/platform/recruit), 20 Nov 2026) | 40+ languages, with automatic translation of transcripts and synthesis. ([Pricing](https://outset.ai/pricing), [Multilingual](https://outset.ai/platform/multilingual), 20 Nov 2026) | Custom pricing. The pricing page says "Get custom pricing" and "Access varies by your custom plan and add-ons." No public starting dollar price. ([Pricing](https://outset.ai/pricing), 20 Nov 2026) | Outset documents MCP support to launch studies, analyze results, or chat with digital twins, and names Claude, ChatGPT, Figma, Notion, and Glean. Help docs say directory connectors currently work with the US deployment only. Plan-by-plan inclusion is not documented. ([MCP changelog](https://outset.ai/resources/changeblog/outset-mcp), [Using Outset's MCP](https://help.outset.ai/articles/2997399296-using-outset-s-mcp), 20 Nov 2026) |
 | **Koji** | AI interviews by voice, chat or phone ([koji.so](https://www.koji.so/), 20 Nov 2026) | Self-recruit or panel recruitment ([koji.so](https://www.koji.so/), 20 Nov 2026) | 30+ languages ([koji.so](https://www.koji.so/), 20 Nov 2026) | Voice interviews on an "Interviews" plan at €79/month for 79 credits; a voice interview uses 3 credits ([Koji blog](https://www.koji.so/blog/conveo-alternatives-2026), 20 Nov 2026) | Documents an MCP connector ([koji.so](https://www.koji.so/), 20 Nov 2026). Plan-by-plan inclusion is not documented. |
@@ -22,7 +22,7 @@ Frank is row 1. Conveo is included so the table shows the tool people are compar
 
 ## What Conveo is, and why people look elsewhere
 
-Conveo describes itself as a fully AI-powered video interview platform covering study design, recruitment, interviews and analysis, with "AI-led, video-first asynchronous interviews across languages, globally, 24/7" ([Conveo, Product](https://conveo.ai/product), 20 Nov 2026). It recruits through CSV lists, external panels, QR codes and WhatsApp invites, and its product-page FAQ describes integrated recruitment via Respondent.io, typically a $6 recruitment fee per participant plus incentives of usually $1 per interview minute (about $21 for a 15-minute interview). You can also use your own panel or recruiter with a respondent link ([Conveo, Product FAQ](https://conveo.ai/product), fee detail as reviewed 20 Nov 2026). The page lists GDPR, SOC 2 Type II and ISO 27001:2022, plus zero AI model training on client data (same source, as reviewed 20 Nov 2026). Its site offers "Start for free" and "Book a demo" ([conveo.ai](https://conveo.ai/)). On 20 November 2026, https://www.conveo.ai/pricing redirected to the book-a-demo page. A public interview-platform price list is not documented.
+Conveo describes itself as a fully AI-powered video interview platform covering study design, recruitment, interviews and analysis, with "AI-led, video-first asynchronous interviews across languages, globally, 24/7" ([Conveo, Product](https://conveo.ai/product), 20 Nov 2026). It recruits through CSV lists, external panels and QR codes, and its product-page FAQ describes integrated recruitment via Respondent.io, typically a $6 recruitment fee per participant plus incentives of usually $1 per interview minute (about $21 for a 15-minute interview). You can also use your own panel or recruiter with a respondent link ([Conveo, Product FAQ](https://conveo.ai/product), fee detail as reviewed 20 Nov 2026). The page lists GDPR, SOC 2 Type II and ISO 27001:2022, plus zero AI model training on client data (same source, as reviewed 20 Nov 2026). Its site offers "Start for free" and "Book a demo" ([conveo.ai](https://conveo.ai/)). On 20 November 2026, https://www.conveo.ai/pricing redirected to the book-a-demo page. A public interview-platform price list is not documented.
 
 Teams usually look for an alternative for one of four reasons:
 
@@ -78,7 +78,7 @@ Frank fits when you want AI-moderated voice interviews with customers you can al
 
 ### Is Frank a Conveo alternative if I want to start without a sales cycle?
 
-Yes, if you want to interview customers you already have. Frank AI Researcher is self-serve, with a Free plan of 225 signup credits plus 60 voice minutes a month and published paid prices from $49/month billed yearly. Conveo is a video-first AI interview platform and has a "Start for free" CTA; a public price list is not documented.
+Yes, if you want to interview customers you already have. Frank AI Researcher is self-serve. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Conveo is a video-first AI interview platform and has a "Start for free" CTA; a public price list is not documented.
 
 ### Does Frank run video-first interviews like Conveo?
 
@@ -86,7 +86,7 @@ No. Frank is voice-first: it runs AI-moderated voice interviews. Conveo's produc
 
 ### Does Frank recruit participants?
 
-No. Frank does not recruit participants. You invite your own customers with a link or website widget. Conveo documents recruitment via CSV lists, links, QR codes, WhatsApp invites, or panels such as Respondent.io.
+No. Frank does not recruit participants. You invite your own customers with a link or website widget. Conveo documents recruitment via CSV lists, links, QR codes, or panels such as Respondent.io.
 
 ### What should I compare if Conveo is not the right fit?
 
@@ -94,7 +94,7 @@ It depends on the need. For voice interviews with your own customers on a free p
 
 ### Is there a free Conveo alternative?
 
-Frank has a Free plan with 225 signup credits plus 60 voice minutes a month and interviews up to 10 minutes, no credit card required. Usercall offers a first interview free.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Usercall offers a first interview free.
 
 <script type="application/ld+json">
 {
@@ -106,7 +106,7 @@ Frank has a Free plan with 225 signup credits plus 60 voice minutes a month and 
       "name": "Is Frank a Conveo alternative if I want to start without a sales cycle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, if you want to interview customers you already have. Frank AI Researcher is self-serve, with a Free plan of 225 signup credits plus 60 voice minutes a month and published paid prices from $49/month billed yearly. Conveo is a video-first AI interview platform and has a \"Start for free\" CTA; a public price list is not documented."
+        "text": "Yes, if you want to interview customers you already have. Frank AI Researcher is self-serve. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Conveo is a video-first AI interview platform and has a \"Start for free\" CTA; a public price list is not documented."
       }
     },
     {
@@ -122,7 +122,7 @@ Frank has a Free plan with 225 signup credits plus 60 voice minutes a month and 
       "name": "Does Frank recruit participants?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Frank does not recruit participants. You invite your own customers with a link or website widget. Conveo documents recruitment via CSV lists, links, QR codes, WhatsApp invites, or panels such as Respondent.io."
+        "text": "No. Frank does not recruit participants. You invite your own customers with a link or website widget. Conveo documents recruitment via CSV lists, links, QR codes, or panels such as Respondent.io."
       }
     }
   ]

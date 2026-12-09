@@ -1,6 +1,6 @@
 # AI Voice Interviewer for Customer Feedback
 
-**In short:** An AI voice interviewer asks your customers questions out loud, follows up on their answers, and produces a transcript and summary. Frank AI Researcher is voice-first: you bring the customers, and it does not run video or chat interviews. The Free plan includes 225 signup credits plus 60 voice minutes per month; Starter is $49/month billed yearly.
+**In short:** An AI voice interviewer asks your customers questions out loud, follows up on their answers, and produces a transcript and summary. Frank AI Researcher is voice-first: you bring the customers, participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback)**, a voice-first product that runs AI-moderated voice interviews with your own customers. The guidance below applies to AI voice interviews in general; we note where Frank is one option. Frank does not recruit participants.
 
@@ -78,7 +78,7 @@ Nielsen Norman Group lists cases to avoid an AI interviewer: topics that need de
 
 ## When Frank is a fit
 
-Frank is voice-first: it runs AI-moderated voice interviews with your own customers. Participants join from a shareable link or a website widget, so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback). The Free plan includes 225 signup credits plus 60 voice minutes a month; Starter is $49 a month when billed yearly. Works with ChatGPT, Claude, Grok and Muse. See [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback).
+Frank is voice-first: it runs AI-moderated voice interviews with your own customers. Participants join from a shareable link or a website widget, so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse. See [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback).
 
 **[Try an AI voice interviewer free at hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback)** · [AI voice interviewer](https://www.hifrank.ai/ai-voice-interviewer?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback) · [Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback)
 
@@ -104,9 +104,9 @@ They answer a different question. Surveys measure how many people feel a certain
 
 No. Nielsen Norman Group found AI interviewers work best as a complement to human moderation. Keep live conversations for messy discovery and key accounts.
 
-### Does Frank offer video or WhatsApp interviews?
+### Does Frank offer video interviews?
 
-No. Frank is voice-first. It runs voice interviews, not video, WhatsApp, or chat interviews.
+Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions. It does not run chat interviews.
 
 ### Is it secure?
 
