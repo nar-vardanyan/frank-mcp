@@ -10,7 +10,7 @@ We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&
 
 A custom GPT or a plain ChatGPT chat can help you list assumptions and write questions. It can also role-play a customer. None of that is evidence, because no real customer said it. Validation needs real people describing what they did the last time they had the problem. The Frank AI Researcher app adds that missing step: it talks to real people by voice and returns their words to ChatGPT.
 
-Custom GPTs are also on a deadline. OpenAI's help center says: "Custom GPTs are scheduled to retire on Dec 11, 2026." FedRAMP workspaces, and Enterprise workspaces with an approved deferral, have a later date: Feb 28, 2027. A validation GPT you build today stays usable only until the retirement date for your workspace, while a Frank AI Researcher study keeps your interviews and transcripts in Frank. See [OpenAI: Custom GPT retirement and migration FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq).
+Custom GPTs are also on a deadline. OpenAI's help center says: "Custom GPTs are scheduled to retire on Dec 11, 2026." FedRAMP workspaces, and Enterprise workspaces with an approved deferral, have a later date: Feb 28, 2027. A validation GPT you build today stays usable only until the retirement date for your workspace, while a Frank AI Researcher study keeps your interviews and transcripts in Frank. See [OpenAI: Custom GPT retirement and migration FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq). If you already use an interview GPT, see [what to use instead](customer-interview-custom-gpt-retiring.html).
 
 **Source:** OpenAI Help Center, [Custom GPT retirement and migration FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq), section "When are custom GPTs retiring?", checked Dec 1, 2026.
 
@@ -65,7 +65,7 @@ Count only strong evidence toward a decision. Compliments and predictions do not
 - **No participant recruiting.** Frank does not find interviewees. You invite people you can reach.
 - **No decision for you.** It collects and summarizes interviews. Deciding what the evidence means is your step.
 - **No mockup, prototype or image tests.** Frank runs voice interviews only.
-- **No video, WhatsApp or text chat interviews.**
+- **No text chat interviews.** Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions.
 
 ## Get started
 

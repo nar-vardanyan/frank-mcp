@@ -58,7 +58,7 @@ Fetch the subscription and customer from the Stripe API when the follow-up is du
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://deploy.workers.cloudflare.com/?url=https://github.com/nar-vardanyan/frank-stripe-churn-interviews">Deploy to Cloudflare</a></p>
 
-Source: [https://github.com/nar-vardanyan/frank-stripe-churn-interviews](https://github.com/nar-vardanyan/frank-stripe-churn-interviews). Tests cover signature checks, idempotency, the delay and the template (`npm test`). To use it for churn interviews, create a study at [hifrank.ai](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=stripe-customer-subscription-deleted-webhook-cloudflare-worker). Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. Works with ChatGPT, Claude, Grok and Muse.
+Source: [https://github.com/nar-vardanyan/frank-stripe-churn-interviews](https://github.com/nar-vardanyan/frank-stripe-churn-interviews). Tests cover signature checks, idempotency, the delay and the template (`npm test`). To use it for churn interviews, create a study at [hifrank.ai](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=stripe-customer-subscription-deleted-webhook-cloudflare-worker). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 

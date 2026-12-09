@@ -62,13 +62,13 @@ Read the transcripts twice a week. Group them by trigger, not by the reason code
 
 ## What does it cost?
 
-The app is free and MIT licensed. Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. That covers about six 10-minute interviews a month. See [pricing](https://www.hifrank.ai/pricing?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-to-automatically-interview-customers-who-cancel-in-stripe) for paid plans.
+The app is free and MIT licensed. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-to-automatically-interview-customers-who-cancel-in-stripe) for paid plans.
 
 ## Start
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-to-automatically-interview-customers-who-cancel-in-stripe">Create your churn study in Frank</a></p>
 
-Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 

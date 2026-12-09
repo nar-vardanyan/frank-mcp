@@ -52,7 +52,7 @@ A matching starter brief also lives in the repo at [skills/customer-interviews/p
 
 In Frank, new research created through MCP is a draft and is not published to participants until you approve it. Read the questions, take the interview yourself, and fix anything confusing or leading. Avoid defending the product or pitching a fix in the guide.
 
-Set the time limit to fit your plan. As of 24 November 2026, the Free plan includes 225 signup credits plus 60 voice minutes a month (10-minute maximum interview length). Starter, which is $49 a month when billed yearly, has a 20-minute maximum. Paid plans above Starter allow 20 or 30 minutes. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp). Check that page before you promise a length.
+Set the time limit to fit your plan. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. The maximum interview length depends on your plan; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp) for details. Check that page before you promise a length.
 
 When you are ready, approve publish in your own words. Publishing makes the study live and starts spending interview credits.
 
@@ -99,7 +99,7 @@ If very few customers cancel, call them yourself. If the churn question needs de
 
 Frank AI Researcher runs AI-moderated voice interviews with your own customers. You can put an interviewer link in a cancellation email or embed a website widget on a cancellation page, so people talk when it suits them. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp). Works with ChatGPT, Claude, Grok and Muse.
 
-As of 24 November 2026, the Free plan includes 225 signup credits plus 60 voice minutes a month. Starter is $49 a month when billed yearly. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp).
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp) for details.
 
 **[Connect Frank to ChatGPT](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp)** · [Product site](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp) · [Churn interviews](https://www.hifrank.ai/use-case/ai-churn-interviews?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp)
 

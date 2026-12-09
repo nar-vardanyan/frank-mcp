@@ -2,7 +2,7 @@
 
 > **TL;DR.** A win-loss interview is a conversation with a buyer from a deal you recently won or lost. The goal is to learn what mattered in the decision, who else was involved, and what almost changed the outcome. It is based on a real closed deal, not a hypothetical purchase or a general review of your category. You invite people from deals already in your CRM or inbox, cover both wins and losses when you can, and leave the conversation as research, not a late attempt to reopen the deal.
 
-Narek Vardanyan, CEO of Frank AI Researcher. Updated November 27, 2026.
+Narek Vardanyan, CEO of Frank AI Researcher. Updated December 9, 2026.
 
 ## For a small B2B team
 
@@ -72,6 +72,28 @@ A small B2B team can collect post-decision evidence in several ways. They are no
 
 Use more than one approach when that helps. A short async survey can show you which losses cluster around the same named reason. Interviews then take a smaller set of those deals and ask what actually happened. Call recordings can brief the interviewer. They should not replace the post-decision conversation.
 
+## Ways to run this step
+
+**Step:** choose how to run the interviews once you have your list of closed deals.
+
+| Option | Example tools | Who runs it | Good when | Wrong fit when |
+|---|---|---|---|---|
+| Live call with a teammate | Calendly to book, then Zoom or Google Meet | A teammate who did not own the deal | You have a few deals a month and a neutral teammate with time | The seller on the deal asks the questions (buyers soften criticism), or the calls stop when the quarter gets busy |
+| Short survey after the deal closes | Typeform, Google Forms | Nobody; the buyer types an answer | You want to count how often a named reason such as price comes up | You need to know what "price" meant; a form cannot ask a follow-up question |
+| Managed win-loss provider | Clozd, Klue | The provider's interviewers and analysts | You close many deals a quarter, have a budget for a program and want a partner to run interviews and report | You have a handful of deals a month and no program budget; a managed program is more setup than you need |
+| AI-moderated voice interview with your own buyers | Frank AI Researcher (voice-first; Free plan: about 4 voice interviews a week, depending on length; no card needed; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=win-loss-interview-tools-table) for details) | An AI moderator asks the questions you approved and follows up when a buyer says "price" or "timing" | You can reach your buyers and want every won and lost deal covered within days, with the same guide for each | You need buyers found for you (Frank does not recruit), or a strategic account deserves a personal call |
+
+**In each vendor's own words** (checked December 8, 2026; we quote what each page says and leave prices out):
+
+- Calendly: "Calendly connects and simplifies all of the work around meetings, from scheduling, payments, and meeting prep to notetaking, contact management, and follow-up." ([calendly.com](https://calendly.com/))
+- Zoom: "Modern video conference calls with live messaging and content sharing." ([zoom.com](https://www.zoom.com/en/products/virtual-meetings/))
+- Google Meet: "Use Google Meet for secure online web conferencing calls and video chat as a part of Google Workspace." ([workspace.google.com/products/meet](https://workspace.google.com/products/meet/))
+- Typeform: its home page title is "Form Builder with AI Automation". ([typeform.com](https://www.typeform.com/))
+- Google Forms: "Use Google Forms to easily create forms and surveys to gather data and gain insights from anywhere, with Google Workspace." ([workspace.google.com/products/forms](https://workspace.google.com/products/forms/))
+- Clozd: "Clozd captures direct, third-party feedback from buyers and turns it into decision drivers, quotes, and trends your teams can trust and act on." The same page lists "Tailored interviews conducted by certified industry veterans". ([clozd.com](https://www.clozd.com/solutions/win-loss-analysis-software))
+- Klue: "Klue Win-Loss helps you capture and analyze objective feedback from your buyers to remove bias from decisions being made about your product and go-to-market strategy." ([klue.com/win-loss](https://klue.com/win-loss))
+- Frank AI Researcher: voice-first AI-moderated voice interviews with your own customers. Free plan: about 4 voice interviews a week, depending on length; no card needed ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=win-loss-interview-tools-table)).
+
 ## How to run it with Frank AI Researcher
 
 To run win-loss interviews with Frank AI Researcher, invite buyers from deals you already closed. Frank does not recruit participants. Frank runs AI-moderated voice interviews, not live sales calls, and it does not replace a human interviewer when the conversation is relationship-heavy.
@@ -121,6 +143,18 @@ No. Frank AI Researcher does not recruit participants. You invite buyers from de
 ### How soon after a deal should I run a win-loss interview?
 
 Run it while the evaluation is still easy to recall, soon after the deal is won or lost. Waiting months makes it harder for people to remember the tradeoffs, and the people who evaluated the deal may have moved on.
+
+## Sources (checked December 8, 2026)
+
+- Calendly: https://calendly.com/
+- Zoom: https://www.zoom.com/en/products/virtual-meetings/
+- Google Meet: https://workspace.google.com/products/meet/
+- Typeform: https://www.typeform.com/
+- Google Forms: https://workspace.google.com/products/forms/
+- Clozd: https://www.clozd.com/solutions/win-loss-analysis-software
+- Klue: https://klue.com/win-loss
+- Frank AI Researcher pricing: https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=win-loss-interview-sources
+- AI answers data: Frank AI Recommendation Index, https://nar-vardanyan.github.io/frank-mcp/ai-index/recommendation-index/2026-12-03/
 
 ## Related terms
 

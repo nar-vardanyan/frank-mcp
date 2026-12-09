@@ -54,7 +54,7 @@
         { "@type": "Question", "name": "Why per segment?", "acceptedAnswer": { "@type": "Answer", "text": "The studies count interviews within one fairly similar group of people. If you talk to two very different groups, such as small teams and large companies, each group needs its own set of interviews." } },
         { "@type": "Question", "name": "Is this a statistical sample size calculator?", "acceptedAnswer": { "@type": "Answer", "text": "No. Interviews are qualitative, so there is no margin of error to calculate. The planner gives guidance ranges from published saturation studies and explains which one applies." } },
         { "@type": "Question", "name": "Does this use AI? Is anything sent to a server?", "acceptedAnswer": { "@type": "Answer", "text": "No. It applies fixed rules in your browser and sends nothing anywhere." } },
-        { "@type": "Question", "name": "How many interviews fit in Frank's free plan?", "acceptedAnswer": { "@type": "Answer", "text": "Frank's free plan has 60 voice minutes a month, no card required. Enter your planned interview length and the planner shows how many interviews that covers each month. Real interviews often run shorter or longer than planned." } },
+        { "@type": "Question", "name": "How many interviews fit in Frank's free plan?", "acceptedAnswer": { "@type": "Answer", "text": "Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Enter your planned interview length and the planner shows the voice minutes your plan needs. Real interviews often run shorter or longer than planned." } },
         { "@type": "Question", "name": "Does Frank find people to interview?", "acceptedAnswer": { "@type": "Answer", "text": "No. Frank does not recruit participants. You invite customers you already have." } },
         { "@type": "Question", "name": "Can I set up the interviews from an AI assistant?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Frank has a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse." } }
       ]
@@ -230,7 +230,7 @@
         <span class="status" id="status" role="status"></span>
       </div>
       <div class="cta">
-        <p><strong>Frank is an AI user researcher that runs short voice interviews.</strong> Share one link with customers you already have, and Frank asks your questions out loud, follows up on each answer, and gives you transcripts and themes, so twenty interviews don't mean twenty calendar slots. Free plan: 60 voice minutes a month, no card required.</p>
+        <p><strong>Frank is an AI user researcher that runs short voice interviews.</strong> Share one link with customers you already have, and Frank asks your questions out loud, follows up on each answer, and gives you transcripts and themes, so twenty interviews don't mean twenty calendar slots. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.</p>
         <a class="btn btn-primary" id="cta" href="https://hifrank.ai/?utm_source=frank-mcp-docs&amp;utm_medium=tool&amp;utm_campaign=customer-interview-sample-size-planner">Run the interviews by voice with Frank</a>
         <!-- chatgpt-cta -->
         <div class="cta-chatgpt">
@@ -282,7 +282,7 @@
     <h3>Does this use AI? Is anything sent to a server?</h3>
     <p>No. It applies fixed rules in your browser and sends nothing anywhere.</p>
     <h3>How many interviews fit in Frank's free plan?</h3>
-    <p>Frank's free plan has 60 voice minutes a month, no card required. Enter your planned interview length and the planner shows how many interviews that covers each month. Real interviews often run shorter or longer than planned.</p>
+    <p>Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Enter your planned interview length and the planner shows the voice minutes your plan needs. Real interviews often run shorter or longer than planned.</p>
     <h3>Does Frank find people to interview?</h3>
     <p>No. Frank does not recruit participants. You invite customers you already have.</p>
     <h3>Can I set up the interviews from an AI assistant?</h3>
@@ -378,7 +378,7 @@ var SSP = (function () {
   }
   function minutesText(p) {
     if (!p.minutes) return "";
-    return "At " + p.minutes + " minutes each, that is " + range(p.voiceMinutes) + " voice minutes. Frank's free plan has 60 voice minutes a month, which covers about " + p.freePerMonth + " interviews of " + p.minutes + " minutes a month, so this plan would take " + range(p.freeMonths) + " months on the free plan. Real interviews often run shorter or longer than planned.";
+    return "At " + p.minutes + " minutes each, that is " + range(p.voiceMinutes) + " voice minutes. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Real interviews often run shorter or longer than planned.";
   }
   function toMarkdown(p, cta) {
     var out = ["# How many customer interviews: your plan", "", "**Goal:** " + p.goalLabel, "", "**" + summary(p) + "**", "",

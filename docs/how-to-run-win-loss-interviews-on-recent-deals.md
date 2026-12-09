@@ -32,7 +32,7 @@ Schedule less. Share a voice-interview link the same day the deal closes, with o
 
 Works with ChatGPT, Claude, Grok and Muse. A product or sales lead can draft the study from a chat. The endpoint is `https://api.hifrank.ai/mcp`. Product-site setup is on [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-to-run-win-loss-interviews-on-recent-deals).
 
-Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. Those 60 minutes cover about six 10-minute interviews or ten 5-minute ones. A month of 8 to 15 recent deals at 10 minutes needs a paid plan, or interviews kept to about 5 minutes. Check the [pricing page](https://www.hifrank.ai/pricing?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-to-run-win-loss-interviews-on-recent-deals) before you rely on the minutes.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Those 60 minutes cover about six 10-minute interviews or ten 5-minute ones. A month of 8 to 15 recent deals at 10 minutes needs a paid plan, or interviews kept to about 5 minutes. Check the [pricing page](https://www.hifrank.ai/pricing?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-to-run-win-loss-interviews-on-recent-deals) before you rely on the minutes.
 
 ## What this method does not do
 

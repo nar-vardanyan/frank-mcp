@@ -20,7 +20,7 @@ You also don't need hundreds of interviews to learn something. For a fairly simi
 
 | Tool | How interviews run | Recruiting | Starting price (19 Nov 2026) |
 |---|---|---|---|
-| **Frank** | AI-moderated voice interviews from a link or widget; multilingual interviews ([hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-interview-tools-for-startups)) | Does not recruit; you invite your own customers | Free: 225 signup credits plus 60 voice minutes/month, 10-minute max, no credit card. Starter $49/month billed yearly or $59 monthly ([Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-interview-tools-for-startups)) |
+| **Frank** | AI-moderated voice interviews from a link or widget; multilingual interviews ([hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-interview-tools-for-startups)) | Does not recruit; you invite your own customers | Free plan: about 4 voice interviews a week, depending on length; no card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-interview-tools-for-startups) for details |
 | **Usercall** | AI voice interviews; 50+ languages ([Pricing](https://www.usercall.co/pricing)) | Can recruit for you, or bring your own ([Recruit](https://www.usercall.co/recruit-participants)) | First interview free; Lite $89/month or $899/year, interviews up to 12 minutes ([Pricing](https://www.usercall.co/pricing)) |
 | **User Intuition** | AI-moderated interviews via chat, audio or video ([Pricing](https://www.userintuition.ai/pricing/)) | Your own customers at no extra cost, or a 4M+ vetted panel billed separately ([Pricing](https://www.userintuition.ai/pricing/)) | 3 free quality interviews; then $30 per quality voice interview with your sample, $0/month ([Pricing](https://www.userintuition.ai/pricing/)) |
 | **Koji** | AI interviews by voice, chat or phone; 30+ languages ([koji.so](https://www.koji.so/)) | Self-recruit or panel ([koji.so](https://www.koji.so/)) | €79/month for 79 credits; a voice interview uses 3 credits ([Koji blog](https://www.koji.so/blog/conveo-alternatives-2026)) |
@@ -35,7 +35,7 @@ If a fact was not on the pages reviewed, it is not assumed missing from the prod
 
 Frank runs AI-moderated voice interviews with your own customers. Share an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-interview-tools-for-startups) in an onboarding email or embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-interview-tools-for-startups), and users talk with the AI interviewer when they have time. Every interview gets a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. It is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-interview-tools-for-startups).
 
-The Free plan includes 225 signup credits plus 60 voice minutes a month, interviews up to 10 minutes, sentiment and thematic analysis, and unlimited anonymous viewers, with no credit card. Paid plans have no free trial, and you can cancel anytime; a paid plan runs to the end of the period you've paid for, with no refund for the unused time ([Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-interview-tools-for-startups)). Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. The free plan includes sentiment and thematic analysis and unlimited anonymous viewers. Paid plans have no free trial, and you can cancel anytime; a paid plan runs to the end of the period you've paid for, with no refund for the unused time ([Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-interview-tools-for-startups)). Works with ChatGPT, Claude, Grok and Muse.
 
 **Weaker fit:** you have no users yet (Frank does not recruit participants), or you need on-screen tasks.
 
@@ -79,10 +79,10 @@ Frank fits startups that already have users, want to hear from them by voice wit
 ## FAQ
 
 ### What is the best customer interview tool for a startup?
-One you can start free with your own users. For AI-moderated voice interviews, Frank has a Free plan with 225 signup credits plus 60 voice minutes a month. Usercall, User Intuition, Koji and Raconte also publish self-serve prices. For mostly live interviews, Great Question.
+One you can start free with your own users. For AI-moderated voice interviews, Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Usercall, User Intuition, Koji and Raconte also publish self-serve prices. For mostly live interviews, Great Question.
 
 ### Is there a free customer interview tool?
-Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no credit card. Raconte offers 60 free minutes a month. Usercall's first interview is free, and User Intuition offers three free quality interviews.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Raconte offers 60 free minutes a month. Usercall's first interview is free, and User Intuition offers three free quality interviews.
 
 ### Do I need a research panel as a startup?
 Only if you have no users to invite. Frank does not recruit participants; Usercall, User Intuition and Koji offer recruiting.

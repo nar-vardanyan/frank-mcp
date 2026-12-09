@@ -26,7 +26,7 @@ Usercall runs AI-moderated voice interviews; participants answer by voice, text 
 
 | Tool | Interview mode | Languages | Pricing start (as publicly listed) | Free plan | ChatGPT / MCP availability | Best for |
 |---|---|---|---|---|---|---|
-| **Frank AI Researcher** (our product) | AI-moderated voice interviews with your own customers, from a shareable link or website widget | Multilingual | Starter $49/mo billed annually or $59 monthly ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=usercall-alternatives)) | The Free plan includes 225 signup credits plus 60 voice minutes a month, no credit card | [Available as an app in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168); remote MCP server ([MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=usercall-alternatives)) | Teams interviewing customers they already have who want a free start, published prices, and research run from ChatGPT or Claude |
+| **Frank AI Researcher** (our product) | AI-moderated voice interviews with your own customers, from a shareable link or website widget | Multilingual | Paid plans on [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=usercall-alternatives) | Free plan: about 4 voice interviews a week, depending on length; no card needed | [Available as an app in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168); remote MCP server ([MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=usercall-alternatives)) | Teams interviewing customers they already have who want a free start, published prices, and research run from ChatGPT or Claude |
 | **Usercall** | AI-moderated voice interviews; participants answer by voice, text or both ([source](https://www.usercall.co/), accessed Nov 27, 2026) | 50+ languages ([source](https://www.usercall.co/pricing), accessed Nov 27, 2026) | Lite plan $89/mo or $899 yearly ([source](https://www.usercall.co/pricing), accessed Nov 27, 2026) | First interview free; no free plan tier listed ([source](https://www.usercall.co/pricing), accessed Nov 27, 2026) | Hosted MCP connector (mcp.usercall.co) for Claude, ChatGPT and Codex, with OAuth ([source](https://app.usercall.co/docs/api#mcp-instructions), accessed Nov 27, 2026) | Self-serve teams that want published monthly plans, interviews triggered by product events, and optional recruiting |
 | **Listen Labs** | AI-moderated video interviews with dynamic follow-up questions ([source](https://userguide.listenlabs.ai/), accessed Nov 27, 2026) | 120+ languages (homepage); the user guide says 100+ ([source](https://listenlabs.com/), accessed Nov 27, 2026) | No public price list (listenlabs.com/pricing returned 404); the user guide describes a platform fee plus interview credits per completed interview ([source](https://userguide.listenlabs.ai/), accessed Nov 27, 2026) | not publicly listed | Listen Labs MCP for ChatGPT (OpenAI App Store), Claude (connector directory) and Codex, with OAuth ([source](https://docs.listenlabs.com/mcp-docs/connect), accessed Nov 27, 2026) | Large studies that need recruiting, including B2B and hard-to-reach audiences, with video interviews |
 | **Outset** | AI-moderated interviews via video, voice or text; the pricing page also lists voice-to-voice responses ([source](https://outset.ai/), accessed Nov 27, 2026) | 40+ languages ([source](https://outset.ai/pricing), accessed Nov 27, 2026) | Custom pricing ([source](https://outset.ai/pricing), accessed Nov 27, 2026) | not publicly listed | Outset MCP; launch studies directly from Claude or ChatGPT ([source](https://outset.ai/resources/changeblog/outset-mcp), accessed Nov 27, 2026) | Enterprise teams that want several response formats and hands-on support from a research team |
@@ -43,10 +43,10 @@ Usercall is included as the reference row. Cells say "not publicly listed" when 
 
 Frank AI Researcher runs AI-moderated voice interviews with your own customers. You share an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=usercall-alternatives) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=usercall-alternatives), interviews run in parallel, and you read transcripts and themes. Interviews are multilingual. Frank is [available as an app in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168), and its remote MCP server (`https://api.hifrank.ai/mcp`). Works with ChatGPT, Claude, Grok and Muse. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=usercall-alternatives).
 
-- **Pricing:** The Free plan includes 225 signup credits plus 60 voice minutes a month, no credit card. Starter is $49/mo billed annually or $59 monthly, Growth $166/$199, Business $312/$375 ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=usercall-alternatives)).
+- **Pricing:** Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=usercall-alternatives) for details.
 - **Best for:** teams that already have customers to invite and want a free start and published prices.
 - **Where others fit better:** Frank focuses on AI-moderated voice interviews with customers you invite, and it does not recruit participants. If you need a recruited panel, video interviews or prototype testing, the tools below are built for that.
-- **Compared with Usercall:** both run AI-moderated voice interviews and publish prices. Frank's Starter plan is $49/mo billed annually or $59 monthly; Usercall's Lite plan is $89/mo or $899 yearly ([Usercall pricing](https://www.usercall.co/pricing), accessed Nov 27, 2026). Usercall also offers recruiting through panel partners and prototype testing, which Frank does not. See [Frank vs Usercall](frank-vs-usercall.md).
+- **Compared with Usercall:** both run AI-moderated voice interviews. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Usercall's Lite plan is $89/mo or $899 yearly ([Usercall pricing](https://www.usercall.co/pricing), accessed Nov 27, 2026). Usercall also offers recruiting through panel partners and prototype testing, which Frank does not. See [Frank vs Usercall](frank-vs-usercall.md).
 
 ### 2. Listen Labs: for large studies that need recruiting, including B2B and hard-to-reach audiences, with video interviews
 
@@ -111,7 +111,7 @@ Frank AI Researcher, Listen Labs, Outset, Strella, User Intuition, Maze and Conv
 
 ### Is there a Usercall alternative with a free plan?
 
-Yes. Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, with no credit card. Maze also has a Free plan, but its AI moderator is an Enterprise add-on. User Intuition offers 3 free voice interviews with your own participants. Usercall itself offers your first interview free.
+Yes. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Maze also has a Free plan, but its AI moderator is an Enterprise add-on. User Intuition offers 3 free voice interviews with your own participants. Usercall itself offers your first interview free.
 
 ### Which Usercall alternatives recruit participants?
 
@@ -123,7 +123,7 @@ Frank AI Researcher is available as an app in ChatGPT. Listen Labs' docs say it 
 
 ### Is Frank AI Researcher cheaper than Usercall?
 
-On published entry prices, Frank's Starter plan is $49/mo billed annually or $59 monthly, and Usercall's Lite plan is $89/mo or $899 yearly. Plans include different amounts of interview time, so compare the volume you need on both pricing pages. Frank's Free plan includes 225 signup credits plus 60 voice minutes a month.
+On published entry prices, Usercall's Lite plan is $89/mo or $899 yearly. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Plans include different amounts of interview time, so compare the volume you need on both pricing pages.
 
 <script type="application/ld+json">
 {
@@ -171,7 +171,7 @@ On published entry prices, Frank's Starter plan is $49/mo billed annually or $59
       "name": "Is there a Usercall alternative with a free plan?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, with no credit card. Maze also has a Free plan, but its AI moderator is an Enterprise add-on. User Intuition offers 3 free voice interviews with your own participants. Usercall itself offers your first interview free."
+        "text": "Yes. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Maze also has a Free plan, but its AI moderator is an Enterprise add-on. User Intuition offers 3 free voice interviews with your own participants. Usercall itself offers your first interview free."
       }
     },
     {
@@ -195,7 +195,7 @@ On published entry prices, Frank's Starter plan is $49/mo billed annually or $59
       "name": "Is Frank AI Researcher cheaper than Usercall?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "On published entry prices, Frank's Starter plan is $49/mo billed annually or $59 monthly, and Usercall's Lite plan is $89/mo or $899 yearly. Plans include different amounts of interview time, so compare the volume you need on both pricing pages. Frank's Free plan includes 225 signup credits plus 60 voice minutes a month."
+        "text": "On published entry prices, Usercall's Lite plan is $89/mo or $899 yearly. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Plans include different amounts of interview time, so compare the volume you need on both pricing pages."
       }
     }
   ]

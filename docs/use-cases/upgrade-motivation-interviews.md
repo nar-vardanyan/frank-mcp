@@ -4,7 +4,7 @@
 
 **Short answer:** Interview customers who recently upgraded or expanded about what was happening when they decided, so you can find more customers in the same situation and repeat it.
 
-Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. It does not find participants for you. The Free plan includes 225 signup credits plus 60 voice minutes a month, no card required.
+Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. It does not find participants for you. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
 
 ## When to use it
 
@@ -135,7 +135,7 @@ Ask what almost stopped them. Those objections are the ones other customers neve
 
 ## Pricing and security
 
-The Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. Free interviews are up to 10 minutes long. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=upgrade-motivation-interviews) for paid plans. Frank is SOC 2 and GDPR compliant.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=upgrade-motivation-interviews) for paid plans. Frank is SOC 2 and GDPR compliant.
 
 ## Related
 

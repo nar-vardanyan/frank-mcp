@@ -65,7 +65,7 @@ var FE_CSS = [
 function feCredit(slug, el) {
   var href = feLink(slug, feOpt(el, "source"));
   var blurb = feOpt(el, "blurb") === "off" ? "" :
-    "<p>Frank is an AI user researcher that runs short voice interviews. Free plan: 60 voice minutes a month, no card required.</p>";
+    "<p>Frank is an AI user researcher that runs short voice interviews. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.</p>";
   return "<div class=\"credit\">" + blurb +
     "<p><a class=\"credit-link\" href=\"" + feEsc(href) + "\" target=\"_blank\" rel=\"noopener nofollow\">Powered by Frank</a>" +
     "<span class=\"sr\"> (opens in a new tab)</span></p><p>Runs in your browser; nothing you type is sent anywhere.</p></div>";

@@ -28,7 +28,7 @@ A popular roundup, Comms Advisor's guide (last updated 7 October 2026), names Zo
 | **Canny** | Product feedback boards | Plans from $0 to enterprise; Free includes unlimited feedback sources and 25 tracked users ([Canny pricing](https://canny.io/pricing)) |
 | **Chattermill** | Analysis of feedback at volume | Pricing by demo ([Chattermill](https://chattermill.com/)) |
 | **Zonka Feedback** | NPS and CSAT surveys | 14-day free trial; no prices on the pricing page we opened ([Zonka](https://www.zonkafeedback.com/pricing)) |
-| **Frank** | Why customers did something, in their own words | Free: 225 signup credits plus 60 voice minutes/month, no credit card ([Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-feedback-tools)) |
+| **Frank** | Why customers did something, in their own words | Free plan: about 4 voice interviews a week, depending on length; no card needed ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-feedback-tools)) |
 
 ## Surveys: Typeform, Survicate, Zonka
 

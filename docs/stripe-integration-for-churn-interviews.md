@@ -23,7 +23,7 @@ One cancellation produces one email, even when Stripe sends both the "cancels at
 
 ## What do you need?
 
-- A Frank account with one published churn study. Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required.
+- A Frank account with one published churn study. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
 - A Stripe account with subscriptions.
 - A Cloudflare account (the worker and its Durable Object run there).
 - Resend or any SMTP server to send the email.
@@ -46,14 +46,14 @@ The worker stores the Stripe customer id, subscription id, email address and sen
 
 - **No save offers or discounts.** The email asks for an interview, nothing else.
 - **No recruiting.** It only emails your own customers who canceled.
-- **Voice interviews only.** No video or text chat interviews.
+- **Voice-first, no text chat.** Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions. Frank does not run text chat interviews.
 - **No payment recovery.** Failed-payment churn needs dunning, which this app does not do.
 
 ## Start
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://deploy.workers.cloudflare.com/?url=https://github.com/nar-vardanyan/frank-stripe-churn-interviews">Deploy to Cloudflare</a></p>
 
-Create your churn study at [hifrank.ai](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=stripe-integration-for-churn-interviews). Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. Works with ChatGPT, Claude, Grok and Muse. Frank is also [available as an app in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
+Create your churn study at [hifrank.ai](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=stripe-integration-for-churn-interviews). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse. Frank is also [available as an app in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
 ## FAQ
 
@@ -75,7 +75,7 @@ One hour by default. Set SEND_DELAY_SECONDS to change it, or to 0 to send during
 
 ### What does it cost?
 
-The app is free and MIT licensed. You pay for your own Cloudflare, email and Frank usage. Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required.
+The app is free and MIT licensed. You pay for your own Cloudflare, email and Frank usage. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
 
 ### Does it work with the Stripe customer portal cancellation reason?
 
@@ -197,7 +197,7 @@ Yes. If the customer chose a reason or wrote a comment, the app reads it from th
       "name": "What does it cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The app is free and MIT licensed. You pay for your own Cloudflare, email and Frank usage. Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required."
+        "text": "The app is free and MIT licensed. You pay for your own Cloudflare, email and Frank usage. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed."
       }
     },
     {

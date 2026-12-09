@@ -2,7 +2,7 @@
 
 > **TL;DR.** A churn interview is a conversation with a customer who cancelled, downgraded, or stopped using a product, held to learn what triggered that decision and what they did instead. It focuses on a recent event, not a general opinion of the product. The aim is to hear the story around the cancel or downgrade, including who else was involved. A SaaS founder can run these with people already on a billing or cancel list, soon after they leave, without waiting for a formal research project.
 
-Narek Vardanyan, CEO of Frank AI Researcher. Updated December 3, 2026.
+Narek Vardanyan, CEO of Frank AI Researcher. Updated December 9, 2026.
 
 ## For a SaaS founder
 
@@ -74,6 +74,29 @@ A SaaS founder can learn why customers leave in several ways. They are not inter
 
 Use more than one approach when that helps. A cancel-page survey can show you which reasons cluster. Interviews then take a smaller set of those people and ask what actually happened. Tickets can brief the interviewer. They should not replace the post-cancel conversation.
 
+## Ways to run this step
+
+**Step:** choose how to run the conversations once you know who to invite.
+
+| Option | Example tools | Who runs it | Good when | Wrong fit when |
+|---|---|---|---|---|
+| Live call | Calendly to book, then Zoom or Google Meet | You or a teammate | The account was large, a committee was involved, or the story is messy and you want to follow it live | Many people who just cancelled will not book a slot, and each call costs you an hour of calendar |
+| Written survey or exit form | Typeform, Google Forms | Nobody; the customer types an answer | You want to count how often each reason comes up across many cancellations | You need the story behind "too expensive"; a form cannot ask a follow-up question |
+| Cancel flow on your billing page | Churnkey (for Stripe billing) | Software, at the moment of cancelling | You bill with Stripe and want a reason and a save offer inside the cancel flow | You want to learn what happened before the cancel; a cancel flow records a choice, it does not interview |
+| AI-moderated voice interview with your own customers | Frank AI Researcher (voice-first; Free plan: about 4 voice interviews a week, depending on length; no card needed; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview-tools-table) for details) | An AI moderator asks the questions you approved and follows up on short answers | You want to invite everyone who cancels the same day and hear the story without booking calls, in 50+ interview languages | You need participants found for you (Frank does not recruit), or the account is large enough to deserve a personal call |
+
+Many teams combine two of these: a form or cancel flow to count reasons, and interviews to learn what the reasons mean.
+
+**In each vendor's own words** (checked December 8, 2026; we quote what each page says and leave prices out):
+
+- Calendly: "Calendly connects and simplifies all of the work around meetings, from scheduling, payments, and meeting prep to notetaking, contact management, and follow-up." ([calendly.com](https://calendly.com/))
+- Zoom: "Modern video conference calls with live messaging and content sharing." ([zoom.com](https://www.zoom.com/en/products/virtual-meetings/))
+- Google Meet: "Use Google Meet for secure online web conferencing calls and video chat as a part of Google Workspace." ([workspace.google.com/products/meet](https://workspace.google.com/products/meet/))
+- Typeform: its home page title is "Form Builder with AI Automation". ([typeform.com](https://www.typeform.com/))
+- Google Forms: "Use Google Forms to easily create forms and surveys to gather data and gain insights from anywhere, with Google Workspace." ([workspace.google.com/products/forms](https://workspace.google.com/products/forms/))
+- Churnkey: "Churnkey is customer retention and churn management software built specifically for Stripe." ([churnkey.co](https://churnkey.co/))
+- Frank AI Researcher: voice-first AI-moderated voice interviews with your own customers. Free plan: about 4 voice interviews a week, depending on length; no card needed ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview-tools-table)).
+
 ## How to run it with Frank AI Researcher
 
 To run churn interviews with Frank AI Researcher, invite people from cancels, downgrades, or last sessions you already have. Frank does not recruit participants. Frank runs AI-moderated voice interviews, not live save calls, and it does not replace a human interviewer when the conversation is relationship-heavy.
@@ -143,6 +166,17 @@ Frank AI Researcher is voice-first software that runs AI-moderated voice intervi
 ### How do I start a churn interview from ChatGPT or Claude?
 
 Add Frank's remote MCP server, https://api.hifrank.ai/mcp, as a connector, sign in to Frank with OAuth, then ask your assistant to create a churn study as a draft. Works with ChatGPT, Claude, Grok and Muse. The study stays a draft until you approve publishing.
+
+## Sources (checked December 8, 2026)
+
+- Calendly: https://calendly.com/
+- Zoom: https://www.zoom.com/en/products/virtual-meetings/
+- Google Meet: https://workspace.google.com/products/meet/
+- Typeform: https://www.typeform.com/
+- Google Forms: https://workspace.google.com/products/forms/
+- Churnkey: https://churnkey.co/
+- Frank AI Researcher pricing: https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview-sources
+- AI answers data: Frank AI Recommendation Index, https://nar-vardanyan.github.io/frank-mcp/ai-index/recommendation-index/2026-12-03/
 
 ## Related terms
 

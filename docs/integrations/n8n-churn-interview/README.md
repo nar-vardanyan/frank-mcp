@@ -8,7 +8,7 @@ Import file: [workflow.json](workflow.json)
 
 Learn more about Frank: [https://hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=template&utm_campaign=churn-template](https://hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=template&utm_campaign=churn-template)
 
-Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, with no card required.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
 
 ## Screenshots
 

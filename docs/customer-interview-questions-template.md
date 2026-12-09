@@ -89,7 +89,7 @@ Works with ChatGPT, Claude, Grok and Muse. Server URL: `https://api.hifrank.ai/m
 
 Frank AI Researcher runs AI-moderated voice interviews with your own customers. You paste a guide, invite people you already have, and read transcripts and themes afterwards. Participants join from a [shareable interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template) or a website widget, so they do not have to book a call. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template). Works with ChatGPT, Claude, Grok and Muse.
 
-As of 24 November 2026, the Free plan includes 225 signup credits plus 60 voice minutes a month. Starter is $49 a month when billed yearly. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template).
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template) for details.
 
 Frank does not recruit participants. The template is useful on a live call too, if you would rather hold the conversation yourself.
 
@@ -103,7 +103,7 @@ Yes. It is a question list. Use it on a live call, in a document, or in any inte
 
 ### How many questions should I ask?
 
-Enough to cover the decision, few enough that people finish. Six to eight open questions, each with a follow-up, fits in about 10 minutes for many studies. Match the length to your plan if you use Frank: the Free plan allows interviews up to 10 minutes, and paid plans allow 20 or 30.
+Enough to cover the decision, few enough that people finish. Six to eight open questions, each with a follow-up, fits in about 10 minutes for many studies. If you use Frank, match the length to your plan; the maximum interview length differs by plan.
 
 ### Should I read the questions word for word?
 

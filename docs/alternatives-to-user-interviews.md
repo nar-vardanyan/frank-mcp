@@ -55,7 +55,7 @@ Aim for about 10 minutes. Start with 10 to 15 people and stop when new interview
 
 ## Start free
 
-Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. Frank AI Researcher is SOC 2 compliant. Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Frank AI Researcher is SOC 2 compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 More: [user feedback without scheduling calls](user-feedback-without-scheduling-calls.html), [AI customer interviews vs surveys](ai-customer-interviews-vs-surveys.html), [focus group alternatives for startups](focus-group-alternatives-for-startups.html), [how to run customer interviews](how-to-run-customer-interviews.html).
 
@@ -85,7 +85,7 @@ For open discovery in a problem space you do not understand yet, where the inter
 
 ### Is there a free way to run async user interviews?
 
-Yes. Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required.
+Yes. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
 
 ## Sources and notes
 

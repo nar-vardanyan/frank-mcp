@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Answer Gap: what AI assistants say when you ask how to research customers | Frank AI Researcher docs</title>
+<meta name="description" content="Original data: in 12 of 30 AI answers to customer-research questions, no customer-research tool was named. Charts, method and CSV."><link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/ai-index/answer-gap/2026-12-08/">
+<meta name="robots" content="index, follow"><meta name="msvalidate.01" content="0934CBE7F208035205BDF5ED1E6C5E58"><meta property="og:type" content="article"><meta property="og:site_name" content="Frank AI Researcher docs"><meta property="og:url" content="https://nar-vardanyan.github.io/frank-mcp/ai-index/answer-gap/2026-12-08/"><meta property="og:image" content="https://raw.githubusercontent.com/nar-vardanyan/frank-mcp/main/assets/logo.png"><meta name="twitter:card" content="summary">
+<meta property="og:title" content="AI Answer Gap: what AI assistants say when you ask how to research customers"><meta property="og:description" content="Original data: in 12 of 30 AI answers to customer-research questions, no customer-research tool was named. Charts, method and CSV.">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Dataset","name":"AI Answer Gap: tools named by AI assistants for customer-research questions (Dec 2026)","description":"30 answers from ChatGPT, Gemini and Perplexity to 10 customer-research questions, coded for whether a customer-research tool was named, plus 91 ChatGPT and Perplexity answers coded by the type of page cited.","creator":{"@type":"Organization","name":"Frank AI Researcher","url":"https://hifrank.ai"},"temporalCoverage":"2026-11-24/2026-12-05","license":"https://creativecommons.org/licenses/by/4.0/","url":"https://nar-vardanyan.github.io/frank-mcp/ai-index/answer-gap/2026-12-08/","distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://nar-vardanyan.github.io/frank-mcp/ai-index/answer-gap/2026-12-08/ai-answer-gap.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://nar-vardanyan.github.io/frank-mcp/ai-index/answer-gap/2026-12-08/ai-answer-gap-citations.csv"}]},{"@context":"https://schema.org","@type":"Article","headline":"AI Answer Gap: what AI assistants say when you ask how to research customers","datePublished":"2026-12-09","author":{"@type":"Organization","name":"Frank AI Researcher"},"publisher":{"@type":"Organization","name":"Frank AI Researcher","url":"https://hifrank.ai"},"mainEntityOfPage":"https://nar-vardanyan.github.io/frank-mcp/ai-index/answer-gap/2026-12-08/","description":"Original data: in 12 of 30 AI answers to customer-research questions, no customer-research tool was named. Charts, method and CSV."}]</script>
+<style>
+:root{--ink:#1f2937;--mute:#5b6472;--line:#e3e6ec;--bg:#fafafa;--blue:#2f5bea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:820px;margin:0 auto;padding:40px 20px 80px}
+h1{font-size:2rem;line-height:1.2;margin:.2em 0 .4em}
+h2{font-size:1.35rem;margin:2.2em 0 .5em}
+.kicker{color:var(--blue);font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:.8rem}
+.lede{font-size:1.15rem;color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:26px 0}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.stat b{display:block;font-size:2rem;line-height:1.1}
+.stat span{color:var(--mute);font-size:.95rem}
+figure{margin:22px 0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
+figure img{max-width:100%;height:auto;display:block}
+figcaption{color:var(--mute);font-size:.92rem;margin-top:8px}
+.method{background:#fff;border:2px solid var(--ink);border-radius:12px;padding:6px 22px 18px;margin-top:36px}
+.method h2{margin-top:.9em}
+.method h3{font-size:1rem;margin:1.2em 0 .2em}
+.method ul{margin:.3em 0 .3em 1.1em;padding:0}
+table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left}
+th{background:#f1f3f7}
+a{color:var(--blue)}
+footer{margin-top:40px;color:var(--mute);font-size:.92rem;border-top:1px solid var(--line);padding-top:16px}
+</style></head><body>
+<p style="color:#5b6472;font-size:.92rem;max-width:820px;margin:16px auto 0;padding:0 20px"><a href="https://nar-vardanyan.github.io/frank-mcp/">Frank AI Researcher docs</a> &middot; <a href="https://hifrank.ai/?utm_source=report&amp;utm_medium=web&amp;utm_campaign=ai-answer-gap">hifrank.ai</a> &middot; original data &middot; panel runs Nov 24 to Dec 5, 2026 (UTC+4)</p>
+<main>
+<div class="kicker">AI Answer Gap &middot; December 2026</div>
+<h1>In 12 of 30 AI answers to customer-research questions, no customer-research tool was named</h1>
+<p class="lede">We asked ChatGPT, Gemini and Perplexity the same 10 questions a founder or product manager might ask about customer interviews. Every answer to a question that asked for a tool named one. The gap shows up in how-to questions.</p>
+
+<div class="stats">
+<div class="stat"><b>12 of 30</b><span>answers named no customer-research tool</span></div>
+<div class="stat"><b>12 of 15</b><span>how-to answers named none, against 0 of 15 answers to questions that asked for a tool</span></div>
+<div class="stat"><b>15 of 20</b><span>ChatGPT how-to answers showed no sources at all (separate set of 91 answers)</span></div>
+<div class="stat"><b>79%</b><span>of 643 citations pointed to software companies' own pages (511 of 643)</span></div>
+</div>
+
+<h2>1. Which answers name a research tool</h2>
+<p>Each of the 10 questions was asked once on each assistant. Five of the questions ask for a tool ("What's the best tool to run AI voice interviews with my own customers?", "Which customer interview tools have a free plan?"). Five are how-to questions ("How do I find out why users don't adopt a new feature?"). Every one of the 15 tool-seeking answers named at least one research tool. Of the 15 how-to answers, 12 named none.</p>
+<figure><img src="chart-1-question-type.png" alt="Bar chart: all 15 answers to tool-seeking questions name a research tool; 3 of 15 how-to answers do and 12 do not" width="800"><figcaption>Source: 30 answers collected Dec 5, 2026 (see method). "Research tool" is defined in the method box.</figcaption></figure>
+
+<h2>2. The same pattern on all three assistants</h2>
+<p>Gemini and Perplexity named no tool at all in 3 and 4 of their 10 answers. ChatGPT named a tool in 9 of 10, but in 4 of those 9 the tools were only everyday ones such as a calendar, video call or spreadsheet, or churn software, not a research tool.</p>
+<figure><img src="chart-2-by-engine.png" alt="Stacked bars by assistant: ChatGPT 5 research, 4 other tools only, 1 none; Gemini 7 research, 3 none; Perplexity 6 research, 4 none" width="800"><figcaption>Source: 30 answers collected Dec 5, 2026. Totals: 18 name a research tool, 4 name only other tools, 8 name no tool.</figcaption></figure>
+
+<h2>3. What the answers cite</h2>
+<p>A second, separate set of 91 ChatGPT and Perplexity answers (Nov 24 to 28, 2026) recorded the type of page behind each citation. Across 643 citations, 511 (79%) were software companies' own pages: blog posts, guides, homepages, pricing, docs and feature pages. Independent listicles, review sites and news pages were 48 (7%). ChatGPT showed no sources at all in 17 of its 50 answers, including 15 of its 20 how-to answers; Perplexity showed sources in all 41 of its answers.</p>
+<figure><img src="chart-3-cited-pages.png" alt="Stacked bars of citations by page type for ChatGPT, Perplexity and both" width="800"><figcaption>Source: 91 answers, 643 citations, collected Nov 24 to 28, 2026. Repeat citations of the same site inside one answer are counted each time they were shown.</figcaption></figure>
+
+<h2>What this means</h2>
+<p>Someone who asks an AI assistant <em>how</em> to research their customers is much less likely to be pointed to a research tool than someone who asks <em>which tool</em> to use. When the assistant does show sources, they are mostly pages that software companies publish themselves. This describes these answers on these days, and it is not a verdict on any tool or on the quality of the advice.</p>
+
+<div class="method" id="method">
+<h2>Method</h2>
+<h3>Two datasets</h3>
+<ul>
+<li><b>Set A, tool naming (30 answers).</b> 10 fixed questions (IDs AP01 to AP10) asked once each on ChatGPT (logged out), Gemini (logged out) and Perplexity (signed-in Free plan, incognito on, Search mode). Collected Dec 5, 2026, 19:53 to 20:16 UTC. Each answer's visible text and source chips were read and every software tool named was written down.</li>
+<li><b>Set B, cited pages (91 answers).</b> 20 fixed questions (the same 10 plus 10 about finding an assistant app or connector for research) asked on ChatGPT (50 answers) and Perplexity (41 answers), Nov 24 to 28, 2026, each in a fresh session (ChatGPT signed out; Perplexity Free plan, Search mode). Each cited page was given one page type by hand using the site and URL path. Product names and URLs were removed before release, so Set B can't be used to rank any tool. Gemini was not included in Set B. Source file: the team's citation-type dataset "AI Answer Citation Types for Customer Research Questions (Nov 2026)".</li>
+</ul>
+<h3>How answers were coded (Set A)</h3>
+<ul>
+<li><b>Research tool:</b> software built mainly for customer or user research: interview platforms, user-testing tools, research repositories, research panels and recruitment, and win/loss research tools. A tool counts if it is named in the answer text (including in passing or in a table) or shown as a source chip.</li>
+<li><b>Not counted as research tools:</b> calendar, video-call, document and spreadsheet apps, general AI assistants, meeting recorders and note-takers, sales-call software, churn-management software, survey and form builders, and product analytics. These are listed as "other tools".</li>
+<li><b>Question type:</b> "asks for a tool" for the five questions that ask for a tool, a free plan or an MCP server (AP01, AP03, AP04, AP07, AP09); "how-to" for the other five (AP02, AP05, AP06, AP08, AP10).</li>
+<li>Coding was done by one person and checked by script against the recorded tool lists. The full per-answer coding is in the CSV.</li>
+</ul>
+<h3>Sensitivity</h3>
+<table><tr><th>Rule</th><th>Answers naming none (of 30)</th></tr>
+<tr><td>No research tool (the headline rule)</td><td>12</td></tr>
+<tr><td>No research tool and no survey, form or analytics tool either</td><td>11</td></tr>
+<tr><td>No tool of any kind</td><td>8</td></tr></table>
+<h3>Limitations</h3>
+<ul>
+<li>Small samples: 30 and 91 answers, one run per question per assistant in Set A. AI answers change from day to day and from account to account, so a rerun could differ.</li>
+<li>Set A and Set B were collected on different dates, with different assistants (Gemini only in Set A), and are not combined in any figure.</li>
+<li>The questions were written by the publisher, who sells a customer-interview tool, and cover one topic. They are not a random sample of questions people ask.</li>
+<li>The Set A run also recorded whether the publisher's own product was named. Those fields are excluded from this report, its charts and its CSV, and they do not change any figure here, because every answer that named it also named other research tools.</li>
+<li>Two Perplexity answers (AP06 and AP10) were only partly read in full; for AP10, the first part of the answer was read and the rest was scanned only for the publisher's product. If those answers named a tool later in the text, the "named no tool" counts would be lower.</li>
+<li>Whether a tool is a "research tool" is a judgment. The sensitivity table shows how the count moves under other rules.</li>
+<li>Page types in Set B were assigned by hand from the site and URL; some boundary calls (for example an agency blog versus a company blog) could be argued either way.</li>
+<li>This report measures what assistants named and cited. It says nothing about whether the answers were correct or useful.</li>
+</ul>
+<h3>Data</h3>
+<ul>
+<li><a href="ai-answer-gap.csv">ai-answer-gap.csv</a>: Set A, one row per answer, with coding.</li>
+<li><a href="ai-answer-gap-citations.csv">ai-answer-gap-citations.csv</a>: Set B, one row per answer, citation counts by page group.</li>
+</ul>
+</div>
+
+<footer>Published by the team behind Frank AI Researcher, a voice-first AI customer interview tool from Prelaunch.com. <a href="https://hifrank.ai/?utm_source=report&amp;utm_medium=web&amp;utm_campaign=ai-answer-gap">hifrank.ai</a></footer>
+</main>
+<p style="max-width:820px;margin:0 auto;padding:0 20px 40px;color:#5b6472;font-size:.92rem">Related: <a href="https://nar-vardanyan.github.io/frank-mcp/ai-index/recommendation-index/2026-12-03/">Which tools do AI assistants recommend for customer interviews? (Dec 3 panel)</a> &middot; <a href="https://nar-vardanyan.github.io/frank-mcp/">All docs</a></p>
+</body></html>

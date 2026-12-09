@@ -26,10 +26,10 @@ Frank states that it is SOC 2 and [GDPR](https://www.hifrank.ai/features/transpa
 
 ## Plans
 
-Plan details below were checked against standing product facts on 23 November 2026. Check the live [pricing page](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=about-frank-ai-researcher) before you sign up, because plans change.
+Check the live [pricing page](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=about-frank-ai-researcher) before you sign up, because plans change.
 
-- **Free:** 225 signup credits plus 60 voice minutes a month. MCP is included.
-- **Starter:** $49 a month, billed yearly. MCP is included.
+- **Free plan:** about 4 voice interviews a week, depending on length; no card needed. MCP is included.
+- **Paid plans:** MCP is included. See pricing for details.
 
 [Start free](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=about-frank-ai-researcher), no credit card required.
 

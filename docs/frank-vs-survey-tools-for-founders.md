@@ -82,7 +82,7 @@ Participants join from a shareable link or a website widget. Every interview is 
 
 [MCP](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders), so you can draft a study and read transcripts from an AI assistant. Works with ChatGPT, Claude, Grok and Muse. Setup is in the [Frank MCP connector docs](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders).
 
-As of 24 November 2026, the Free plan includes 225 signup credits plus 60 voice minutes a month (10-minute max per interview), and Starter is $49 a month when billed yearly. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders). Check that page before you buy; plan details change.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders) for details.
 
 Use Frank when the decision needs "why" from customers you can already invite. Use a survey (or analytics) when the decision needs a comparable number. Use both when you need the reason and the scale.
 

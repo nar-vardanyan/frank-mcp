@@ -1,0 +1,73 @@
+{
+ "by_type": {
+  "asks_for_a_tool": {
+   "yes": 15,
+   "no": 0
+  },
+  "how_to": {
+   "yes": 3,
+   "no": 12
+  }
+ },
+ "by_engine": {
+  "ChatGPT": {
+   "research": 5,
+   "only_other": 4,
+   "none": 1
+  },
+  "Gemini": {
+   "research": 7,
+   "only_other": 0,
+   "none": 3
+  },
+  "Perplexity": {
+   "research": 6,
+   "only_other": 0,
+   "none": 4
+  }
+ },
+ "citations": {
+  "ChatGPT": {
+   "Software companies' own pages": 136,
+   "Independent listicles, reviews, news": 2,
+   "Other (agency blogs, directories, forums, code, education, community, unlabelled)": 17,
+   "_n_answers": 50,
+   "_no_sources": 17
+  },
+  "Perplexity": {
+   "Software companies' own pages": 375,
+   "Independent listicles, reviews, news": 46,
+   "Other (agency blogs, directories, forums, code, education, community, unlabelled)": 67,
+   "_n_answers": 41,
+   "_no_sources": 0
+  },
+  "All": {
+   "Software companies' own pages": 511,
+   "Independent listicles, reviews, news": 48,
+   "Other (agency blogs, directories, forums, code, education, community, unlabelled)": 84,
+   "_n_answers": 91,
+   "_no_sources": 17
+  }
+ },
+ "chatgpt_how_no_sources": [
+  15,
+  20
+ ],
+ "chatgpt_tool_no_sources": [
+  2,
+  30
+ ],
+ "chatgpt_indep_answers": 1,
+ "pplx_indep_answers": 26,
+ "dates": [
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28"
+ ],
+ "engine_counts": {
+  "ChatGPT": 50,
+  "Perplexity": 41
+ }
+}

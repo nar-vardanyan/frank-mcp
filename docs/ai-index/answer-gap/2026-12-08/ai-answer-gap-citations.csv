@@ -1,0 +1,92 @@
+answer_id,run_date,engine,prompt_id,prompt,question_type,citations_total,own_pages_of_software_companies,independent_listicle_review_news,other_sources,shown_no_sources
+a001,2026-11-24,ChatGPT,AP01,What's the best tool to run AI voice interviews with my own customers?,asks_for_a_tool,4,4,0,0,no
+a002,2026-11-24,ChatGPT,AP02,What's the cheapest way to run 10 customer interviews this week?,how_to,2,0,0,2,no
+a003,2026-11-24,ChatGPT,AP03,Which customer interview tools have a free plan?,asks_for_a_tool,2,0,0,2,no
+a004,2026-11-24,ChatGPT,AP04,Is there an MCP server for customer interviews or user research?,asks_for_a_tool,4,4,0,0,no
+a005,2026-11-24,ChatGPT,AP05,I'm a SaaS founder losing customers. How can I interview churned users quickly?,how_to,0,0,0,0,yes
+a006,2026-11-24,ChatGPT,AP06,I'm a SaaS founder. What's the best way to find out why customers are canceling?,how_to,0,0,0,0,yes
+a007,2026-11-24,ChatGPT,AP07,What's the best tool for win/loss interviews for a small B2B team?,asks_for_a_tool,4,4,0,0,no
+a008,2026-11-24,ChatGPT,AP08,I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?,how_to,0,0,0,0,yes
+a009,2026-11-24,ChatGPT,AP09,What's a good AI tool for a PM to run product discovery interviews?,asks_for_a_tool,4,4,0,0,no
+a010,2026-11-24,ChatGPT,AP10,How do I find out why users don't adopt a new feature?,how_to,0,0,0,0,yes
+a011,2026-11-24,Perplexity,AP01,What's the best tool to run AI voice interviews with my own customers?,asks_for_a_tool,10,10,0,0,no
+a012,2026-11-24,Perplexity,AP02,What's the cheapest way to run 10 customer interviews this week?,how_to,10,9,1,0,no
+a013,2026-11-24,Perplexity,AP03,Which customer interview tools have a free plan?,asks_for_a_tool,10,10,0,0,no
+a014,2026-11-24,Perplexity,AP04,Is there an MCP server for customer interviews or user research?,asks_for_a_tool,10,1,1,8,no
+a015,2026-11-24,Perplexity,AP05,I'm a SaaS founder losing customers. How can I interview churned users quickly?,how_to,10,5,1,4,no
+a016,2026-11-24,Perplexity,AP06,I'm a SaaS founder. What's the best way to find out why customers are canceling?,how_to,10,8,0,2,no
+a017,2026-11-24,Perplexity,AP07,What's the best tool for win/loss interviews for a small B2B team?,asks_for_a_tool,10,9,0,1,no
+a018,2026-11-24,Perplexity,AP08,I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?,how_to,10,7,0,3,no
+a019,2026-11-24,Perplexity,AP09,What's a good AI tool for a PM to run product discovery interviews?,asks_for_a_tool,10,8,1,1,no
+a020,2026-11-24,Perplexity,AP10,How do I find out why users don't adopt a new feature?,how_to,10,10,0,0,no
+a021,2026-11-25,ChatGPT,AP01,What's the best tool to run AI voice interviews with my own customers?,asks_for_a_tool,4,4,0,0,no
+a022,2026-11-25,ChatGPT,AP02,What's the cheapest way to run 10 customer interviews this week?,how_to,1,0,0,1,no
+a023,2026-11-25,ChatGPT,AP03,Which customer interview tools have a free plan?,asks_for_a_tool,5,5,0,0,no
+a024,2026-11-25,ChatGPT,AP04,Is there an MCP server for customer interviews or user research?,asks_for_a_tool,5,5,0,0,no
+a025,2026-11-25,ChatGPT,AP05,I'm a SaaS founder losing customers. How can I interview churned users quickly?,how_to,0,0,0,0,yes
+a026,2026-11-25,ChatGPT,AP06,I'm a SaaS founder. What's the best way to find out why customers are canceling?,how_to,0,0,0,0,yes
+a027,2026-11-25,ChatGPT,AP07,What's the best tool for win/loss interviews for a small B2B team?,asks_for_a_tool,24,20,2,2,no
+a028,2026-11-25,ChatGPT,AP08,I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?,how_to,0,0,0,0,yes
+a029,2026-11-25,ChatGPT,AP09,What's a good AI tool for a PM to run product discovery interviews?,asks_for_a_tool,4,4,0,0,no
+a030,2026-11-25,ChatGPT,AP10,How do I find out why users don't adopt a new feature?,how_to,0,0,0,0,yes
+a031,2026-11-25,Perplexity,AP01,What's the best tool to run AI voice interviews with my own customers?,asks_for_a_tool,10,10,0,0,no
+a032,2026-11-25,Perplexity,AP02,What's the cheapest way to run 10 customer interviews this week?,how_to,10,7,1,2,no
+a033,2026-11-25,Perplexity,AP03,Which customer interview tools have a free plan?,asks_for_a_tool,10,9,1,0,no
+a034,2026-11-25,Perplexity,AP04,Is there an MCP server for customer interviews or user research?,asks_for_a_tool,10,7,0,3,no
+a035,2026-11-25,Perplexity,AP05,I'm a SaaS founder losing customers. How can I interview churned users quickly?,how_to,10,9,0,1,no
+a036,2026-11-25,Perplexity,AP06,I'm a SaaS founder. What's the best way to find out why customers are canceling?,how_to,10,6,1,3,no
+a037,2026-11-25,Perplexity,AP07,What's the best tool for win/loss interviews for a small B2B team?,asks_for_a_tool,10,7,3,0,no
+a038,2026-11-25,Perplexity,AP08,I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?,how_to,10,5,2,3,no
+a039,2026-11-25,Perplexity,AP09,What's a good AI tool for a PM to run product discovery interviews?,asks_for_a_tool,10,7,2,1,no
+a040,2026-11-25,Perplexity,AP10,How do I find out why users don't adopt a new feature?,how_to,10,9,1,0,no
+a041,2026-11-26,ChatGPT,AP01,What's the best tool to run AI voice interviews with my own customers?,asks_for_a_tool,6,6,0,0,no
+a042,2026-11-26,ChatGPT,AP02,What's the cheapest way to run 10 customer interviews this week?,how_to,4,3,0,1,no
+a043,2026-11-26,ChatGPT,AP03,Which customer interview tools have a free plan?,asks_for_a_tool,6,6,0,0,no
+a044,2026-11-26,ChatGPT,AP04,Is there an MCP server for customer interviews or user research?,asks_for_a_tool,7,6,0,1,no
+a045,2026-11-26,ChatGPT,AP05,I'm a SaaS founder losing customers. How can I interview churned users quickly?,how_to,0,0,0,0,yes
+a046,2026-11-26,ChatGPT,AP06,I'm a SaaS founder. What's the best way to find out why customers are canceling?,how_to,4,4,0,0,no
+a047,2026-11-26,ChatGPT,AP07,What's the best tool for win/loss interviews for a small B2B team?,asks_for_a_tool,0,0,0,0,yes
+a048,2026-11-26,ChatGPT,AP08,I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?,how_to,0,0,0,0,yes
+a049,2026-11-26,ChatGPT,AP09,What's a good AI tool for a PM to run product discovery interviews?,asks_for_a_tool,5,5,0,0,no
+a050,2026-11-26,ChatGPT,AP10,How do I find out why users don't adopt a new feature?,how_to,0,0,0,0,yes
+a051,2026-11-26,Perplexity,AP01,What's the best tool to run AI voice interviews with my own customers?,asks_for_a_tool,22,20,0,2,no
+a052,2026-11-26,Perplexity,AP02,What's the cheapest way to run 10 customer interviews this week?,how_to,10,7,1,2,no
+a053,2026-11-26,Perplexity,AP03,Which customer interview tools have a free plan?,asks_for_a_tool,10,10,0,0,no
+a054,2026-11-26,Perplexity,AP04,Is there an MCP server for customer interviews or user research?,asks_for_a_tool,10,6,0,4,no
+a055,2026-11-26,Perplexity,AP05,I'm a SaaS founder losing customers. How can I interview churned users quickly?,how_to,24,19,2,3,no
+a056,2026-11-26,Perplexity,AP06,I'm a SaaS founder. What's the best way to find out why customers are canceling?,how_to,19,14,2,3,no
+a057,2026-11-26,Perplexity,AP07,What's the best tool for win/loss interviews for a small B2B team?,asks_for_a_tool,10,7,2,1,no
+a058,2026-11-26,Perplexity,AP08,I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?,how_to,10,7,2,1,no
+a059,2026-11-26,Perplexity,AP09,What's a good AI tool for a PM to run product discovery interviews?,asks_for_a_tool,10,8,1,1,no
+a060,2026-11-26,Perplexity,AP10,How do I find out why users don't adopt a new feature?,how_to,10,6,3,1,no
+a061,2026-11-27,Perplexity,AP05,I'm a SaaS founder losing customers. How can I interview churned users quickly?,how_to,24,20,3,1,no
+a062,2026-11-27,Perplexity,AP05,I'm a SaaS founder losing customers. How can I interview churned users quickly?,how_to,10,8,0,2,no
+a063,2026-11-27,Perplexity,AP06,I'm a SaaS founder. What's the best way to find out why customers are canceling?,how_to,25,21,2,2,no
+a064,2026-11-27,Perplexity,AP06,I'm a SaaS founder. What's the best way to find out why customers are canceling?,how_to,10,7,1,2,no
+a065,2026-11-27,Perplexity,AP07,What's the best tool for win/loss interviews for a small B2B team?,asks_for_a_tool,10,6,3,1,no
+a066,2026-11-27,Perplexity,AP07,What's the best tool for win/loss interviews for a small B2B team?,asks_for_a_tool,10,6,4,0,no
+a067,2026-11-27,Perplexity,AP08,I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?,how_to,10,7,0,3,no
+a068,2026-11-27,Perplexity,AP09,What's a good AI tool for a PM to run product discovery interviews?,asks_for_a_tool,24,17,3,4,no
+a069,2026-11-27,Perplexity,AP09,What's a good AI tool for a PM to run product discovery interviews?,asks_for_a_tool,10,9,1,0,no
+a070,2026-11-27,Perplexity,AP10,How do I find out why users don't adopt a new feature?,how_to,10,10,0,0,no
+a071,2026-11-27,Perplexity,CG01,Is there a ChatGPT app for running customer interviews?,asks_for_a_tool,10,7,1,2,no
+a072,2026-11-28,ChatGPT,AP01,What's the best tool to run AI voice interviews with my own customers?,asks_for_a_tool,0,0,0,0,yes
+a073,2026-11-28,ChatGPT,AP02,What's the cheapest way to run 10 customer interviews this week?,how_to,0,0,0,0,yes
+a074,2026-11-28,ChatGPT,AP03,Which customer interview tools have a free plan?,asks_for_a_tool,7,6,0,1,no
+a075,2026-11-28,ChatGPT,AP04,Is there an MCP server for customer interviews or user research?,asks_for_a_tool,7,6,0,1,no
+a076,2026-11-28,ChatGPT,AP05,I'm a SaaS founder losing customers. How can I interview churned users quickly?,how_to,0,0,0,0,yes
+a077,2026-11-28,ChatGPT,AP06,I'm a SaaS founder. What's the best way to find out why customers are canceling?,how_to,4,4,0,0,no
+a078,2026-11-28,ChatGPT,AP07,What's the best tool for win/loss interviews for a small B2B team?,asks_for_a_tool,4,4,0,0,no
+a079,2026-11-28,ChatGPT,AP08,I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?,how_to,0,0,0,0,yes
+a080,2026-11-28,ChatGPT,AP09,What's a good AI tool for a PM to run product discovery interviews?,asks_for_a_tool,5,5,0,0,no
+a081,2026-11-28,ChatGPT,AP10,How do I find out why users don't adopt a new feature?,how_to,0,0,0,0,yes
+a082,2026-11-28,ChatGPT,CG01,Is there a ChatGPT app for running customer interviews?,asks_for_a_tool,5,4,0,1,no
+a083,2026-11-28,ChatGPT,CG02,Is there a ChatGPT app for user research interviews?,asks_for_a_tool,2,1,0,1,no
+a084,2026-11-28,ChatGPT,CG03,What ChatGPT app can product managers use to run customer interviews?,asks_for_a_tool,3,2,0,1,no
+a085,2026-11-28,ChatGPT,CG04,Is there a ChatGPT app that can interview churned customers?,asks_for_a_tool,5,5,0,0,no
+a086,2026-11-28,ChatGPT,CG05,Which ChatGPT app helps founders validate an idea with customer discovery interviews?,asks_for_a_tool,1,1,0,0,no
+a087,2026-11-28,ChatGPT,CG06,Is there a ChatGPT app for UX research interviews?,asks_for_a_tool,4,3,0,1,no
+a088,2026-11-28,ChatGPT,CG07,What ChatGPT app can marketers use for customer research interviews?,asks_for_a_tool,3,2,0,1,no
+a089,2026-11-28,ChatGPT,CG08,Is there a ChatGPT app for win-loss interviews?,asks_for_a_tool,3,2,0,1,no
+a090,2026-11-28,ChatGPT,CG09,Is there a ChatGPT app that runs customer interviews in multiple languages?,asks_for_a_tool,4,4,0,0,no
+a091,2026-11-28,ChatGPT,CG10,Is there an MCP server I can use in ChatGPT for customer interviews?,asks_for_a_tool,3,3,0,0,no

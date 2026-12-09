@@ -16,12 +16,7 @@ A cancellation survey is still useful for counting reasons. Interviews are for t
 
 ## Pricing and setup
 
-As of 24 November 2026:
-
-- **Free:** 225 signup credits plus 60 voice minutes a month (10-minute max per interview). No credit card required.
-- **Starter:** $49/mo billed as $590/year, or $59/mo billed monthly. Includes 120 voice minutes a month and a 20-minute max interview length.
-- **Growth:** $166/mo billed as $1,990/year, or $199/mo billed monthly. Includes 450 voice minutes a month, a 20-minute max interview length, and 30-day credit rollover on unused credits.
-- **Business:** $312/mo billed as $3,750/year, or $375/mo billed monthly. Includes 950 voice minutes a month, a 30-minute max interview length, and 30-day credit rollover on unused credits.
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Paid plans and their interview lengths are on the [pricing page](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=churn-interviews).
 
 Paid plans have no free trial; the Free plan is the way to try Frank. Cancel anytime. Your plan stays active until the end of the period you've paid for, and there's no refund for the unused time.
 

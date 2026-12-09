@@ -29,7 +29,7 @@ For a direct comparison of formats, see [AI customer interviews vs surveys](ai-c
 
 A focus group needs a facilitator, a time slot that suits 6 to 9 people, and usually an incentive for each one. Live interviews cost your own time for every call.
 
-Async voice interviews cost the tool plus any thank-you you choose to offer. Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. With 10-minute interviews, that covers about six a month. For more interviews, Frank's paid plans start at $49 a month billed annually ($59 monthly); see [pricing](https://www.hifrank.ai/pricing?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=focus-group-alternatives-for-startups).
+Async voice interviews cost the tool plus any thank-you you choose to offer. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. For more interviews, see [pricing](https://www.hifrank.ai/pricing?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=focus-group-alternatives-for-startups).
 
 ## Step by step: 20 voice interviews with your own customers this week
 
@@ -88,11 +88,11 @@ With Frank AI Researcher you invite your own customers by link or website widget
 
 ### Can I run focus group alternatives for free?
 
-Yes. Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required.
+Yes. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
 
 ## Sources and notes
 
 - Nielsen Norman Group, "Focus Groups 101" (definition, 1 to 2 hours, 6 to 9 people; limitations; contexts to avoid; Sarah Gibbons paraphrase): https://www.nngroup.com/articles/focus-groups-definition/
 - Nielsen Norman Group, "Groupthink in UX Work": https://www.nngroup.com/articles/groupthink-in-ux/
-- Frank pricing (Starter $49/mo billed annually or $59 monthly) from https://www.hifrank.ai/pricing, read Nov 29, 2026.
+- Frank pricing: https://www.hifrank.ai/pricing
 - "Time to first results" and the 60 to 80 invite estimate are labelled rough guidance, not sourced statistics.

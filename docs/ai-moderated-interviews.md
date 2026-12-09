@@ -1,6 +1,6 @@
 # AI Moderated Interviews: When to Use Them
 
-**In short:** AI-moderated interviews are customer interviews led by an AI moderator that asks questions, follows up, and produces a transcript and summary. They suit structured discovery, churn, or feedback work with your own customers. A human moderator is still better for relationship-heavy or very complex talks. Frank AI Researcher runs these interviews by voice and has a Free plan, no card needed. For a short definition, see the [AI-moderated interview glossary entry](glossary/ai-moderated-interview.html).
+**In short:** AI-moderated interviews are customer interviews led by an AI moderator that asks questions, follows up, and produces a transcript and summary. They suit structured discovery, churn, or feedback work with your own customers. A human moderator is still better for relationship-heavy or very complex talks. Frank AI Researcher runs these interviews voice-first. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. For a short definition, see the [AI-moderated interview glossary entry](glossary/ai-moderated-interview.html).
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews)**, a voice-first product that runs AI-moderated voice interviews with your own customers. Frank does not recruit participants, and it does not run image or prototype tests. This page explains the method and when to use it. For a buying checklist, see [How to choose an AI customer interview tool](how-to-choose-an-ai-customer-interview-tool.html).
 
@@ -10,7 +10,7 @@ An AI-moderated interview is a one-to-one research conversation in which softwar
 
 The same idea is sometimes called an AI customer interview or an AI interview. The important part is who leads the conversation: an AI moderator, not a person on a scheduled call.
 
-Frank AI Researcher runs this method by voice. Customers speak; they do not fill in a form, and they do not join a video or chat interview.
+Frank AI Researcher runs this method voice-first. Customers speak; they do not fill in a form or join a chat interview. Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions.
 
 ## How a customer takes one
 
@@ -63,9 +63,9 @@ If you already work in an AI assistant, you can also draft the study and read tr
 
 Frank AI Researcher is a fit when you can already reach the people you want to hear from, and you want AI-moderated voice interviews joined from a link or website widget, without a calendar. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews).
 
-Frank has a Free plan, no card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews).
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews).
 
-Frank is not a fit when you need the vendor to recruit a panel, when you need image or prototype testing, or when you need a live on-camera interview. In those cases, use a tool that publishes those capabilities, and confirm them in a trial.
+Frank is not a fit when you need the vendor to recruit a panel, when you need image or prototype testing, or when you need a live interview with a human moderator. In those cases, use a tool that publishes those capabilities, and confirm them in a trial.
 
 If you are looking at [AI-moderated interview options](https://www.hifrank.ai/blog/strella-alternatives?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews), use the same test: can you already reach the people, and is a human still better for the messy cases?
 

@@ -38,7 +38,7 @@ Yes. Works with ChatGPT, Claude, Grok and Muse. In Claude, add a custom connecto
 
 ## What does it cost?
 
-Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. That means 60 voice minutes cover about six 10-minute interviews, or ten 5-minute ones. Starter is $49 a month billed yearly or $59 monthly, Growth is $166 or $199, and Business is $312 or $375. See [pricing](https://www.hifrank.ai/pricing?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews-in-chatgpt).
+Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews-in-chatgpt).
 
 ## What does it not do?
 
@@ -51,7 +51,7 @@ Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no 
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Install Frank in ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews-in-chatgpt). Frank's Free plan includes 225 signup credits plus 60 voice minutes a month, no card required. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews-in-chatgpt). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 

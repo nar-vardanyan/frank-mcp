@@ -74,7 +74,7 @@ From Frank, list the themes in my [study name] study. For each theme give two ex
 
 - **No usability, prototype or image tests.** Frank runs voice interviews only.
 - **No participant recruiting or panel.** You invite your own users.
-- **No video, WhatsApp or text chat interviews.**
+- **No text chat interviews.** Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions.
 - **No repository for old research.** Frank collects new interviews.
 
 ## Get started

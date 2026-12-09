@@ -47,6 +47,7 @@ Direct answers about using Frank AI Researcher as an app in ChatGPT. Start with 
 - [ChatGPT for UX Research Interviews: Run Them by Voice with Frank](chatgpt-for-ux-research-interviews.md): What ChatGPT does alone for UX research, what Frank adds, a starter prompt, and when not to use it.
 - [ChatGPT Connector for Customer Research: What to Check Before You Connect One](chatgpt-connector-for-customer-research.md): Six-point checklist for choosing a ChatGPT connector for customer research, with Frank as a worked example.
 - [ChatGPT Apps for Customer Interviews: 10 Questions Answered](chatgpt-app-for-customer-interviews-faq.md): The ten ChatGPT-app questions people ask, each as an exact-wording H2 with a short answer for Frank and a link to the full page.
+- [My custom GPT for customer interviews is retiring. What should I use instead?](customer-interview-custom-gpt-retiring.md): OpenAI retires custom GPTs on Dec 11, 2026. Where each kind of interview GPT can go, and how to run real voice interviews from ChatGPT with Frank AI Researcher.
 - [ChatGPT app for startups checking product-market fit](chatgpt-app-for-startups-product-market-fit.md): For startups with early users: pair the Sean Ellis question with voice interviews drafted in ChatGPT, compare very and somewhat disappointed users, and read who already needs the product.
 - [ChatGPT app for multilingual customer interviews](chatgpt-app-for-multilingual-customer-interviews.md): For multilingual research: draft one core guide in ChatGPT, adapt it with native speakers, invite customers in their own language, and compare markets against original-language quotes.
 
@@ -134,6 +135,7 @@ Copy-paste ChatGPT prompts to plan a study, write the guide and invite, and anal
 
 ## AI answer data
 
+- [AI Answer Gap: what AI assistants say when you ask how to research customers (Dec 2026 data)](ai-index/answer-gap/2026-12-08/): In 12 of 30 AI answers to customer-research questions, no customer-research tool was named. Charts, method and CSVs
 - [Which tools do AI assistants recommend for customer interviews? (Dec 3, 2026 data)](ai-index/recommendation-index/2026-12-03/): 30 answers from ChatGPT, Perplexity and Gemini to 10 customer-interview questions, with the tools named, the sources cited and raw counts
 
 ## Use cases
