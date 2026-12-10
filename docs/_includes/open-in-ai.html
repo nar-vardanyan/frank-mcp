@@ -1,0 +1,19 @@
+{% comment %}
+  "Open in ChatGPT" and "Open in Claude" buttons for selected docs pages.
+  Prompts live in _data/open_in_ai.yml keyed by page.path, so the markdown
+  sources stay front-matter-free. Rendered by _layouts/default.html only
+  when the page has an entry. Links go through go/chatgpt.html and
+  go/claude.html, which only ever redirect to chatgpt.com and claude.ai.
+{% endcomment %}
+{% assign oia = site.data.open_in_ai[page.path] %}
+{% if oia %}
+{% assign oia_utm = 'utm_source=github-pages&utm_medium=referral&utm_campaign=open-in-ai&utm_content=' | append: oia.slug %}
+<aside class="docs-open-in-ai" aria-label="Open this page in ChatGPT or Claude">
+  <p class="docs-open-in-ai-lead">Ask an assistant to apply this page to your own customers:</p>
+  <p class="docs-open-in-ai-buttons">
+    <a class="docs-open-in-ai-btn" rel="nofollow noopener" href="{{ '/go/chatgpt.html' | relative_url }}?{{ oia_utm }}&amp;q={{ oia.chatgpt | url_encode }}">Open in ChatGPT</a>
+    <a class="docs-open-in-ai-btn" rel="nofollow noopener" href="{{ '/go/claude.html' | relative_url }}?{{ oia_utm }}&amp;q={{ oia.claude | url_encode }}">Open in Claude</a>
+  </p>
+  <p class="docs-open-in-ai-note">The prompt opens in a new chat so you can read it first. Signed out, ChatGPT may send it right away.</p>
+</aside>
+{% endif %}
