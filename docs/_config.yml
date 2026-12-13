@@ -594,6 +594,18 @@ defaults:
       description: "How to add Frank AI Researcher to ChatGPT from the app listing or as a custom MCP server, check that it works, fix common problems, and remove access."
       schema_page: true
   - scope:
+      path: add-frank-to-grok-bot.md
+    values:
+      seo_title: "Add Frank AI Researcher to Grok Bot: Add, Check and Remove Access"
+      description: "How to add Frank AI Researcher to Grok Bot as a custom MCP connector, check that it works, fix common problems, and remove access."
+      schema_page: true
+  - scope:
+      path: add-frank-to-muse.md
+    values:
+      seo_title: "Add Frank AI Researcher to Muse: Add, Check and Remove Access"
+      description: "How to add Frank AI Researcher to Muse as a custom connector, check that it works, fix common problems, and remove access."
+      schema_page: true
+  - scope:
       path: mcp-server-for-customer-interviews-in-chatgpt.md
     values:
       seo_title: "MCP Server for Customer Interviews in ChatGPT: Frank AI Researcher"
