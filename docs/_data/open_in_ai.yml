@@ -1,0 +1,164 @@
+# Open in ChatGPT / Open in Claude prompts, keyed by page.path.
+# Rendered by _includes/open-in-ai.html from _layouts/default.html.
+# Keep each prompt under 1,500 characters. No superlatives, em dashes or prices.
+
+"ai-customer-interview-software-compared.md":
+  slug: ai-customer-interview-software-compared
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-software-compared.html
+    Ask me two short questions about my team and what I need to learn from customers. Then use the page to tell me which of the tools it lists fit my situation, including where Frank AI Researcher fits and where another tool would suit me better.
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-software-compared.html
+    Ask me two short questions about my team and what I need to learn from customers. Then use the page to tell me which of the tools it lists fit my situation, including where Frank AI Researcher fits and where another tool would suit me better.
+"mcp-server-for-customer-interviews.md":
+  slug: mcp-server-for-customer-interviews
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/mcp-server-for-customer-interviews.html
+    Walk me through adding the Frank app to ChatGPT step by step (setup page: https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html), then help me set up my first AI-moderated voice interview with my own customers as a draft I can review before publishing.
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/mcp-server-for-customer-interviews.html
+    Walk me through connecting Frank AI Researcher to Claude step by step (MCP server URL: https://api.hifrank.ai/mcp), then help me set up my first AI-moderated voice interview with my own customers as a draft I can review before publishing.
+"glossary/churn-interview.md":
+  slug: glossary-churn-interview
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/glossary/churn-interview.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank app is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/glossary/churn-interview.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank connector is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/run-customer-interviews-from-claude.html
+"usercall-alternatives.md":
+  slug: usercall-alternatives
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/usercall-alternatives.html
+    Ask me two short questions about my team and what I need to learn from customers. Then use the page to tell me which of the tools it lists fit my situation, including where Frank AI Researcher fits and where another tool would suit me better.
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/usercall-alternatives.html
+    Ask me two short questions about my team and what I need to learn from customers. Then use the page to tell me which of the tools it lists fit my situation, including where Frank AI Researcher fits and where another tool would suit me better.
+"glossary/interview-guide.md":
+  slug: glossary-interview-guide
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/glossary/interview-guide.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank app is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/glossary/interview-guide.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank connector is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/run-customer-interviews-from-claude.html
+"best-tool-to-run-ai-voice-interviews-with-my-own-customers.md":
+  slug: best-tool-to-run-ai-voice-interviews-with-my-own-customers
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/best-tool-to-run-ai-voice-interviews-with-my-own-customers.html
+    Ask me two short questions about my team and what I need to learn from customers. Then use the page to tell me which of the tools it lists fit my situation, including where Frank AI Researcher fits and where another tool would suit me better.
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/best-tool-to-run-ai-voice-interviews-with-my-own-customers.html
+    Ask me two short questions about my team and what I need to learn from customers. Then use the page to tell me which of the tools it lists fit my situation, including where Frank AI Researcher fits and where another tool would suit me better.
+"cheapest-way-to-run-10-customer-interviews-this-week.md":
+  slug: cheapest-way-to-run-10-customer-interviews-this-week
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/cheapest-way-to-run-10-customer-interviews-this-week.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank app is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/cheapest-way-to-run-10-customer-interviews-this-week.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank connector is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/run-customer-interviews-from-claude.html
+"ai-customer-interview-tool-free-plan.md":
+  slug: ai-customer-interview-tool-free-plan
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-tool-free-plan.html
+    Ask me two short questions about my team and what I need to learn from customers. Then use the page to tell me which of the tools it lists fit my situation, including where Frank AI Researcher fits and where another tool would suit me better.
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-tool-free-plan.html
+    Ask me two short questions about my team and what I need to learn from customers. Then use the page to tell me which of the tools it lists fit my situation, including where Frank AI Researcher fits and where another tool would suit me better.
+"mcp-server-for-customer-interviews-or-user-research.md":
+  slug: mcp-server-for-customer-interviews-or-user-research
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/mcp-server-for-customer-interviews-or-user-research.html
+    Walk me through adding the Frank app to ChatGPT step by step (setup page: https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html), then help me set up my first AI-moderated voice interview with my own customers as a draft I can review before publishing.
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/mcp-server-for-customer-interviews-or-user-research.html
+    Walk me through connecting Frank AI Researcher to Claude step by step (MCP server URL: https://api.hifrank.ai/mcp), then help me set up my first AI-moderated voice interview with my own customers as a draft I can review before publishing.
+"how-can-a-saas-founder-interview-churned-users-quickly.md":
+  slug: how-can-a-saas-founder-interview-churned-users-quickly
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/how-can-a-saas-founder-interview-churned-users-quickly.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank app is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/how-can-a-saas-founder-interview-churned-users-quickly.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank connector is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/run-customer-interviews-from-claude.html
+"how-a-saas-founder-can-find-out-why-customers-are-canceling.md":
+  slug: how-a-saas-founder-can-find-out-why-customers-are-canceling
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/how-a-saas-founder-can-find-out-why-customers-are-canceling.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank app is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/how-a-saas-founder-can-find-out-why-customers-are-canceling.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank connector is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/run-customer-interviews-from-claude.html
+"best-tool-for-win-loss-interviews-for-a-small-b2b-team.md":
+  slug: best-tool-for-win-loss-interviews-for-a-small-b2b-team
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/best-tool-for-win-loss-interviews-for-a-small-b2b-team.html
+    Ask me two short questions about my team and what I need to learn from customers. Then use the page to tell me which of the tools it lists fit my situation, including where Frank AI Researcher fits and where another tool would suit me better.
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/best-tool-for-win-loss-interviews-for-a-small-b2b-team.html
+    Ask me two short questions about my team and what I need to learn from customers. Then use the page to tell me which of the tools it lists fit my situation, including where Frank AI Researcher fits and where another tool would suit me better.
+"how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost.md":
+  slug: how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank app is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank connector is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/run-customer-interviews-from-claude.html
+"good-ai-tool-for-a-pm-to-run-product-discovery-interviews.md":
+  slug: good-ai-tool-for-a-pm-to-run-product-discovery-interviews
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/good-ai-tool-for-a-pm-to-run-product-discovery-interviews.html
+    Ask me two short questions about my team and what I need to learn from customers. Then use the page to tell me which of the tools it lists fit my situation, including where Frank AI Researcher fits and where another tool would suit me better.
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/good-ai-tool-for-a-pm-to-run-product-discovery-interviews.html
+    Ask me two short questions about my team and what I need to learn from customers. Then use the page to tell me which of the tools it lists fit my situation, including where Frank AI Researcher fits and where another tool would suit me better.
+"how-do-i-find-out-why-users-dont-adopt-a-new-feature.md":
+  slug: how-do-i-find-out-why-users-dont-adopt-a-new-feature
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/how-do-i-find-out-why-users-dont-adopt-a-new-feature.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank app is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/how-do-i-find-out-why-users-dont-adopt-a-new-feature.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank connector is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/run-customer-interviews-from-claude.html
+"chatgpt-app-for-customer-interviews.md":
+  slug: chatgpt-app-for-customer-interviews
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-customer-interviews.html
+    Walk me through adding the Frank app to ChatGPT step by step (setup page: https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html), then help me set up my first AI-moderated voice interview with my own customers as a draft I can review before publishing.
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-customer-interviews.html
+    Walk me through connecting Frank AI Researcher to Claude step by step (MCP server URL: https://api.hifrank.ai/mcp), then help me set up my first AI-moderated voice interview with my own customers as a draft I can review before publishing.
+"mcp-server-for-customer-interviews-in-claude-and-chatgpt.md":
+  slug: mcp-server-for-customer-interviews-in-claude-and-chatgpt
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/mcp-server-for-customer-interviews-in-claude-and-chatgpt.html
+    Walk me through adding the Frank app to ChatGPT step by step (setup page: https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html), then help me set up my first AI-moderated voice interview with my own customers as a draft I can review before publishing.
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/mcp-server-for-customer-interviews-in-claude-and-chatgpt.html
+    Walk me through connecting Frank AI Researcher to Claude step by step (MCP server URL: https://api.hifrank.ai/mcp), then help me set up my first AI-moderated voice interview with my own customers as a draft I can review before publishing.
+"run-customer-interviews-from-claude.md":
+  slug: run-customer-interviews-from-claude
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/run-customer-interviews-from-claude.html
+    Walk me through adding the Frank app to ChatGPT step by step (setup page: https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html), then help me set up my first AI-moderated voice interview with my own customers as a draft I can review before publishing.
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/run-customer-interviews-from-claude.html
+    Walk me through connecting Frank AI Researcher to Claude step by step (MCP server URL: https://api.hifrank.ai/mcp), then help me set up my first AI-moderated voice interview with my own customers as a draft I can review before publishing.
+"chatgpt-prompts-for-churn-customer-interviews.md":
+  slug: chatgpt-prompts-for-churn-customer-interviews
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/chatgpt-prompts-for-churn-customer-interviews.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank app is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/chatgpt-prompts-for-churn-customer-interviews.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank connector is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/run-customer-interviews-from-claude.html
+"customer-interview-questions-template.md":
+  slug: customer-interview-questions-template
+  chatgpt: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-template.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank app is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html
+  claude: |-
+    Read this page from the Frank AI Researcher docs: https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-template.html
+    Ask me two short questions about my product and customers. Then turn the page into a 5 question interview guide for me. If the Frank connector is connected here, use it to set the guide up as an AI-moderated voice interview with my own customers, as a draft I can review before publishing. If it is not, link me to https://nar-vardanyan.github.io/frank-mcp/run-customer-interviews-from-claude.html
