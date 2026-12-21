@@ -58,13 +58,13 @@ In Frank, disconnect the app's entry under **Connected apps**. Disconnecting sto
 
 ## Does it cost extra?
 
-No. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
+No. Free plan available.
 
 ## Frank AI Researcher works in Muse
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://www.hifrank.ai/mcp?utm_source=docs&utm_medium=referral&utm_campaign=add-muse&utm_content=add-frank-to-muse">Connect Frank AI Researcher</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=add-muse&utm_content=add-frank-to-muse). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/). Free plan available. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
