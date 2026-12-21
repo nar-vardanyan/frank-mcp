@@ -234,6 +234,8 @@ On [grok.com](https://grok.com/connectors), go to **New Connector** → **Custom
 
 References: [Grok Bot apps](https://docs.x.ai/grok-bot/computer-and-apps) and [grok.com connectors](https://docs.x.ai/grok/connectors). A Grok Bot marketplace listing is in review; until it is live, use the custom URL path above.
 
+Full guide: [Add Frank AI Researcher to Grok Bot](https://nar-vardanyan.github.io/frank-mcp/add-frank-to-grok-bot.html).
+
 ### ChatGPT
 
 Is there a ChatGPT app for customer interviews? Yes: see [ChatGPT app for customer interviews](https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-customer-interviews.html).
@@ -249,6 +251,8 @@ Reference: [Add custom MCP server](https://developers.openai.com/api/docs/guides
 Ask Muse to create a Custom Connector for Frank at `https://api.hifrank.ai/mcp`. If Muse asks for a client ID, paste https://api.hifrank.ai/.well-known/mcp/clients/muse.json and leave the client secret empty (Frank uses PKCE). Then complete sign-in, and ask Muse to list your Frank studies to check the connection.
 
 Reference: [How Muse works with Connectors](https://www.meta.com/help/superintelligence/1687253048996149/).
+
+Full guide: [Add Frank AI Researcher to Muse](https://nar-vardanyan.github.io/frank-mcp/add-frank-to-muse.html).
 
 ### AI app builders (Replit, Lovable, Bolt, v0, Base44)
 
