@@ -26,7 +26,7 @@ Works with ChatGPT, Claude, Grok and Muse.
 
 This skill always produces a study plan and a guide. When the Frank MCP is connected, it also creates the study, and publishes a voice interview after the user explicitly approves. Frank does not recruit participants. The user shares the interviewer link or website widget with customers they can already reach.
 
-Video and chat interviews are Coming soon. Do not set `botTypes` to `video` or `chat`, and do not pass `prompts.video` or `prompts.chat`. This skill does not run image tests, prototype tests, or live video interviews.
+Frank runs voice interviews, with optional participant video. Chat interviews are Coming soon. Do not set `botTypes` to `video` or `chat`, and do not pass `prompts.video` or `prompts.chat`. This skill does not run image tests, prototype tests, or live video interviews.
 
 Starter briefs live in `prompts/`. If the user pasted one, treat it as the brief.
 

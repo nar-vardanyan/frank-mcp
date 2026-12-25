@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cancel-Flow Exit Interview Demo | Frank AI Researcher</title>
+<meta name="description" content="Demo of a SaaS cancel flow with a configured placement for an optional 5-minute voice exit interview by Frank AI Researcher on the post-cancel confirmation screen.">
+<meta name="robots" content="noindex, follow">
+<style>
+  :root {
+    --bg: #f4f5f8; --card: #fff; --ink: #161a23; --muted: #5d6472; --line: #e2e5ec;
+    --brand: #1f7a4d; --brand-dark: #155c38; --danger: #b3261e; --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.55; }
+  a { color: var(--brand-dark); }
+  .topbar { background: #fff; border-bottom: 1px solid var(--line); }
+  .topbar .inner { max-width: 980px; margin: 0 auto; padding: 12px 18px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .logo { font-weight: 700; }
+  .logo span { color: var(--muted); font-weight: 500; font-size: 14px; margin-left: 8px; }
+  .demo-banner { background: #fff8e6; border-bottom: 1px solid #f0dca6; color: #6b4a00; font-size: 14px; }
+  .demo-banner .inner { max-width: 980px; margin: 0 auto; padding: 8px 18px; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 24px 18px 48px; display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 18px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+  h1 { font-size: 24px; margin: 0 0 6px; }
+  h2 { font-size: 18px; margin: 0 0 10px; }
+  .muted { color: var(--muted); }
+  .row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .row:last-of-type { border-bottom: 0; }
+  .pill { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 13px; font-weight: 600; }
+  .pill.active { background: #e4f5ea; color: #1b6b3f; }
+  .pill.cancelled { background: #fdecea; color: #a3261a; }
+  button, .btn { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid transparent; padding: 10px 16px; font-weight: 600; text-decoration: none; display: inline-block; }
+  .btn-danger-outline { background: #fff; border-color: #e3b4b1; color: var(--danger); }
+  .btn-primary { background: var(--brand); color: #fff; }
+  .btn-primary:hover { background: var(--brand-dark); }
+  .btn-secondary { background: #fff; border-color: #c9cfda; color: var(--ink); }
+  .btn-link { background: none; border: 0; color: var(--muted); text-decoration: underline; padding: 10px 4px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; align-items: center; }
+  dialog { border: 0; border-radius: 16px; padding: 0; max-width: 460px; width: calc(100% - 32px); box-shadow: 0 20px 60px rgba(0,0,0,.25); }
+  dialog::backdrop { background: rgba(15, 20, 30, .45); }
+  .modal-body { padding: 22px; }
+  .feedback-card { margin-top: 20px; border: 1px solid #cfe6d8; background: #f3faf5; border-radius: 12px; padding: 18px; }
+  .feedback-card h2 { margin-bottom: 4px; }
+  .placeholder-note { margin-top: 12px; background: #fff3cd; border: 1px solid #e0c36a; border-radius: 8px; padding: 10px 12px; font-size: 14px; }
+  label.lbl { display: block; font-weight: 600; margin: 12px 0 6px; font-size: 14px; }
+  input[type=url], input[type=text] { width: 100%; font: inherit; padding: 9px 11px; border: 1px solid #c9cfda; border-radius: 8px; }
+  .small { font-size: 13px; }
+  ol.guide { padding-left: 20px; margin: 8px 0; }
+  ol.guide li { margin: 6px 0; }
+  code { background: #eef0f4; padding: 1px 5px; border-radius: 4px; font-size: .92em; word-break: break-all; }
+  .status { min-height: 20px; font-size: 14px; margin-top: 8px; }
+  .hidden { display: none !important; }
+  footer { grid-column: 1 / -1; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 16px; }
+  @media (max-width: 760px) { .wrap { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="topbar"><div class="inner"><div class="logo">Northwind Notes <span>Billing settings (demo app)</span></div><div class="muted small">Demo</div></div></div>
+<div class="demo-banner"><div class="inner"><b>Demo only.</b> Billing is simulated in your browser. The interview button uses a labelled placeholder until you paste your own published Frank study link.</div></div>
+
+<div class="wrap">
+  <main class="card" id="app">
+    <!-- Active subscription -->
+    <section id="view-active">
+      <h1>Your subscription</h1>
+      <p class="muted">Manage your plan for Northwind Notes.</p>
+      <div class="row"><span>Plan</span><b id="plan-name">Pro</b></div>
+      <div class="row"><span>Status</span><span class="pill active">Active</span></div>
+      <div class="row"><span>Renews on</span><b>January 24, 2027</b></div>
+      <div class="actions">
+        <button type="button" class="btn-danger-outline" id="cancel-btn">Cancel subscription</button>
+      </div>
+    </section>
+
+    <!-- Post-cancel confirmation with configured placement -->
+    <section id="view-cancelled" class="hidden" aria-live="polite">
+      <h1>Your subscription is cancelled</h1>
+      <div class="row"><span>Plan</span><b id="plan-name-2">Pro</b></div>
+      <div class="row"><span>Status</span><span class="pill cancelled" id="status-pill">Cancelled</span></div>
+      <div class="row"><span>Access until</span><b>January 24, 2027</b></div>
+      <p class="muted">You will not be charged again. You can resubscribe any time.</p>
+
+      <div class="feedback-card" id="frank-exit-placement" data-placement="post-cancel-confirmation">
+        <h2>Mind telling us why you left?</h2>
+        <p>Share a 5-minute voice conversation with Frank, the AI researcher by Prelaunch. It is optional, and it helps us understand what happened.</p>
+        <div class="actions">
+          <a class="btn btn-primary" id="share-feedback-btn" href="interview-placeholder.html" target="_blank" rel="noopener">Share 5-min feedback</a>
+          <button type="button" class="btn-link" id="no-thanks-btn">No thanks</button>
+        </div>
+        <p class="placeholder-note hidden" id="placeholder-note"><b>PLACEHOLDER.</b> No Frank study link is configured yet, so this button opens a labelled placeholder page. Paste your published Frank study link in "Demo settings" to try the real link.</p>
+        <p class="small muted" id="link-target"></p>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="btn-secondary" id="reset-btn">Reset demo</button>
+      </div>
+    </section>
+  </main>
+
+  <aside>
+    <div class="card">
+      <h2>Demo settings</h2>
+      <label class="lbl" for="frank-url">Your published Frank study link</label>
+      <input type="url" id="frank-url" placeholder="https://app.hifrank.ai/research/your-study-id" autocomplete="off">
+      <p class="small muted">Only an absolute https:// or http:// link is used. It is kept in this browser tab only.</p>
+      <label class="lbl" for="plan-input">Plan name passed as <code>?plan=</code> (optional context)</label>
+      <input type="text" id="plan-input" value="Pro" autocomplete="off">
+      <p class="status" id="settings-status" role="status"></p>
+    </div>
+    <div class="card" style="margin-top: 18px;">
+      <h2>5-question exit interview guide</h2>
+      <p class="small muted">Paste these into your Frank study. Written as open questions about recent past behavior.</p>
+      <ol class="guide" id="exit-guide">
+        <li>Walk me through the day you decided to cancel. What happened in the days before that?</li>
+        <li>Tell me about the last time you tried to get the job done that you signed up for. What happened?</li>
+        <li>What did you try before you cancelled?</li>
+        <li>Who else was involved when you made the decision to leave?</li>
+        <li>Tell me about what you started using instead after you left. How did you choose it?</li>
+      </ol>
+      <button type="button" class="btn-secondary" id="copy-guide-btn">Copy guide</button>
+      <p class="status" id="copy-status" role="status"></p>
+    </div>
+    <div class="card" style="margin-top: 18px;">
+      <h2>How this placement works</h2>
+      <p class="small">The feedback card is a configured placement on the page your customer sees after cancelling. The interview starts only when the customer clicks <b>Share 5-min feedback</b>. Cancelling never depends on the interview. See <code>INSTALL-RECIPE.md</code> for the Stripe portal return page, in-app confirmation screen, and offboarding email placements.</p>
+    </div>
+  </aside>
+
+  <footer>
+    <p><a href="https://hifrank.ai" rel="noopener">Frank, the AI researcher by Prelaunch</a> runs voice interviews, with optional participant video, in 50+ languages. Free plan available. Works with ChatGPT, Claude, Grok and Muse.</p>
+    <p>Participant recruitment is coming soon (today you bring your own customers or participants).</p>
+  </footer>
+</div>
+
+<dialog id="confirm-modal" aria-labelledby="confirm-title">
+  <div class="modal-body">
+    <h2 id="confirm-title">Cancel your subscription?</h2>
+    <p>Your plan stays active until January 24, 2027. After that you will not be charged again.</p>
+    <div class="actions">
+      <button type="button" class="btn-danger-outline" id="confirm-cancel-btn">Yes, cancel subscription</button>
+      <button type="button" class="btn-secondary" id="keep-btn">Keep my subscription</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  "use strict";
+  var PLACEHOLDER = "interview-placeholder.html";
+  var STORE_KEY = "northwind-demo-cancelled";
+  var $ = function (id) { return document.getElementById(id); };
+  var modal = $("confirm-modal");
+
+  function safeUrl(raw) {
+    var v = String(raw || "").trim();
+    if (!v) return null;
+    try {
+      var u = new URL(v);
+      if (u.protocol === "https:" || u.protocol === "http:") return u.href;
+    } catch (e) { /* not absolute */ }
+    return null;
+  }
+
+  function currentPlan() {
+    var p = $("plan-input").value.trim() || "Pro";
+    return p;
+  }
+
+  function refreshLink() {
+    var configured = safeUrl($("frank-url").value);
+    var btn = $("share-feedback-btn");
+    var plan = currentPlan();
+    $("plan-name").textContent = plan;
+    $("plan-name-2").textContent = plan;
+    if (configured) {
+      btn.href = configured;
+      $("placeholder-note").classList.add("hidden");
+      $("link-target").textContent = "Opens your configured Frank study link in a new tab.";
+      $("settings-status").textContent = "Configured link saved for this demo.";
+    } else {
+      btn.href = PLACEHOLDER;
+      $("placeholder-note").classList.remove("hidden");
+      $("link-target").textContent = "Opens the labelled placeholder page in a new tab.";
+      $("settings-status").textContent = $("frank-url").value.trim() ? "That is not an absolute http(s) link, so the placeholder is used." : "";
+    }
+  }
+
+  function showCancelled(cancelled) {
+    $("view-active").classList.toggle("hidden", cancelled);
+    $("view-cancelled").classList.toggle("hidden", !cancelled);
+    try { sessionStorage.setItem(STORE_KEY, cancelled ? "1" : "0"); } catch (e) { /* ignore */ }
+  }
+
+  $("cancel-btn").addEventListener("click", function () {
+    if (typeof modal.showModal === "function") modal.showModal();
+    else modal.setAttribute("open", "");
+  });
+  $("keep-btn").addEventListener("click", function () { modal.close(); });
+  $("confirm-cancel-btn").addEventListener("click", function () {
+    modal.close();
+    $("frank-exit-placement").classList.remove("hidden");
+    showCancelled(true);
+  });
+  $("no-thanks-btn").addEventListener("click", function () {
+    $("frank-exit-placement").classList.add("hidden");
+  });
+  $("reset-btn").addEventListener("click", function () { showCancelled(false); });
+  $("frank-url").addEventListener("input", refreshLink);
+  $("plan-input").addEventListener("input", refreshLink);
+
+  $("copy-guide-btn").addEventListener("click", function () {
+    var items = $("exit-guide").querySelectorAll("li");
+    var text = Array.prototype.map.call(items, function (li, i) { return (i + 1) + ". " + li.textContent.trim(); }).join("\n");
+    var done = function (ok) { $("copy-status").textContent = ok ? "Guide copied." : "Copy failed. Select the list and copy it by hand."; };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+    } else { done(false); }
+  });
+
+  // Optional context from the URL, for example /cancel-feedback?plan=Pro&cancelled=1
+  var params = new URLSearchParams(window.location.search);
+  if (params.get("plan")) $("plan-input").value = params.get("plan");
+  var stored = "0";
+  try { stored = sessionStorage.getItem(STORE_KEY) || "0"; } catch (e) { /* ignore */ }
+  refreshLink();
+  showCancelled(params.get("cancelled") === "1" || stored === "1");
+})();
+</script>
+</body>
+</html>

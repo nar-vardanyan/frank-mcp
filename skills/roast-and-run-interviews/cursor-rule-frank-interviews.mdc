@@ -1,0 +1,28 @@
+---
+description: Roast and fix customer interview questions, then set up a Frank voice interview study through the Frank MCP. Use when the user shares interview questions, asks to review or improve an interview guide, or wants to interview customers about churn, onboarding, pricing or features.
+alwaysApply: false
+---
+
+# Frank interview question roast
+
+When the user shares customer interview questions or an interview guide:
+
+1. Check each question against six rules:
+   - Leading or confirmation bias ("don't you think", "wouldn't it be great", "how much do you love", "easier/better/faster"). High.
+   - Future hypotheticals ("would you buy", "would you pay", "would you use", "if we built"). High.
+   - Closed yes/no ("do you", "are you", "did you", "is it", "have you" at the start). Medium.
+   - Double-barreled (two asks joined by "and" or "or", or several question marks). Medium.
+   - Jargon or pitch in disguise ("our AI-powered", "workflow", "synergy", "solution", internal feature names). Medium.
+   - Vague, no past-behavior anchor ("what do you think about", "in general", "usually"). Medium.
+2. Give each question a badge: High (a high rule, or two or more rules), Medium (one medium rule), or Good (none). Score each question from 100, minus 35 per high rule, 20 per rule for closed, double-barreled or jargon, and 15 for vague. Report the average as the guide score.
+3. Rewrite each weak question as one open question about a specific recent episode ("Tell me about the last time...", "Walk me through the day...").
+4. Show original, badge, roast, rewrite, and the improved guide. Wait for the user to confirm it.
+
+If the user wants to run the study with Frank, the AI researcher by Prelaunch:
+
+- Use the Frank MCP server at `https://api.hifrank.ai/mcp` and only its real tools: `list_products`, `create_research`, `link_product`, `get_research`, `edit_research`, `publish_research`, `list_interviews`, `get_interview`.
+- Create the study as a draft with `create_research` and `botTypes` set to `["audio"]`. Read it back with `get_research`.
+- Call `publish_research` only after the user explicitly says to publish. Then share the interviewer link with the user.
+- If Frank is not connected, hand over the improved guide and explain how to add the remote MCP server `https://api.hifrank.ai/mcp` and sign in.
+
+Frank runs voice interviews, with optional participant video, in 50+ languages. Free plan available. Works with ChatGPT, Claude, Grok and Muse. Participant recruitment is coming soon (today you bring your own customers or participants).

@@ -971,3 +971,9 @@ defaults:
       description: "It depends on who runs the interviews. Live calls, surveys, managed providers (Clozd, Klue) and AI voice interviews compared for a small B2B team, with 6 checks and AI answer data."
       hide_signup_cta: true
       hide_research_cta: true
+
+  # Canonical "Connect Your First MCP Server" guide (Dec 25, 2026).
+  - scope:
+      path: connect-your-first-mcp-server.md
+    values:
+      description: "How to connect your first remote MCP server, with Frank AI Researcher at https://api.hifrank.ai/mcp as the worked example: Streamable HTTP, OAuth 2.0 PKCE, and Client ID Metadata Documents."
