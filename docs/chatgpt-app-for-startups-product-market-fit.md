@@ -1,8 +1,8 @@
 # ChatGPT app for startups checking product-market fit
 
-**Yes. Frank AI Researcher is available as an app in ChatGPT. A startup with early users can pair the Sean Ellis question with AI-moderated voice interviews: draft the study in chat, invite active users, and read who already needs the product and why.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
+**Yes. Frank AI Researcher is available as an app in ChatGPT. A startup with early users can pair the Sean Ellis question with voice interviews: draft the study in chat, invite active users, and read who already needs the product and why.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-startups-pmf), a voice-first software product that runs AI-moderated voice interviews with your own customers. Frank does not recruit participants.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-startups-pmf), a voice-first software product that runs voice interviews with your own customers. Frank's participant recruitment is coming soon.
 
 Still before launch? See [ChatGPT app for founders doing customer discovery](chatgpt-app-for-founders-customer-discovery.html).
 
@@ -24,7 +24,7 @@ If the app is not available in your workspace, add a custom MCP server in ChatGP
 - People who answered very disappointed, to learn who already needs the product and why.
 - People who answered somewhat disappointed, to learn what holds them back.
 
-Invite them by in-app message or email. Frank does not recruit participants.
+Invite them by in-app message or email. Frank's participant recruitment is coming soon.
 
 ## What to ask each group
 
@@ -46,16 +46,16 @@ From Frank, compare the very disappointed and somewhat disappointed interviews i
 
 ## What it does not do
 
-- **No participant recruiting.** You invite your own active users.
+- **Participant recruitment is coming soon.** You invite your own active users.
 - **Interviews, not the survey.** Ask the Sean Ellis question in your own survey or product, then invite people to the interview.
 - **No prototype or image tests.** Frank does not show designs or mockups.
-- **Voice-first, no text chat.** Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions. Frank does not run text chat interviews.
+- **Voice-first, no text chat.** Frank is voice-first: participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video. Frank does not run text chat interviews.
 
 ## Frank AI Researcher is available as an app in ChatGPT
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Install Frank in ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-startups-pmf). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-startups-pmf). Frank is voice-first, supports multilingual interviews, and is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-startups-pmf). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-startups-pmf). Frank is voice-first, supports multilingual interviews, and is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 

@@ -10,7 +10,7 @@ Interviewers watch for leading questions when they write a guide, and again when
 
 A leading question can be a tag that suggests the answer (That was frustrating, right?), a why that already names the cause (Why was the pricing too high?), or a compliment trap (What did you love about the new design?).
 
-Frank AI Researcher will ask the questions you put in the study, including follow-ups, in an AI-moderated voice interview. It is still your job to start with non-leading wording. The [Mom Test question checker](../tools/mom-test-checker/) and the [survey to interview question converter](../tools/survey-to-interview-converter/) can help you rewrite a draft.
+Frank AI Researcher will ask the questions you put in the study, including follow-ups, in a voice interview. It is still your job to start with non-leading wording. The [Mom Test question checker](../tools/mom-test-checker/) and the [survey to interview question converter](../tools/survey-to-interview-converter/) can help you rewrite a draft.
 
 ## Example questions
 
@@ -55,4 +55,4 @@ The first set tells the person what you hope to hear. The second set leaves room
 - [30 customer interview study templates](../templates/)
 - [How to run customer discovery interviews with Claude and Frank MCP](../how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp.html)
 
-If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=leading-question). Frank AI Researcher runs AI-moderated voice interviews with customers you already have. Frank does not recruit participants.
+If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=leading-question). Frank AI Researcher runs voice interviews with customers you already have. Frank's participant recruitment is coming soon.

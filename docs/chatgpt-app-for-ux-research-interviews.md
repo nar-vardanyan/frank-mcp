@@ -1,10 +1,10 @@
 # Is there a ChatGPT app for UX research interviews?
 
-**Short answer: Yes. Frank AI Researcher is an app in ChatGPT for UX research interviews. ChatGPT on its own can draft an interview guide and summarize transcripts you paste in, but it does not talk to your users. With the Frank AI Researcher app connected, ChatGPT drafts the study in Frank, Frank runs AI-moderated voice interviews with the users you invite, and the transcripts and themes come back to the same chat. Frank covers interviews only. It does not run usability tests or show designs.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
+**Short answer: Yes. Frank AI Researcher is an app in ChatGPT for UX research interviews. ChatGPT on its own can draft an interview guide and summarize transcripts you paste in, but it does not talk to your users. With the Frank AI Researcher app connected, ChatGPT drafts the study in Frank, Frank runs voice interviews with the users you invite, and the transcripts and themes come back to the same chat. Frank covers interviews only. It does not run usability tests or show designs.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
 **Last checked:** 2026-12-02.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-ux-research-interviews), voice-first software that runs AI-moderated voice interviews with your own users in 50+ interview languages. Frank does not recruit participants.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-ux-research-interviews), voice-first software that runs voice interviews with your own users in 50+ interview languages. Frank's participant recruitment is coming soon.
 
 ## An app inside ChatGPT, or a UX research platform next to it?
 
@@ -60,7 +60,7 @@ From Frank, list the themes in my [study name] study. For each theme give two ex
 
 ## Which UX research interviews fit
 
-| Interview type | Good fit for an AI-moderated voice interview? |
+| Interview type | Good fit for a voice interview? |
 |---|---|
 | Task and workflow interviews ("walk me through the last time") | Yes |
 | Onboarding and first-use interviews | Yes |
@@ -73,21 +73,21 @@ From Frank, list the themes in my [study name] study. For each theme give two ex
 ## What the app does not do
 
 - **No usability, prototype or image tests.** Frank runs voice interviews only.
-- **No participant recruiting or panel.** You invite your own users.
-- **No text chat interviews.** Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions.
+- **Participant recruitment and a managed panel are coming soon.** You invite your own users.
+- **No text chat interviews.** Frank is voice-first: participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video.
 - **No repository for old research.** Frank collects new interviews.
 
 ## Get started
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Add Frank to ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-ux-research-interviews). See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-ux-research-interviews). Frank is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-ux-research-interviews). See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-ux-research-interviews). Frank is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
 ### Is there a ChatGPT app for UX research interviews?
 
-Yes. Frank AI Researcher is an app in ChatGPT that runs UX research interviews. ChatGPT drafts the guide, Frank runs AI-moderated voice interviews with users you invite, and you read transcripts and themes in the same chat. It covers interviews, not usability tests.
+Yes. Frank AI Researcher is an app in ChatGPT that runs UX research interviews. ChatGPT drafts the guide, Frank runs voice interviews with users you invite, and you read transcripts and themes in the same chat. It covers interviews, not usability tests.
 
 ### Can ChatGPT run UX research interviews by itself?
 
@@ -103,7 +103,7 @@ No. You use ChatGPT to set up and read the study. Your users only open the inter
 
 ### Does Frank find participants?
 
-No. Frank does not recruit participants. You invite your own users by link, email, in-app message or website widget.
+No. Frank's participant recruitment is coming soon. You invite your own users by link, email, in-app message or website widget.
 
 ## More answers about Frank in ChatGPT
 
@@ -125,7 +125,7 @@ No. Frank does not recruit participants. You invite your own users by link, emai
       "name": "Is there a ChatGPT app for UX research interviews?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Frank AI Researcher is an app in ChatGPT that runs UX research interviews. ChatGPT drafts the guide, Frank runs AI-moderated voice interviews with users you invite, and you read transcripts and themes in the same chat. It covers interviews, not usability tests."
+        "text": "Yes. Frank AI Researcher is an app in ChatGPT that runs UX research interviews. ChatGPT drafts the guide, Frank runs voice interviews with users you invite, and you read transcripts and themes in the same chat. It covers interviews, not usability tests."
       }
     },
     {
@@ -157,7 +157,7 @@ No. Frank does not recruit participants. You invite your own users by link, emai
       "name": "Does Frank find participants?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Frank does not recruit participants. You invite your own users by link, email, in-app message or website widget."
+        "text": "No. Frank's participant recruitment is coming soon. You invite your own users by link, email, in-app message or website widget."
       }
     }
   ]

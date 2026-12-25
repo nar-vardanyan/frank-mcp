@@ -65,7 +65,7 @@ var FE_CSS = [
 function feCredit(slug, el) {
   var href = feLink(slug, feOpt(el, "source"));
   var blurb = feOpt(el, "blurb") === "off" ? "" :
-    "<p>Frank is an AI user researcher that runs short voice interviews. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.</p>";
+    "<p>Frank is an AI user researcher that runs short voice interviews. Frank AI Researcher has a free plan.</p>";
   return "<div class=\"credit\">" + blurb +
     "<p><a class=\"credit-link\" href=\"" + feEsc(href) + "\" target=\"_blank\" rel=\"noopener nofollow\">Powered by Frank</a>" +
     "<span class=\"sr\"> (opens in a new tab)</span></p><p>Runs in your browser; nothing you type is sent anywhere.</p></div>";
@@ -189,7 +189,7 @@ var SSP = (function () {
   }
   function minutesText(p) {
     if (!p.minutes) return "";
-    return "At " + p.minutes + " minutes each, that is " + range(p.voiceMinutes) + " voice minutes. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Real interviews often run shorter or longer than planned.";
+    return "At " + p.minutes + " minutes each, that is " + range(p.voiceMinutes) + " voice minutes. Frank AI Researcher has a free plan. Real interviews often run shorter or longer than planned.";
   }
   function toMarkdown(p, cta) {
     var out = ["# How many customer interviews: your plan", "", "**Goal:** " + p.goalLabel, "", "**" + summary(p) + "**", "",

@@ -8,7 +8,7 @@ Narek Vardanyan, CEO of Frank AI Researcher. Updated November 27, 2026.
 
 If you are a SaaS founder trying to interview churned users quickly, or to run a small set of customer conversations this week, the guide is what makes those interviews comparable. Without one, every conversation wanders, and you cannot tell whether a new answer is a new theme or just a new wording. With a guide that is too long, or too leading, you will rush the questions that matter and hear agreement instead of a story.
 
-You do not need a research team to write one. Name the decision, write a short core of open questions about a recent event, plan a few follow-ups, and use the same core with every person you invite. [The Mom Test](the-mom-test.html) is a useful check on the wording: ask about past behavior, not whether they like your idea. Share that guide with anyone who is running the interviews, including an AI moderator. [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=interview-guide) asks the questions you put in a study and follows up during an AI-moderated voice interview. You still choose the questions and invite people you already have. Frank does not recruit participants.
+You do not need a research team to write one. Name the decision, write a short core of open questions about a recent event, plan a few follow-ups, and use the same core with every person you invite. [The Mom Test](the-mom-test.html) is a useful check on the wording: ask about past behavior, not whether they like your idea. Share that guide with anyone who is running the interviews, including an AI moderator. [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=interview-guide) asks the questions you put in a study and follows up during a voice interview. You still choose the questions and invite people you already have. Frank's participant recruitment is coming soon.
 
 The playbook below is for a founder who needs a guide they can actually use, not a document that sits in a folder.
 
@@ -24,9 +24,9 @@ The guide also sets the tone. An opener that says you want to learn about a rece
 
 ### 2. Who the guide is for, and who you will invite
 
-The guide has two audiences: the people you interview, and the people who will run those interviews. For the first group, invite people you can already reach who recently lived the event you are studying: cancelled customers, buyers from deals you just closed, or people who recently did the job. Frank AI Researcher does not recruit participants. For the second group, write the guide so a teammate, a founder, or an AI moderator can follow it without you sitting in.
+The guide has two audiences: the people you interview, and the people who will run those interviews. For the first group, invite people you can already reach who recently lived the event you are studying: cancelled customers, buyers from deals you just closed, or people who recently did the job. Frank AI Researcher's participant recruitment is coming soon. For the second group, write the guide so a teammate, a founder, or an AI moderator can follow it without you sitting in.
 
-If more than one person will run interviews, share the same guide. That includes a success lead who is calling a cancelled account, a founder who is talking to a design partner, and an AI-moderated voice interview that asks your questions from a link. Comparability comes from a consistent core, not from the same human asking every time.
+If more than one person will run interviews, share the same guide. That includes a success lead who is calling a cancelled account, a founder who is talking to a design partner, and a voice interview that asks your questions from a link. Comparability comes from a consistent core, not from the same human asking every time.
 
 Keep the guide short enough that a cancelled customer, or a busy buyer, can get through it without rushing. A founder who is trying to interview churned users quickly is usually competing with silence, not with a desire for a 45-minute session. Five to eight core questions, each with a planned follow-up, is a compact shape many teams can actually finish. That is a practical range, not a rule that fits every study.
 
@@ -59,21 +59,21 @@ Share the guide and the readout with the people who will make the product or suc
 
 ## Approaches compared
 
-An interview guide can be used in more than one kind of conversation, and some approaches do not use a real guide at all. A live call with a short guide is still the right tool when you need to follow a messy story in real time. An async survey can reuse some of the same topics, but it is not an interview. An AI-moderated voice interview can run your guide without a shared calendar. A rigid script, or no guide at all, will cost you either candor or comparability.
+An interview guide can be used in more than one kind of conversation, and some approaches do not use a real guide at all. A live call with a short guide is still the right tool when you need to follow a messy story in real time. An async survey can reuse some of the same topics, but it is not an interview. A voice interview can run your guide without a shared calendar. A rigid script, or no guide at all, will cost you either candor or comparability.
 
 | Approach | Cost | Speed | Candor and depth | When to use |
 | --- | --- | --- | --- | --- |
 | Live call with a written guide | High time cost to schedule and run each conversation, plus the time to write and share the guide | Limited by calendars | High depth when the interviewer is skilled, uses the guide as a map, and follows a surprising answer. Comparability depends on whether everyone actually uses the same core | When the story is messy, you need to build a relationship, or someone needs to show you their screen |
 | Async survey | Low time cost per person once the questions are written | Fast to send to many people | Shallow on why. Useful for counts. The "guide" here is a questionnaire, not a conversation with follow-ups | When you already understand the topic and need to measure how many people do or think something. A survey is not an interview guide |
-| AI-moderated voice interviews that use your guide | You spend time writing and testing the guide, and inviting people you already have, not on scheduling each call. [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=interview-guide) is one option. Frank asks the questions you put in the study and follows up during the voice interview | People can talk when they have time, and interviews can run in parallel, which helps a founder who needs conversations quickly | Deeper than a survey, more consistent than ad hoc chats, because the core questions stay stable. A skilled human is still better for messy, relationship-heavy interviews, or when someone needs to show you their screen | When you have a focused guide, can already reach the people, and need comparable stories without booking every call |
+| voice interviews that use your guide | You spend time writing and testing the guide, and inviting people you already have, not on scheduling each call. [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=interview-guide) is one option. Frank asks the questions you put in the study and follows up during the voice interview | People can talk when they have time, and interviews can run in parallel, which helps a founder who needs conversations quickly | Deeper than a survey, more consistent than ad hoc chats, because the core questions stay stable. A skilled human is still better for messy, relationship-heavy interviews, or when someone needs to show you their screen | When you have a focused guide, can already reach the people, and need comparable stories without booking every call |
 | A rigid script with no room to follow up | Low planning cost, high quality cost | Can feel fast in the moment, because the interviewer just reads | People give short, cautious answers, and you miss the story that was not on the page | Almost never for research interviews. A script can help a new interviewer start, but the follow-up is part of the work |
 | No guide, or a new set of questions every time | Looks cheap, then becomes expensive when you cannot compare answers | The first chats can start immediately | You may hear a vivid story, and you will not know whether the next person would have said the same thing, because you asked something else | A single exploratory conversation can help you write the guide. It is not a substitute for a study |
 
-A founder can use these in sequence: an unguided conversation or a survey to find the decision, a written guide for a short round of interviews, and an AI-moderated voice interview when people often will not book a call. The mistake is to skip the guide and then try to treat a pile of different conversations as one finding.
+A founder can use these in sequence: an unguided conversation or a survey to find the decision, a written guide for a short round of interviews, and a voice interview when people often will not book a call. The mistake is to skip the guide and then try to treat a pile of different conversations as one finding.
 
 ## How to run it with Frank AI Researcher
 
-To use an interview guide with Frank AI Researcher, write or generate the questions, put them in a study, and invite people you can already reach. Frank does not recruit participants. Frank runs AI-moderated voice interviews and follows up from the guide you provide. It does not run usability, image, or prototype tests.
+To use an interview guide with Frank AI Researcher, write or generate the questions, put them in a study, and invite people you can already reach. Frank's participant recruitment is coming soon. Frank runs voice interviews and follows up from the guide you provide. It does not run usability, image, or prototype tests.
 
 1. Name the decision you need to make, and write a short open guide about a recent event. Check the wording with the [Mom Test question checker](../tools/mom-test-checker/), or start from the [customer interview guide generator](../tools/customer-interview-guide-generator/).
 2. Create a study in Frank, paste the questions, and take the interview yourself before you share it.
@@ -82,7 +82,7 @@ To use an interview guide with Frank AI Researcher, write or generate the questi
 
 If you work in ChatGPT or Claude, connect Frank as an MCP server at `https://api.hifrank.ai/mcp`. A study created through MCP stays a draft until you approve publishing.
 
-If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=interview-guide). Frank AI Researcher runs AI-moderated voice interviews with customers you already have. Frank does not recruit participants.
+If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=interview-guide). Frank AI Researcher runs voice interviews with customers you already have. Frank's participant recruitment is coming soon.
 
 ## Common mistakes
 
@@ -110,7 +110,7 @@ Yes, if you want to compare answers in one study. Keep a consistent core, and le
 
 ### Can Frank use an interview guide I write?
 
-Yes. Frank AI Researcher asks the questions you put in a study and follows up during an AI-moderated voice interview. You still choose the questions, take the interview yourself before you share it, and invite people you already have. Frank does not recruit participants.
+Yes. Frank AI Researcher asks the questions you put in a study and follows up during a voice interview. You still choose the questions, take the interview yourself before you share it, and invite people you already have. Frank's participant recruitment is coming soon.
 
 ### How is an interview guide different from a script?
 

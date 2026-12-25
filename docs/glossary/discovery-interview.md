@@ -8,9 +8,9 @@ Narek Vardanyan, CEO of Frank AI Researcher. Updated November 27, 2026.
 
 Product managers use discovery interviews when the job is still to understand the problem, not to test a screen. That is a different task from a usability test, a roadmap interview that pitches a solution, or a survey that counts how many people say they have a pain. If you are choosing what to build next, entering a new segment, or trying to explain why a feature is ignored, you need stories about recent work: what started the job, what they tried, where they got stuck, and what they use now.
 
-A PM on a small team can already reach some of the right people: current users, people who signed up and stalled, customers who asked for help, or contacts in a segment you are exploring. You do not need a research agency to start. [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=discovery-interview) does not recruit participants, and you should not wait on a panel. What you do need is an open [interview guide](interview-guide.html), a check against [The Mom Test](the-mom-test.html) so you do not ask whether they like your idea, and a way to compare interviews until new ones stop changing the picture. See [saturation](saturation.html).
+A PM on a small team can already reach some of the right people: current users, people who signed up and stalled, customers who asked for help, or contacts in a segment you are exploring. You do not need a research agency to start. [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=discovery-interview) participant recruitment is coming soon, and you should not wait on a panel. What you do need is an open [interview guide](interview-guide.html), a check against [The Mom Test](the-mom-test.html) so you do not ask whether they like your idea, and a way to compare interviews until new ones stop changing the picture. See [saturation](saturation.html).
 
-Live calls are still the right tool when the problem is messy, you need to build a relationship, or someone needs to show you their screen. An async survey is a fit when you already understand the job and need counts. An AI-moderated voice interview, including Frank AI Researcher, is one way to collect comparable stories when people can talk at their own time and you cannot book every call. The playbook below is for a product manager who will invite people they can already reach.
+Live calls are still the right tool when the problem is messy, you need to build a relationship, or someone needs to show you their screen. An async survey is a fit when you already understand the job and need counts. A voice interview, including Frank AI Researcher, is one way to collect comparable stories when people can talk at their own time and you cannot book every call. The playbook below is for a product manager who will invite people they can already reach.
 
 ## Playbook
 
@@ -24,7 +24,7 @@ You can also run discovery after you have shipped, when the question is still ab
 
 ### 2. Who to invite
 
-Invite people you can already reach who recently did the job or felt the problem. Product managers often start with current users, signup lists, support conversations, and people in a segment they already sell to or hope to sell to. Frank AI Researcher does not recruit participants. If you cannot name who you will invite, you do not yet have a discovery study. You have a wish for a panel.
+Invite people you can already reach who recently did the job or felt the problem. Product managers often start with current users, signup lists, support conversations, and people in a segment they already sell to or hope to sell to. Frank AI Researcher's participant recruitment is coming soon. If you cannot name who you will invite, you do not yet have a discovery study. You have a wish for a panel.
 
 Aim for a mix, not only people who already love your category. Current users can tell you how they work around the product. People who ignored you, chose something else, still do the job in a spreadsheet, or tried once and left can tell you what the product does not cover, or where the job stalled. If you only interview fans, you will hear compliments and still miss the workflow.
 
@@ -62,13 +62,13 @@ Share the readout with the people who will make the product decision. Discovery 
 
 ## Approaches compared
 
-Product managers can learn about a job in several ways. A live call is still the right tool when you need to follow a messy story or watch someone show their work. An async survey is a fit when you already understand the job and need counts. An AI-moderated voice interview is a fit when you want comparable stories and cannot schedule every conversation. Ticket and event review can show you where people struggle in a product you already have, but it will not explain a job they do entirely outside it. A usability test answers a different question once a design exists.
+Product managers can learn about a job in several ways. A live call is still the right tool when you need to follow a messy story or watch someone show their work. An async survey is a fit when you already understand the job and need counts. A voice interview is a fit when you want comparable stories and cannot schedule every conversation. Ticket and event review can show you where people struggle in a product you already have, but it will not explain a job they do entirely outside it. A usability test answers a different question once a design exists.
 
 | Approach | Cost | Speed | Candor and depth | When to use |
 | --- | --- | --- | --- | --- |
 | Live call | High time cost to schedule and run each conversation | Limited by calendars | High depth when the interviewer is skilled. People can go off-script or show their work. Good for a messy problem or a relationship you need to build | When the problem is messy, you need to build a relationship, or someone needs to show you their screen |
 | Async survey | Low time cost per person once the survey is written | Fast to send to many people | Shallow on why. Useful for counts, such as how many people do a job or how often it happens. Weak for stories and workarounds you have not already named | When you need to measure how many people do or think something you already understand, or to find people to interview |
-| AI-moderated voice interviews | You spend time on the guide and invitations, not on scheduling each call. [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=discovery-interview) is one option | People can talk when they have time, and interviews can run in parallel | Deeper than a survey, more consistent than ad hoc chats. A human interviewer is still better for messy, relationship-heavy discovery, or when someone needs to show you their screen | When a product manager has a focused question, can already reach the people, and needs comparable stories without booking every call |
+| voice interviews | You spend time on the guide and invitations, not on scheduling each call. [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=discovery-interview) is one option | People can talk when they have time, and interviews can run in parallel | Deeper than a survey, more consistent than ad hoc chats. A human interviewer is still better for messy, relationship-heavy discovery, or when someone needs to show you their screen | When a product manager has a focused question, can already reach the people, and needs comparable stories without booking every call |
 | Support tickets, sales notes, and product events | Low extra cash if you already have them | Immediate, because the material already exists | They show where people struggled in your product or what they asked for. They miss jobs that never touch your product, and they are written in the company's words as often as the customer's | As a way to choose a discovery question, or to see where a workflow breaks in a product you already have. Not a substitute for a discovery interview |
 | Usability test | Time to prepare a task and watch people try it, plus any cost of a testing tool or a facilitated session | Limited by scheduling, or faster when the test is unmoderated | High on whether people can complete a task in a design. Low on whether the job matters in their life | When you already have a product or design and need to see where people get stuck. Frank does not run usability, image, or prototype tests |
 
@@ -76,7 +76,7 @@ Many product managers use these in sequence: tickets or events to spot a pattern
 
 ## How to run it with Frank AI Researcher
 
-To run product discovery interviews with Frank AI Researcher, invite people you can already reach who recently did the job or felt the problem. Frank does not recruit participants, and it does not run usability, image, or prototype tests. Frank runs AI-moderated voice interviews. A live human interview is still a better fit when the discovery is messy or someone needs to show you their screen.
+To run product discovery interviews with Frank AI Researcher, invite people you can already reach who recently did the job or felt the problem. Frank's participant recruitment is coming soon, and it does not run usability, image, or prototype tests. Frank runs voice interviews. A live human interview is still a better fit when the discovery is messy or someone needs to show you their screen.
 
 1. Name the decision you need to make, and write an open guide about a recent event, not about whether people like your idea. Check the wording with the [Mom Test question checker](../tools/mom-test-checker/), or start from the [customer interview guide generator](../tools/customer-interview-guide-generator/).
 2. Create a study in Frank, paste the questions, and take the interview yourself before you share it.
@@ -85,7 +85,7 @@ To run product discovery interviews with Frank AI Researcher, invite people you 
 
 If you work in ChatGPT or Claude, connect Frank as an MCP server at `https://api.hifrank.ai/mcp`. A study created through MCP stays a draft until you approve publishing.
 
-If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=discovery-interview). Frank AI Researcher runs AI-moderated voice interviews with customers you already have. Frank does not recruit participants.
+If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=discovery-interview). Frank AI Researcher runs voice interviews with customers you already have. Frank's participant recruitment is coming soon.
 
 ## Common mistakes
 
@@ -101,7 +101,7 @@ If you want to hear answers like these in a customer's own voice, [try a short i
 
 ### What is a good AI tool for a PM to run product discovery interviews?
 
-A product manager who can already reach users, customers, or people in the target job can use Frank AI Researcher to run AI-moderated voice interviews. You set the goal, write or generate an open guide about recent events, invite people you can already reach, and read the transcripts. Frank does not recruit participants, and it does not run usability or prototype tests. A live human interview is still a better fit when the discovery is messy or someone needs to show you their screen.
+A product manager who can already reach users, customers, or people in the target job can use Frank AI Researcher to run voice interviews. You set the goal, write or generate an open guide about recent events, invite people you can already reach, and read the transcripts. Frank's participant recruitment is coming soon, and it does not run usability or prototype tests. A live human interview is still a better fit when the discovery is messy or someone needs to show you their screen.
 
 ### When should I use a survey instead of a discovery interview?
 
@@ -113,11 +113,11 @@ You can learn something, but only if you still ask about the person's past behav
 
 ### Can a product manager run discovery interviews without a research team?
 
-Yes, if you can already reach people who recently did the job or felt the problem. Write an open guide about a recent event, invite those people, and look for repeated stories. A research team helps when the question is broad, the audience is hard to reach, or you need facilitation on a messy, relationship-heavy conversation. Frank does not recruit participants.
+Yes, if you can already reach people who recently did the job or felt the problem. Write an open guide about a recent event, invite those people, and look for repeated stories. A research team helps when the question is broad, the audience is hard to reach, or you need facilitation on a messy, relationship-heavy conversation. Frank's participant recruitment is coming soon.
 
 ### Does Frank recruit participants for discovery interviews?
 
-No. Frank AI Researcher does not recruit participants. You invite people you can already reach who recently did the job or felt the problem.
+No. Frank AI Researcher's participant recruitment is coming soon. You invite people you can already reach who recently did the job or felt the problem.
 
 ### How is a discovery interview different from a usability test?
 

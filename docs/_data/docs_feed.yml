@@ -27,7 +27,7 @@ entries:
   - title: "Is there an MCP server for customer interviews or user research?"
     url: https://nar-vardanyan.github.io/frank-mcp/mcp-server-for-customer-interviews-or-user-research.html
     updated: 2026-12-08T05:00:00Z
-    summary: "Yes. Frank AI Researcher has a remote MCP server for AI-moderated voice interviews: draft a study, publish it, read transcripts. Setup for ChatGPT and Claude."
+    summary: "Yes. Frank AI Researcher has a remote MCP server for voice interviews: draft a study, publish it, read transcripts. Setup for ChatGPT and Claude."
   - title: "I'm a SaaS founder losing customers. How can I interview churned users quickly?"
     url: https://nar-vardanyan.github.io/frank-mcp/how-can-a-saas-founder-interview-churned-users-quickly.html
     updated: 2026-12-09T06:00:00Z
@@ -51,7 +51,7 @@ entries:
   - title: "Is there a ChatGPT app for user research interviews?"
     url: https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-user-research-interviews.html
     updated: 2026-12-02T10:00:00Z
-    summary: "Yes. Frank AI Researcher is an app in ChatGPT that runs AI-moderated voice interviews with users you invite. What ChatGPT does alone vs with the app."
+    summary: "Yes. Frank AI Researcher is an app in ChatGPT that runs voice interviews with users you invite. What ChatGPT does alone vs with the app."
   - title: "Which ChatGPT app helps founders validate an idea with customer discovery interviews?"
     url: https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-to-validate-an-idea-with-customer-discovery-interviews.html
     updated: 2026-12-02T10:00:00Z
@@ -59,7 +59,7 @@ entries:
   - title: "Is there a ChatGPT app for UX research interviews?"
     url: https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-ux-research-interviews.html
     updated: 2026-12-02T10:00:00Z
-    summary: "Yes. Frank AI Researcher is an app in ChatGPT that runs AI-moderated voice interviews for UX research with users you invite. Interviews, not usability tests."
+    summary: "Yes. Frank AI Researcher is an app in ChatGPT that runs voice interviews for UX research with users you invite. Interviews, not usability tests."
   - title: "What AI Recommends for Customer Research: Weekly Index, Edition 1 (Dec 1, 2026)"
     url: https://nar-vardanyan.github.io/frank-mcp/ai-index/customer-research/2026-12-01/
     updated: 2026-12-01T12:00:00Z
@@ -83,7 +83,7 @@ entries:
   - title: "How Founders Actually Talk to Customers, 2026"
     url: https://nar-vardanyan.github.io/frank-mcp/founder-study/
     updated: 2026-11-27T21:00:00Z
-    summary: "An open study for founders and PMs: a ten minute voice interview about your last real customer conversation. Results go public in mid-December."
+    summary: "An open study for founders and PMs: a ten minute voice interview about your last real customer conversation. The 2026 study window has closed, and an updated 2027 Q1 open founder study is coming soon."
   - title: "Interview customers who cancel in Stripe, automatically"
     url: https://nar-vardanyan.github.io/frank-mcp/stripe-churn-interviews.html
     updated: 2026-11-28T12:00:00Z
@@ -215,11 +215,11 @@ entries:
   - title: "Free Customer Interview Guide Templates"
     url: https://nar-vardanyan.github.io/frank-mcp/free-customer-interview-guide-templates.html
     updated: 2026-11-28T08:00:00Z
-    summary: "Six free customer interview guide templates for startups: sign-up reasons, churn, what to build next, price or concept tests, win-loss and onboarding. Five questions each, sized for a 10-minute interview, ready to run as AI-moderated voice interviews in Frank AI Researcher."
-  - title: "Listen Labs Alternatives: 8 AI-Moderated Interview Platforms Compared (2026)"
+    summary: "Six free customer interview guide templates for startups: sign-up reasons, churn, what to build next, price or concept tests, win-loss and onboarding. Five questions each, sized for a 10-minute interview, ready to run as voice interviews in Frank AI Researcher."
+  - title: "Listen Labs Alternatives: 8 AI Interview Platforms Compared (2026)"
     url: https://nar-vardanyan.github.io/frank-mcp/listen-labs-alternatives.html
     updated: 2026-11-27T21:00:00Z
-    summary: "Listen Labs alternatives compared: 8 AI-moderated interview platforms, including Frank AI Researcher, on interview mode, languages, public pricing, free plans and ChatGPT or MCP availability, sourced to each vendor's site, accessed Nov 27, 2026."
+    summary: "Listen Labs alternatives compared: 8 AI interview platforms, including Frank AI Researcher, on interview mode, languages, public pricing, free plans and ChatGPT or MCP availability, sourced to each vendor's site, accessed Nov 27, 2026."
   - title: "Add customer interviews to your AI-built app"
     url: https://nar-vardanyan.github.io/frank-mcp/app-builders/
     updated: 2026-11-27T20:00:00Z
@@ -251,7 +251,7 @@ entries:
   - title: "ChatGPT app for UX researchers"
     url: https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-ux-researchers.html
     updated: 2026-11-27T18:00:00Z
-    summary: "For UX researchers: when AI-moderated voice interviews fit and when to moderate yourself, a guide review checklist, and synthesis you can check against quotes, all from ChatGPT."
+    summary: "For UX researchers: when voice interviews fit and when to moderate yourself, a guide review checklist, and synthesis you can check against quotes, all from ChatGPT."
   - title: "ChatGPT app for customer research for marketers"
     url: https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-marketers-customer-research.html
     updated: 2026-11-27T18:00:00Z
@@ -351,11 +351,11 @@ entries:
   - title: Win-loss interview
     url: https://nar-vardanyan.github.io/frank-mcp/glossary/win-loss-interview.html
     updated: 2026-12-09T06:00:00Z
-    summary: "A win-loss interview with buyers from deals you recently won or lost. Compares sales-led, third-party, and AI-moderated voice interviews for a small B2B team."
-  - title: AI-moderated interview
+    summary: "A win-loss interview with buyers from deals you recently won or lost. Compares sales-led, third-party, and voice interviews for a small B2B team."
+  - title: AI interview
     url: https://nar-vardanyan.github.io/frank-mcp/glossary/ai-moderated-interview.html
     updated: 2026-12-08T05:00:00Z
-    summary: "An AI-moderated interview is a one-to-one research interview led by software instead of a person. The researcher sets the goal and approves the questions. The AI moderator asks them, follows up when an answer is short or vague, and records a full transcript. Participants join from a link whenever it suits them, usually by voice."
+    summary: "An AI interview is a one-to-one research interview led by software instead of a person. The researcher sets the goal and approves the questions. The AI moderator asks them, follows up when an answer is short or vague, and records a full transcript. Participants join from a link whenever it suits them, usually by voice."
   - title: Voice of customer
     url: https://nar-vardanyan.github.io/frank-mcp/glossary/voice-of-customer.html
     updated: 2026-11-27T09:00:00Z
@@ -363,7 +363,7 @@ entries:
   - title: Discovery interview
     url: https://nar-vardanyan.github.io/frank-mcp/glossary/discovery-interview.html
     updated: 2026-11-27T09:00:00Z
-    summary: "A discovery interview about a problem or job someone already has. Compares live interviews, surveys, and AI-moderated voice interviews for product managers."
+    summary: "A discovery interview about a problem or job someone already has. Compares live interviews, surveys, and voice interviews for product managers."
   - title: Usability test vs customer interview
     url: https://nar-vardanyan.github.io/frank-mcp/glossary/usability-test-vs-customer-interview.html
     updated: 2026-11-27T09:00:00Z
@@ -451,7 +451,7 @@ entries:
   - title: Customer interview cost calculator
     url: https://nar-vardanyan.github.io/frank-mcp/tools/customer-interview-cost-calculator/
     updated: 2026-11-26T16:00:00Z
-    summary: A free calculator that compares the hours and cost of a manual customer interview study with AI-moderated voice interviews in Frank, using only numbers you enter.
+    summary: A free calculator that compares the hours and cost of a manual customer interview study with voice interviews in Frank, using only numbers you enter.
   - title: Customer interview questions for Shopify apps
     url: https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-shopify-apps.html
     updated: 2026-11-26T12:00:00Z
@@ -535,11 +535,11 @@ entries:
   - title: Churn interviews
     url: https://nar-vardanyan.github.io/frank-mcp/churn-interviews.html
     updated: 2026-11-26T12:00:00Z
-    summary: How to find out why customers churn with AI-moderated voice interviews of your own churned customers.
+    summary: How to find out why customers churn with voice interviews of your own churned customers.
   - title: Interview churned users quickly
     url: https://nar-vardanyan.github.io/frank-mcp/interview-churned-users-quickly.html
     updated: 2026-11-25T12:00:00Z
-    summary: Invite people who recently cancelled and share an AI-moderated voice interview link.
+    summary: Invite people who recently cancelled and share a voice interview link.
   - title: Win/loss interviews
     url: https://nar-vardanyan.github.io/frank-mcp/win-loss-interviews.html
     updated: 2026-11-25T12:00:00Z
@@ -548,10 +548,10 @@ entries:
     url: https://nar-vardanyan.github.io/frank-mcp/why-users-dont-adopt-a-new-feature.html
     updated: 2026-11-25T12:00:00Z
     summary: Interview people who saw a feature but did not use it.
-  - title: "AI moderated interviews: when to use them"
+  - title: "AI interviews: when to use them"
     url: https://nar-vardanyan.github.io/frank-mcp/ai-moderated-interviews.html
     updated: 2026-12-08T05:00:00Z
-    summary: What AI-moderated interviews are, when they fit, and when a human moderator is the better fit.
+    summary: What AI interviews are, when they fit, and when a human moderator is the better fit.
   - title: AI tools that interview customers for you
     url: https://nar-vardanyan.github.io/frank-mcp/ai-tools-that-interview-customers-for-you.html
     updated: 2026-11-26T12:00:00Z
@@ -571,4 +571,4 @@ entries:
   - title: Frank AI Researcher docs
     url: https://nar-vardanyan.github.io/frank-mcp/
     updated: 2026-11-26T12:00:00Z
-    summary: Guides and comparisons for AI-moderated voice interviews, plus how to connect the Frank MCP server.
+    summary: Guides and comparisons for voice interviews, plus how to connect the Frank MCP server.

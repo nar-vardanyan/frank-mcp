@@ -1,8 +1,8 @@
 # ChatGPT prompts for onboarding customer interviews
 
-**In short:** These ChatGPT prompts help you interview new users about their first days with your product: define the activation moment, write guides for users who reached it and users who did not, invite people while signup is fresh, and map each point of confusion onto your onboarding steps. Replace the text in [brackets] with your own details. When you want the interviews themselves to run by voice, Frank AI Researcher is available as an app in ChatGPT and runs AI-moderated voice interviews with the users you invite.
+**In short:** These ChatGPT prompts help you interview new users about their first days with your product: define the activation moment, write guides for users who reached it and users who did not, invite people while signup is fresh, and map each point of confusion onto your onboarding steps. Replace the text in [brackets] with your own details. When you want the interviews themselves to run by voice, Frank AI Researcher is available as an app in ChatGPT and runs voice interviews with the users you invite.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-prompts-onboarding), a voice-first product that runs AI-moderated voice interviews with your own customers. Frank does not recruit participants.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-prompts-onboarding), a voice-first product that runs voice interviews with your own customers. Frank's participant recruitment is coming soon.
 
 ## How to use these prompts
 
@@ -94,7 +94,7 @@ Write an onboarding readout: the activation moment, where people stall and why, 
 
 ## Run the interviews with Frank inside ChatGPT
 
-The prompts above help you plan the study and make sense of the results. ChatGPT does not interview your customers by itself. To have the interviews run by voice, connect Frank AI Researcher, which runs AI-moderated voice interviews with the people you invite and asks follow-up questions when answers are short.
+The prompts above help you plan the study and make sense of the results. ChatGPT does not interview your customers by itself. To have the interviews run by voice, connect Frank AI Researcher, which runs voice interviews with the people you invite and asks follow-up questions when answers are short.
 
 1. [Install Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168). Sign in to Frank in your browser and approve access. There is no API key.
 2. In a chat, type `@`, select Frank, and paste a request like this:
@@ -104,10 +104,10 @@ The prompts above help you plan the study and make sense of the results. ChatGPT
    ```
 
 3. Read the draft guide, take the interview yourself, and fix anything confusing or leading. A study created through MCP stays a draft until you approve publishing.
-4. Share the interviewer link or a website widget with users who signed up recently, for example in an email a few days after signup or an in-app message. People talk with the AI interviewer by voice when they have time, without booking a call. Frank does not recruit participants.
+4. Share the interviewer link or a website widget with users who signed up recently, for example in an email a few days after signup or an in-app message. People talk with the AI interviewer by voice when they have time, without booking a call. Frank's participant recruitment is coming soon.
 5. As interviews come in, ask ChatGPT to read the transcripts from Frank using prompts 9 to 12 above. Then open a few full transcripts and check each quote you plan to act on.
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse. In other MCP clients, use the MCP endpoint `https://api.hifrank.ai/mcp`.
+Frank AI Researcher has a free plan. Works with ChatGPT, Claude, Grok and Muse. In other MCP clients, use the MCP endpoint `https://api.hifrank.ai/mcp`.
 
 ## Frank AI Researcher is available as an app in ChatGPT
 
@@ -125,7 +125,7 @@ Ask them to walk through their first days in order: why they signed up that day,
 
 ### Can ChatGPT run onboarding interviews by itself?
 
-No. On its own, ChatGPT can help you define activation, write guides and invites, and analyze transcripts you paste in. To have the interviews run by voice, connect a tool that conducts them. Frank AI Researcher is available as an app in ChatGPT and runs AI-moderated voice interviews with users you invite.
+No. On its own, ChatGPT can help you define activation, write guides and invites, and analyze transcripts you paste in. To have the interviews run by voice, connect a tool that conducts them. Frank AI Researcher is available as an app in ChatGPT and runs voice interviews with users you invite.
 
 ### When should I invite new users to an onboarding interview?
 
@@ -133,7 +133,7 @@ Within the first couple of weeks after signup, while the first sessions are stil
 
 ### Does Frank recruit new users to interview?
 
-No. Frank does not recruit participants. You invite your own new users by email, in-app message, or a website widget.
+No. Frank's participant recruitment is coming soon. You invite your own new users by email, in-app message, or a website widget.
 
 ## More ChatGPT prompts for customer interviews
 

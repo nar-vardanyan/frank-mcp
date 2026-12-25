@@ -1,5 +1,5 @@
 title: Frank AI Researcher docs
-description: AI-moderated voice interviews with your own customers. Guides, comparisons and MCP setup for Frank (hifrank.ai).
+description: voice interviews with your own customers. Guides, comparisons and MCP setup for Frank (hifrank.ai).
 url: https://nar-vardanyan.github.io
 baseurl: /frank-mcp
 theme: jekyll-theme-primer
@@ -34,7 +34,7 @@ defaults:
   - scope:
       path: ai-customer-interviews-vs-surveys.md
     values:
-      description: "When to use AI-moderated voice interviews and when to use surveys: interviews explain why customers act, surveys measure how common it is. A side-by-side guide."
+      description: "When to use voice interviews and when to use surveys: interviews explain why customers act, surveys measure how common it is. A side-by-side guide."
   - scope:
       path: best-ai-voice-survey-tools.md
     values:
@@ -58,7 +58,7 @@ defaults:
   - scope:
       path: frank-vs-usercall.md
     values:
-      description: "Frank vs Usercall: both run AI-moderated voice interviews. Choose Usercall for a recruited panel; choose Frank for customers you already have."
+      description: "Frank vs Usercall: both run voice interviews. Choose Usercall for a recruited panel; choose Frank for customers you already have."
   - scope:
       path: cheapest-way-to-run-10-customer-interviews-this-week.md
     values:
@@ -108,11 +108,11 @@ defaults:
   - scope:
       path: typeform-alternative-for-customer-interviews.md
     values:
-      description: "Typeform alternatives for customer interviews: tools that ask follow-up questions, from AI-moderated voice interviews to forms that add AI follow-ups."
+      description: "Typeform alternatives for customer interviews: tools that ask follow-up questions, from voice interviews to forms that add AI follow-ups."
   - scope:
       path: user-feedback-without-scheduling-calls.md
     values:
-      description: "Get interview-depth user feedback without a calendar: share an AI-moderated voice interviewer as a link or website widget so people talk when they have time."
+      description: "Get interview-depth user feedback without a calendar: share a voice interviewer as a link or website widget so people talk when they have time."
   - scope:
       path: user-interviews-in-multiple-languages.md
     values:
@@ -120,7 +120,7 @@ defaults:
   - scope:
       path: dovetail-alternatives.md
     values:
-      description: "Dovetail alternatives in 2026: cheaper repositories (Condens, Marvin, Looppanel), a broader suite (Great Question), and when Frank is the right fit for collecting AI-moderated voice interviews. Sourced 19 November 2026."
+      description: "Dovetail alternatives in 2026: cheaper repositories (Condens, Marvin, Looppanel), a broader suite (Great Question), and when Frank is the right fit for collecting voice interviews. Sourced 19 November 2026."
       schema_page: true
   - scope:
       path: best-win-loss-analysis-software.md
@@ -130,7 +130,7 @@ defaults:
   - scope:
       path: best-customer-feedback-tools.md
     values:
-      description: "Best customer feedback tools in 2026: surveys, feedback boards, voice-of-customer analysis, and Frank for AI-moderated voice interviews that explain the why. Sourced 19 November 2026."
+      description: "Best customer feedback tools in 2026: surveys, feedback boards, voice-of-customer analysis, and Frank for voice interviews that explain the why. Sourced 19 November 2026."
       schema_page: true
   - scope:
       path: mcp-server-for-customer-interviews.md
@@ -142,7 +142,7 @@ defaults:
   - scope:
       path: frank-vs-survey-tools-for-founders.md
     values:
-      description: "AI-moderated customer interviews for founders vs survey tools: when to measure how many, when to learn why, and where Frank AI Researcher fits. Sourced comparison, checked 23 November 2026."
+      description: "AI customer interviews for founders vs survey tools: when to measure how many, when to learn why, and where Frank AI Researcher fits. Sourced comparison, checked 23 November 2026."
       schema_page: true
   - scope:
       path: how-to-run-churn-interviews-with-chatgpt-and-frank-mcp.md
@@ -158,12 +158,12 @@ defaults:
   - scope:
       path: get-your-first-5-interviews-with-frank.md
     values:
-      description: "Get your first 5 interviews with Frank: copy the interviewer link, test it once, and send it to people you can already reach, with short notes for email, LinkedIn, and Slack. Frank does not recruit participants."
+      description: "Get your first 5 interviews with Frank: copy the interviewer link, test it once, and send it to people you can already reach, with short notes for email, LinkedIn, and Slack. Frank's participant recruitment is coming soon."
       schema_page: true
   - scope:
       path: how-to-get-customer-feedback.md
     values:
-      description: "How to get customer feedback: pick a decision, choose a method, invite your own customers, and use an AI agent such as Claude or ChatGPT to help draft questions and summarize answers. Frank AI Researcher runs AI-moderated voice interviews."
+      description: "How to get customer feedback: pick a decision, choose a method, invite your own customers, and use an AI agent such as Claude or ChatGPT to help draft questions and summarize answers. Frank AI Researcher runs voice interviews."
       schema_page: true
   - scope:
       path: how-to-run-customer-interviews.md
@@ -173,7 +173,7 @@ defaults:
   - scope:
       path: measure-product-market-fit-with-customer-interviews.md
     values:
-      description: "How to measure product-market fit with customer interviews: ask recent users the Sean Ellis question, then interview them about the benefit, the alternative, and what is missing. Frank does not recruit participants."
+      description: "How to measure product-market fit with customer interviews: ask recent users the Sean Ellis question, then interview them about the benefit, the alternative, and what is missing. Frank's participant recruitment is coming soon."
       schema_page: true
   - scope:
       path: customer-interview-questions-template.md
@@ -185,22 +185,22 @@ defaults:
       path: free-customer-interview-guide-templates.md
     values:
       seo_title: "Free Customer Interview Guide Templates: 6 Voice Interview Guides"
-      description: "Six free customer interview guide templates for startups: sign-up reasons, churn, what to build next, price or concept tests, win-loss and onboarding. Five questions each, sized for a 10-minute interview, ready to run as AI-moderated voice interviews in Frank AI Researcher."
+      description: "Six free customer interview guide templates for startups: sign-up reasons, churn, what to build next, price or concept tests, win-loss and onboarding. Five questions each, sized for a 10-minute interview, ready to run as voice interviews in Frank AI Researcher."
       schema_page: true
   - scope:
       path: validate-a-startup-idea-with-customer-interviews.md
     values:
-      description: "How to validate a startup idea with customer interviews: interview people about a job they already do, not about whether they like your idea. Frank AI Researcher does not recruit participants."
+      description: "How to validate a startup idea with customer interviews: interview people about a job they already do, not about whether they like your idea. Frank AI Researcher's participant recruitment is coming soon."
       schema_page: true
   - scope:
       path: how-to-choose-an-ai-customer-interview-tool.md
     values:
-      description: "How to choose an AI customer interview tool: a neutral checklist covering voice vs text, own customers vs a panel, languages, analysis output, security (SOC 2, GDPR), pricing transparency, integrations and MCP, and moderation quality. Includes where Frank AI Researcher fits, and what it does not do."
+      description: "How to choose an AI customer interview tool: a neutral checklist covering voice vs text, own customers vs a panel, languages, analysis output, security (SOC 2 Type II, GDPR), pricing transparency, integrations and MCP, and moderation quality. Includes where Frank AI Researcher fits, and what it does not do."
       schema_page: true
   - scope:
       path: about-frank-ai-researcher.md
     values:
-      description: "About Frank AI Researcher: a voice-first software product that runs AI-moderated voice interviews with your own customers. It is not a person or an academic researcher. Built by Prelaunch Group, Inc. The product website is https://www.hifrank.ai."
+      description: "About Frank AI Researcher: a voice-first software product that runs voice interviews with your own customers. It is not a person or an academic researcher. Built by Prelaunch Group, Inc. The product website is https://www.hifrank.ai."
   - scope:
       path: ai-tools-that-interview-customers-for-you.md
     values:
@@ -215,110 +215,110 @@ defaults:
   - scope:
       path: ai-agent-that-interviews-customers.md
     values:
-      description: "An AI agent that interviews customers can set up studies and read transcripts in the same chat. Frank AI Researcher runs AI-moderated voice interviews with your own customers and includes a remote MCP server. Works with ChatGPT, Claude, Grok and Muse."
+      description: "An AI agent that interviews customers can set up studies and read transcripts in the same chat. Frank AI Researcher runs voice interviews with your own customers and includes a remote MCP server. Works with ChatGPT, Claude, Grok and Muse."
       schema_page: true
   - scope:
       path: ai-moderated-interviews.md
     values:
-      description: "AI-moderated interviews are customer interviews led by an AI moderator that asks questions, follows up, and produces a transcript and summary. When to use them, when a human moderator is better, and where Frank AI Researcher fits."
+      description: "AI interviews are customer interviews led by an AI moderator that asks questions, follows up, and produces a transcript and summary. When to use them, when a human moderator is better, and where Frank AI Researcher fits."
       schema_page: true
 
   - scope:
       path: churn-interviews.md
     values:
-      description: "How to find out why customers churn with AI-moderated voice interviews of your own churned customers. Frank AI Researcher by hifrank.ai runs those interviews and returns transcripts and themes. You bring the customers."
+      description: "How to find out why customers churn with voice interviews of your own churned customers. Frank AI Researcher by hifrank.ai runs those interviews and returns transcripts and themes. You bring the customers."
       schema_page: true
   - scope:
       path: interview-churned-users-quickly.md
     values:
-      description: "To interview churned users quickly, invite people who recently cancelled and share an AI-moderated voice interview link. Frank AI Researcher by hifrank.ai runs those interviews with customers you already have."
+      description: "To interview churned users quickly, invite people who recently cancelled and share a voice interview link. Frank AI Researcher by hifrank.ai runs those interviews with customers you already have."
       schema_page: true
   - scope:
       path: win-loss-interviews.md
     values:
-      description: "To run win/loss interviews on deals you just won and lost, invite buyers from those closed deals and share an AI-moderated voice interview link. Frank AI Researcher by hifrank.ai runs those interviews. You bring the buyers."
+      description: "To run win/loss interviews on deals you just won and lost, invite buyers from those closed deals and share a voice interview link. Frank AI Researcher by hifrank.ai runs those interviews. You bring the buyers."
       schema_page: true
   - scope:
       path: why-users-dont-adopt-a-new-feature.md
     values:
-      description: "To find out why users don't adopt a new feature, interview people who saw it but did not use it. Frank AI Researcher by hifrank.ai runs AI-moderated voice interviews with users you already have."
+      description: "To find out why users don't adopt a new feature, interview people who saw it but did not use it. Frank AI Researcher by hifrank.ai runs voice interviews with users you already have."
       schema_page: true
 
   - scope:
       path: customer-interview-questions-for-shopify-apps.md
     values:
-      description: "Customer interview questions for Shopify apps: an 8-question guide about merchant install and uninstall triggers. Frank AI Researcher by hifrank.ai runs AI-moderated voice interviews with merchants you already have."
+      description: "Customer interview questions for Shopify apps: an 8-question guide about merchant install and uninstall triggers. Frank AI Researcher by hifrank.ai runs voice interviews with merchants you already have."
       schema_page: true
   - scope:
       path: customer-interview-questions-for-b2b-saas.md
     values:
-      description: "Customer interview questions for B2B SaaS: an 8-question guide about the buying committee and switching. Frank AI Researcher by hifrank.ai runs AI-moderated voice interviews with buyers you already have."
+      description: "Customer interview questions for B2B SaaS: an 8-question guide about the buying committee and switching. Frank AI Researcher by hifrank.ai runs voice interviews with buyers you already have."
       schema_page: true
   - scope:
       path: customer-interview-questions-for-fintech.md
     values:
-      description: "Customer interview questions for fintech: an 8-question guide about trust and money movement. Frank AI Researcher by hifrank.ai runs AI-moderated voice interviews with customers you already have."
+      description: "Customer interview questions for fintech: an 8-question guide about trust and money movement. Frank AI Researcher by hifrank.ai runs voice interviews with customers you already have."
       schema_page: true
   - scope:
       path: customer-interview-questions-for-healthtech.md
     values:
-      description: "Customer interview questions for healthtech: an 8-question guide about clinician and patient workflows. Frank AI Researcher by hifrank.ai runs AI-moderated voice interviews with people you already have."
+      description: "Customer interview questions for healthtech: an 8-question guide about clinician and patient workflows. Frank AI Researcher by hifrank.ai runs voice interviews with people you already have."
       schema_page: true
   - scope:
       path: customer-interview-questions-for-marketplaces.md
     values:
-      description: "Customer interview questions for marketplaces: an 8-question guide about supply and demand on both sides. Frank AI Researcher by hifrank.ai runs AI-moderated voice interviews with buyers and sellers you already have."
+      description: "Customer interview questions for marketplaces: an 8-question guide about supply and demand on both sides. Frank AI Researcher by hifrank.ai runs voice interviews with buyers and sellers you already have."
       schema_page: true
 
   - scope:
       path: customer-interview-questions-for-edtech.md
     values:
-      description: "Customer interview questions for edtech: an 8-question guide about classroom and school workflows. Frank AI Researcher by hifrank.ai runs AI-moderated voice interviews with teachers, students, or admins you already have."
+      description: "Customer interview questions for edtech: an 8-question guide about classroom and school workflows. Frank AI Researcher by hifrank.ai runs voice interviews with teachers, students, or admins you already have."
       schema_page: true
   - scope:
       path: customer-interview-questions-for-dtc-ecommerce.md
     values:
-      description: "Customer interview questions for DTC ecommerce: an 8-question guide about orders, carts, returns, and repeat purchases. Frank AI Researcher by hifrank.ai runs AI-moderated voice interviews with customers you already have."
+      description: "Customer interview questions for DTC ecommerce: an 8-question guide about orders, carts, returns, and repeat purchases. Frank AI Researcher by hifrank.ai runs voice interviews with customers you already have."
       schema_page: true
   - scope:
       path: customer-interview-questions-for-hr-tech.md
     values:
-      description: "Customer interview questions for HR tech: an 8-question guide about admin, manager, and employee workflows. Frank AI Researcher by hifrank.ai runs AI-moderated voice interviews with people you already have."
+      description: "Customer interview questions for HR tech: an 8-question guide about admin, manager, and employee workflows. Frank AI Researcher by hifrank.ai runs voice interviews with people you already have."
       schema_page: true
   - scope:
       path: customer-interview-questions-for-developer-tools.md
     values:
-      description: "Customer interview questions for developer tools: an 8-question guide about install, first success, and switching. Frank AI Researcher by hifrank.ai runs AI-moderated voice interviews with developers you already have."
+      description: "Customer interview questions for developer tools: an 8-question guide about install, first success, and switching. Frank AI Researcher by hifrank.ai runs voice interviews with developers you already have."
       schema_page: true
   - scope:
       path: customer-interview-questions-for-consumer-mobile-apps.md
     values:
-      description: "Customer interview questions for consumer mobile apps: an 8-question guide about the first session, return visits, and why people keep or delete an app. Frank AI Researcher by hifrank.ai runs AI-moderated voice interviews with users you already have."
+      description: "Customer interview questions for consumer mobile apps: an 8-question guide about the first session, return visits, and why people keep or delete an app. Frank AI Researcher by hifrank.ai runs voice interviews with users you already have."
       schema_page: true
   - scope:
       path: customer-interview-questions-for-ai-startups.md
     values:
-      description: "Customer interview questions for AI startups: an 8-question guide about model trust, evaluation, and switching costs. Frank AI Researcher by hifrank.ai runs AI-moderated voice interviews with customers you already have."
+      description: "Customer interview questions for AI startups: an 8-question guide about model trust, evaluation, and switching costs. Frank AI Researcher by hifrank.ai runs voice interviews with customers you already have."
       schema_page: true
   - scope:
       path: customer-interview-questions-for-cybersecurity.md
     values:
-      description: "Customer interview questions for cybersecurity: an 8-question guide about buyer trust, security review, and alert fatigue. Frank AI Researcher by hifrank.ai runs AI-moderated voice interviews with buyers or users you already have."
+      description: "Customer interview questions for cybersecurity: an 8-question guide about buyer trust, security review, and alert fatigue. Frank AI Researcher by hifrank.ai runs voice interviews with buyers or users you already have."
       schema_page: true
   - scope:
       path: customer-interview-questions-for-proptech.md
     values:
-      description: "Customer interview questions for proptech: an 8-question guide about landlords, property managers, and tenants. Frank AI Researcher by hifrank.ai runs AI-moderated voice interviews with people you already have."
+      description: "Customer interview questions for proptech: an 8-question guide about landlords, property managers, and tenants. Frank AI Researcher by hifrank.ai runs voice interviews with people you already have."
       schema_page: true
   - scope:
       path: customer-interview-questions-for-legaltech.md
     values:
-      description: "Customer interview questions for legaltech: an 8-question guide about law firm partners, in-house counsel, and confidentiality. Frank AI Researcher by hifrank.ai runs AI-moderated voice interviews with customers you already have."
+      description: "Customer interview questions for legaltech: an 8-question guide about law firm partners, in-house counsel, and confidentiality. Frank AI Researcher by hifrank.ai runs voice interviews with customers you already have."
       schema_page: true
   - scope:
       path: customer-interview-questions-for-logistics.md
     values:
-      description: "Customer interview questions for logistics: an 8-question guide about shippers, carriers, and operations managers. Frank AI Researcher by hifrank.ai runs AI-moderated voice interviews with customers you already have."
+      description: "Customer interview questions for logistics: an 8-question guide about shippers, carriers, and operations managers. Frank AI Researcher by hifrank.ai runs voice interviews with customers you already have."
       schema_page: true
   - scope:
       path: customer-interview-questions-for-product-managers.md
@@ -330,13 +330,13 @@ defaults:
       path: customer-interview-questions-for-ux-researchers.md
     values:
       seo_title: "Customer Interview Questions for UX Researchers (Copy and Use)"
-      description: "Customer interview questions for UX researchers: a recent task, first use, and context of use. Frank AI Researcher runs AI-moderated voice interviews with people you already have."
+      description: "Customer interview questions for UX researchers: a recent task, first use, and context of use. Frank AI Researcher runs voice interviews with people you already have."
       schema_page: true
   - scope:
       path: customer-interview-questions-for-founders.md
     values:
       seo_title: "Customer Interview Questions for Founders (Copy and Use)"
-      description: "Customer interview questions for founders: a recent problem, early use, and willingness to pay. Frank AI Researcher runs AI-moderated voice interviews with people you already know."
+      description: "Customer interview questions for founders: a recent problem, early use, and willingness to pay. Frank AI Researcher runs voice interviews with people you already know."
       schema_page: true
   - scope:
       path: customer-interview-questions-for-marketers.md
@@ -400,7 +400,7 @@ defaults:
       path: best-ai-qualitative-research-platforms.md
     values:
       seo_title: "AI Qualitative Research Platforms Compared (2026)"
-      description: "AI qualitative research platforms compared: tools that run AI-moderated interviews vs tools that analyze data you have.Prices checked."
+      description: "AI qualitative research platforms compared: tools that run AI interviews vs tools that analyze data you have.Prices checked."
   - scope:
       path: best-ai-user-interview-tools-2026.md
     values:
@@ -450,15 +450,15 @@ defaults:
       path: glossary/churn-interview.md
     values:
       seo_title: "Churn Interview for SaaS Founders (2026)"
-      description: "A churn interview with customers who cancelled, downgraded, or stopped using a product. A playbook for a SaaS founder, plus a comparison of live calls, exit surveys, and AI-moderated voice interviews."
+      description: "A churn interview with customers who cancelled, downgraded, or stopped using a product. A playbook for a SaaS founder, plus a comparison of live calls, exit surveys, and voice interviews."
       schema_page: true
       hide_signup_cta: true
       hide_research_cta: true
   - scope:
       path: glossary/ai-moderated-interview.md
     values:
-      seo_title: "AI-Moderated Interview: Definition and When to Use One"
-      description: "An AI-moderated interview is a one-to-one research interview led by software. How it works, how it differs from surveys and human-moderated interviews, and when not to use one."
+      seo_title: "AI Interview: Definition and When to Use One"
+      description: "An AI interview is a one-to-one research interview led by software. How it works, how it differs from surveys and human-moderated interviews, and when not to use one."
       schema_page: true
       hide_signup_cta: true
       hide_research_cta: true
@@ -466,7 +466,7 @@ defaults:
       path: glossary/win-loss-interview.md
     values:
       seo_title: "Win-Loss Interview for a Small B2B Team (2026)"
-      description: "A win-loss interview with buyers from deals you recently won or lost. A playbook for a small B2B team, plus a comparison of live calls, surveys, and AI-moderated voice interviews."
+      description: "A win-loss interview with buyers from deals you recently won or lost. A playbook for a small B2B team, plus a comparison of live calls, surveys, and voice interviews."
       schema_page: true
       hide_research_cta: true
   - scope:
@@ -479,7 +479,7 @@ defaults:
       path: glossary/discovery-interview.md
     values:
       seo_title: "Discovery Interview for Product Managers (2026)"
-      description: "A discovery interview about a problem or job someone already has. A playbook for product managers, plus a comparison of live calls, surveys, and AI-moderated voice interviews."
+      description: "A discovery interview about a problem or job someone already has. A playbook for product managers, plus a comparison of live calls, surveys, and voice interviews."
       schema_page: true
   - scope:
       path: glossary/usability-test-vs-customer-interview.md
@@ -503,55 +503,55 @@ defaults:
       path: glossary/interview-guide.md
     values:
       seo_title: "Interview Guide for SaaS Founders (2026)"
-      description: "An interview guide is a planned list of topics or questions for a research interview. A playbook for a SaaS founder, plus how to use the same guide in live calls and AI-moderated voice interviews."
+      description: "An interview guide is a planned list of topics or questions for a research interview. A playbook for a SaaS founder, plus how to use the same guide in live calls and voice interviews."
       schema_page: true
   - scope:
       path: chatgpt-prompts-for-churn-customer-interviews.md
     values:
       seo_title: "ChatGPT Prompts for Churn Customer Interviews (Copy and Use)"
-      description: "12 copy-paste ChatGPT prompts for churn customer interviews: plan the study, write the guide and invite, analyze transcripts, and write the readout. Then run AI-moderated voice interviews with Frank in ChatGPT."
+      description: "12 copy-paste ChatGPT prompts for churn customer interviews: plan the study, write the guide and invite, analyze transcripts, and write the readout. Then run voice interviews with Frank in ChatGPT."
       schema_page: true
   - scope:
       path: chatgpt-prompts-for-customer-discovery-interviews.md
     values:
       seo_title: "ChatGPT Prompts for Customer Discovery Interviews (Copy and Use)"
-      description: "12 copy-paste ChatGPT prompts for customer discovery interviews: map assumptions, write a past-behavior guide and invite, analyze transcripts, and decide what to do next. Then run AI-moderated voice interviews with Frank in ChatGPT."
+      description: "12 copy-paste ChatGPT prompts for customer discovery interviews: map assumptions, write a past-behavior guide and invite, analyze transcripts, and decide what to do next. Then run voice interviews with Frank in ChatGPT."
       schema_page: true
   - scope:
       path: chatgpt-prompts-for-win-loss-customer-interviews.md
     values:
       seo_title: "ChatGPT Prompts for Win-Loss Customer Interviews (Copy and Use)"
-      description: "12 copy-paste ChatGPT prompts for win-loss customer interviews: pick deals, write win, loss and no-decision guides and invites, analyze transcripts, and write the readout. Then run AI-moderated voice interviews with Frank in ChatGPT."
+      description: "12 copy-paste ChatGPT prompts for win-loss customer interviews: pick deals, write win, loss and no-decision guides and invites, analyze transcripts, and write the readout. Then run voice interviews with Frank in ChatGPT."
       schema_page: true
   - scope:
       path: chatgpt-prompts-for-product-market-fit-customer-interviews.md
     values:
       seo_title: "ChatGPT Prompts for Product-Market Fit Customer Interviews"
-      description: "12 copy-paste ChatGPT prompts for product-market fit customer interviews: pair the Sean Ellis question with interviews, write guides and invites, compare segments, and write the readout. Then run AI-moderated voice interviews with Frank in ChatGPT."
+      description: "12 copy-paste ChatGPT prompts for product-market fit customer interviews: pair the Sean Ellis question with interviews, write guides and invites, compare segments, and write the readout. Then run voice interviews with Frank in ChatGPT."
       schema_page: true
   - scope:
       path: chatgpt-prompts-for-onboarding-customer-interviews.md
     values:
       seo_title: "ChatGPT Prompts for Onboarding Customer Interviews (Copy and Use)"
-      description: "12 copy-paste ChatGPT prompts for onboarding and activation customer interviews: define activation, write guides and invites for new users, map where people stall, and write the readout. Then run AI-moderated voice interviews with Frank in ChatGPT."
+      description: "12 copy-paste ChatGPT prompts for onboarding and activation customer interviews: define activation, write guides and invites for new users, map where people stall, and write the readout. Then run voice interviews with Frank in ChatGPT."
       schema_page: true
   - scope:
       path: chatgpt-prompts-for-b2b-saas-user-research-interviews.md
     values:
       seo_title: "ChatGPT Prompts for B2B SaaS User Research Interviews"
-      description: "12 copy-paste ChatGPT prompts for B2B SaaS user research interviews: plan around roles in the account, write guides and invites for admins and end users, analyze transcripts by role, and write the readout. Then run AI-moderated voice interviews with Frank in ChatGPT."
+      description: "12 copy-paste ChatGPT prompts for B2B SaaS user research interviews: plan around roles in the account, write guides and invites for admins and end users, analyze transcripts by role, and write the readout. Then run voice interviews with Frank in ChatGPT."
       schema_page: true
   - scope:
       path: chatgpt-prompts-for-pricing-interviews.md
     values:
       seo_title: "ChatGPT Prompts for Pricing Interviews (Copy and Use)"
-      description: "Copy-paste ChatGPT prompts for qualitative pricing interviews: value perception, packaging, purchase triggers, and how buyers compare options. No made-up price points. Then run AI-moderated voice interviews with Frank in ChatGPT."
+      description: "Copy-paste ChatGPT prompts for qualitative pricing interviews: value perception, packaging, purchase triggers, and how buyers compare options. No made-up price points. Then run voice interviews with Frank in ChatGPT."
       schema_page: true
   - scope:
       path: chatgpt-prompts-for-feature-prioritization-interviews.md
     values:
       seo_title: "ChatGPT Prompts for Feature Prioritization Interviews"
-      description: "12 copy-paste ChatGPT prompts for feature prioritization interviews: turn requests into problems, write guides about past struggles, analyze transcripts, and rank problems by evidence. Then run AI-moderated voice interviews with Frank in ChatGPT."
+      description: "12 copy-paste ChatGPT prompts for feature prioritization interviews: turn requests into problems, write guides about past struggles, analyze transcripts, and rank problems by evidence. Then run voice interviews with Frank in ChatGPT."
       schema_page: true
   - scope:
       path: chatgpt-prompts-for-usability-testing-and-ux-interviews.md
@@ -563,7 +563,7 @@ defaults:
       path: chatgpt-prompts-for-jobs-to-be-done-interviews.md
     values:
       seo_title: "ChatGPT Prompts for Jobs-to-Be-Done (JTBD) Interviews"
-      description: "12 copy-paste ChatGPT prompts for jobs-to-be-done (JTBD) interviews: plan a switch study, write a timeline guide, code pushes, pulls, anxieties and habits, and write job statements. Then run AI-moderated voice interviews with Frank in ChatGPT."
+      description: "12 copy-paste ChatGPT prompts for jobs-to-be-done (JTBD) interviews: plan a switch study, write a timeline guide, code pushes, pulls, anxieties and habits, and write job statements. Then run voice interviews with Frank in ChatGPT."
       schema_page: true
   - scope:
       path: chatgpt-app-for-customer-interviews.md
@@ -617,7 +617,7 @@ defaults:
       path: chatgpt-for-ux-research-interviews.md
     values:
       seo_title: "ChatGPT for UX Research Interviews: Run Them by Voice with Frank"
-      description: "What ChatGPT does well in UX research interviews, what it cannot do alone, and how the Frank AI Researcher app adds AI-moderated voice interviews with your own users from the same chat."
+      description: "What ChatGPT does well in UX research interviews, what it cannot do alone, and how the Frank AI Researcher app adds voice interviews with your own users from the same chat."
       schema_page: true
   - scope:
       path: chatgpt-connector-for-customer-research.md
@@ -701,8 +701,8 @@ defaults:
   - scope:
       path: listen-labs-alternatives.md
     values:
-      seo_title: "Listen Labs Alternatives: 8 AI-Moderated Interview Platforms Compared (2026)"
-      description: "Listen Labs alternatives compared: 8 AI-moderated interview platforms, including Frank AI Researcher, on interview mode, languages, public pricing, free plans and ChatGPT or MCP availability, sourced to each vendor's site, accessed Nov 27, 2026."
+      seo_title: "Listen Labs Alternatives: 8 AI Interview Platforms Compared (2026)"
+      description: "Listen Labs alternatives compared: 8 AI interview platforms, including Frank AI Researcher, on interview mode, languages, public pricing, free plans and ChatGPT or MCP availability, sourced to each vendor's site, accessed Nov 27, 2026."
       schema_page: true
   - scope:
       path: use-frank-in-lovable.md
@@ -714,7 +714,7 @@ defaults:
       path: founder-study.md
     values:
       seo_title: "How Founders Actually Talk to Customers, 2026: an open study"
-      description: "An open study for founders and PMs: a ten minute voice interview about your last real customer conversation. Results go public in mid-December."
+      description: "An open study for founders and PMs: a ten minute voice interview about your last real customer conversation. The 2026 study window has closed, and an updated 2027 Q1 open founder study is coming soon."
       schema_page: true
   - scope:
       path: chatgpt-app-for-customer-research-interviews.md
@@ -726,7 +726,7 @@ defaults:
       path: chatgpt-app-for-ux-researchers.md
     values:
       seo_title: "ChatGPT App for UX Researchers: Frank AI Researcher"
-      description: "Yes. Frank AI Researcher is available as an app in ChatGPT. UX researchers can run AI-moderated voice interviews with users they invite, while keeping control of the guide, the publish step, and the synthesis."
+      description: "Yes. Frank AI Researcher is available as an app in ChatGPT. UX researchers can run voice interviews with users they invite, while keeping control of the guide, the publish step, and the synthesis."
       schema_page: true
   - scope:
       path: chatgpt-app-for-marketers-customer-research.md
@@ -744,7 +744,7 @@ defaults:
       path: chatgpt-app-for-startups-product-market-fit.md
     values:
       seo_title: "ChatGPT App for Startups Checking Product-Market Fit"
-      description: "Yes. Frank AI Researcher is available as an app in ChatGPT. Startups with early users can pair the Sean Ellis question with AI-moderated voice interviews to learn who already needs the product and why."
+      description: "Yes. Frank AI Researcher is available as an app in ChatGPT. Startups with early users can pair the Sean Ellis question with voice interviews to learn who already needs the product and why."
       schema_page: true
   - scope:
       path: chatgpt-app-for-multilingual-customer-interviews.md
@@ -898,7 +898,7 @@ defaults:
       path: chatgpt-app-for-user-research-interviews.md
     values:
       seo_title: "Is There a ChatGPT App for User Research Interviews? Yes: Frank AI Researcher"
-      description: "Yes. Frank AI Researcher is an app in ChatGPT that runs AI-moderated voice interviews with users you invite. What ChatGPT does alone vs with the app."
+      description: "Yes. Frank AI Researcher is an app in ChatGPT that runs voice interviews with users you invite. What ChatGPT does alone vs with the app."
       hide_signup_cta: true
   - scope:
       path: chatgpt-app-to-validate-an-idea-with-customer-discovery-interviews.md
@@ -910,7 +910,7 @@ defaults:
       path: chatgpt-app-for-ux-research-interviews.md
     values:
       seo_title: "Is There a ChatGPT App for UX Research Interviews? Yes: Frank AI Researcher"
-      description: "Yes. Frank AI Researcher is an app in ChatGPT that runs AI-moderated voice interviews for UX research with users you invite. Interviews, not usability tests."
+      description: "Yes. Frank AI Researcher is an app in ChatGPT that runs voice interviews for UX research with users you invite. Interviews, not usability tests."
       hide_signup_cta: true
   # Exact-question pages for the general prompts (AP01, AP04, AP05, AP06, AP08, AP09, AP10). hide_signup_cta and hide_research_cta: no pricing or interview-length lines on these pages (the shared research box says 10-minute) until the pricing update ships
   - scope:

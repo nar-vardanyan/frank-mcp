@@ -1,8 +1,8 @@
 # ChatGPT app for product managers to run customer interviews
 
-**Yes. Frank AI Researcher is available as an app in ChatGPT, so a product manager can draft a customer interview study, share it with users, and read the transcripts and themes from the same chat. Frank runs the AI-moderated voice interviews.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
+**Yes. Frank AI Researcher is available as an app in ChatGPT, so a product manager can draft a customer interview study, share it with users, and read the transcripts and themes from the same chat. Frank runs the voice interviews.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-product-managers), a voice-first software product that runs AI-moderated voice interviews with your own customers. Frank does not recruit participants.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-product-managers), a voice-first software product that runs voice interviews with your own customers. Frank's participant recruitment is coming soon.
 
 ## Product decisions it helps with
 
@@ -24,7 +24,7 @@ If the app is not available in your workspace, add a custom MCP server in ChatGP
 1. **Name the decision.** "Should we fix onboarding step 3 or build the export feature first?" is a better start than "learn about our users".
 2. **Draft in chat.** Ask ChatGPT to create a draft study in Frank with open questions about recent behavior.
 3. **Review and test.** Take the interview yourself before anyone else does, then approve publishing.
-4. **Invite the right users.** Use an in-app message or email to the segment the decision is about. Frank does not recruit participants.
+4. **Invite the right users.** Use an in-app message or email to the segment the decision is about. Frank's participant recruitment is coming soon.
 5. **Bring evidence to the roadmap review.** Ask ChatGPT to group what people said by problem and segment, with quotes, and check those quotes in the full transcripts.
 
 ## Prompts for product managers
@@ -47,16 +47,16 @@ Frank and ChatGPT do not decide for you. You choose the decision, check the guid
 
 ## What it does not do
 
-- **No participant recruiting.** You invite users from your product, CRM, or email list.
+- **Participant recruitment is coming soon.** You invite users from your product, CRM, or email list.
 - **No prototype, image, or click tests.** Use a usability test for those. Frank runs voice interviews.
-- **Voice-first, no text chat.** Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions. Frank does not run text chat interviews.
+- **Voice-first, no text chat.** Frank is voice-first: participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video. Frank does not run text chat interviews.
 - **No automatic publishing.** A study drafted from ChatGPT stays a draft until you approve it.
 
 ## Frank AI Researcher is available as an app in ChatGPT
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Install Frank in ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-product-managers). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-product-managers). Frank is voice-first, supports multilingual interviews, and is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-product-managers). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-product-managers). Frank is voice-first, supports multilingual interviews, and is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
@@ -66,7 +66,7 @@ Yes. Frank AI Researcher is available as an app in ChatGPT. A product manager ca
 
 ### Can I interview users who saw a feature but did not use it?
 
-Yes. Invite them by in-app message or email with the interviewer link. Frank does not recruit participants, so the invite comes from your own product or list.
+Yes. Invite them by in-app message or email with the interviewer link. Frank's participant recruitment is coming soon, so the invite comes from your own product or list.
 
 ### Will ChatGPT publish a study without my approval?
 

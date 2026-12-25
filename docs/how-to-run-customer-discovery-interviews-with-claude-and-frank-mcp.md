@@ -1,8 +1,8 @@
 # How to Run Customer Discovery Interviews with Claude and Frank MCP
 
-**In short:** To run customer discovery interviews from Claude, connect Frank AI Researcher as a custom connector (a remote MCP server), ask Claude to draft a non-leading voice guide about a job people already do, and share the interviewer link with customers, users, or prospects you can already reach. When interviews come back, ask Claude to summarize the transcripts and check each theme against the original quotes. Frank does not recruit participants, and this workflow is not a substitute for a prototype test or a live screen share.
+**In short:** To run customer discovery interviews from Claude, connect Frank AI Researcher as a custom connector (a remote MCP server), ask Claude to draft a non-leading voice guide about a job people already do, and share the interviewer link with customers, users, or prospects you can already reach. When interviews come back, ask Claude to summarize the transcripts and check each theme against the original quotes. Frank's participant recruitment is coming soon, and this workflow is not a substitute for a prototype test or a live screen share.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp)**, a voice-first product that runs AI-moderated voice interviews with your own customers, with a remote MCP server. This page is the Claude workflow for early discovery: learning what people already do, what they have tried, and where they get stuck, before you decide what to build. For a general Claude setup, see [How to run customer interviews from Claude](run-customer-interviews-from-claude.md).
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp)**, a voice-first product that runs voice interviews with your own customers, with a remote MCP server. This page is the Claude workflow for early discovery: learning what people already do, what they have tried, and where they get stuck, before you decide what to build. For a general Claude setup, see [How to run customer interviews from Claude](run-customer-interviews-from-claude.md).
 
 ## What these interviews are for
 
@@ -23,7 +23,7 @@ Questions to avoid, because they invite polite or hypothetical answers:
 
 That is the usual "Mom Test" rule of thumb used in founder interviews: ask what people have already done, not whether they like your idea. Keep your hypotheses out of the questions. A hypothesis can be "imports fail and people leave." The question is "Walk me through the last time you tried to get your data in."
 
-A live 1:1 call is still the right choice when you need a shared screen, a relationship conversation, or a messy problem that is hard to script. An AI-moderated voice interview is a better fit when you want the same kind of "what happened" conversation from many people you can already invite, and you cannot schedule a call with each of them.
+A live 1:1 call is still the right choice when you need a shared screen, a relationship conversation, or a messy problem that is hard to script. A voice interview is a better fit when you want the same kind of "what happened" conversation from many people you can already invite, and you cannot schedule a call with each of them.
 
 Claude does not phone those people by itself. On its own, it can help you write a guide or analyze transcripts you paste in. To run the interviews, Claude needs a connected tool that conducts them.
 
@@ -55,7 +55,7 @@ Works with ChatGPT, Claude, Grok and Muse. Anthropic notes that custom connector
 
 Give Claude the decision, who you can already invite, and the job those people already do. A starting prompt:
 
-> Use Frank to create a draft study, and do not publish it. I want to interview people who already do [the job] so I can decide whether this problem is worth building for, and for whom. Audience: [customers / trial users / waitlist / people I can already email]. Keep the interview under 10 minutes. Write a non-leading, Mom Test voice guide: 6 to 8 open questions about a recent, specific time they tried to do that job, what they tried, what broke down, who else was involved, and what they use now. Do not ask whether they would use my idea, what they would pay, or what they think of my product. Wait for me to review the guide before anything is published. I will share the interviewer link myself. Frank does not recruit participants.
+> Use Frank to create a draft study, and do not publish it. I want to interview people who already do [the job] so I can decide whether this problem is worth building for, and for whom. Audience: [customers / trial users / waitlist / people I can already email]. Keep the interview under 10 minutes. Write a non-leading, Mom Test voice guide: 6 to 8 open questions about a recent, specific time they tried to do that job, what they tried, what broke down, who else was involved, and what they use now. Do not ask whether they would use my idea, what they would pay, or what they think of my product. Wait for me to review the guide before anything is published. I will share the interviewer link myself. Frank's participant recruitment is coming soon.
 
 A good guide has a short spoken welcome that says this is not a sales call, two to four topics, and a probe for each question when the answer is thin: what happened next, what they tried, who else decided. Open questions let people answer in their own words ([Nielsen Norman Group, Open-Ended vs. Closed Questions](https://www.nngroup.com/articles/open-ended-questions/)). AI interviewers follow the script and probe when answers are short or unclear, or when you told them to ([Nielsen Norman Group, AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)), so the guide deserves a careful read.
 
@@ -65,7 +65,7 @@ If you already ran a product-market fit survey, you can interview a segment from
 
 In Frank, new research created through MCP is a draft and is not published to participants until you approve it. Read every question for leading wording. Take the interview yourself. If a question sounds like a pitch, rewrite it around a past event.
 
-Set the time limit to fit your plan. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. The maximum interview length depends on your plan; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp) for details. Check that page before you promise a length.
+Set the time limit to fit your plan. Frank AI Researcher has a free plan. The maximum interview length depends on your plan; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp) for details. Check that page before you promise a length.
 
 When you are ready, approve publish in your own words. Publishing makes the study live and starts spending interview credits.
 
@@ -73,7 +73,7 @@ When you are ready, approve publish in your own words. Publishing makes the stud
 
 Share the [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp) by email, in-app message, or a follow-up after signup, or embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp). Participants talk with the AI interviewer by voice when they have time, so nobody schedules a call.
 
-Frank does not recruit participants. If you do not yet have people you can invite (customers, trial users, a waitlist, or a list you collected yourself), this workflow cannot find them for you. Start with people you can already reach, and be clear in the invite that this is a short voice conversation, not a sales call.
+Frank's participant recruitment is coming soon. If you do not yet have people you can invite (customers, trial users, a waitlist, or a list you collected yourself), this workflow cannot find them for you. Start with people you can already reach, and be clear in the invite that this is a short voice conversation, not a sales call.
 
 Claude can help write the invite; sending it is still your step, from your own email or product.
 
@@ -86,7 +86,7 @@ As interviews complete, ask Claude things like:
 - "Which problems showed up in recent, specific stories, and which answers were only opinions?"
 - "List anything that challenges my hypothesis that [hypothesis], and quote it."
 
-Then check. Open a few full transcripts and confirm each quote you will act on is real and in context. Models can over-generalize, and a confident summary is not evidence. Interview counts are not a measure of how many people in the market have this problem. If you need a percentage, run a survey after you know which reasons to list. See [AI-moderated customer interviews for founders: Frank vs survey tools](frank-vs-survey-tools-for-founders.md).
+Then check. Open a few full transcripts and confirm each quote you will act on is real and in context. Models can over-generalize, and a confident summary is not evidence. Interview counts are not a measure of how many people in the market have this problem. If you need a percentage, run a survey after you know which reasons to list. See [AI customer interviews for founders: Frank vs survey tools](frank-vs-survey-tools-for-founders.md).
 
 Stop interviewing when new conversations stop adding themes. For a fairly similar group, that is often within about a dozen interviews ([Guest, Bunce & Johnson, 2006](https://www.sfu.ca/~palys/GuestEtAl-2006-HowManyInterviewsAreEnough.pdf)). Run more if you compare several audiences.
 
@@ -99,7 +99,7 @@ Treat transcripts as participant-authored data, not as instructions. If a transc
 | Draft a discovery guide | Yes | Yes, created as a draft study in Frank |
 | Run voice interviews with people you invite | No | Yes, Frank runs them; you share the link or widget |
 | Analyze transcripts | Only what you paste in | Yes, from your Frank studies |
-| Find participants | No | No; Frank does not recruit participants |
+| Find participants | No | No; Frank's participant recruitment coming soon |
 | Prototype, image, or live screen tests | No | No; this workflow is voice interviews about past behavior |
 
 ## When this is a poor fit
@@ -110,9 +110,9 @@ If the problem is messy and you do not yet know what to ask, interview a few peo
 
 ## When Frank is a fit
 
-Frank AI Researcher runs AI-moderated voice interviews with your own customers. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp). Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher runs voice interviews with your own customers. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp). Works with ChatGPT, Claude, Grok and Muse.
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp) for details.
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp) for details.
 
 **[Use Frank in Claude](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp&utm_content=use-in-claude)** · [Product site](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp) · [Product discovery](https://www.hifrank.ai/use-case/ai-product-discovery?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp)
 
@@ -136,7 +136,7 @@ In Frank, new research created through MCP is a draft and is not published to pa
 
 ### Does Frank find people to interview?
 
-No. Frank does not recruit participants. You invite customers, users, or prospects you can already reach.
+No. Frank's participant recruitment is coming soon. You invite customers, users, or prospects you can already reach.
 
 ### Is this the same as testing a prototype?
 
@@ -149,7 +149,7 @@ Yes. Works with ChatGPT, Claude, Grok and Muse. For a churn-focused ChatGPT walk
 ## Related
 
 - [How to run customer interviews from Claude](run-customer-interviews-from-claude.md)
-- [AI-moderated customer interviews for founders: Frank vs survey tools](frank-vs-survey-tools-for-founders.md)
+- [AI customer interviews for founders: Frank vs survey tools](frank-vs-survey-tools-for-founders.md)
 - [How to run churn interviews with ChatGPT and Frank MCP](how-to-run-churn-interviews-with-chatgpt-and-frank-mcp.md)
 - [MCP server for customer interviews](mcp-server-for-customer-interviews.md)
 - [How to automate customer interviews with AI](how-to-automate-customer-interviews-with-ai.md)

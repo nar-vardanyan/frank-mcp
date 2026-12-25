@@ -1,10 +1,10 @@
 # How do I find out why users don't adopt a new feature?
 
-**Short answer:** First use product data to see who was shown the feature and did not use it. Then interview those people about what they noticed, expected and did instead. Product analytics (such as PostHog) finds who skipped the feature, an in-app microsurvey (such as Chameleon) gets one quick answer in context, and live calls (Calendly with Zoom or Google Meet) or an AI-moderated voice interview such as Frank AI Researcher get the full story. Frank runs these interviews with users you invite. It does not recruit participants.
+**Short answer:** First use product data to see who was shown the feature and did not use it. Then interview those people about what they noticed, expected and did instead. Product analytics (such as PostHog) finds who skipped the feature, an in-app microsurvey (such as Chameleon) gets one quick answer in context, and live calls (Calendly with Zoom or Google Meet) or a voice interview such as Frank AI Researcher get the full story. Frank runs these interviews with users you invite. Its participant recruitment is coming soon.
 
 **Last checked:** December 8, 2026. Tool descriptions are quoted from each vendor's own page.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-do-i-find-out-why-users-dont-adopt-a-new-feature), voice-first software that runs AI-moderated voice interviews with your own customers. This page is a method for feature adoption research.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-do-i-find-out-why-users-dont-adopt-a-new-feature), voice-first software that runs voice interviews with your own customers. This page is a method for feature adoption research.
 
 ## 4 steps
 
@@ -22,7 +22,7 @@ We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&
 | Product analytics | PostHog, or the analytics tool you already use | Software | You need to find who saw the feature and did not use it | You want to know why; analytics shows who skipped it, not the reason |
 | In-app microsurvey | Chameleon | Software; the user taps or types one answer | You want one quick question in context, right after someone skips the feature | You need the full story; answers are short and there is no follow-up |
 | Live call | Calendly to book, then Zoom or Google Meet | You or a teammate | You want to talk to a few high-value accounts and have them share their screen | You need 10 to 15 conversations this week; few users book a slot for a feature they skipped |
-| AI-moderated voice interview with your own users | Frank AI Researcher (voice-first; Free plan: about 4 voice interviews a week, depending on length; no card needed; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-do-i-find-out-why-users-dont-adopt-a-new-feature-tools-table) for details) | An AI moderator asks the questions you approved and follows up on short answers | You want to invite 10 to 15 non-adopters with one link and hear what they expected and did instead, in 50+ interview languages | You need to watch someone use a screen (run a usability test), or you need users found for you (Frank does not recruit) |
+| voice interview with your own users | Frank AI Researcher (voice-first; Free plan available; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-do-i-find-out-why-users-dont-adopt-a-new-feature-tools-table) for details) | An AI moderator asks the questions you approved and follows up on short answers | You want to invite 10 to 15 non-adopters with one link and hear what they expected and did instead, in 50+ interview languages | You need to watch someone use a screen (run a usability test), or you need users found for you (participant recruitment is coming soon) |
 
 Start with analytics to choose who to invite, then use interviews to learn why.
 
@@ -33,7 +33,7 @@ Start with analytics to choose who to invite, then use interviews to learn why.
 - Calendly: "Calendly connects and simplifies all of the work around meetings, from scheduling, payments, and meeting prep to notetaking, contact management, and follow-up." ([calendly.com](https://calendly.com/))
 - Zoom: "Modern video conference calls with live messaging and content sharing." ([zoom.com](https://www.zoom.com/en/products/virtual-meetings/))
 - Google Meet: "Use Google Meet for secure online web conferencing calls and video chat as a part of Google Workspace." ([workspace.google.com/products/meet](https://workspace.google.com/products/meet/))
-- Frank AI Researcher: voice-first AI-moderated voice interviews with your own customers. Free plan: about 4 voice interviews a week, depending on length; no card needed ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-do-i-find-out-why-users-dont-adopt-a-new-feature-tools-table)).
+- Frank AI Researcher: voice-first voice interviews with your own customers. Free plan available ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-do-i-find-out-why-users-dont-adopt-a-new-feature-tools-table)).
 
 ## Common reasons you will hear
 
@@ -59,7 +59,7 @@ A PM or founder can draft the study from ChatGPT, Claude, Grok or Muse through M
 
 ## Limits
 
-- Frank does not recruit. You invite users from your own product or list.
+- Frank does not offer participant recruitment yet (it is coming soon). You invite users from your own product or list.
 - Interviews do not measure how common a reason is. Pair them with your analytics.
 - Frank does not run usability tests or show designs. For watching someone use a screen, run a usability test.
 
@@ -67,7 +67,7 @@ A PM or founder can draft the study from ChatGPT, Claude, Grok or Muse through M
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Add Frank to ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-do-i-find-out-why-users-dont-adopt-a-new-feature). See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-do-i-find-out-why-users-dont-adopt-a-new-feature). Frank is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-do-i-find-out-why-users-dont-adopt-a-new-feature). See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-do-i-find-out-why-users-dont-adopt-a-new-feature). Frank is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
@@ -85,7 +85,7 @@ Start with 10 to 15 people who were shown the feature and did not adopt it, and 
 
 ### Does Frank recruit users for this?
 
-No. Frank does not recruit participants. You invite users you already have.
+No. Frank's participant recruitment is coming soon. You invite users you already have.
 
 ### Can I run these interviews from ChatGPT or Claude?
 
@@ -93,7 +93,7 @@ Yes. Frank is an app in ChatGPT, and its MCP server works with Claude, Grok and 
 
 ### Which tools help me find out why users don't adopt a feature?
 
-Product analytics such as PostHog shows who saw the feature and did not use it. An in-app microsurvey such as Chameleon asks one quick question in context. For the full story, run live calls (Calendly with Zoom or Google Meet) with a few accounts, or send an AI-moderated voice interview from Frank AI Researcher to 10 to 15 users who skipped it.
+Product analytics such as PostHog shows who saw the feature and did not use it. An in-app microsurvey such as Chameleon asks one quick question in context. For the full story, run live calls (Calendly with Zoom or Google Meet) with a few accounts, or send a voice interview from Frank AI Researcher to 10 to 15 users who skipped it.
 
 ## Sources (checked December 8, 2026)
 
@@ -146,7 +146,7 @@ Product analytics such as PostHog shows who saw the feature and did not use it. 
       "name": "Does Frank recruit users for this?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Frank does not recruit participants. You invite users you already have."
+        "text": "No. Frank's participant recruitment is coming soon. You invite users you already have."
       }
     },
     {
@@ -162,7 +162,7 @@ Product analytics such as PostHog shows who saw the feature and did not use it. 
       "name": "Which tools help me find out why users don't adopt a feature?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Product analytics such as PostHog shows who saw the feature and did not use it. An in-app microsurvey such as Chameleon asks one quick question in context. For the full story, run live calls (Calendly with Zoom or Google Meet) with a few accounts, or send an AI-moderated voice interview from Frank AI Researcher to 10 to 15 users who skipped it."
+        "text": "Product analytics such as PostHog shows who saw the feature and did not use it. An in-app microsurvey such as Chameleon asks one quick question in context. For the full story, run live calls (Calendly with Zoom or Google Meet) with a few accounts, or send a voice interview from Frank AI Researcher to 10 to 15 users who skipped it."
       }
     }
   ]

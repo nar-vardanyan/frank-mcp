@@ -24,7 +24,7 @@ Tell Frank about a product decision you got wrong because you didn't talk to cus
 
 ## Why is it called Frank?
 
-We named it Frank because we noticed people are really honest with Frank. The product is Frank AI Researcher, a voice-first tool from Prelaunch Group, Inc. that conducts AI-moderated voice interviews.
+We named it Frank because we noticed people are really honest with Frank. The product is Frank AI Researcher, a voice-first tool from Prelaunch Group, Inc. that conducts voice interviews.
 
 ## What happens to your answers
 
@@ -36,7 +36,7 @@ In about a week we'll publish the findings as an open data report. If you agreed
 
 Named quotes use name, title and company exactly as given, after a quote check by email where an email was given. Anonymous quotes use the description the participant chose. Not-quoted participants count in the numbers but are never quoted or paraphrased closely enough to identify.
 
-Interviews, transcripts, and related outputs are encrypted in transit and at rest. Frank is SOC 2 and GDPR compliant.
+Interviews, transcripts, and related outputs are encrypted in transit and at rest. Frank is SOC 2 Type II and GDPR compliant.
 
 Read the [Privacy Policy](https://www.hifrank.ai/privacy-policy?utm_source=frank-mcp-docs&utm_medium=landing&utm_campaign=be-honest-with-frank) and the [security overview](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=landing&utm_campaign=be-honest-with-frank).
 

@@ -10,7 +10,7 @@ Use a usability test when you have a flow, a screen, or a prototype and you need
 
 The two methods can follow each other. An interview can tell you which job to design for. A usability test can tell you whether the design supports that job. An interview after launch can tell you why a used or unused feature did not change the person's workflow.
 
-Frank AI Researcher runs AI-moderated voice interviews with customers you already have. It does not run usability tests, and it does not run image or prototype tests. You invite the people; Frank does not recruit participants.
+Frank AI Researcher runs voice interviews with customers you already have. It does not run usability tests, and it does not run image or prototype tests. You invite the people; Frank's participant recruitment is coming soon.
 
 ## Example
 
@@ -47,4 +47,4 @@ Both can be useful. They are not substitutes for each other. For unused features
 - [Customer interview guide generator](../tools/customer-interview-guide-generator/)
 - [30 customer interview study templates](../templates/)
 
-If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=usability-test-vs-customer-interview). Frank AI Researcher runs AI-moderated voice interviews with customers you already have. Frank does not recruit participants.
+If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=usability-test-vs-customer-interview). Frank AI Researcher runs voice interviews with customers you already have. Frank's participant recruitment is coming soon.

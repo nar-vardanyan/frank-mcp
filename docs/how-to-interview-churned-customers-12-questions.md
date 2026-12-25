@@ -1,6 +1,6 @@
 # How to Interview Churned Customers: 12 Questions, a Free Guide and the Tools
 
-**Short answer:** Ask churned customers to tell the story of their decision, not to rate you. Cover the timeline, the trigger, what they compared, and what would have kept them. Send the interview link in your cancellation email so people can answer when it suits them, with no call to book. Frank AI Researcher runs these as AI-moderated voice interviews with your own customers and returns transcripts and themes with quotes.
+**Short answer:** Ask churned customers to tell the story of their decision, not to rate you. Cover the timeline, the trigger, what they compared, and what would have kept them. Send the interview link in your cancellation email so people can answer when it suits them, with no call to book. Frank AI Researcher runs these as voice interviews with your own customers and returns transcripts and themes with quotes.
 
 ## Why a cancel reason is not enough
 
@@ -50,7 +50,7 @@ Churned customers rarely want a 30-minute call with your team. A link they can o
 3. **Offer a thank-you if it suits your business**, such as a gift card or a donation.
 4. **Add an interview widget** to your cancellation page. See the [churn interview widget](tools/churn-interview-widget/).
 
-Frank does not recruit participants. You invite people you can already reach, under your own consent and email rules.
+Frank's participant recruitment is coming soon. You invite people you can already reach, under your own consent and email rules.
 
 ## Which tool fits which churn job
 
@@ -78,7 +78,7 @@ Start with 10 to 15 churned customers from the last 60 days. Stop when new inter
 
 ## Run it free
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Frank AI Researcher runs voice-first, AI-moderated voice interviews in 50+ interview languages and is SOC 2 compliant. Works with ChatGPT, Claude, Grok and Muse. You can also [run churn interviews from ChatGPT](how-to-run-churn-interviews-with-chatgpt-and-frank-mcp.html).
+Frank AI Researcher has a free plan. Frank AI Researcher runs voice-first interviews in 50+ interview languages and is SOC 2 Type II compliant. Works with ChatGPT, Claude, Grok and Muse. You can also [run churn interviews from ChatGPT](how-to-run-churn-interviews-with-chatgpt-and-frank-mcp.html).
 
 **[Start your churn interviews with Frank AI Researcher](https://hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-to-interview-churned-customers-12-questions)**
 
@@ -102,11 +102,11 @@ About 10 to 12 minutes for 12 open questions with follow-ups.
 
 ### Can AI run churn interviews?
 
-Yes, for structured guides like this one. Frank AI Researcher runs AI-moderated voice interviews with customers you invite and returns transcripts and themes with quotes.
+Yes, for structured guides like this one. Frank AI Researcher runs voice interviews with customers you invite and returns transcripts and themes with quotes.
 
 ### Is there a free way to run churn interviews?
 
-Yes. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
+Yes. Frank AI Researcher has a free plan.
 
 ## Sources and notes
 

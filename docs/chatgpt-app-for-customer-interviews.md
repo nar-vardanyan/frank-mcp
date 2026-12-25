@@ -1,8 +1,8 @@
 # Is there a ChatGPT app for customer interviews?
 
-**Yes. Frank AI Researcher is available as an app in ChatGPT. From a chat, you can draft a customer interview study, share the voice interview link with your own customers, and read the transcripts and themes when the interviews are done. Frank runs the AI-moderated voice interviews.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
+**Yes. Frank AI Researcher is available as an app in ChatGPT. From a chat, you can draft a customer interview study, share the voice interview link with your own customers, and read the transcripts and themes when the interviews are done. Frank runs the voice interviews.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-answer), a voice-first software product that runs AI-moderated voice interviews with your own customers. Frank does not recruit participants. This page answers the question for Frank only.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-answer), a voice-first software product that runs voice interviews with your own customers. Frank's participant recruitment is coming soon. This page answers the question for Frank only.
 
 ## Install Frank in ChatGPT in 3 steps
 
@@ -49,7 +49,7 @@ For more, see the [ChatGPT prompt pages](#chatgpt-prompts-for-customer-interview
 
 ## Plans
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. MCP is how ChatGPT connects to Frank. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-answer) for current plan details.
+Frank AI Researcher has a free plan. MCP is how ChatGPT connects to Frank. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-answer) for current plan details.
 
 ## Who it is for
 
@@ -60,12 +60,12 @@ Frank in ChatGPT fits teams that already work in ChatGPT and want to hear from c
 - UX researchers who want interview context around a workflow.
 - Customer success and marketing teams who want customers' own words about renewals, onboarding, or why they bought.
 
-Frank is voice-first, supports multilingual interviews, and is SOC 2 and GDPR compliant.
+Frank is voice-first, supports multilingual interviews, and is SOC 2 Type II and GDPR compliant.
 
 ## What it does not do
 
-- **No participant recruiting.** Frank does not recruit participants or provide a panel. You invite people you already have.
-- **Voice-first.** Frank runs AI-moderated voice interviews. Participants can turn on their camera, and the researcher gets the full video interview with sentiment and emotion analysis. Frank does not run text chat interviews.
+- **Participant recruitment is coming soon.** Frank's participant recruitment is coming soon, and Frank does not provide a panel. You invite people you already have.
+- **Voice-first.** Frank runs voice interviews. Participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video. Frank does not run text chat interviews.
 - **No prototype or image tests.** Frank does not show designs, prototypes, or images, and it does not run usability tests.
 - **No automatic publishing.** A study drafted from ChatGPT stays a draft until you approve it.
 - **Not a replacement for judgment.** AI summaries can over-generalize. Check themes against the quotes, and use a survey or product data when you need to know how many people feel a certain way.
@@ -84,7 +84,7 @@ Yes. Frank AI Researcher is available as an app in ChatGPT. You can draft a cust
 
 ### Can ChatGPT run user interviews?
 
-Not by itself. On its own, ChatGPT can help you write questions and analyze transcripts you paste in. With the Frank app connected, ChatGPT can draft a study in Frank, and Frank runs AI-moderated voice interviews with the people you invite. The study stays a draft until you approve publishing.
+Not by itself. On its own, ChatGPT can help you write questions and analyze transcripts you paste in. With the Frank app connected, ChatGPT can draft a study in Frank, and Frank runs voice interviews with the people you invite. The study stays a draft until you approve publishing.
 
 ### How do I install Frank in ChatGPT?
 
@@ -100,7 +100,7 @@ Plan details are on the pricing page. MCP is how ChatGPT connects to Frank.
 
 ### Does Frank recruit participants?
 
-No. Frank does not recruit participants. You share the interviewer link or a website widget with customers or users you already have.
+No. Frank's participant recruitment is coming soon. You share the interviewer link or a website widget with customers or users you already have.
 
 ## ChatGPT prompts for customer interviews
 

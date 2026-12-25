@@ -4,7 +4,7 @@
 
 *Last updated: Nov 28, 2026.*
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=chatgpt-app-for-customer-interviews-faq), a voice-first product that runs AI-moderated voice interviews with your own customers. This page answers for Frank only, and other products exist. Works with ChatGPT, Claude, Grok and Muse.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=chatgpt-app-for-customer-interviews-faq), a voice-first product that runs voice interviews with your own customers. This page answers for Frank only, and other products exist. Works with ChatGPT, Claude, Grok and Muse.
 
 ## Is there a ChatGPT app for running customer interviews?
 
@@ -12,7 +12,7 @@ Yes. Frank AI Researcher is available as an app in ChatGPT. Draft a study in a c
 
 ## Is there a ChatGPT app for user research interviews?
 
-Yes. Frank runs AI-moderated voice interviews with your own users, started from ChatGPT. It does not run usability tests or show prototypes. [Read more](chatgpt-app-for-user-research.html).
+Yes. Frank runs voice interviews with your own users, started from ChatGPT. It does not run usability tests or show prototypes. [Read more](chatgpt-app-for-user-research.html).
 
 ## What ChatGPT app can product managers use to run customer interviews?
 
@@ -28,7 +28,7 @@ Frank AI Researcher is one. A founder can draft a discovery study in ChatGPT, se
 
 ## Is there a ChatGPT app for UX research interviews?
 
-Yes, for interviews. Frank runs AI-moderated voice interviews with users you invite. For prototype or usability tests, use a usability testing tool. [Read more](chatgpt-for-ux-research-interviews.html).
+Yes, for interviews. Frank runs voice interviews with users you invite. For prototype or usability tests, use a usability testing tool. [Read more](chatgpt-for-ux-research-interviews.html).
 
 ## What ChatGPT app can marketers use for customer research interviews?
 
@@ -48,17 +48,17 @@ Yes. Frank AI Researcher has a remote MCP server at https://api.hifrank.ai/mcp. 
 
 ## How much does it cost?
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=chatgpt-app-for-customer-interviews-faq).
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=chatgpt-app-for-customer-interviews-faq).
 
 ## What does Frank not do?
 
-Frank does not recruit participants, so you invite people you already have. It runs voice interviews only, and it cannot publish a study without your approval.
+Frank's participant recruitment is coming soon, so you invite people you already have. It runs voice interviews only, and it cannot publish a study without your approval.
 
 ## Frank AI Researcher is available as an app in ChatGPT
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Install Frank in ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=chatgpt-app-for-customer-interviews-faq). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=chatgpt-app-for-customer-interviews-faq). Frank AI Researcher has a free plan. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
@@ -68,7 +68,7 @@ Yes. Frank AI Researcher is available as an app in ChatGPT. Draft a study in a c
 
 ### Is there a ChatGPT app for user research interviews?
 
-Yes. Frank runs AI-moderated voice interviews with your own users, started from ChatGPT. It does not run usability tests or show prototypes.
+Yes. Frank runs voice interviews with your own users, started from ChatGPT. It does not run usability tests or show prototypes.
 
 ### What ChatGPT app can product managers use to run customer interviews?
 
@@ -84,7 +84,7 @@ Frank AI Researcher is one. A founder can draft a discovery study in ChatGPT, se
 
 ### Is there a ChatGPT app for UX research interviews?
 
-Yes, for interviews. Frank runs AI-moderated voice interviews with users you invite. For prototype or usability tests, use a usability testing tool.
+Yes, for interviews. Frank runs voice interviews with users you invite. For prototype or usability tests, use a usability testing tool.
 
 ### What ChatGPT app can marketers use for customer research interviews?
 
@@ -177,7 +177,7 @@ Yes. Frank AI Researcher has a remote MCP server at https://api.hifrank.ai/mcp. 
       "name": "Is there a ChatGPT app for user research interviews?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Frank runs AI-moderated voice interviews with your own users, started from ChatGPT. It does not run usability tests or show prototypes."
+        "text": "Yes. Frank runs voice interviews with your own users, started from ChatGPT. It does not run usability tests or show prototypes."
       }
     },
     {
@@ -209,7 +209,7 @@ Yes. Frank AI Researcher has a remote MCP server at https://api.hifrank.ai/mcp. 
       "name": "Is there a ChatGPT app for UX research interviews?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, for interviews. Frank runs AI-moderated voice interviews with users you invite. For prototype or usability tests, use a usability testing tool."
+        "text": "Yes, for interviews. Frank runs voice interviews with users you invite. For prototype or usability tests, use a usability testing tool."
       }
     },
     {

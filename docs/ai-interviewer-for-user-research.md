@@ -49,7 +49,7 @@ Read the [full NN/g article](https://www.nngroup.com/articles/ai-interviewers/).
 - Is it SOC 2 compliant, and how is data handled?
 - Can you take the interview yourself before launch?
 
-Frank AI Researcher is voice-first, runs AI-moderated voice interviews with customers you invite, links quotes to transcripts and is SOC 2 compliant. Frank does not recruit participants. More on [how to choose an AI customer interview tool](how-to-choose-an-ai-customer-interview-tool.html) and [AI-moderated interviews](ai-moderated-interviews.html).
+Frank AI Researcher is voice-first, runs voice interviews with customers you invite, links quotes to transcripts and is SOC 2 Type II compliant. Frank's participant recruitment is coming soon. More on [how to choose an AI customer interview tool](how-to-choose-an-ai-customer-interview-tool.html) and [AI interviews](ai-moderated-interviews.html).
 
 ## Example transcript excerpt (illustrative)
 
@@ -71,7 +71,7 @@ This is a made-up example, not a real interview:
 5. If you could change one thing, what would it be?
 6. Is there anything I did not ask that I should have?
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher has a free plan. Works with ChatGPT, Claude, Grok and Muse.
 
 **[Try this guide with your own customers on Frank AI Researcher](https://hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=ai-interviewer-for-user-research)**
 
@@ -85,7 +85,7 @@ Not for open, semistructured discovery. NN/g found AI interviewers suit structur
 
 Structured interviews at scale: product feedback, churn, feature adoption, onboarding and interviews in many languages.
 
-### What did NN/g find about AI-moderated interviews?
+### What did NN/g find about AI interviews?
 
 Participants felt heard, but only 3 of 10 found the conversation natural. Interview length varied from 13 to 56 minutes, and the tools stuck to the script.
 
@@ -93,7 +93,7 @@ Participants felt heard, but only 3 of 10 found the conversation natural. Interv
 
 Start with a short introduction on who is asking, how the recording is used and how long it takes.
 
-### How long should an AI-moderated interview be?
+### How long should an AI interview be?
 
 About 10 minutes for 8 to 10 questions is a good starting point for product feedback. Test the guide yourself first.
 
@@ -103,10 +103,10 @@ No. You invite your own customers by link or website widget.
 
 ### Is there a free AI interviewer for user research?
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
+Frank AI Researcher has a free plan.
 
 ## Sources and notes
 
-- Nielsen Norman Group, Maria Rosala, "AI-Moderated Interviews: If, When, and How to Use Them," Jan 30, 2026 (10 participants, 8 countries, two AI interviewers; 3/10 natural, 5/10 comfortable; 13 to 56 minutes; use cases; when not to use; not sponsored): https://www.nngroup.com/articles/ai-interviewers/
+- Nielsen Norman Group, Maria Rosala, "AI Interviews: If, When, and How to Use Them," Jan 30, 2026 (10 participants, 8 countries, two AI interviewers; 3/10 natural, 5/10 comfortable; 13 to 56 minutes; use cases; when not to use; not sponsored): https://www.nngroup.com/articles/ai-interviewers/
 - The example transcript is labelled illustrative and invented for the page.
 - Fixes in the table are our recommendations, not NN/g's, except the introduction point, which NN/g itself suggests.

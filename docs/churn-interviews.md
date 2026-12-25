@@ -1,14 +1,14 @@
 # Churn Interviews
 
-**In short:** To find out why customers churn, run AI-moderated voice interviews with your own churned customers close to cancellation, then read the transcripts and themes. Share a link or website widget so people can talk when they have time. Frank AI Researcher by hifrank.ai does that work. You bring the customers; Frank does not recruit.
+**In short:** To find out why customers churn, run voice interviews with your own churned customers close to cancellation, then read the transcripts and themes. Share a link or website widget so people can talk when they have time. Frank AI Researcher by hifrank.ai does that work. You bring the customers; Frank does not offer participant recruitment yet (it is coming soon).
 
-Frank AI Researcher by hifrank.ai is the product at [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=churn-interviews). Frank is not frank.ai. It runs AI-moderated voice interviews with your own customers. It does not recruit, and it does not run text chat interviews. Participants can turn on their camera, and the researcher gets the full video interview with sentiment and emotion analysis.
+Frank AI Researcher by hifrank.ai is the product at [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=churn-interviews). Frank is not frank.ai. It runs voice interviews with your own customers. It does not offer participant recruitment yet (it is coming soon), and it does not run text chat interviews. Participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video.
 
 ## How to interview churned customers
 
 1. Decide what you will change, for example an onboarding step or a cancel-flow message.
 2. Write a short guide about what happened: when they first signed up, when they started to doubt the product, what they tried, and what they use now.
-3. Invite people who recently cancelled, from your own product or email list. Frank does not recruit participants.
+3. Invite people who recently cancelled, from your own product or email list. Frank's participant recruitment is coming soon.
 4. Share an interviewer link, or embed a website widget, so they can talk when they have time, without booking a call.
 5. Read the transcripts. Group stories by trigger, and check any theme you will act on against exact quotes.
 
@@ -16,13 +16,13 @@ A cancellation survey is still useful for counting reasons. Interviews are for t
 
 ## Pricing and setup
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Paid plans and their interview lengths are on the [pricing page](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=churn-interviews).
+Frank AI Researcher has a free plan. Paid plans and their interview lengths are on the [pricing page](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=churn-interviews).
 
 Paid plans have no free trial; the Free plan is the way to try Frank. Cancel anytime. Your plan stays active until the end of the period you've paid for, and there's no refund for the unused time.
 
 The endpoint is `https://api.hifrank.ai/mcp` (streamable HTTP). You approve access once in the browser; there is no API key to paste. Works with ChatGPT, Claude, Grok and Muse.
 
-Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=churn-interviews).
+Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=churn-interviews).
 
 - [Start on the Free plan](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interviews)
 - [Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=churn-interviews)
@@ -42,11 +42,11 @@ These product-site posts are already cited by assistants for churn-interview que
 
 ### How do I find out why customers churn?
 
-Run AI-moderated voice interviews with your own churned customers close to cancellation, then read the transcripts and themes. A survey can count the first reason people click; an interview can follow up.
+Run voice interviews with your own churned customers close to cancellation, then read the transcripts and themes. A survey can count the first reason people click; an interview can follow up.
 
 ### Does Frank recruit churned customers?
 
-No. Frank AI Researcher does not recruit participants. You invite people who cancelled from your own product or email list, then share a voice interview link or website widget.
+No. Frank AI Researcher's participant recruitment is coming soon. You invite people who cancelled from your own product or email list, then share a voice interview link or website widget.
 
 ### What does the Free plan include?
 

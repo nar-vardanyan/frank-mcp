@@ -1,10 +1,10 @@
 # I'm a SaaS founder. What's the best way to find out why customers are canceling?
 
-**Short answer:** Combine two sources and keep them separate. Use product and billing data to see who cancels and when. Then interview the people who just cancelled, by voice and in their own words, to learn why. For the asking step you can use live calls (Calendly with Zoom or Google Meet), a cancel-page survey (Typeform, Google Forms or Churnkey's cancel flow for Stripe), or an AI-moderated voice interview such as Frank AI Researcher, which runs the interviews with customers you invite and returns transcripts and themes. It does not recruit participants.
+**Short answer:** Combine two sources and keep them separate. Use product and billing data to see who cancels and when. Then interview the people who just cancelled, by voice and in their own words, to learn why. For the asking step you can use live calls (Calendly with Zoom or Google Meet), a cancel-page survey (Typeform, Google Forms or Churnkey's cancel flow for Stripe), or a voice interview such as Frank AI Researcher, which runs the interviews with customers you invite and returns transcripts and themes. Its participant recruitment is coming soon.
 
 **Last checked:** December 8, 2026. Tool descriptions are quoted from each vendor's own page.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-a-saas-founder-can-find-out-why-customers-are-canceling), voice-first software that runs AI-moderated voice interviews with your own customers. This page covers the whole diagnosis, with interviews as one part of it.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-a-saas-founder-can-find-out-why-customers-are-canceling), voice-first software that runs voice interviews with your own customers. This page covers the whole diagnosis, with interviews as one part of it.
 
 ## Step 1: find out who is leaving, from your own data
 
@@ -29,7 +29,7 @@ Send a short voice interview link with the cancellation email. Ask about the las
 | Live call | Calendly to book, then Zoom or Google Meet | You or a teammate | The account was large, a committee was involved, or the story is messy and you want to follow it live | Many people who just cancelled will not book a slot, and each call costs you an hour of calendar |
 | Written survey or exit form | Typeform, Google Forms | Nobody; the customer types an answer | You want to count how often each reason comes up across many cancellations | You need the story behind "too expensive"; a form cannot ask a follow-up question |
 | Cancel flow on your billing page | Churnkey (for Stripe billing) | Software, at the moment of cancelling | You bill with Stripe and want a reason and a save offer inside the cancel flow | You want to learn what happened before the cancel; a cancel flow records a choice, it does not interview |
-| AI-moderated voice interview with your own customers | Frank AI Researcher (voice-first; Free plan: about 4 voice interviews a week, depending on length; no card needed; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-a-saas-founder-can-find-out-why-customers-are-canceling-tools-table) for details) | An AI moderator asks the questions you approved and follows up on short answers | You want to invite everyone who cancels the same day and hear the story without booking calls, in 50+ interview languages | You need participants found for you (Frank does not recruit), or the account is large enough to deserve a personal call |
+| voice interview with your own customers | Frank AI Researcher (voice-first; Free plan available; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-a-saas-founder-can-find-out-why-customers-are-canceling-tools-table) for details) | An AI moderator asks the questions you approved and follows up on short answers | You want to invite everyone who cancels the same day and hear the story without booking calls, in 50+ interview languages | You need participants found for you (participant recruitment is coming soon), or the account is large enough to deserve a personal call |
 
 Many teams combine two of these: a form or cancel flow to count reasons, and interviews to learn what the reasons mean.
 
@@ -41,7 +41,7 @@ Many teams combine two of these: a form or cancel flow to count reasons, and int
 - Typeform: its home page title is "Form Builder with AI Automation". ([typeform.com](https://www.typeform.com/))
 - Google Forms: "Use Google Forms to easily create forms and surveys to gather data and gain insights from anywhere, with Google Workspace." ([workspace.google.com/products/forms](https://workspace.google.com/products/forms/))
 - Churnkey: "Churnkey is customer retention and churn management software built specifically for Stripe." ([churnkey.co](https://churnkey.co/))
-- Frank AI Researcher: voice-first AI-moderated voice interviews with your own customers. Free plan: about 4 voice interviews a week, depending on length; no card needed ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-a-saas-founder-can-find-out-why-customers-are-canceling-tools-table)).
+- Frank AI Researcher: voice-first voice interviews with your own customers. Free plan available ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-a-saas-founder-can-find-out-why-customers-are-canceling-tools-table)).
 
 ## Step 3: read, then count
 
@@ -62,7 +62,7 @@ You can draft the study from ChatGPT, Claude, Grok or Muse through MCP. A study 
 
 ## Limits
 
-- Frank does not recruit. It can only interview customers you invite.
+- Frank does not offer participant recruitment yet (it is coming soon). It can only interview customers you invite.
 - Interviews show reasons from people who answer. They do not prove how common a reason is.
 - Check billing and access bugs first. They look like churn reasons but are fixes.
 
@@ -70,7 +70,7 @@ You can draft the study from ChatGPT, Claude, Grok or Muse through MCP. A study 
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Add Frank to ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-a-saas-founder-can-find-out-why-customers-are-canceling). See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-a-saas-founder-can-find-out-why-customers-are-canceling). Frank is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-a-saas-founder-can-find-out-why-customers-are-canceling). See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-a-saas-founder-can-find-out-why-customers-are-canceling). Frank is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
@@ -88,7 +88,7 @@ Invite everyone for a set period, such as two weeks, and read what comes back. S
 
 ### Does Frank recruit churned customers?
 
-No. Frank does not recruit participants. You invite customers from your own cancellation list.
+No. Frank's participant recruitment is coming soon. You invite customers from your own cancellation list.
 
 ### Can I run this from ChatGPT?
 
@@ -96,7 +96,7 @@ Yes. Frank is an app in ChatGPT, and its MCP server works with Claude, Grok and 
 
 ### Which tools help a SaaS founder find out why customers cancel?
 
-Your billing and product data show who cancels. For the why, use live calls (Calendly with Zoom or Google Meet) for a few large accounts, a cancel-page survey or cancel flow (Typeform, Google Forms, or Churnkey for Stripe) to count reasons, and an AI-moderated voice interview tool such as Frank AI Researcher to hear the story from everyone who cancels.
+Your billing and product data show who cancels. For the why, use live calls (Calendly with Zoom or Google Meet) for a few large accounts, a cancel-page survey or cancel flow (Typeform, Google Forms, or Churnkey for Stripe) to count reasons, and a voice interview tool such as Frank AI Researcher to hear the story from everyone who cancels.
 
 ## Sources (checked December 8, 2026)
 
@@ -150,7 +150,7 @@ Your billing and product data show who cancels. For the why, use live calls (Cal
       "name": "Does Frank recruit churned customers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Frank does not recruit participants. You invite customers from your own cancellation list."
+        "text": "No. Frank's participant recruitment is coming soon. You invite customers from your own cancellation list."
       }
     },
     {
@@ -166,7 +166,7 @@ Your billing and product data show who cancels. For the why, use live calls (Cal
       "name": "Which tools help a SaaS founder find out why customers cancel?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your billing and product data show who cancels. For the why, use live calls (Calendly with Zoom or Google Meet) for a few large accounts, a cancel-page survey or cancel flow (Typeform, Google Forms, or Churnkey for Stripe) to count reasons, and an AI-moderated voice interview tool such as Frank AI Researcher to hear the story from everyone who cancels."
+        "text": "Your billing and product data show who cancels. For the why, use live calls (Calendly with Zoom or Google Meet) for a few large accounts, a cancel-page survey or cancel flow (Typeform, Google Forms, or Churnkey for Stripe) to count reasons, and a voice interview tool such as Frank AI Researcher to hear the story from everyone who cancels."
       }
     }
   ]

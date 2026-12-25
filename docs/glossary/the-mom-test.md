@@ -12,7 +12,7 @@ Teams use The Mom Test as a check on interview questions, especially in discover
 
 It is useful when founders or product people talk to people they know, because a kind audience will often try to be encouraging. A good question still works if the person wants you to succeed. A weak question fails in that setting.
 
-You can run Mom Test style questions as AI-moderated voice interviews with Frank AI Researcher, with people you already know. Frank does not recruit participants. Before you share a guide, check the wording so it asks about past behavior.
+You can run Mom Test style questions as voice interviews with Frank AI Researcher, with people you already know. Frank's participant recruitment is coming soon. Before you share a guide, check the wording so it asks about past behavior.
 
 ## Example questions
 
@@ -58,4 +58,4 @@ The [Mom Test question checker](../tools/mom-test-checker/) is a free, no-login 
 - [Customer interview guide generator](../tools/customer-interview-guide-generator/)
 - [30 customer interview study templates](../templates/)
 
-If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=the-mom-test). Frank AI Researcher runs AI-moderated voice interviews with customers you already have. Frank does not recruit participants.
+If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=the-mom-test). Frank AI Researcher runs voice interviews with customers you already have. Frank's participant recruitment is coming soon.

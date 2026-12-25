@@ -1,8 +1,8 @@
 # Get your first 5 interviews with Frank
 
-**In short:** Your study is live, but interviews do not start on their own. Copy the interviewer link, test it once yourself, then send it to people you can already reach, with a short note that says how long it takes and why you want their voice. Frank does not recruit participants for you.
+**In short:** Your study is live, but interviews do not start on their own. Copy the interviewer link, test it once yourself, then send it to people you can already reach, with a short note that says how long it takes and why you want their voice. Frank's participant recruitment is coming soon for you.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=first5-kit)**, a voice-first product that runs AI-moderated voice interviews with your own customers. This page is a share kit: where to send the link, three messages you can paste, and a short checklist.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=first5-kit)**, a voice-first product that runs voice interviews with your own customers. This page is a share kit: where to send the link, three messages you can paste, and a short checklist.
 
 This is the step most published studies stall on. In the 90 days to 26 November 2026, 19 people outside our team published a study; 9 of those studies had no participant call at all, and only a small number showed interviews from more than one person. The share step in the product currently ends at "copy link", so this kit is the missing next step.
 

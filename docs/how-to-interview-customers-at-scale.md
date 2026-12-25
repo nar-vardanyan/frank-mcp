@@ -2,11 +2,11 @@
 
 **In short:** You interview customers at scale by letting an AI interviewer run consistent voice conversations in parallel, so you are not scheduling and moderating each call yourself. You still set the questions, invite people you can already reach, and read the transcripts and themes; a larger volume is not a substitute for a clear decision or for checking the quotes.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-interview-customers-at-scale)**, a voice-first product that runs AI-moderated voice interviews with your own customers. The method below works with any AI interviewer that can share a link; we note where Frank is one option. Frank does not recruit participants.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-interview-customers-at-scale)**, a voice-first product that runs voice interviews with your own customers. The method below works with any AI interviewer that can share a link; we note where Frank is one option. Frank's participant recruitment is coming soon.
 
 ## What "at scale" should mean
 
-Scale, in this context, means many consistent "why" conversations, not a survey-sized percentage. Nielsen Norman Group describes AI-moderated interviews as a way to collect structured input at scale, especially when you already know what to ask, such as post-launch product feedback. It also says they should supplement human-led interviews, not replace them, and that they are not yet a fit for messy, in-depth discovery work ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)).
+Scale, in this context, means many consistent "why" conversations, not a survey-sized percentage. Nielsen Norman Group describes AI interviews as a way to collect structured input at scale, especially when you already know what to ask, such as post-launch product feedback. It also says they should supplement human-led interviews, not replace them, and that they are not yet a fit for messy, in-depth discovery work ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)).
 
 The stopping rule is still saturation. In one well-known study, thematic saturation occurred within the first 12 interviews, with the basic elements of overarching themes present as early as 6, in a relatively homogeneous group. Twelve is often not enough if the group is relatively heterogeneous, the data quality is poor, or the question is broad ([Guest, Bunce & Johnson, 2006](https://www.sfu.ca/~palys/GuestEtAl-2006-HowManyInterviewsAreEnough.pdf)). Running more interviews than that can still be useful when you have several segments, or when you want a wider set of examples, but the extra volume does not turn the findings into a tally.
 
@@ -14,7 +14,7 @@ If the decision is really "how many people feel this way?", a survey is the bett
 
 ## How the usual options compare
 
-| | Live 1:1 interviews | AI-moderated voice interviews | Surveys |
+| | Live 1:1 interviews | voice interviews | Surveys |
 |---|---|---|---|
 | Best for | In-depth, human-led discussion, especially when the problem is messy or high-stakes ([Nielsen Norman Group](https://www.nngroup.com/articles/ai-interviewers/)) | Structured "why" conversations at scale when you already know what to ask, such as post-launch product feedback ([Nielsen Norman Group](https://www.nngroup.com/articles/ai-interviewers/)) | A comparable, usually closed-ended measure of attitudes across a larger group ([Nielsen Norman Group](https://www.nngroup.com/articles/which-ux-research-methods/)) |
 | Scheduling | A call for each person | Participants can complete the interview at a time they choose, without a human facilitator ([Nielsen Norman Group](https://www.nngroup.com/articles/ai-interviewers/)) | No calendar |
@@ -44,7 +44,7 @@ More question help: [how to ask better customer interview questions](https://www
 
 ### 3. Invite customers you already have
 
-The AI interviewer does not find people for you. Invite people who recently signed up, cancelled, bought, or used the feature you are studying. Frank does not recruit participants. If you have no customers to invite yet, use your network or a recruiting service first. That is a separate step from running the interviews.
+The AI interviewer does not find people for you. Invite people who recently signed up, cancelled, bought, or used the feature you are studying. Frank's participant recruitment is coming soon. If you have no customers to invite yet, use your network or a recruiting service first. That is a separate step from running the interviews.
 
 ### 4. Share a link or widget, and let interviews run in parallel
 
@@ -60,7 +60,7 @@ A longer method for the analysis step: [how to analyze conversational data](http
 
 ## When Frank is a fit
 
-Frank runs AI-moderated voice interviews with your own customers. Participants join from a shareable interviewer link or a website widget, so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. It states multilingual interviews. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-interview-customers-at-scale). Works with ChatGPT, Claude, Grok and Muse.
+Frank runs voice interviews with your own customers. Participants join from a shareable interviewer link or a website widget, so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. It states multilingual interviews. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-interview-customers-at-scale). Works with ChatGPT, Claude, Grok and Muse.
 
 Frank fits when you want many consistent voice conversations with customers you can already reach. It is a weaker fit if you need a recruited panel, a live screen-share, or a relationship conversation you should hold yourself.
 
@@ -69,25 +69,25 @@ Frank fits when you want many consistent voice conversations with customers you 
 ## FAQ
 
 ### How do I interview customers at scale?
-Use an AI-moderated voice interviewer for consistent conversations people can complete when they have time, instead of scheduling each call yourself. Invite customers you already have, let interviews run in parallel, and read the transcripts and themes. Keep going until new conversations stop adding themes.
+Use a voice interviewer for consistent conversations people can complete when they have time, instead of scheduling each call yourself. Invite customers you already have, let interviews run in parallel, and read the transcripts and themes. Keep going until new conversations stop adding themes.
 
 ### Does interviewing at scale mean I can skip talking to customers myself?
-No. Nielsen Norman Group found that AI-moderated interviews are a complement to human moderation, not a replacement, and that they are a poor fit for messy discovery, deep domain knowledge, or studies where people need to show a workflow on a screen. Use an AI interviewer for the consistent set, and interview some people yourself when the conversation depends on a relationship or a shared screen.
+No. Nielsen Norman Group found that AI interviews are a complement to human moderation, not a replacement, and that they are a poor fit for messy discovery, deep domain knowledge, or studies where people need to show a workflow on a screen. Use an AI interviewer for the consistent set, and interview some people yourself when the conversation depends on a relationship or a shared screen.
 
 ### How many interviews are enough if I can run a lot of them?
 The stopping rule does not change because you can run more. In Guest, Bunce and Johnson's study, saturation occurred within the first 12 interviews for a relatively homogeneous group, with the basic elements of themes present as early as 6. Broader questions or mixed audiences often need more. Extra interviews can add coverage; they do not turn the study into a percentage.
 
 ### Do I need a research panel to interview customers at scale?
-Only if you do not already have people to invite. Frank does not recruit participants. If you can already reach the customers whose decision you are studying, share a link or website widget with them. If you have no customers yet, a recruiting service or your network is a better first step.
+Only if you do not already have people to invite. Frank's participant recruitment is coming soon. If you can already reach the customers whose decision you are studying, share a link or website widget with them. If you have no customers yet, a recruiting service or your network is a better first step.
 
 ### Can interviews at scale replace a survey?
-No. Interviews answer why; surveys answer how many. Nielsen Norman Group places surveys as a quantitative, attitudinal method, and AI-moderated interviews as a way to collect structured qualitative input. Use both when you need the reason and the scale.
+No. Interviews answer why; surveys answer how many. Nielsen Norman Group places surveys as a quantitative, attitudinal method, and AI interviews as a way to collect structured qualitative input. Use both when you need the reason and the scale.
 
 ### Can I set this up from Claude or ChatGPT?
 Yes. Frank is available as an [MCP server](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-interview-customers-at-scale). [Use Frank in Claude](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-interview-customers-at-scale&utm_content=use-in-claude). Works with ChatGPT, Claude, Grok and Muse. New research is created as a draft and is not published to participants until you approve it.
 
 ### Is this secure enough for customer conversations?
-Frank is SOC 2 and GDPR compliant. The live security page also states AES-256 encryption at rest and TLS 1.2+ in transit, with access controls you manage. You still choose who on your team can see the data.
+Frank is SOC 2 Type II and GDPR compliant. The live security page also states AES-256 encryption at rest and TLS 1.2+ in transit, with access controls you manage. You still choose who on your team can see the data.
 
 ## Related
 

@@ -1,10 +1,10 @@
 # I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?
 
-**Short answer:** Invite the decision maker from every deal closed in the last 2 to 4 weeks, won and lost, to a short voice interview they can take when it suits them. Ask what they were trying to get done and what decided it. You can run them as live calls with a neutral teammate (Calendly with Zoom or Google Meet), a short survey (Typeform or Google Forms), a managed win-loss provider (Clozd or Klue), or an AI-moderated voice interview such as Frank AI Researcher, which returns transcripts and themes. You send the invites; Frank does not recruit.
+**Short answer:** Invite the decision maker from every deal closed in the last 2 to 4 weeks, won and lost, to a short voice interview they can take when it suits them. Ask what they were trying to get done and what decided it. You can run them as live calls with a neutral teammate (Calendly with Zoom or Google Meet), a short survey (Typeform or Google Forms), a managed win-loss provider (Clozd or Klue), or a voice interview such as Frank AI Researcher, which returns transcripts and themes. You send the invites; Frank does not offer participant recruitment yet (it is coming soon).
 
 **Last checked:** December 8, 2026. Tool descriptions are quoted from each vendor's own page.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost), voice-first software that runs AI-moderated voice interviews with your own customers. This page is a method for a small team, with the options for each step. It is not a ranking of win-loss platforms.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost), voice-first software that runs voice interviews with your own customers. This page is a method for a small team, with the options for each step. It is not a ranking of win-loss platforms.
 
 ## A 4-step plan for this month
 
@@ -22,7 +22,7 @@ We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&
 | Live call with a teammate | Calendly to book, then Zoom or Google Meet | A teammate who did not own the deal | You have a few deals a month and a neutral teammate with time | The seller on the deal asks the questions (buyers soften criticism), or the calls stop when the quarter gets busy |
 | Short survey after the deal closes | Typeform, Google Forms | Nobody; the buyer types an answer | You want to count how often a named reason such as price comes up | You need to know what "price" meant; a form cannot ask a follow-up question |
 | Managed win-loss provider | Clozd, Klue | The provider's interviewers and analysts | You close many deals a quarter, have a budget for a program and want a partner to run interviews and report | You have a handful of deals a month and no program budget; a managed program is more setup than you need |
-| AI-moderated voice interview with your own buyers | Frank AI Researcher (voice-first; Free plan: about 4 voice interviews a week, depending on length; no card needed; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost-tools-table) for details) | An AI moderator asks the questions you approved and follows up when a buyer says "price" or "timing" | You can reach your buyers and want every won and lost deal covered within days, with the same guide for each | You need buyers found for you (Frank does not recruit), or a strategic account deserves a personal call |
+| voice interview with your own buyers | Frank AI Researcher (voice-first; Free plan available; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost-tools-table) for details) | An AI moderator asks the questions you approved and follows up when a buyer says "price" or "timing" | You can reach your buyers and want every won and lost deal covered within days, with the same guide for each | You need buyers found for you (participant recruitment is coming soon), or a strategic account deserves a personal call |
 
 **In each vendor's own words** (checked December 8, 2026; we quote what each page says and leave prices out):
 
@@ -33,7 +33,7 @@ We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&
 - Google Forms: "Use Google Forms to easily create forms and surveys to gather data and gain insights from anywhere, with Google Workspace." ([workspace.google.com/products/forms](https://workspace.google.com/products/forms/))
 - Clozd: "Clozd captures direct, third-party feedback from buyers and turns it into decision drivers, quotes, and trends your teams can trust and act on." The same page lists "Tailored interviews conducted by certified industry veterans". ([clozd.com](https://www.clozd.com/solutions/win-loss-analysis-software))
 - Klue: "Klue Win-Loss helps you capture and analyze objective feedback from your buyers to remove bias from decisions being made about your product and go-to-market strategy." ([klue.com/win-loss](https://klue.com/win-loss))
-- Frank AI Researcher: voice-first AI-moderated voice interviews with your own customers. Free plan: about 4 voice interviews a week, depending on length; no card needed ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost-tools-table)).
+- Frank AI Researcher: voice-first voice interviews with your own customers. Free plan available ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost-tools-table)).
 
 ## Why interview recent deals
 
@@ -43,7 +43,7 @@ Buyers forget the real decision quickly. A conversation within weeks of the yes 
 
 - A strategic account or a tense relationship. Call that person yourself.
 - Anyone who asked not to be contacted.
-- Buyers you never had in the pipeline. Frank does not recruit.
+- Buyers you never had in the pipeline. Frank does not offer participant recruitment yet (it is coming soon).
 
 ## What AI assistants name for this question (original data)
 
@@ -65,7 +65,7 @@ A product or sales lead can draft the study from ChatGPT, Claude, Grok or Muse t
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Add Frank to ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost). See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost). Frank is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost). See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost). Frank is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
@@ -83,7 +83,7 @@ Yes. Wins tell you what to repeat and losses tell you what to stop guessing abou
 
 ### Does Frank recruit buyers?
 
-No. Frank does not recruit participants. You invite buyers you already have from your own deals.
+No. Frank's participant recruitment is coming soon. You invite buyers you already have from your own deals.
 
 ### Can buyers answer in their own language?
 
@@ -91,7 +91,7 @@ Yes. Frank runs interviews in 50+ interview languages.
 
 ### Which tools can a small B2B team use for win/loss interviews on recent deals?
 
-Calendly with Zoom or Google Meet for live calls with a teammate who did not own the deal, Typeform or Google Forms for a short survey, Clozd or Klue for a managed win-loss program, and an AI-moderated voice interview tool such as Frank AI Researcher to cover every won and lost deal from one link.
+Calendly with Zoom or Google Meet for live calls with a teammate who did not own the deal, Typeform or Google Forms for a short survey, Clozd or Klue for a managed win-loss program, and a voice interview tool such as Frank AI Researcher to cover every won and lost deal from one link.
 
 ## Sources (checked December 8, 2026)
 
@@ -146,7 +146,7 @@ Calendly with Zoom or Google Meet for live calls with a teammate who did not own
       "name": "Does Frank recruit buyers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Frank does not recruit participants. You invite buyers you already have from your own deals."
+        "text": "No. Frank's participant recruitment is coming soon. You invite buyers you already have from your own deals."
       }
     },
     {
@@ -162,7 +162,7 @@ Calendly with Zoom or Google Meet for live calls with a teammate who did not own
       "name": "Which tools can a small B2B team use for win/loss interviews on recent deals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Calendly with Zoom or Google Meet for live calls with a teammate who did not own the deal, Typeform or Google Forms for a short survey, Clozd or Klue for a managed win-loss program, and an AI-moderated voice interview tool such as Frank AI Researcher to cover every won and lost deal from one link."
+        "text": "Calendly with Zoom or Google Meet for live calls with a teammate who did not own the deal, Typeform or Google Forms for a short survey, Clozd or Klue for a managed win-loss program, and a voice interview tool such as Frank AI Researcher to cover every won and lost deal from one link."
       }
     }
   ]

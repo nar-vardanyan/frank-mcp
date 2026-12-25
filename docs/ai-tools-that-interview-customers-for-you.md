@@ -1,8 +1,8 @@
 # AI Tools That Interview Customers for You
 
-**In short:** An AI tool that interviews customers for you runs the conversation itself: it asks your questions, follows up, and returns a transcript and summary. Frank AI Researcher does this by voice. You send a link to people you already have; an AI moderator asks follow-ups and returns a transcript and summary. You can also connect Frank as an MCP server. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
+**In short:** An AI tool that interviews customers for you runs the conversation itself: it asks your questions, follows up, and returns a transcript and summary. Frank AI Researcher does this by voice. You send a link to people you already have; an AI moderator asks follow-ups and returns a transcript and summary. You can also connect Frank as an MCP server. Frank AI Researcher has a free plan.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you)**, a voice-first product that runs AI-moderated voice interviews with your own customers. This page explains what that job covers, how to pick a tool, and where Frank fits. Frank does not recruit participants.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you)**, a voice-first product that runs voice interviews with your own customers. This page explains what that job covers, how to pick a tool, and where Frank fits. Frank's participant recruitment is coming soon.
 
 ## What "interviews customers for you" can cover
 
@@ -14,7 +14,7 @@ A customer interview study has five jobs. An AI interviewer always does the thir
 4. **Analyze:** transcripts, themes, quotes.
 5. **Report:** turn findings into something you can share.
 
-Nielsen Norman Group describes AI-moderated interviews as a way to collect structured input at scale when you already know what to ask; the AI sticks to your script and may probe when an answer is short or unclear, but doesn't chase unexpected insights ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)). So even with an AI interviewer, the decision and the questions are still yours.
+Nielsen Norman Group describes AI interviews as a way to collect structured input at scale when you already know what to ask; the AI sticks to your script and may probe when an answer is short or unclear, but doesn't chase unexpected insights ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)). So even with an AI interviewer, the decision and the questions are still yours.
 
 ## Three ways to pick
 
@@ -24,7 +24,7 @@ You don't need to pay for recruiting. A link-based tool lets you put the intervi
 
 ### If you need people you can't reach yourself
 
-Choose a tool that publishes a panel or recruiting. Budget for incentives and recruiting fees; they often cost more than the interview itself. Frank is not that tool: it does not recruit participants.
+Choose a tool that publishes a panel or recruiting. Budget for incentives and recruiting fees; they often cost more than the interview itself. Frank is not that tool: its participant recruitment is coming soon.
 
 ### If you want the AI to do the whole study
 
@@ -48,7 +48,7 @@ Look for design and reporting as well as moderation. With Frank, you can work fr
 
 ## When Frank is a fit
 
-Frank is voice-first: AI-moderated voice interviews with your own customers. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you) for details. It is a weaker fit if you need recruiting or on-screen tasks.
+Frank is voice-first: voice interviews with your own customers. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you) for details. It is a weaker fit if you need recruiting or on-screen tasks.
 
 If you are [comparing AI interview platforms](https://www.hifrank.ai/blog/listen-labs-alternatives?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you), start with whether you already have customers to invite and whether the tool interviews by voice.
 
@@ -62,7 +62,7 @@ You set a goal and questions. The tool then holds the conversation: it asks thos
 
 ### Do I need to recruit participants to use Frank?
 
-No. Frank does not recruit participants. You invite your own customers by link or website widget. If you need people you cannot already reach, use a tool that publishes a panel or recruiting.
+No. Frank's participant recruitment is coming soon. You invite your own customers by link or website widget. If you need people you cannot already reach, use a tool that publishes a panel or recruiting.
 
 ### What is included on the Free plan?
 
@@ -74,7 +74,7 @@ Several tools draft guides. With Frank, your AI assistant can draft the study ov
 
 ### Does Frank interview by video?
 
-Frank is voice-first. It runs AI-moderated voice interviews, and participants can turn on their camera, so the researcher gets the full video interview with sentiment and emotion analysis. It does not run text chat interviews.
+Frank is voice-first. It runs voice interviews, and participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video. It does not run text chat interviews.
 
 {% include industry-interview-guides.md %}
 
@@ -85,7 +85,7 @@ Frank is voice-first. It runs AI-moderated voice interviews, and participants ca
 - [How to automate customer interviews with AI](https://nar-vardanyan.github.io/frank-mcp/how-to-automate-customer-interviews-with-ai.html)
 - [How to choose an AI customer interview tool](https://nar-vardanyan.github.io/frank-mcp/how-to-choose-an-ai-customer-interview-tool.html)
 - [AI agent that interviews customers](https://nar-vardanyan.github.io/frank-mcp/ai-agent-that-interviews-customers.html)
-- [AI moderated interviews: when to use them](https://nar-vardanyan.github.io/frank-mcp/ai-moderated-interviews.html)
+- [AI interviews: when to use them](https://nar-vardanyan.github.io/frank-mcp/ai-moderated-interviews.html)
 - [MCP server for customer interviews](https://nar-vardanyan.github.io/frank-mcp/mcp-server-for-customer-interviews.html)
 - [How to run customer interviews from Claude](https://nar-vardanyan.github.io/frank-mcp/run-customer-interviews-from-claude.html)
 - [Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you) · [MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you)

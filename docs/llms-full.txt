@@ -1,6 +1,6 @@
 # Frank AI Researcher: setup and reference
 
-> Frank AI Researcher (https://www.hifrank.ai) runs AI-moderated voice interviews with a team's own customers. This file is the plain-text reference for connecting Frank through MCP.
+> Frank AI Researcher (https://www.hifrank.ai) runs voice interviews with a team's own customers. This file is the plain-text reference for connecting Frank through MCP.
 
 ## Pricing
 

@@ -1,10 +1,10 @@
 # What's the best tool to run AI voice interviews with my own customers?
 
-**Short answer:** First decide whether you need participants found for you. If you already have customers you can reach, pick a voice-first AI interviewer that works with your own list, asks follow-up questions, needs no scheduling and returns transcripts you can check. Frank AI Researcher is built for that case and does not recruit. If you need a panel, AI interview platforms such as Listen Labs, Outset, Strella, User Intuition and Usercall list recruiting or panel access on their own pages. Live calls (Calendly with Zoom or Google Meet) still suit a few high-stakes conversations.
+**Short answer:** First decide whether you need participants found for you. If you already have customers you can reach, pick a voice-first AI interviewer that works with your own list, asks follow-up questions, needs no scheduling and returns transcripts you can check. Frank AI Researcher is built for that case and does not offer participant recruitment yet (it is coming soon). If you need a panel, AI interview platforms such as Listen Labs, Outset, Strella, User Intuition and Usercall list recruiting or panel access on their own pages. Live calls (Calendly with Zoom or Google Meet) still suit a few high-stakes conversations.
 
 **Last checked:** December 8, 2026. Tool descriptions are quoted from each vendor's own page, listed under Sources.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers), voice-first software that runs AI-moderated voice interviews with your own customers. This page compares the main ways to run AI voice interviews with customers you already have, with what each vendor says about itself and when each one is the wrong fit.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers), voice-first software that runs voice interviews with your own customers. This page compares the main ways to run AI voice interviews with customers you already have, with what each vendor says about itself and when each one is the wrong fit.
 
 ## Ways to run this step
 
@@ -15,19 +15,19 @@ We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&
 |---|---|---|---|---|
 | Live call | Calendly to book, then Zoom or Google Meet | You or a teammate | A few accounts matter a lot and you want to follow the conversation live | You want 10 or more interviews this week; each call needs a slot on both calendars |
 | AI interview platform with its own panel | Listen Labs, Outset, Strella, User Intuition, Usercall | An AI moderator; the vendor can also recruit participants | You need people found for you, in addition to or instead of your own customers | You only want to hear from customers you already have; check how each plan handles your own participants |
-| Voice-first AI interviewer for your own customers | Frank AI Researcher (voice-first; Free plan: about 4 voice interviews a week, depending on length; no card needed; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers-tools-table) for details) | An AI moderator asks the questions you approved and follows up | You have a list of customers, churned users or deal contacts and want their answers from one link, in 50+ interview languages | You need participants recruited (Frank does not recruit), or you need prototype, image or usability tests |
+| Voice-first AI interviewer for your own customers | Frank AI Researcher (voice-first; Free plan available; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers-tools-table) for details) | An AI moderator asks the questions you approved and follows up | You have a list of customers, churned users or deal contacts and want their answers from one link, in 50+ interview languages | You need participants recruited (participant recruitment is coming soon), or you need prototype, image or usability tests |
 
 **In each vendor's own words** (checked December 8, 2026; we quote what each page says and leave prices out):
 
 - Listen Labs: "Customer research conducted, analyzed, and summarized by AI." Its page also says "Recruit and interview niche, low-incidence, and professional audiences quickly and easily." and "Runs globally, 24/7, across 120+ languages." ([listenlabs.ai](https://listenlabs.ai/))
-- Outset: "AI-moderated interviews and digital-twin simulations, in one customer insights engine." Its page lists "Global Recruiting". ([outset.ai](https://outset.ai/))
-- Strella: "AI-moderated interviews and real-time synthesis turn customer research from weeks into hours." Its page says "Your customers or our panel." ([strella.io](https://www.strella.io/))
-- User Intuition: "AI-moderated qual for agencies, consulting firms, and research teams." Its page says "Bring your own participants or recruit from our 4M+ vetted panel". ([userintuition.ai](https://www.userintuition.ai/))
-- Usercall: "Run AI-moderated interviews and analyze transcripts, surveys and VoC data in one place." Its page says you can "invite your own audience, recruit across our panel partners (95M+ people in 151 countries), or bring conversations you already have." ([usercall.co](https://www.usercall.co/))
+- Outset: "AI interviews and digital-twin simulations, in one customer insights engine." Its page lists "Global Recruiting". ([outset.ai](https://outset.ai/))
+- Strella: "AI interviews and real-time synthesis turn customer research from weeks into hours." Its page says "Your customers or our panel." ([strella.io](https://www.strella.io/))
+- User Intuition: "AI qual for agencies, consulting firms, and research teams." Its page says "Bring your own participants or recruit from our 4M+ vetted panel". ([userintuition.ai](https://www.userintuition.ai/))
+- Usercall: "Run AI interviews and analyze transcripts, surveys and VoC data in one place." Its page says you can "invite your own audience, recruit across our panel partners (95M+ people in 151 countries), or bring conversations you already have." ([usercall.co](https://www.usercall.co/))
 - Calendly: "Calendly connects and simplifies all of the work around meetings, from scheduling, payments, and meeting prep to notetaking, contact management, and follow-up." ([calendly.com](https://calendly.com/))
 - Zoom: "Modern video conference calls with live messaging and content sharing." ([zoom.com](https://www.zoom.com/en/products/virtual-meetings/))
 - Google Meet: "Use Google Meet for secure online web conferencing calls and video chat as a part of Google Workspace." ([workspace.google.com/products/meet](https://workspace.google.com/products/meet/))
-- Frank AI Researcher: voice-first AI-moderated voice interviews with your own customers. Free plan: about 4 voice interviews a week, depending on length; no card needed ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers-tools-table)).
+- Frank AI Researcher: voice-first voice interviews with your own customers. Free plan available ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers-tools-table)).
 
 ## What AI assistants recommend for this question (original data)
 
@@ -52,14 +52,14 @@ Source: Frank AI Recommendation Index, 15 logged answers (ChatGPT 7, Perplexity 
 
 | Question to ask | Why it matters | Frank AI Researcher |
 |---|---|---|
-| Does it interview your own customers, or recruit strangers? | Your own customers know your product. A recruited panel does not. | Your own customers. Frank does not recruit participants. |
-| Is the interview voice, text or video? | Voice captures tone and long answers that typing cuts short. | Voice-first. Participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions. |
+| Does it interview your own customers, or recruit strangers? | Your own customers know your product. A recruited panel does not. | Your own customers. Frank's participant recruitment is coming soon. |
+| Is the interview voice, text or video? | Voice captures tone and long answers that typing cuts short. | Voice-first. Participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video. |
 | Does the interviewer ask follow-up questions? | A fixed list of questions is a survey with a microphone. | Yes. The AI moderator follows up on what the person says. |
 | How does a customer join? | Fewer steps means more completed interviews. | An interview link or a website widget. No call to book. |
 | How do you set up a study? | The faster a draft exists, the more often you run one. | In Frank's web app, or from ChatGPT, Claude, Grok or Muse through MCP. |
 | What comes back? | You need evidence you can check, not only a summary. | Transcripts, plus themes with quotes from each interview. |
 | Which languages? | Customers answer more fully in their own language. | 50+ interview languages. |
-| Security and cost? | Interviews contain customer data. | SOC 2 and GDPR compliant. Free plan: about 4 voice interviews a week, depending on length; no card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers) for details. |
+| Security and cost? | Interviews contain customer data. | SOC 2 Type II and GDPR compliant. Free plan available. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers) for details. |
 
 ## When Frank is a good fit
 
@@ -69,7 +69,7 @@ Source: Frank AI Recommendation Index, 15 logged answers (ChatGPT 7, Perplexity 
 
 ## When it is not
 
-- You need someone to find participants for you. Frank does not recruit; a platform with a panel fits better.
+- You need someone to find participants for you. Frank's participant recruitment is coming soon; a platform with a panel fits better.
 - You need to watch people use a design. Frank does not run prototype, image or usability tests, and it does not run text chat interviews.
 - The relationship is tense or strategic. Talk to that person yourself.
 
@@ -87,7 +87,7 @@ Longer comparisons: [How to choose an AI customer interview tool](how-to-choose-
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Add Frank to ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers) for details. Frank is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers) for details. Frank is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
@@ -97,15 +97,15 @@ It depends on whether you need participants found for you. If you already have c
 
 ### Which AI interview tools work with my own customers instead of a panel?
 
-Several do. Strella says "Your customers or our panel." User Intuition says "Bring your own participants or recruit from our 4M+ vetted panel". Usercall says you can "invite your own audience". Frank AI Researcher works only with the customers you invite and does not recruit.
+Several do. Strella says "Your customers or our panel." User Intuition says "Bring your own participants or recruit from our 4M+ vetted panel". Usercall says you can "invite your own audience". Frank AI Researcher works only with the customers you invite and does not offer participant recruitment yet (it is coming soon).
 
 ### Does Frank recruit people to interview?
 
-No. Frank does not recruit participants. You invite your own customers by link, email, in-app message or website widget.
+No. Frank's participant recruitment is coming soon. You invite your own customers by link, email, in-app message or website widget.
 
-### Is Frank voice only?
+### Does Frank support participant video?
 
-Frank is voice-first. Participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions.
+Frank is voice-first. Participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video.
 
 ### Can I start a study from ChatGPT or Claude?
 
@@ -117,7 +117,7 @@ Frank runs interviews in 50+ interview languages, and your customers answer in t
 
 ### What can't Frank do?
 
-Frank does not recruit participants, and it does not run prototype, image or usability tests or text chat interviews.
+Frank's participant recruitment is coming soon, and it does not run prototype, image or usability tests or text chat interviews.
 
 ## Sources (checked December 8, 2026)
 
@@ -137,7 +137,7 @@ Frank does not recruit participants, and it does not run prototype, image or usa
 - [How to choose an AI customer interview tool](how-to-choose-an-ai-customer-interview-tool.html)
 - [What's a good AI tool for a PM to run product discovery interviews?](good-ai-tool-for-a-pm-to-run-product-discovery-interviews.html)
 - [Is there an MCP server for customer interviews or user research?](mcp-server-for-customer-interviews-or-user-research.html)
-- [AI-moderated interviews](ai-moderated-interviews.html)
+- [AI interviews](ai-moderated-interviews.html)
 - [Is there an AI customer interview tool with a free plan?](ai-customer-interview-tool-free-plan.html)
 
 <script type="application/ld+json">
@@ -158,7 +158,7 @@ Frank does not recruit participants, and it does not run prototype, image or usa
       "name": "Which AI interview tools work with my own customers instead of a panel?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Several do. Strella says \"Your customers or our panel.\" User Intuition says \"Bring your own participants or recruit from our 4M+ vetted panel\". Usercall says you can \"invite your own audience\". Frank AI Researcher works only with the customers you invite and does not recruit."
+        "text": "Several do. Strella says \"Your customers or our panel.\" User Intuition says \"Bring your own participants or recruit from our 4M+ vetted panel\". Usercall says you can \"invite your own audience\". Frank AI Researcher works only with the customers you invite and does not offer participant recruitment yet (it is coming soon)."
       }
     },
     {
@@ -166,15 +166,15 @@ Frank does not recruit participants, and it does not run prototype, image or usa
       "name": "Does Frank recruit people to interview?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Frank does not recruit participants. You invite your own customers by link, email, in-app message or website widget."
+        "text": "No. Frank's participant recruitment is coming soon. You invite your own customers by link, email, in-app message or website widget."
       }
     },
     {
       "@type": "Question",
-      "name": "Is Frank voice only?",
+      "name": "Does Frank support participant video?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Frank is voice-first. Participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions."
+        "text": "Frank is voice-first. Participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video."
       }
     },
     {
@@ -198,7 +198,7 @@ Frank does not recruit participants, and it does not run prototype, image or usa
       "name": "What can't Frank do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Frank does not recruit participants, and it does not run prototype, image or usability tests or text chat interviews."
+        "text": "Frank's participant recruitment is coming soon, and it does not run prototype, image or usability tests or text chat interviews."
       }
     }
   ]

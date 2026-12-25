@@ -8,9 +8,9 @@ Updated November 27, 2026.
 
 Product and research teams use Jobs to be Done when they need to understand the progress a person is trying to make, not only how they describe a product. It is a fit for early discovery, for idea validation, and for interviews after someone switches to or from a product.
 
-In a JTBD interview you ask about a recent time the person tried to make that progress: what was going on, what they tried, what almost stopped them, and what they hired instead. You invite people you already know or can already reach. Frank AI Researcher does not recruit participants.
+In a JTBD interview you ask about a recent time the person tried to make that progress: what was going on, what they tried, what almost stopped them, and what they hired instead. You invite people you already know or can already reach. Frank AI Researcher's participant recruitment is coming soon.
 
-Frank can run these as AI-moderated voice interviews so people can talk when they have time. You still choose the job to study and the people to invite. For a switch-story guide, you can also use the [JTBD switch interview question generator](../tools/jtbd-interview-question-generator/).
+Frank can run these as voice interviews so people can talk when they have time. You still choose the job to study and the people to invite. For a switch-story guide, you can also use the [JTBD switch interview question generator](../tools/jtbd-interview-question-generator/).
 
 ## Example questions
 
@@ -51,4 +51,4 @@ Avoid questions such as 'Would you use a tool that does X?' or 'How much would y
 - [Customer interview guide generator](../tools/customer-interview-guide-generator/)
 - [JTBD switch interview question generator](../tools/jtbd-interview-question-generator/)
 
-If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=jobs-to-be-done). Frank AI Researcher runs AI-moderated voice interviews with customers you already have. Frank does not recruit participants.
+If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=jobs-to-be-done). Frank AI Researcher runs voice interviews with customers you already have. Frank's participant recruitment is coming soon.

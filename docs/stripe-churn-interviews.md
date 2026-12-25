@@ -38,7 +38,7 @@ You need a Frank account, a Stripe account, a free Cloudflare account, and eithe
 
 The button deploys the default branch of the public repository. You can also deploy from your machine with Wrangler. Full configuration, including the delay, SMTP, the email template, and privacy deletion, is in the [repository README](https://github.com/nar-vardanyan/frank-stripe-churn-interviews).
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Those 60 minutes cover about six 10-minute interviews or ten 5-minute ones. Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher has a free plan. Works with ChatGPT, Claude, Grok and Muse.
 
 The Stripe app talks to Frank's public REST API with a secret key. It does not use the MCP server, because a webhook handler cannot complete a browser login.
 
@@ -74,11 +74,11 @@ No. The app treats one cancellation as one email, even if Stripe sends both a ca
 
 ### Does Frank recruit the cancelled customers?
 
-No. Frank AI Researcher does not recruit participants. The app only emails people who cancelled in your own Stripe account, and only if they are not on your exclude or opt-out list.
+No. Frank AI Researcher's participant recruitment is coming soon. The app only emails people who cancelled in your own Stripe account, and only if they are not on your exclude or opt-out list.
 
 ### What does the Free plan include?
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
+Frank AI Researcher has a free plan.
 
 ## Setup
 

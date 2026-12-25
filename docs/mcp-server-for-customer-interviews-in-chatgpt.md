@@ -4,7 +4,7 @@
 
 *Last updated: Nov 28, 2026.*
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews-in-chatgpt), a voice-first product that runs AI-moderated voice interviews with your own customers. This page answers for Frank only. It also covers the same server in Claude, Grok and Muse.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews-in-chatgpt), a voice-first product that runs voice interviews with your own customers. This page answers for Frank only. It also covers the same server in Claude, Grok and Muse.
 
 ## How do you use it in ChatGPT?
 
@@ -38,11 +38,11 @@ Yes. Works with ChatGPT, Claude, Grok and Muse. In Claude, add a custom connecto
 
 ## What does it cost?
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews-in-chatgpt).
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews-in-chatgpt).
 
 ## What does it not do?
 
-- It does not recruit participants. You invite your own customers.
+- Its participant recruitment is coming soon. You invite your own customers.
 - It runs voice interviews only, in 50+ languages.
 - It cannot publish a study without your approval.
 - It does not support clients that require dynamic client registration yet.
@@ -51,7 +51,7 @@ Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Install Frank in ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews-in-chatgpt). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews-in-chatgpt). Frank AI Researcher has a free plan. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 

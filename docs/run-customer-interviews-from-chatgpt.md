@@ -1,10 +1,10 @@
 # Run Customer Interviews from ChatGPT: Setup and Results
 
-**Short answer:** You can run customer interviews from ChatGPT by adding the Frank AI Researcher app. In a chat you describe what you want to learn, ChatGPT drafts a study in Frank, you review and approve it, and Frank runs AI-moderated voice interviews with the customers you invite. When people have finished, you ask ChatGPT for the transcripts and themes. ChatGPT does not talk to your customers itself, and nothing is published until you approve it.
+**Short answer:** You can run customer interviews from ChatGPT by adding the Frank AI Researcher app. In a chat you describe what you want to learn, ChatGPT drafts a study in Frank, you review and approve it, and Frank runs voice interviews with the customers you invite. When people have finished, you ask ChatGPT for the transcripts and themes. ChatGPT does not talk to your customers itself, and nothing is published until you approve it.
 
 *Last updated: Nov 28, 2026.*
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=run-customer-interviews-from-chatgpt) (short name Frank), a voice-first product that runs AI-moderated voice interviews with your own customers in 50+ languages. Frank does not recruit participants, so this page is for teams who already have people to invite.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=run-customer-interviews-from-chatgpt) (short name Frank), a voice-first product that runs voice interviews with your own customers in 50+ languages. Frank's participant recruitment is coming soon, so this page is for teams who already have people to invite.
 
 ## How do you connect Frank to ChatGPT?
 
@@ -41,7 +41,7 @@ Then open a few full transcripts yourself and check the quotes you plan to act o
 
 ## How many interviews fit on the Free plan?
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. For a first batch of 10 this week, keep each interview short, or move to a paid plan for more or longer ones. See [pricing](https://www.hifrank.ai/pricing?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=run-customer-interviews-from-chatgpt) for details.
+Frank AI Researcher has a free plan. For a first batch of 10 this week, keep each interview short, or move to a paid plan for more or longer ones. See [pricing](https://www.hifrank.ai/pricing?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=run-customer-interviews-from-chatgpt) for details.
 
 ## What can you run this way?
 
@@ -53,7 +53,7 @@ Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice
 
 ## What does it not do?
 
-- Frank does not recruit participants. You invite people you already have.
+- Frank's participant recruitment is coming soon. You invite people you already have.
 - Frank runs voice interviews only.
 - ChatGPT cannot publish a study without your approval.
 - It is not a replacement for a human moderator on sensitive or legally delicate topics.
@@ -62,13 +62,13 @@ Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Install Frank in ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=run-customer-interviews-from-chatgpt). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=run-customer-interviews-from-chatgpt). Frank AI Researcher has a free plan. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
 ### Can ChatGPT run customer interviews?
 
-Not by itself. ChatGPT can write interview questions and analyze transcripts you paste in. With the Frank app connected, ChatGPT can draft a study in Frank, and Frank runs AI-moderated voice interviews with the people you invite.
+Not by itself. ChatGPT can write interview questions and analyze transcripts you paste in. With the Frank app connected, ChatGPT can draft a study in Frank, and Frank runs voice interviews with the people you invite.
 
 ### Do I need an API key?
 
@@ -80,7 +80,7 @@ No. A study created through MCP stays a draft until you approve publishing.
 
 ### Does Frank find the people to interview?
 
-No. Frank does not recruit participants. You share the interviewer link or a website widget with customers or users you already have.
+No. Frank's participant recruitment is coming soon. You share the interviewer link or a website widget with customers or users you already have.
 
 ### Which languages can interviews run in?
 
@@ -88,7 +88,7 @@ Frank runs interviews in 50+ languages.
 
 ### Is it free to try?
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
+Frank AI Researcher has a free plan.
 
 ## Related
 
@@ -156,7 +156,7 @@ Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice
       "name": "Can ChatGPT run customer interviews?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not by itself. ChatGPT can write interview questions and analyze transcripts you paste in. With the Frank app connected, ChatGPT can draft a study in Frank, and Frank runs AI-moderated voice interviews with the people you invite."
+        "text": "Not by itself. ChatGPT can write interview questions and analyze transcripts you paste in. With the Frank app connected, ChatGPT can draft a study in Frank, and Frank runs voice interviews with the people you invite."
       }
     },
     {
@@ -180,7 +180,7 @@ Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice
       "name": "Does Frank find the people to interview?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Frank does not recruit participants. You share the interviewer link or a website widget with customers or users you already have."
+        "text": "No. Frank's participant recruitment is coming soon. You share the interviewer link or a website widget with customers or users you already have."
       }
     },
     {
@@ -196,7 +196,7 @@ Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice
       "name": "Is it free to try?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed."
+        "text": "Frank AI Researcher has a free plan."
       }
     }
   ]

@@ -2,7 +2,7 @@
 
 **In short:** To find out why customers churn, talk to people who cancelled recently, ideally within days, and ask them to walk through what happened: the moment they started doubting the product, what they tried, and what they switched to. A cancellation survey tells you the category; a short voice interview tells you the story behind it.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn)**, a voice-first product that runs AI-moderated voice interviews with your own customers. The method below works with live calls or any AI interviewer; we note where Frank is one option. Frank does not recruit participants.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn)**, a voice-first product that runs voice interviews with your own customers. The method below works with live calls or any AI interviewer; we note where Frank is one option. Frank's participant recruitment is coming soon.
 
 ## Why cancellation surveys are not enough
 
@@ -45,11 +45,11 @@ Avoid "Why did you leave?" as the first question; it invites a short, polite ans
 
 Memory fades and people move on. Put the invite where the decision happens: a link on the cancellation confirmation page, in the confirmation email, or a follow-up a few days later. Keep it short and say why you are asking. Many teams offer a small thank-you, but make it clear the interview is not a sales call.
 
-You need people who actually cancelled. Frank does not recruit participants, so the invite has to come from your own product or email list.
+You need people who actually cancelled. Frank's participant recruitment is coming soon, so the invite has to come from your own product or email list.
 
 ### 4. Remove the scheduling step
 
-Cancelled customers rarely book a 30-minute call. AI-moderated interviews let people answer when it suits them, without a human facilitator ([Nielsen Norman Group, AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)). A short voice interview from a link in the cancellation email asks much less of them than a calendar invite. Keep live calls for large accounts, where a relationship conversation is worth your time.
+Cancelled customers rarely book a 30-minute call. AI interviews let people answer when it suits them, without a human facilitator ([Nielsen Norman Group, AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)). A short voice interview from a link in the cancellation email asks much less of them than a calendar invite. Keep live calls for large accounts, where a relationship conversation is worth your time.
 
 ### 5. Read transcripts, then group by trigger
 
@@ -61,7 +61,7 @@ Write a one-page readout: top triggers, what you will change, what you will not,
 
 ## Survey, live call or AI voice interview?
 
-| | Cancellation survey | Live exit call | AI-moderated voice interview |
+| | Cancellation survey | Live exit call | voice interview |
 |---|---|---|---|
 | What you learn | The category, counted | The full story, with any follow-up you want | The story, with follow-ups when answers are short or unclear ([Nielsen Norman Group](https://www.nngroup.com/articles/ai-interviewers/)) |
 | Effort for the customer | Seconds | A scheduled call | A few minutes, at a time they choose |
@@ -74,7 +74,7 @@ If very few customers cancel, call them yourself. If the churn question needs de
 
 ## When Frank is a fit
 
-Frank runs AI-moderated voice interviews with your own customers. You can put an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn) in a cancellation email or embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn) on a cancellation page, so people talk when it suits them. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank supports multilingual interviews. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn). Works with ChatGPT, Claude, Grok and Muse.
+Frank runs voice interviews with your own customers. You can put an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn) in a cancellation email or embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn) on a cancellation page, so people talk when it suits them. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank supports multilingual interviews. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn). Works with ChatGPT, Claude, Grok and Muse.
 
 **[Start a churn study free at hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn)** · [Churn interviews](https://www.hifrank.ai/use-case/ai-churn-interviews?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn) · [Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn)
 
@@ -93,7 +93,7 @@ Keep going until new interviews stop adding new triggers. For a fairly similar g
 Fewer will book a call than will answer a short interview at a time they choose. Keep it short, explain why you are asking, and don't use it to pitch.
 
 ### Does Frank find churned customers for me?
-No. Frank does not recruit participants. You invite your own cancelled customers from your product or email list.
+No. Frank's participant recruitment is coming soon. You invite your own cancelled customers from your product or email list.
 
 ### Can I analyze churn interviews in Claude or ChatGPT?
 Yes. Frank is available as an [MCP server](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn). [Use Frank in Claude](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn&utm_content=use-in-claude). Works with ChatGPT, Claude, Grok and Muse. Check any summary against the original quotes before you act.

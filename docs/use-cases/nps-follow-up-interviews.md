@@ -4,7 +4,7 @@
 
 **Short answer:** After an NPS or satisfaction survey, invite detractors and passives to a short voice interview about the reason for their score, so you get the story behind the number.
 
-Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. It does not find participants for you. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
+Frank AI Researcher (Frank) runs voice-first interviews with your own customers. Today you bring your own customers or participants. Participant recruitment is coming soon. Frank AI Researcher has a free plan.
 
 ## When to use it
 
@@ -95,7 +95,7 @@ In the Frank app instead: [create a free account](https://app.hifrank.ai/signup?
 Frank asks each question by voice and follows up on the answers.
 
 <!-- chatgpt-deeplink -->
-**[Run it in ChatGPT](../go/chatgpt.html?utm_source=github-pages&utm_medium=referral&utm_campaign=chatgpt-deeplink&utm_content=nps-follow-up-interviews&q=Interview%20guide%3A%20NPS%20Follow-up%20Interviews%3A%20Find%20Out%20What%20Is%20Behind%20the%20Score%20%28from%20the%20Frank%20AI%20Researcher%20docs%29%0A%0AGoals%0A-%20Learn%20the%20specific%20experience%20behind%20each%20low%20or%20middle%20score%0A-%20Learn%20what%20would%20have%20to%20change%20for%20the%20customer%20to%20recommend%20the%20product%0A%0AThe%20score%0A1.%20You%20gave%20us%20a%20score%20in%20our%20recent%20survey.%20What%20was%20on%20your%20mind%20when%20you%20chose%20it%3F%0A2.%20Tell%20me%20about%20a%20recent%20moment%20that%20made%20you%20feel%20that%20way.%0A%0AWhat%20would%20change%20it%0A3.%20What%20would%20have%20to%20be%20different%20for%20you%20to%20recommend%20us%20to%20a%20colleague%3F%0A4.%20Is%20there%20anything%20you%20have%20stopped%20using%3F%20What%20happened%3F%0A%0APlease%20use%20the%20Frank%20app%20to%20run%20this%20as%20an%20AI-moderated%20voice%20interview%20with%20my%20own%20customers.%20Create%20the%20study%20as%20a%20draft%20so%20I%20can%20review%20it%20before%20publishing.)**: opens ChatGPT with this guide and asks the Frank app to run it as an AI-moderated voice interview with your own customers. New to the app? [Add Frank to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168) first.
+**[Run it in ChatGPT](../go/chatgpt.html?utm_source=github-pages&utm_medium=referral&utm_campaign=chatgpt-deeplink&utm_content=nps-follow-up-interviews&q=Interview%20guide%3A%20NPS%20Follow-up%20Interviews%3A%20Find%20Out%20What%20Is%20Behind%20the%20Score%20%28from%20the%20Frank%20AI%20Researcher%20docs%29%0A%0AGoals%0A-%20Learn%20the%20specific%20experience%20behind%20each%20low%20or%20middle%20score%0A-%20Learn%20what%20would%20have%20to%20change%20for%20the%20customer%20to%20recommend%20the%20product%0A%0AThe%20score%0A1.%20You%20gave%20us%20a%20score%20in%20our%20recent%20survey.%20What%20was%20on%20your%20mind%20when%20you%20chose%20it%3F%0A2.%20Tell%20me%20about%20a%20recent%20moment%20that%20made%20you%20feel%20that%20way.%0A%0AWhat%20would%20change%20it%0A3.%20What%20would%20have%20to%20be%20different%20for%20you%20to%20recommend%20us%20to%20a%20colleague%3F%0A4.%20Is%20there%20anything%20you%20have%20stopped%20using%3F%20What%20happened%3F%0A%0APlease%20use%20the%20Frank%20app%20to%20run%20this%20as%20a%20voice%20interview%20with%20my%20own%20customers.%20Create%20the%20study%20as%20a%20draft%20so%20I%20can%20review%20it%20before%20publishing.)**: opens ChatGPT with this guide and asks the Frank app to run it as a voice interview with your own customers. New to the app? [Add Frank to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168) first.
 
 ## What you get back
 
@@ -122,7 +122,7 @@ Do not ask customers to justify the number. Ask about the moment that made them 
 
 ## Pricing and security
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=nps-follow-up-interviews) for paid plans. Frank is SOC 2 and GDPR compliant.
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=nps-follow-up-interviews) for paid plans. Frank is SOC 2 Type II and GDPR compliant.
 
 ## Related
 

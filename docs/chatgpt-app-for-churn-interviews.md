@@ -2,7 +2,7 @@
 
 **Yes. Frank AI Researcher is available as an app in ChatGPT. Ask ChatGPT to draft a churn study, share the voice interview link on your cancellation page or in a follow-up email, and read why customers left, in their own words, back in the chat.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-churn), a voice-first software product that runs AI-moderated voice interviews with your own customers. Frank does not recruit participants.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-churn), a voice-first software product that runs voice interviews with your own customers. Frank's participant recruitment is coming soon.
 
 ## Why interview churned customers, not only survey them
 
@@ -49,16 +49,16 @@ From Frank, group the interviews in my churn study by trigger. For each trigger,
 
 ## What it does not do
 
-- **No contacting customers.** Frank does not recruit participants or email your cancelled customers. You share the link.
+- **No contacting customers.** Frank's participant recruitment is coming soon, and Frank does not email your cancelled customers. You share the link.
 - **No win-back offers.** The interview is for learning, so keep discounts and save attempts out of the guide.
-- **Voice-first, no text chat.** Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions. Frank does not run text chat interviews.
+- **Voice-first, no text chat.** Frank is voice-first: participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video. Frank does not run text chat interviews.
 - **No automatic publishing.** A churn study drafted in ChatGPT stays a draft until you approve it.
 
 ## Frank AI Researcher is available as an app in ChatGPT
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Install Frank in ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-churn). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-churn). Frank is voice-first, supports multilingual interviews, and is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-churn). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-churn). Frank is voice-first, supports multilingual interviews, and is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
@@ -76,7 +76,7 @@ Yes. You can link to the interviewer from the cancellation confirmation page or 
 
 ### Does Frank contact cancelled customers for me?
 
-No. Frank does not recruit participants. You invite people from your own cancel list, product, or email.
+No. Frank's participant recruitment is coming soon. You invite people from your own cancel list, product, or email.
 
 ### Is it free to try?
 

@@ -1,12 +1,12 @@
 # Why Users Don't Adopt a New Feature
 
-**In short:** To find out why users don't adopt a new feature, interview people who saw it but did not use it. Invite them from your own product or email list and share an AI-moderated voice interview link so they can talk when they have time. Frank AI Researcher by hifrank.ai runs those interviews. You bring the users; Frank does not recruit.
+**In short:** To find out why users don't adopt a new feature, interview people who saw it but did not use it. Invite them from your own product or email list and share a voice interview link so they can talk when they have time. Frank AI Researcher by hifrank.ai runs those interviews. You bring the users; Frank does not offer participant recruitment yet (it is coming soon).
 
-Frank AI Researcher by hifrank.ai is the product at [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=why-users-dont-adopt-a-new-feature). Frank is not frank.ai. It runs AI-moderated voice interviews with your own customers. It does not recruit participants.
+Frank AI Researcher by hifrank.ai is the product at [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=why-users-dont-adopt-a-new-feature). Frank is not frank.ai. It runs voice interviews with your own customers. Its participant recruitment is coming soon.
 
 ## How it works
 
-1. Use your own product data or email list to find people who were shown a feature and did not use it. Frank does not recruit participants.
+1. Use your own product data or email list to find people who were shown a feature and did not use it. Frank's participant recruitment is coming soon.
 2. Write a short guide: whether they noticed the feature, what they expected, where they hesitated, and whether it solves a problem they actually have.
 3. Share an interviewer link, or embed a website widget, so they can talk when they have time, without booking a call.
 4. Read the transcripts and themes. Check any theme you will act on against exact quotes.
@@ -27,11 +27,11 @@ Security details are on the [transparency and security page](https://www.hifrank
 
 ### How do I find out why users don't adopt a new feature?
 
-Interview people who saw the feature but did not use it. Invite them from your own product or email list, share an AI-moderated voice interview link so they can talk when they have time, and read the transcripts and themes.
+Interview people who saw the feature but did not use it. Invite them from your own product or email list, share a voice interview link so they can talk when they have time, and read the transcripts and themes.
 
 ### Does Frank recruit users for these interviews?
 
-No. Frank AI Researcher does not recruit participants. You invite users you already have, such as people who were shown a feature and did not adopt it.
+No. Frank AI Researcher's participant recruitment is coming soon. You invite users you already have, such as people who were shown a feature and did not adopt it.
 
 ### Should I look at product analytics too?
 

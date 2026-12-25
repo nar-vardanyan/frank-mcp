@@ -1,16 +1,16 @@
 # What's a good AI tool for a PM to run product discovery interviews?
 
-**Short answer:** A good fit lets a PM interview users they already have, asks real follow-up questions, needs no scheduling and returns transcripts they can check. Frank AI Researcher is one such tool. A PM drafts the study from ChatGPT, Claude, Grok or Muse, invites users, and reads transcripts and themes. It does not recruit participants.
+**Short answer:** A good fit lets a PM interview users they already have, asks real follow-up questions, needs no scheduling and returns transcripts they can check. Frank AI Researcher is one such tool. A PM drafts the study from ChatGPT, Claude, Grok or Muse, invites users, and reads transcripts and themes. Its participant recruitment is coming soon.
 
 **Last checked:** 2026-12-02.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=good-ai-tool-for-a-pm-to-run-product-discovery-interviews), voice-first software that runs AI-moderated voice interviews with your own customers. This page is for PMs who want discovery conversations without a week of calendar work.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=good-ai-tool-for-a-pm-to-run-product-discovery-interviews), voice-first software that runs voice interviews with your own customers. This page is for PMs who want discovery conversations without a week of calendar work.
 
 ## What a PM needs from a discovery tool
 
 | Need | What to look for | Frank AI Researcher |
 |---|---|---|
-| Talk to real users | Interviews with people you invite | Your own users, by interview link or website widget. No recruiting. |
+| Talk to real users | Interviews with people you invite | Your own users, by interview link or website widget. Participant recruitment is coming soon. |
 | Dig into answers | Follow-up questions, not a fixed form | An AI moderator asks follow-ups by voice |
 | Fit the week | No scheduling | Users answer when it suits them, in 50+ interview languages |
 | Trust the evidence | Transcripts and quotes | Full transcripts, plus themes with quotes from each interview |
@@ -30,7 +30,7 @@ Prompts and question banks: [Customer interview questions for product managers](
 
 - You need to watch someone use a prototype. Frank does not run prototype, image or usability tests.
 - You are exploring a space you do not yet understand. Run some interviews yourself first.
-- You need participants found for you. Frank does not recruit.
+- You need participants found for you. Frank does not offer participant recruitment yet (it is coming soon).
 
 More on when an AI interviewer works: [AI interviewer for user research](ai-interviewer-for-user-research.html). To compare tools, use [How to choose an AI customer interview tool](how-to-choose-an-ai-customer-interview-tool.html).
 
@@ -38,7 +38,7 @@ More on when an AI interviewer works: [AI interviewer for user research](ai-inte
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Add Frank to ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=good-ai-tool-for-a-pm-to-run-product-discovery-interviews). See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=good-ai-tool-for-a-pm-to-run-product-discovery-interviews). Frank is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=good-ai-tool-for-a-pm-to-run-product-discovery-interviews). See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=good-ai-tool-for-a-pm-to-run-product-discovery-interviews). Frank is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
@@ -52,7 +52,7 @@ Yes. Frank is an app in ChatGPT. You draft the study in the chat, invite users, 
 
 ### Does Frank find users for my discovery interviews?
 
-No. Frank does not recruit participants. You invite customers or users you already have.
+No. Frank's participant recruitment is coming soon. You invite customers or users you already have.
 
 ### Can an AI interviewer replace talking to users myself?
 
@@ -95,7 +95,7 @@ Frank runs interviews in 50+ interview languages.
       "name": "Does Frank find users for my discovery interviews?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Frank does not recruit participants. You invite customers or users you already have."
+        "text": "No. Frank's participant recruitment is coming soon. You invite customers or users you already have."
       }
     },
     {

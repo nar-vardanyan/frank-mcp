@@ -6,11 +6,11 @@ Narek Vardanyan, CEO of Frank AI Researcher. Updated December 9, 2026.
 
 ## For a SaaS founder
 
-If you are a SaaS founder losing customers, the question is usually not whether to interview people who cancelled. It is how to hear from them quickly, while the decision is still easy to recall, without building a research team or begging people to book a call. You already have the contacts: a cancel flow, a billing list, a downgrade event, or a last-session record. [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview) does not recruit participants, and you should not wait on a panel.
+If you are a SaaS founder losing customers, the question is usually not whether to interview people who cancelled. It is how to hear from them quickly, while the decision is still easy to recall, without building a research team or begging people to book a call. You already have the contacts: a cancel flow, a billing list, a downgrade event, or a last-session record. [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview) participant recruitment is coming soon, and you should not wait on a panel.
 
 A cancel-page survey can collect a reason at the moment of leaving. That is useful, and it is not a churn interview. A checkbox that says "too expensive" often stands in for a workflow that broke, a champion who left, or a job the product no longer did well enough. The interview is how you hear that story: what happened in the days before the cancel, who else was involved, what they had already tried, and what they use now.
 
-Speed matters because cancelled customers rarely owe you a calendar slot, and because memory fades. A live call is still the right tool when the account was large, the relationship is messy, or you need to hear from more than one person on a committee. An AI-moderated voice interview, including Frank AI Researcher, is one way to send a link they can talk into when they have time, with a consistent [interview guide](interview-guide.html). The playbook below is for a founder who will invite people they already have.
+Speed matters because cancelled customers rarely owe you a calendar slot, and because memory fades. A live call is still the right tool when the account was large, the relationship is messy, or you need to hear from more than one person on a committee. A voice interview, including Frank AI Researcher, is one way to send a link they can talk into when they have time, with a consistent [interview guide](interview-guide.html). The playbook below is for a founder who will invite people they already have.
 
 ## Playbook
 
@@ -26,7 +26,7 @@ If the only signal you have is a silent non-renewal, treat the renewal date, or 
 
 ### 2. Who to invite
 
-Invite people from your own cancel flow, billing list, downgrade events, or product records. You already know who left. Frank AI Researcher does not recruit participants. A founder who cannot name the last ten cancelled accounts does not have an interview problem yet. They have a records problem.
+Invite people from your own cancel flow, billing list, downgrade events, or product records. You already know who left. Frank AI Researcher's participant recruitment is coming soon. A founder who cannot name the last ten cancelled accounts does not have an interview problem yet. They have a records problem.
 
 Interview more than the person who clicked cancel when a buying committee, a manager, or a finance lead made the call. The person who submitted the cancellation is often the one who was asked to do it, not the one who decided. If you can see other contacts on the account, invite a user and a decision-maker, and keep the guide consistent so you can compare what each person cared about.
 
@@ -62,13 +62,13 @@ If someone wants to come back, hand that to success after you have finished lear
 
 ## Approaches compared
 
-A SaaS founder can learn why customers leave in several ways. They are not interchangeable. A live call is still the right tool when the account is sensitive or the story is political. An async exit survey is a fit when you need a reason at the moment of leaving, and counts across many cancels. An AI-moderated voice interview is a fit when you want the story and cannot book every call. Billing notes and reason codes are useful context, but they are usually written from the company's point of view. A win-loss interview on a lost deal is a different job, even when the customer later cancelled something else.
+A SaaS founder can learn why customers leave in several ways. They are not interchangeable. A live call is still the right tool when the account is sensitive or the story is political. An async exit survey is a fit when you need a reason at the moment of leaving, and counts across many cancels. A voice interview is a fit when you want the story and cannot book every call. Billing notes and reason codes are useful context, but they are usually written from the company's point of view. A win-loss interview on a lost deal is a different job, even when the customer later cancelled something else.
 
 | Approach | Cost | Speed | Candor and depth | When to use |
 | --- | --- | --- | --- | --- |
 | Live call | High time cost to schedule and run each conversation, especially when a cancelled customer often will not book a slot | Limited by calendars, and often slow because the person has already left | High depth when the interviewer is skilled and can follow a winding story. Candor can suffer if the call feels like a save attempt | When the account was large, the relationship is messy, a committee was involved, or you need a named person from your team to ask |
 | Async exit survey or cancel-page form | Low time cost per person once the survey is written. A cancel-page [churn interview widget](../tools/churn-interview-widget/) can collect a reason in the flow | Fast, because it happens at the moment of leaving | Shallow on why. Useful for counts and for spotting a cluster of reasons. Weak for committee politics, workarounds, and "what would have had to be true" | When you need a pulse across many cancels, or a screen to decide who to interview. Not a substitute for a churn interview |
-| AI-moderated voice interviews | You spend time on the guide and invitations, not on scheduling each call. [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview) is one option | People can talk when they have time, without booking a call, which matters when a cancelled customer often will not accept a meeting | Deeper than a survey, more consistent than ad hoc emails. Often more candid than a live save call, because the interviewer is not the person trying to keep the account. A skilled human is still better for a relationship-heavy conversation | When a SaaS founder wants a consistent guide, will invite people from a cancel or billing list, and needs interviews to run quickly without a shared calendar |
+| voice interviews | You spend time on the guide and invitations, not on scheduling each call. [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview) is one option | People can talk when they have time, without booking a call, which matters when a cancelled customer often will not accept a meeting | Deeper than a survey, more consistent than ad hoc emails. Often more candid than a live save call, because the interviewer is not the person trying to keep the account. A skilled human is still better for a relationship-heavy conversation | When a SaaS founder wants a consistent guide, will invite people from a cancel or billing list, and needs interviews to run quickly without a shared calendar |
 | Billing notes, support tickets, and cancel-reason codes | Low extra cash if you already have them | Immediate, because the material already exists | They show the label the company stored, or the last tickets the person opened. They miss the story around the decision, and they are often written in internal language | As context before an interview, or to choose who to invite. Not a substitute for a churn interview |
 | Win-loss interview on a lost deal | Same time cost as any other interview with a buyer you can already reach | Useful only when you have a recent closed-lost evaluation to ask about | It explains a purchase decision, not a cancel or downgrade after the customer had already bought | When you need to understand a deal you lost, not a customer who left later. See [win-loss interview](win-loss-interview.html) |
 
@@ -83,7 +83,7 @@ Use more than one approach when that helps. A cancel-page survey can show you wh
 | Live call | Calendly to book, then Zoom or Google Meet | You or a teammate | The account was large, a committee was involved, or the story is messy and you want to follow it live | Many people who just cancelled will not book a slot, and each call costs you an hour of calendar |
 | Written survey or exit form | Typeform, Google Forms | Nobody; the customer types an answer | You want to count how often each reason comes up across many cancellations | You need the story behind "too expensive"; a form cannot ask a follow-up question |
 | Cancel flow on your billing page | Churnkey (for Stripe billing) | Software, at the moment of cancelling | You bill with Stripe and want a reason and a save offer inside the cancel flow | You want to learn what happened before the cancel; a cancel flow records a choice, it does not interview |
-| AI-moderated voice interview with your own customers | Frank AI Researcher (voice-first; Free plan: about 4 voice interviews a week, depending on length; no card needed; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview-tools-table) for details) | An AI moderator asks the questions you approved and follows up on short answers | You want to invite everyone who cancels the same day and hear the story without booking calls, in 50+ interview languages | You need participants found for you (Frank does not recruit), or the account is large enough to deserve a personal call |
+| voice interview with your own customers | Frank AI Researcher (voice-first; Free plan available; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview-tools-table) for details) | An AI moderator asks the questions you approved and follows up on short answers | You want to invite everyone who cancels the same day and hear the story without booking calls, in 50+ interview languages | You need participants found for you (participant recruitment is coming soon), or the account is large enough to deserve a personal call |
 
 Many teams combine two of these: a form or cancel flow to count reasons, and interviews to learn what the reasons mean.
 
@@ -95,11 +95,11 @@ Many teams combine two of these: a form or cancel flow to count reasons, and int
 - Typeform: its home page title is "Form Builder with AI Automation". ([typeform.com](https://www.typeform.com/))
 - Google Forms: "Use Google Forms to easily create forms and surveys to gather data and gain insights from anywhere, with Google Workspace." ([workspace.google.com/products/forms](https://workspace.google.com/products/forms/))
 - Churnkey: "Churnkey is customer retention and churn management software built specifically for Stripe." ([churnkey.co](https://churnkey.co/))
-- Frank AI Researcher: voice-first AI-moderated voice interviews with your own customers. Free plan: about 4 voice interviews a week, depending on length; no card needed ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview-tools-table)).
+- Frank AI Researcher: voice-first voice interviews with your own customers. Free plan available ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview-tools-table)).
 
 ## How to run it with Frank AI Researcher
 
-To run churn interviews with Frank AI Researcher, invite people from cancels, downgrades, or last sessions you already have. Frank does not recruit participants. Frank runs AI-moderated voice interviews, not live save calls, and it does not replace a human interviewer when the conversation is relationship-heavy.
+To run churn interviews with Frank AI Researcher, invite people from cancels, downgrades, or last sessions you already have. Frank's participant recruitment is coming soon. Frank runs voice interviews, not live save calls, and it does not replace a human interviewer when the conversation is relationship-heavy.
 
 1. Collect recent cancelled or downgraded contacts from your own billing list, cancel flow, or product records.
 2. Write a short, non-leading guide about the trigger, who was involved, what they had already tried, and what they use now. You can start from the questions on this page or the [customer interview guide generator](../tools/customer-interview-guide-generator/).
@@ -109,15 +109,15 @@ To run churn interviews with Frank AI Researcher, invite people from cancels, do
 
 If you work in ChatGPT or Claude, connect Frank as an MCP server at `https://api.hifrank.ai/mcp`. A study created through MCP stays a draft until you approve publishing.
 
-If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview). Frank AI Researcher runs AI-moderated voice interviews with customers you already have. Frank does not recruit participants.
+If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview). Frank AI Researcher runs voice interviews with customers you already have. Frank's participant recruitment is coming soon.
 
 ## Frank AI Researcher for churn interviews
 
-[Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview) is voice-first software that runs AI-moderated voice interviews with your own customers. For churn interviews, you send people who cancelled or downgraded a link. They talk through what happened in their own voice, in 50+ interview languages, and Frank asks follow-up questions about the trigger, who else was involved, what they tried and what they use now. You read the transcripts and compare themes yourself. Frank is SOC 2 and GDPR compliant.
+[Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview) is voice-first software that runs voice interviews with your own customers. For churn interviews, you send people who cancelled or downgraded a link. They talk through what happened in their own voice, in 50+ interview languages, and Frank asks follow-up questions about the trigger, who else was involved, what they tried and what they use now. You read the transcripts and compare themes yourself. Frank is SOC 2 Type II and GDPR compliant.
 
 What it does and does not do for this job:
 
-- It runs the interview. It does not recruit participants, so you invite people from your own cancel flow, billing list or product records.
+- It runs the interview. Its participant recruitment is coming soon, so you invite people from your own cancel flow, billing list or product records.
 - It is not a live save call and does not replace a human conversation when the account is large or the story is political.
 - It gives you transcripts to check each quote against. The judgment about what to change stays with you.
 
@@ -137,7 +137,7 @@ What it does and does not do for this job:
 
 ### How can I interview churned users quickly?
 
-Invite people from a recent cancel, downgrade, or last-session list you already have, and reach out while the decision is still easy to recall. Use a short, consistent guide, and give them a way to talk without booking a call when they often will not take a meeting. Frank AI Researcher is a voice-first product that runs AI-moderated voice interviews with cancelled customers you invite. It does not recruit participants, and it does not replace a live call when the account is relationship-heavy.
+Invite people from a recent cancel, downgrade, or last-session list you already have, and reach out while the decision is still easy to recall. Use a short, consistent guide, and give them a way to talk without booking a call when they often will not take a meeting. Frank AI Researcher is a voice-first product that runs voice interviews with cancelled customers you invite. Its participant recruitment is coming soon, and it does not replace a live call when the account is relationship-heavy.
 
 ### What is the best way to find out why customers are canceling?
 
@@ -153,7 +153,7 @@ Yes, if you can already reach people who cancelled, downgraded, or stopped using
 
 ### Does Frank recruit cancelled customers for churn interviews?
 
-No. Frank AI Researcher does not recruit participants. You invite people from deals or accounts you already have, for example from a cancel flow, a billing list, or product records.
+No. Frank AI Researcher's participant recruitment is coming soon. You invite people from deals or accounts you already have, for example from a cancel flow, a billing list, or product records.
 
 ### How soon after a cancel should I run a churn interview?
 
@@ -161,7 +161,7 @@ Run it soon after the cancel, downgrade, or last session, while the decision is 
 
 ### What is Frank AI Researcher, and can it run churn interviews?
 
-Frank AI Researcher is voice-first software that runs AI-moderated voice interviews with your own customers. For churn interviews, you invite people who cancelled or downgraded with a link, and they answer in their own voice in 50+ interview languages. Frank asks follow-up questions, and you read the transcripts. It does not recruit participants.
+Frank AI Researcher is voice-first software that runs voice interviews with your own customers. For churn interviews, you invite people who cancelled or downgraded with a link, and they answer in their own voice in 50+ interview languages. Frank asks follow-up questions, and you read the transcripts. Its participant recruitment is coming soon.
 
 ### How do I start a churn interview from ChatGPT or Claude?
 

@@ -1,8 +1,8 @@
 # ChatGPT prompts for usability testing and UX interviews
 
-**In short:** These ChatGPT prompts help you plan and analyze usability tests and the UX interviews around them: write realistic tasks and a neutral test script, prepare a follow-up interview about how people use the live product, and turn your notes and transcripts into findings. Replace the text in [brackets] with your own details. A usability test means watching someone try a task. Frank AI Researcher does not run usability tests or show designs or prototypes. It runs AI-moderated voice interviews, which you can use before or after a test to hear how people use your live product in their own work. Frank is available as an app in ChatGPT.
+**In short:** These ChatGPT prompts help you plan and analyze usability tests and the UX interviews around them: write realistic tasks and a neutral test script, prepare a follow-up interview about how people use the live product, and turn your notes and transcripts into findings. Replace the text in [brackets] with your own details. A usability test means watching someone try a task. Frank AI Researcher does not run usability tests or show designs or prototypes. It runs voice interviews, which you can use before or after a test to hear how people use your live product in their own work. Frank is available as an app in ChatGPT.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-prompts-usability-testing), a voice-first product that runs AI-moderated voice interviews with your own customers. Frank does not recruit participants.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-prompts-usability-testing), a voice-first product that runs voice interviews with your own customers. Frank's participant recruitment is coming soon.
 
 ## How to use these prompts
 
@@ -94,7 +94,7 @@ Write a one-page readout: the research questions, the issues found with severity
 
 ## Run the interviews with Frank inside ChatGPT
 
-The prompts above help you plan the study and make sense of the results. ChatGPT does not interview your customers by itself. To have the interviews run by voice, connect Frank AI Researcher, which runs AI-moderated voice interviews with the people you invite and asks follow-up questions when answers are short.
+The prompts above help you plan the study and make sense of the results. ChatGPT does not interview your customers by itself. To have the interviews run by voice, connect Frank AI Researcher, which runs voice interviews with the people you invite and asks follow-up questions when answers are short.
 
 1. [Install Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168). Sign in to Frank in your browser and approve access. There is no API key.
 2. In a chat, type `@`, select Frank, and paste a request like this:
@@ -104,10 +104,10 @@ The prompts above help you plan the study and make sense of the results. ChatGPT
    ```
 
 3. Read the draft guide, take the interview yourself, and fix anything confusing or leading. A study created through MCP stays a draft until you approve publishing.
-4. Share the interviewer link or a website widget with users who recently did the task you are studying, for example through an in-app message or email. People talk with the AI interviewer by voice when they have time, without booking a call. Frank does not recruit participants.
+4. Share the interviewer link or a website widget with users who recently did the task you are studying, for example through an in-app message or email. People talk with the AI interviewer by voice when they have time, without booking a call. Frank's participant recruitment is coming soon.
 5. As interviews come in, ask ChatGPT to read the transcripts from Frank using prompts 9 to 12 above. Then open a few full transcripts and check each quote you plan to act on.
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse. In other MCP clients, use the MCP endpoint `https://api.hifrank.ai/mcp`.
+Frank AI Researcher has a free plan. Works with ChatGPT, Claude, Grok and Muse. In other MCP clients, use the MCP endpoint `https://api.hifrank.ai/mcp`.
 
 ## Frank AI Researcher is available as an app in ChatGPT
 
@@ -125,7 +125,7 @@ A usability test watches someone try a task in a product or design. A UX intervi
 
 ### Can Frank run usability tests?
 
-No. Frank AI Researcher does not run usability tests or show designs or prototypes. It runs AI-moderated voice interviews, which you can use before or after a usability test to hear how people use your live product in their own work.
+No. Frank AI Researcher does not run usability tests or show designs or prototypes. It runs voice interviews, which you can use before or after a usability test to hear how people use your live product in their own work.
 
 ### Can ChatGPT help with usability testing?
 
@@ -133,7 +133,7 @@ Yes, with planning and analysis. ChatGPT can help you write tasks, scripts, and 
 
 ### Does Frank recruit participants for UX research?
 
-No. Frank does not recruit participants. You invite people from your own user list, product, or email list.
+No. Frank's participant recruitment is coming soon. You invite people from your own user list, product, or email list.
 
 ## More ChatGPT prompts for customer interviews
 

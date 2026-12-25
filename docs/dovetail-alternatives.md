@@ -1,8 +1,8 @@
 # Dovetail Alternatives in 2026
 
-**In short:** The right Dovetail alternative depends on why you are leaving. For a cheaper research repository, look at Condens, Marvin or Looppanel. For a broader research suite, Great Question. If your real gap is collecting fresh interviews rather than organizing them, Frank runs AI-moderated voice interviews with your own customers, starting on a free plan.
+**In short:** The right Dovetail alternative depends on why you are leaving. For a cheaper research repository, look at Condens, Marvin or Looppanel. For a broader research suite, Great Question. If your real gap is collecting fresh interviews rather than organizing them, Frank runs voice interviews with your own customers, starting on a free plan.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives)**, a voice-first product that runs AI-moderated voice interviews with your own customers. Frank is not a Dovetail replacement for analysis, and we say so below. This page uses each company's public pages and structured data, opened on 20 November 2026 for the prices restated below. It is not a paid ranking or a complete catalog. Prices change, so check each site before you buy. Frank does not recruit participants.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives)**, a voice-first product that runs voice interviews with your own customers. Frank is not a Dovetail replacement for analysis, and we say so below. This page uses each company's public pages and structured data, opened on 20 November 2026 for the prices restated below. It is not a paid ranking or a complete catalog. Prices change, so check each site before you buy. Frank's participant recruitment is coming soon.
 
 ## Why are you looking?
 
@@ -17,10 +17,10 @@ People leave an analysis platform for three different reasons, and each points t
 | Tool | Fits when | What it does | Public price (20 Nov 2026) |
 |---|---|---|---|
 | **Condens** | A lower-priced repository | Repository and analysis. A ChatGPT or Claude connection, and a Business price, are not documented on the pricing page opened 20 Nov 2026 ([Pricing](https://condens.io/pricing/)) | Lite from 15€/month. 15-day free trial. Business price not documented on Condens's site as of Nov 2026 ([Pricing](https://condens.io/pricing/)) |
-| **Marvin** | Repository plus add-on interviews | Free plan. AI-moderated interviews are in an add-on for paid plans ([Pricing](https://heymarvin.com/pricing), 20 Nov 2026) | Free plan. Paid prices are behind Book a demo or Contact us. Dollar prices are not documented on Marvin's site as of Nov 2026 ([Pricing](https://heymarvin.com/pricing)) |
+| **Marvin** | Repository plus add-on interviews | Free plan. AI interviews are in an add-on for paid plans ([Pricing](https://heymarvin.com/pricing), 20 Nov 2026) | Free plan. Paid prices are behind Book a demo or Contact us. Dollar prices are not documented on Marvin's site as of Nov 2026 ([Pricing](https://heymarvin.com/pricing)) |
 | **Looppanel** | Solo and small-team analysis | Transcription and translation in 96+ languages ([Looppanel](https://www.looppanel.com/), 20 Nov 2026). MCP is not documented on the pages opened 20 Nov 2026 | $49 per month, and "Try 15 Days Free" ([Pricing](https://www.looppanel.com/pricing), 20 Nov 2026) |
-| **Great Question** | Broader research suite | AI-moderated interviews are an Enterprise add-on. Recruit your own customers with no per-participant fee ([Pricing](https://www.greatquestion.com/pricing), 20 Nov 2026) | Self-serve $129 per seat per month, or $1,290 per seat per year, up to 5 seats. 14-day trial. No free plan ([Pricing](https://www.greatquestion.com/pricing), 20 Nov 2026) |
-| **Frank AI Researcher** | Collecting new voice interviews | AI-moderated voice interviews with your own customers | Free plan: about 4 voice interviews a week, depending on length; no card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives) for details |
+| **Great Question** | Broader research suite | AI interviews are an Enterprise add-on. Recruit your own customers with no per-participant fee ([Pricing](https://www.greatquestion.com/pricing), 20 Nov 2026) | Self-serve $129 per seat per month, or $1,290 per seat per year, up to 5 seats. 14-day trial. No free plan ([Pricing](https://www.greatquestion.com/pricing), 20 Nov 2026) |
+| **Frank AI Researcher** | Collecting new voice interviews | voice interviews with your own customers | Free plan available. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives) for details |
 
 ## The repositories
 
@@ -30,7 +30,7 @@ Condens is a research repository and AI analysis platform. The pricing page open
 
 ### Marvin
 
-Marvin's pricing page, opened 20 Nov 2026, offers a free plan. Paid tiers are Starter, Pro, and Enterprise, with paid prices behind Book a demo or Contact us. The AI Research Suite add-on, for paid plans, lists live intercepts and AI-moderated interviews ([Marvin pricing](https://heymarvin.com/pricing)). Thematic analysis tied to the Pro plan alone is not documented on that page as of Nov 2026.
+Marvin's pricing page, opened 20 Nov 2026, offers a free plan. Paid tiers are Starter, Pro, and Enterprise, with paid prices behind Book a demo or Contact us. The AI Research Suite add-on, for paid plans, lists live intercepts and AI interviews ([Marvin pricing](https://heymarvin.com/pricing)). Thematic analysis tied to the Pro plan alone is not documented on that page as of Nov 2026.
 
 ### Looppanel
 
@@ -38,11 +38,11 @@ Looppanel's site, opened 20 Nov 2026, describes transcription and translation in
 
 ### Great Question
 
-Great Question's pricing page, opened 20 Nov 2026, says you can recruit your own customers with no per-participant fee, and that external recruitment and incentives are charged per participant. Self-serve is $129 per seat per month, or $1,290 per seat per year, up to 5 seats, with a 14-day free trial and no credit card. AI-moderated interviews are an Enterprise add-on. MCP is listed on the page; which plan includes it is not spelled out beyond that listing ([Pricing](https://www.greatquestion.com/pricing)).
+Great Question's pricing page, opened 20 Nov 2026, says you can recruit your own customers with no per-participant fee, and that external recruitment and incentives are charged per participant. Self-serve is $129 per seat per month, or $1,290 per seat per year, up to 5 seats, with a 14-day free trial and no credit card. AI interviews are an Enterprise add-on. MCP is listed on the page; which plan includes it is not spelled out beyond that listing ([Pricing](https://www.greatquestion.com/pricing)).
 
 ## Frank: when the gap is collection
 
-Frank runs AI-moderated voice interviews from a shareable interviewer link or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives). Each interview returns a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives).
+Frank runs voice interviews from a shareable interviewer link or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives). Each interview returns a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives).
 
 Works with ChatGPT, Claude, Grok and Muse. That means you can pull Frank transcripts into your assistant, or keep them in a repository you already use.
 
@@ -75,10 +75,10 @@ It depends on the reason. For current prices of Condens, Looppanel and Marvin, s
 Plan and trial details for Marvin, Condens, Looppanel and Dovetail are on each company's pricing page. For Frank, see the [pricing page](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives) for current plan details.
 
 ### Is Frank a Dovetail alternative?
-For collection, Frank runs AI-moderated voice interviews and returns transcripts and themes. It is not a repository for calls, tickets and reviews. Many teams use Frank to collect and a repository to organize.
+For collection, Frank runs voice interviews and returns transcripts and themes. It is not a repository for calls, tickets and reviews. Many teams use Frank to collect and a repository to organize.
 
 ### Does Frank recruit participants?
-No. Frank does not recruit participants. You invite your own customers by link or website widget.
+No. Frank's participant recruitment is coming soon. You invite your own customers by link or website widget.
 
 ### Can I use Frank with Dovetail?
 We have no Dovetail integration to cite. You can pull Frank transcripts into your assistant over MCP. Works with ChatGPT, Claude, Grok and Muse.

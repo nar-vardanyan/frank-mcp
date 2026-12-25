@@ -2,7 +2,7 @@
 
 Frank AI Researcher is a voice-first software product. It is not a person, and it is not an academic researcher.
 
-It runs AI-moderated voice interviews with your own customers. You create a study, invite customers you already have, Frank runs the voice interviews, and you read the transcripts. Frank does not recruit participants, and it does not run image or prototype tests.
+It runs voice interviews with your own customers. You create a study, invite customers you already have, Frank runs the voice interviews, and you read the transcripts. Participant recruitment is coming soon, and Frank does not run image or prototype tests.
 
 The company behind the product is [Frank](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=about-frank-ai-researcher). The product website is [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=about-frank-ai-researcher).
 
@@ -14,7 +14,7 @@ The source repository for these docs and the MCP metadata is [nar-vardanyan/fran
 
 ## What you can do with it
 
-- Run AI-moderated voice interviews with customers you already have.
+- Run voice interviews with customers you already have.
 - Invite people with a link or a website widget; nobody has to book a call.
 - Read transcripts after each interview.
 - Connect it to an AI assistant over MCP. Works with ChatGPT, Claude, Grok and Muse.
@@ -22,16 +22,16 @@ The source repository for these docs and the MCP metadata is [nar-vardanyan/fran
 
 The MCP page is [hifrank.ai/mcp](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=about-frank-ai-researcher). The MCP endpoint is `https://api.hifrank.ai/mcp`.
 
-Frank states that it is SOC 2 and [GDPR](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=about-frank-ai-researcher) compliant.
+Frank states that it is SOC 2 Type II and [GDPR](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=about-frank-ai-researcher) compliant.
 
 ## Plans
 
 Check the live [pricing page](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=about-frank-ai-researcher) before you sign up, because plans change.
 
-- **Free plan:** about 4 voice interviews a week, depending on length; no card needed. MCP is included.
+- **Free plan:** available. MCP is included.
 - **Paid plans:** MCP is included. See pricing for details.
 
-[Start free](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=about-frank-ai-researcher), no credit card required.
+[Start free](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=about-frank-ai-researcher).
 
 ## Frank's profiles
 

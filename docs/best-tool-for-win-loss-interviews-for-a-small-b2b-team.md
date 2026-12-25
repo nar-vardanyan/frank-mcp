@@ -1,10 +1,10 @@
 # What's the best tool for win/loss interviews for a small B2B team?
 
-**Short answer:** It depends on who will run the interviews. For a small B2B team, the right tool gets an independent interviewer in front of the buyer within days of the decision, without adding headcount. If you can reach your won and lost buyers yourself, an AI-moderated voice interviewer such as Frank AI Researcher covers that. If you need a vendor to interview buyers for you and run a full program, a managed win-loss provider such as Clozd or Klue fits better. Live calls with a teammate who did not own the deal, or a short survey, work for a handful of deals.
+**Short answer:** It depends on who will run the interviews. For a small B2B team, the right tool gets an independent interviewer in front of the buyer within days of the decision, without adding headcount. If you can reach your won and lost buyers yourself, a voice interviewer such as Frank AI Researcher covers that. If you need a vendor to interview buyers for you and run a full program, a managed win-loss provider such as Clozd or Klue fits better. Live calls with a teammate who did not own the deal, or a short survey, work for a handful of deals.
 
 **Last checked:** December 8, 2026. Tool descriptions are quoted from each vendor's own page, listed under Sources.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team), voice-first software that runs AI-moderated voice interviews with your own customers. This page compares the ways a small team can run win/loss interviews, with what each vendor says about itself and when each one is the wrong fit.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team), voice-first software that runs voice interviews with your own customers. This page compares the ways a small team can run win/loss interviews, with what each vendor says about itself and when each one is the wrong fit.
 
 ## What is a win/loss interview?
 
@@ -25,7 +25,7 @@ Dovetail's guide makes the same point about independence: "When salespeople cond
 | Live call with a teammate | Calendly to book, then Zoom or Google Meet | A teammate who did not own the deal | You have a few deals a month and a neutral teammate with time | The seller on the deal asks the questions (buyers soften criticism), or the calls stop when the quarter gets busy |
 | Short survey after the deal closes | Typeform, Google Forms | Nobody; the buyer types an answer | You want to count how often a named reason such as price comes up | You need to know what "price" meant; a form cannot ask a follow-up question |
 | Managed win-loss provider | Clozd, Klue | The provider's interviewers and analysts | You close many deals a quarter, have a budget for a program and want a partner to run interviews and report | You have a handful of deals a month and no program budget; a managed program is more setup than you need |
-| AI-moderated voice interview with your own buyers | Frank AI Researcher (voice-first; Free plan: about 4 voice interviews a week, depending on length; no card needed; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team-tools-table) for details) | An AI moderator asks the questions you approved and follows up when a buyer says "price" or "timing" | You can reach your buyers and want every won and lost deal covered within days, with the same guide for each | You need buyers found for you (Frank does not recruit), or a strategic account deserves a personal call |
+| voice interview with your own buyers | Frank AI Researcher (voice-first; Free plan available; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team-tools-table) for details) | An AI moderator asks the questions you approved and follows up when a buyer says "price" or "timing" | You can reach your buyers and want every won and lost deal covered within days, with the same guide for each | You need buyers found for you (participant recruitment is coming soon), or a strategic account deserves a personal call |
 
 **In each vendor's own words** (checked December 8, 2026; we quote what each page says and leave prices out):
 
@@ -36,7 +36,7 @@ Dovetail's guide makes the same point about independence: "When salespeople cond
 - Google Forms: "Use Google Forms to easily create forms and surveys to gather data and gain insights from anywhere, with Google Workspace." ([workspace.google.com/products/forms](https://workspace.google.com/products/forms/))
 - Clozd: "Clozd captures direct, third-party feedback from buyers and turns it into decision drivers, quotes, and trends your teams can trust and act on." The same page lists "Tailored interviews conducted by certified industry veterans". ([clozd.com](https://www.clozd.com/solutions/win-loss-analysis-software))
 - Klue: "Klue Win-Loss helps you capture and analyze objective feedback from your buyers to remove bias from decisions being made about your product and go-to-market strategy." ([klue.com/win-loss](https://klue.com/win-loss))
-- Frank AI Researcher: voice-first AI-moderated voice interviews with your own customers. Free plan: about 4 voice interviews a week, depending on length; no card needed ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team-tools-table)).
+- Frank AI Researcher: voice-first voice interviews with your own customers. Free plan available ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team-tools-table)).
 
 ## What AI assistants recommend for this question (original data)
 
@@ -82,14 +82,14 @@ TCF treated these as hypotheses from a small sample, not percentages, which is t
 
 ## Where Frank AI Researcher fits
 
-Frank AI Researcher runs voice-first interviews: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions. You describe what you want to learn about wins and losses, Frank drafts an editable interview guide, and you send the interview link by email or trigger it after a deal closes. Frank holds the conversation, asks its own follow-up questions when a buyer says "price" or "timing", and turns each interview into a transcript, themes and action items, with every theme linked to the quotes behind it.
+Frank AI Researcher runs voice-first interviews: participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video. You describe what you want to learn about wins and losses, Frank drafts an editable interview guide, and you send the interview link by email or trigger it after a deal closes. Frank holds the conversation, asks its own follow-up questions when a buyer says "price" or "timing", and turns each interview into a transcript, themes and action items, with every theme linked to the quotes behind it.
 
 - Interviews in 50+ interview languages.
 - Starts from a link, a site embed, or an API call with a webhook when each interview completes ([webhook docs](https://www.hifrank.ai/docs/set-up-the-frank-webhook?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team)).
 - Draft the study from ChatGPT, Claude, Grok or Muse through MCP. A study created through Frank is a draft with no interview link until it is published. Tell your assistant not to publish until you say so. More: [ChatGPT app for win-loss interviews](chatgpt-app-for-win-loss-interviews.html).
-- SOC 2 and GDPR compliant. Free plan: about 4 voice interviews a week, depending on length; no card needed ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team)).
+- SOC 2 Type II and GDPR compliant. Free plan available ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team)).
 
-Where it does not fit: Frank does not recruit buyers, so it only reaches people you can contact. It does not give a sales team a revenue dashboard, and it does not test a sales deck or a prototype. If you need a provider to find and interview buyers for you, or a full enterprise win-loss program, a managed provider is the better choice. A strategic account at risk deserves a personal call.
+Where it does not fit: Frank does not offer buyer recruitment yet (participant recruitment is coming soon), so it only reaches people you can contact. It does not give a sales team a revenue dashboard, and it does not test a sales deck or a prototype. If you need a provider to find and interview buyers for you, or a full enterprise win-loss program, a managed provider is the better choice. A strategic account at risk deserves a personal call.
 
 ## Try it on your last 6 deals
 
@@ -105,13 +105,13 @@ For a fuller method, see [how a small B2B team can run win/loss interviews on de
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Add Frank to ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team) for details. Frank is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team) for details. Frank is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
 ### What's the best tool for win/loss interviews for a small B2B team?
 
-It depends on who runs the interviews. If you can reach your own buyers and want every decision covered within days, an AI-moderated voice interviewer such as Frank AI Researcher fits. If you need a vendor to interview buyers for you and run a full program, a managed win-loss provider such as Clozd or Klue fits better. For a few deals, live calls with a teammate who did not own the deal (Calendly with Zoom or Google Meet) also work.
+It depends on who runs the interviews. If you can reach your own buyers and want every decision covered within days, a voice interviewer such as Frank AI Researcher fits. If you need a vendor to interview buyers for you and run a full program, a managed win-loss provider such as Clozd or Klue fits better. For a few deals, live calls with a teammate who did not own the deal (Calendly with Zoom or Google Meet) also work.
 
 ### Who should conduct win/loss interviews?
 
@@ -131,7 +131,7 @@ Yes. An AI voice interviewer can ask follow-up questions when a buyer gives a sh
 
 ### Does Frank AI Researcher recruit buyers for win/loss interviews?
 
-No. Frank AI Researcher interviews the buyers you invite through a link, a site embed or an API call. Frank does not recruit participants.
+No. Frank AI Researcher interviews the buyers you invite through a link, a site embed or an API call. Frank's participant recruitment is coming soon.
 
 ### Can buyers answer in their own language?
 
@@ -169,7 +169,7 @@ Yes. Frank runs interviews in 50+ interview languages.
       "name": "What's the best tool for win/loss interviews for a small B2B team?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on who runs the interviews. If you can reach your own buyers and want every decision covered within days, an AI-moderated voice interviewer such as Frank AI Researcher fits. If you need a vendor to interview buyers for you and run a full program, a managed win-loss provider such as Clozd or Klue fits better. For a few deals, live calls with a teammate who did not own the deal (Calendly with Zoom or Google Meet) also work."
+        "text": "It depends on who runs the interviews. If you can reach your own buyers and want every decision covered within days, a voice interviewer such as Frank AI Researcher fits. If you need a vendor to interview buyers for you and run a full program, a managed win-loss provider such as Clozd or Klue fits better. For a few deals, live calls with a teammate who did not own the deal (Calendly with Zoom or Google Meet) also work."
       }
     },
     {
@@ -209,7 +209,7 @@ Yes. Frank runs interviews in 50+ interview languages.
       "name": "Does Frank AI Researcher recruit buyers for win/loss interviews?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Frank AI Researcher interviews the buyers you invite through a link, a site embed or an API call. Frank does not recruit participants."
+        "text": "No. Frank AI Researcher interviews the buyers you invite through a link, a site embed or an API call. Frank's participant recruitment is coming soon."
       }
     },
     {

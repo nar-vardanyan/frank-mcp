@@ -2,7 +2,7 @@
 
 **Yes. Frank AI Researcher is available as an app in ChatGPT. A founder can ask ChatGPT to draft a customer discovery study, share the voice interview link with people from their network or waitlist, and check assumptions against the transcripts in the same chat.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-founders-discovery), a voice-first software product that runs AI-moderated voice interviews with your own customers. Frank does not recruit participants.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-founders-discovery), a voice-first software product that runs voice interviews with your own customers. Frank's participant recruitment is coming soon.
 
 ## Discovery before you build
 
@@ -18,7 +18,7 @@ If the app is not available in your workspace, add a custom MCP server in ChatGP
 
 ## If you do not have customers yet
 
-Frank does not recruit participants, so you need people you can reach. Founders usually start with:
+Frank's participant recruitment is coming soon, so you need people you can reach. Founders usually start with:
 
 - People in their own network who have the problem.
 - A waitlist or early sign-up list.
@@ -46,16 +46,16 @@ For deep discovery on a messy problem, run some interviews yourself as well. AI 
 
 ## What it does not do
 
-- **No participant recruiting.** Frank does not find interviewees. You invite people you can reach.
+- **Participant recruitment is coming soon.** Frank does not find interviewees. You invite people you can reach.
 - **No idea validation by itself.** It collects interviews; deciding what the evidence means is still your step.
 - **No prototype or image tests.** Frank does not show mockups or designs.
-- **Voice-first, no text chat.** Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions. Frank does not run text chat interviews.
+- **Voice-first, no text chat.** Frank is voice-first: participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video. Frank does not run text chat interviews.
 
 ## Frank AI Researcher is available as an app in ChatGPT
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Install Frank in ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-founders-discovery). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-founders-discovery). Frank is voice-first, supports multilingual interviews, and is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-founders-discovery). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-founders-discovery). Frank is voice-first, supports multilingual interviews, and is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
@@ -69,7 +69,7 @@ No. Ask about the last time the person dealt with the problem and what they did 
 
 ### Can I use Frank before I have customers?
 
-Yes, if you can reach people who have the problem, such as your network, a waitlist, or a community you belong to. Frank does not recruit participants.
+Yes, if you can reach people who have the problem, such as your network, a waitlist, or a community you belong to. Frank's participant recruitment is coming soon.
 
 ### Does it work in Claude too?
 

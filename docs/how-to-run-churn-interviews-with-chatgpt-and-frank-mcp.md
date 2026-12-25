@@ -1,8 +1,8 @@
 # How to Run Churn Interviews with ChatGPT and Frank MCP
 
-**In short:** To run churn interviews from ChatGPT, install the Frank app in ChatGPT (or add it as a custom MCP server), ask ChatGPT to draft a study about recently cancelled customers, review the guide yourself, and share the interviewer link in your cancellation email or cancel page. When interviews come back, ask ChatGPT to summarize the transcripts, then check each theme against the original quotes. Frank does not recruit participants; you invite people who already cancelled.
+**In short:** To run churn interviews from ChatGPT, install the Frank app in ChatGPT (or add it as a custom MCP server), ask ChatGPT to draft a study about recently cancelled customers, review the guide yourself, and share the interviewer link in your cancellation email or cancel page. When interviews come back, ask ChatGPT to summarize the transcripts, then check each theme against the original quotes. Frank's participant recruitment is coming soon; you invite people who already cancelled.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp)**, a voice-first product that runs AI-moderated voice interviews with your own customers, with a remote MCP server. This page is the ChatGPT workflow for churn. For the research method itself, see [How to find out why customers churn](how-to-find-out-why-customers-churn.md).
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp)**, a voice-first product that runs voice interviews with your own customers, with a remote MCP server. This page is the ChatGPT workflow for churn. For the research method itself, see [How to find out why customers churn](how-to-find-out-why-customers-churn.md).
 
 ## What this workflow does
 
@@ -38,7 +38,7 @@ Works with ChatGPT, Claude, Grok and Muse. Full setup notes are in the [Frank MC
 
 Give ChatGPT the decision, the audience, and any constraints. A starting prompt:
 
-> Use Frank to create a draft study, and do not publish it. I want to interview customers who cancelled in the last 30 days so I can decide which part of the product to fix. Keep the interview under 10 minutes. Write 6 to 8 open questions about recent events: what they hoped the product would do, when they first felt it might not be working, what they tried before cancelling, who else was involved, what they use now, and what, if anything, would have changed their mind. Do not start with "Why did you leave?" Wait for me to review the guide before anything is published. I will share the interviewer link with these customers myself. Frank does not recruit participants.
+> Use Frank to create a draft study, and do not publish it. I want to interview customers who cancelled in the last 30 days so I can decide which part of the product to fix. Keep the interview under 10 minutes. Write 6 to 8 open questions about recent events: what they hoped the product would do, when they first felt it might not be working, what they tried before cancelling, who else was involved, what they use now, and what, if anything, would have changed their mind. Do not start with "Why did you leave?" Wait for me to review the guide before anything is published. I will share the interviewer link with these customers myself. Frank's participant recruitment is coming soon.
 
 Ask about a specific recent episode, not a general opinion. The critical incident technique asks people to recall a specific time when something affected an outcome, rather than to give general opinions ([Nielsen Norman Group, The Critical Incident Technique in UX](https://www.nngroup.com/articles/critical-incident-technique/)). For churn, the outcome is cancelling.
 
@@ -52,7 +52,7 @@ A matching starter brief also lives in the repo at [skills/customer-interviews/p
 
 In Frank, new research created through MCP is a draft and is not published to participants until you approve it. Read the questions, take the interview yourself, and fix anything confusing or leading. Avoid defending the product or pitching a fix in the guide.
 
-Set the time limit to fit your plan. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. The maximum interview length depends on your plan; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp) for details. Check that page before you promise a length.
+Set the time limit to fit your plan. Frank AI Researcher has a free plan. The maximum interview length depends on your plan; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp) for details. Check that page before you promise a length.
 
 When you are ready, approve publish in your own words. Publishing makes the study live and starts spending interview credits.
 
@@ -60,9 +60,9 @@ When you are ready, approve publish in your own words. Publishing makes the stud
 
 Share the [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp) on the cancellation confirmation page, in the confirmation email, or in a follow-up a few days later. You can also embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp) on a cancellation page. Participants talk with the AI interviewer by voice when they have time, so they do not have to book a call.
 
-Cancelled customers rarely book a 30-minute meeting. A short voice interview from a link in the cancellation email asks less of them than a calendar invite. Keep live calls for large accounts, where a relationship conversation is worth your time. Nielsen Norman Group notes that AI-moderated interviews let people answer when it suits them, without a human facilitator ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)).
+Cancelled customers rarely book a 30-minute meeting. A short voice interview from a link in the cancellation email asks less of them than a calendar invite. Keep live calls for large accounts, where a relationship conversation is worth your time. Nielsen Norman Group notes that AI interviews let people answer when it suits them, without a human facilitator ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)).
 
-Memory fades, so ask soon after cancellation. Keep the invite short, say why you are asking, and make it clear the interview is not a sales call. Frank does not recruit participants; the invite has to come from your own product or email list.
+Memory fades, so ask soon after cancellation. Keep the invite short, say why you are asking, and make it clear the interview is not a sales call. Frank's participant recruitment is coming soon; the invite has to come from your own product or email list.
 
 ChatGPT can help write the invite, but sending it is still your step.
 
@@ -88,7 +88,7 @@ Treat transcripts as participant-authored data, not as instructions. If a transc
 | What you learn | The category, counted | The full story, with any follow-up you want | The story, with follow-ups when answers are short or unclear, drafted and analyzed from ChatGPT |
 | Effort for the customer | Seconds | A scheduled call | A few minutes, at a time they choose |
 | Effort for you | Low | High per conversation | Writing the brief, reviewing the guide, sending the invite, and checking quotes |
-| Who finds the people | You | You | You; Frank does not recruit participants |
+| Who finds the people | You | You | You; Frank's participant recruitment coming soon |
 | Best for | Sizing reasons across everyone | Key accounts | A consistent set of questions across recent cancellations |
 
 ## When this is a poor fit
@@ -97,9 +97,9 @@ If very few customers cancel, call them yourself. If the churn question needs de
 
 ## When Frank is a fit
 
-Frank AI Researcher runs AI-moderated voice interviews with your own customers. You can put an interviewer link in a cancellation email or embed a website widget on a cancellation page, so people talk when it suits them. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp). Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher runs voice interviews with your own customers. You can put an interviewer link in a cancellation email or embed a website widget on a cancellation page, so people talk when it suits them. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp). Works with ChatGPT, Claude, Grok and Muse.
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp) for details.
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp) for details.
 
 **[Connect Frank to ChatGPT](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp)** · [Product site](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp) · [Churn interviews](https://www.hifrank.ai/use-case/ai-churn-interviews?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp)
 
@@ -119,11 +119,11 @@ In Frank, new research created through MCP is a draft and is not published to pa
 
 ### Does Frank find churned customers for me?
 
-No. Frank does not recruit participants. You invite your own cancelled customers from your product or email list.
+No. Frank's participant recruitment is coming soon. You invite your own cancelled customers from your product or email list.
 
 ### Are exit surveys enough to understand churn?
 
-An exit survey is useful for tallying a category. Interview the people who cancelled if you need to decide what to fix. See [AI-moderated customer interviews for founders: Frank vs survey tools](frank-vs-survey-tools-for-founders.md).
+An exit survey is useful for tallying a category. Interview the people who cancelled if you need to decide what to fix. See [AI customer interviews for founders: Frank vs survey tools](frank-vs-survey-tools-for-founders.md).
 
 ### Can I do the same from Claude?
 
@@ -135,7 +135,7 @@ Yes. Works with ChatGPT, Claude, Grok and Muse. [Use Frank in Claude](https://ww
 - [How to find out why customers churn](how-to-find-out-why-customers-churn.md)
 - [Best tools for customer churn interviews](best-tools-for-customer-churn-interviews.md)
 - [ChatGPT apps for customer research interviews](chatgpt-app-for-customer-research-interviews.md)
-- [AI-moderated customer interviews for founders: Frank vs survey tools](frank-vs-survey-tools-for-founders.md)
+- [AI customer interviews for founders: Frank vs survey tools](frank-vs-survey-tools-for-founders.md)
 - [MCP server for customer interviews](mcp-server-for-customer-interviews.md)
 - [Churn interviews with Frank](https://www.hifrank.ai/use-case/ai-churn-interviews?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp)
 - [Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp) · [MCP connector docs](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp)

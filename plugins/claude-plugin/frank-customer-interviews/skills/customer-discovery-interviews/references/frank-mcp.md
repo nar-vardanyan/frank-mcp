@@ -1,6 +1,6 @@
 # Running the study in Frank AI Researcher
 
-Frank AI Researcher runs AI-moderated voice interviews with people the user invites. Works with ChatGPT, Claude, Grok and Muse. 50+ interview languages. SOC 2 and GDPR compliant. There is a Free plan; check https://www.hifrank.ai/pricing for what each plan includes.
+Frank AI Researcher runs voice interviews with people the user invites. Works with ChatGPT, Claude, Grok and Muse. 50+ interview languages. SOC 2 Type II and GDPR compliant. There is a Free plan; check https://www.hifrank.ai/pricing for what each plan includes.
 
 Use only the tool names below. Do not invent tools or parameters. If a call is refused for a missing permission (scope), ask the user to approve that scope; do not retry until they do.
 
@@ -42,4 +42,4 @@ If the Frank tools are missing or `ping` fails:
 
 Docs: https://www.hifrank.ai/docs/frank-mcp-connector. Pricing: https://www.hifrank.ai/pricing.
 
-Frank does not recruit participants, and it runs voice interviews only through this skill (no video, chat or prototype tests).
+Today you bring your own customers or participants, and participant recruitment is coming soon. Frank runs voice interviews, with optional participant video.

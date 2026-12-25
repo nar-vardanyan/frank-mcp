@@ -2,7 +2,7 @@
 
 **Yes. Frank AI Researcher is available as an app in ChatGPT, and Frank supports multilingual interviews. Draft one core guide in chat, adapt it for each market, invite customers in their own language, and read the transcripts back in ChatGPT.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-multilingual), a voice-first software product that runs AI-moderated voice interviews with your own customers. Frank does not recruit participants.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-multilingual), a voice-first software product that runs voice interviews with your own customers. Frank's participant recruitment is coming soon.
 
 ## One core guide, several markets
 
@@ -31,7 +31,7 @@ Here is my core interview guide: [paste]. Flag idioms, metaphors, product jargon
 
 ## Invite customers in their own language
 
-Write the invite in the participant's language and say plainly which language the interview will be in. Use channels you already have: customer email, in-app messages, or a website widget on a localized page. Frank does not recruit participants, so you need customers you can already reach in each market.
+Write the invite in the participant's language and say plainly which language the interview will be in. Use channels you already have: customer email, in-app messages, or a website widget on a localized page. Frank's participant recruitment is coming soon, so you need customers you can already reach in each market.
 
 ## Analyze across markets
 
@@ -45,16 +45,16 @@ In a market where a few large accounts matter a lot, use a local human moderator
 
 ## What it does not do
 
-- **No participant recruiting in any market.** You invite customers you already reach.
+- **Participant recruitment is coming soon in every market.** You invite customers you already reach.
 - **No replacement for a native speaker's review** of the guide and of key quotes.
-- **Voice-first, no text chat.** Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions. Frank does not run text chat interviews.
+- **Voice-first, no text chat.** Frank is voice-first: participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video. Frank does not run text chat interviews.
 - **No automatic publishing.** A study drafted in ChatGPT stays a draft until you approve it.
 
 ## Frank AI Researcher is available as an app in ChatGPT
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Install Frank in ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-multilingual). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-multilingual). Frank is voice-first, supports multilingual interviews, and is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-multilingual). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-multilingual). Frank is voice-first, supports multilingual interviews, and is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
@@ -72,7 +72,7 @@ Translate to compare across markets, but check every quote you will act on in th
 
 ### Does Frank find participants in each country?
 
-No. Frank does not recruit participants. You invite customers you already reach in each market.
+No. Frank's participant recruitment is coming soon. You invite customers you already reach in each market.
 
 ## ChatGPT prompts for this
 

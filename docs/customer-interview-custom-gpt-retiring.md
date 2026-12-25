@@ -1,10 +1,10 @@
 # My custom GPT for customer interviews is retiring. What should I use instead?
 
-**Short answer.** OpenAI is retiring custom GPTs on Dec 11, 2026, and moving them to plugins and projects. If your interview GPT wrote guides, move it to a ChatGPT project or migrate it to a plugin; if you want to interview real customers instead of a simulated one, add the Frank AI Researcher app in ChatGPT, which runs AI-moderated voice interviews with people you invite and returns the transcripts to your chat. [Add Frank to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
+**Short answer.** OpenAI is retiring custom GPTs on Dec 11, 2026, and moving them to plugins and projects. If your interview GPT wrote guides, move it to a ChatGPT project or migrate it to a plugin; if you want to interview real customers instead of a simulated one, add the Frank AI Researcher app in ChatGPT, which runs voice interviews with people you invite and returns the transcripts to your chat. [Add Frank to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
 **Last checked:** December 9, 2026.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=custom-gpt-retiring), voice-first software that runs AI-moderated voice interviews with your own customers. This page covers what OpenAI says about the retirement and where each kind of interview GPT can go. Frank fits one of those cases, and the others are covered too.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=custom-gpt-retiring), voice-first software that runs voice interviews with your own customers. This page covers what OpenAI says about the retirement and where each kind of interview GPT can go. Frank fits one of those cases, and the others are covered too.
 
 ## What is changing on Dec 11, 2026?
 
@@ -30,7 +30,7 @@ What carries over if the GPT's creator migrates it to a plugin:
 | Wrote interview guides and questions | A ChatGPT project (paste your instructions into Project settings and upload your files), or migrate to a plugin | The Frank AI Researcher app. ChatGPT drafts a study in Frank from your instructions, and nothing is published until you approve it | Frank saves the guide as a draft study you can run later with real people |
 | Role-played a customer so you could practice | A ChatGPT project | No replacement. Frank does not simulate customers | A simulated answer is not evidence about real customers. Use Frank when you want answers from real people |
 | Summarized transcripts from your calls | A ChatGPT project: upload your transcripts as files | Frank reads and analyzes the interviews it runs. It does not import transcripts from other calls | Use a project for transcripts from calls you ran yourself. Frank covers the interviews it runs, and ChatGPT can group them into themes with quotes |
-| Was meant to interview your customers | A project can hold your guide and notes, but it does not run interviews with other people for you | The Frank AI Researcher app. It talks to real people by voice through a link you send, and participants can turn on their camera | ChatGPT reads the transcripts back into your chat. Frank does not recruit participants, so you invite people you can reach |
+| Was meant to interview your customers | A project can hold your guide and notes, but it does not run interviews with other people for you | The Frank AI Researcher app. It talks to real people by voice through a link you send, and participants can turn on their camera | ChatGPT reads the transcripts back into your chat. Frank's participant recruitment is coming soon, so you invite people you can reach |
 | Used a custom action to reach an interview service | A plugin with an app, or a custom MCP server | Frank's remote MCP server at `https://api.hifrank.ai/mcp` with OAuth | In ChatGPT on the web, add a custom MCP server with that URL and choose OAuth. There is no API key |
 
 ## How to move an interview GPT before Dec 11
@@ -72,7 +72,7 @@ If the app is not available in your workspace, add a custom MCP server in ChatGP
 - Create a study with goals and questions, always as a draft first.
 - Read and edit a study's guide.
 - Publish a study and return its interviewer link, after you approve it.
-- Run AI-moderated voice interviews in 50+ languages, with follow-up questions.
+- Run voice interviews in 50+ languages, with follow-up questions.
 - List studies and interviews and read transcripts back into ChatGPT.
 - Set up a website widget so visitors can start an interview from your site.
 
@@ -81,17 +81,17 @@ If the app is not available in your workspace, add a custom MCP server in ChatGP
 - Recruit participants. You invite people you can reach.
 - Simulate customers. Every interview is with a real person.
 - Import transcripts from other calls. In ChatGPT, the Frank app reads the interviews Frank runs. For transcripts from other calls, upload them to a project.
-- Run usability, prototype or image tests. Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions.
+- Run usability, prototype or image tests. Frank is voice-first: participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video.
 - Run text chat interviews.
 - Replace your other GPTs. It is one app for customer interviews, not a general GPT replacement.
 
-Frank is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse, plus other MCP clients that support remote servers with OAuth.
+Frank is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse, plus other MCP clients that support remote servers with OAuth.
 
 ## Get started
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Add Frank to ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=custom-gpt-retiring). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. To check an interview guide you are moving over, paste it into the free [question grader](tools/question-grader/).
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=custom-gpt-retiring). Frank AI Researcher has a free plan. To check an interview guide you are moving over, paste it into the free [question grader](tools/question-grader/).
 
 ## FAQ
 
@@ -108,7 +108,7 @@ No. OpenAI says existing conversations with custom GPTs remain accessible after 
 Only until retirement. Check the GPT's notice and the creator's guidance about a replacement. Using a GPT does not give you permission to migrate it.
 
 ### Is there a ChatGPT app that interviews real customers?
-Yes. Frank AI Researcher is an app in ChatGPT that runs AI-moderated voice interviews with people you invite and reads the transcripts back into your chat. It does not recruit participants or simulate customers.
+Yes. Frank AI Researcher is an app in ChatGPT that runs voice interviews with people you invite and reads the transcripts back into your chat. Its participant recruitment is coming soon, and it does not simulate customers.
 
 ### My GPT used a custom action to connect to an interview tool. What now?
 Custom actions do not transfer. OpenAI says rebuilding may need an app or a custom MCP server. Frank has a remote MCP server at https://api.hifrank.ai/mcp with OAuth.
@@ -161,7 +161,7 @@ Custom actions do not transfer. OpenAI says rebuilding may need an app or a cust
         {"@type": "Question", "name": "What replaces custom GPTs in ChatGPT?", "acceptedAnswer": {"@type": "Answer", "text": "Plugins and projects. A plugin bundles skills, reference files and apps. A project keeps chats, files and instructions together for ongoing work."}},
         {"@type": "Question", "name": "Will my old chats with an interview GPT disappear?", "acceptedAnswer": {"@type": "Answer", "text": "No. OpenAI says existing conversations with custom GPTs remain accessible after retirement. They cannot be moved into a project."}},
         {"@type": "Question", "name": "Can I keep using a customer interview GPT someone else built?", "acceptedAnswer": {"@type": "Answer", "text": "Only until retirement. Check the GPT's notice and the creator's guidance about a replacement. Using a GPT does not give you permission to migrate it."}},
-        {"@type": "Question", "name": "Is there a ChatGPT app that interviews real customers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Frank AI Researcher is an app in ChatGPT that runs AI-moderated voice interviews with people you invite and reads the transcripts back into your chat. It does not recruit participants or simulate customers."}},
+        {"@type": "Question", "name": "Is there a ChatGPT app that interviews real customers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Frank AI Researcher is an app in ChatGPT that runs voice interviews with people you invite and reads the transcripts back into your chat. Its participant recruitment is coming soon, and it does not simulate customers."}},
         {"@type": "Question", "name": "My GPT used a custom action to connect to an interview tool. What now?", "acceptedAnswer": {"@type": "Answer", "text": "Custom actions do not transfer. OpenAI says rebuilding may need an app or a custom MCP server. Frank has a remote MCP server at https://api.hifrank.ai/mcp with OAuth."}}
       ]
     }

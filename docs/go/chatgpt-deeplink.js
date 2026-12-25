@@ -1,7 +1,7 @@
 /*
   "Run it in ChatGPT" button for the free Frank AI Researcher tools.
   At click time it reads the tool's generated output, adds one line asking ChatGPT to use the
-  Frank app to run it as an AI-moderated voice interview, and points the link at the UTM-tagged
+  Frank app to run it as a voice interview, and points the link at the UTM-tagged
   redirect page go/chatgpt.html, which only ever redirects to https://chatgpt.com/?q=...
 
   Markup:
@@ -13,8 +13,8 @@
 (function () {
   "use strict";
   var MAX_ENCODED = 2400; // encoded prompt length, keeps the full URL under about 2,600 characters
-  var ASK = "Please use the Frank app to run this as an AI-moderated voice interview with my own customers. Create the study as a draft so I can review it before publishing.";
-  var EMPTY_ASK = "Please use the Frank app to help me write a short customer interview guide and run it as an AI-moderated voice interview with my own customers. Create the study as a draft so I can review it before publishing.";
+  var ASK = "Please use the Frank app to run this as a voice interview with my own customers. Create the study as a draft so I can review it before publishing.";
+  var EMPTY_ASK = "Please use the Frank app to help me write a short customer interview guide and run it as a voice interview with my own customers. Create the study as a draft so I can review it before publishing.";
   var NOTE = "(Guide shortened to fit the link.)";
   var script = document.currentScript;
   var GO = new URL("chatgpt.html", (script && script.src) || "https://nar-vardanyan.github.io/frank-mcp/go/chatgpt-deeplink.js").href;

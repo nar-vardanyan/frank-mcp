@@ -7,16 +7,16 @@ intake_form_url: "https://tally.so/r/Kp17gg"
 
 **Last updated:** Nov 28, 2026.
 
-Six free interview guides for startups that want to hear from their own customers. Each one has five open questions, a welcome and a closing message. The questions take about eight minutes, so they fit a 10-minute interview, the Free plan cap. Use them as AI-moderated voice interviews in Frank AI Researcher, or with any interview setup you already have.
+Six free interview guides for startups that want to hear from their own customers. Each one has five open questions, a welcome and a closing message. The questions take about eight minutes, so they fit a 10-minute interview, the Free plan cap. Use them as voice interviews in Frank AI Researcher, or with any interview setup you already have.
 
 {% assign form_is_placeholder = false %}{% if page.intake_form_url == "FORM_URL_PLACEHOLDER" %}{% assign form_is_placeholder = true %}{% endif %}
 {% capture intake_href %}{% if form_is_placeholder %}#{% else %}{{ page.intake_form_url }}?utm_source=frank-mcp-docs&utm_campaign=100-studies{% endif %}{% endcapture %}
 
 ## Set up a study in three steps
 
-1. **Connect Frank or sign up.** [Create a free Frank account](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=free-customer-interview-guide-templates), or connect Frank's MCP server `https://api.hifrank.ai/mcp` in your AI assistant ([MCP setup](mcp-server-for-customer-interviews.md)). Works with ChatGPT, Claude, Grok and Muse. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
+1. **Connect Frank or sign up.** [Create a free Frank account](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=free-customer-interview-guide-templates), or connect Frank's MCP server `https://api.hifrank.ai/mcp` in your AI assistant ([MCP setup](mcp-server-for-customer-interviews.md)). Works with ChatGPT, Claude, Grok and Muse. Frank AI Researcher has a free plan.
 2. **Pick a template.** Choose the one below that matches your decision. Replace `{product}`, `{customer}` and `{company}`, put your own question in as question 3 (asked about something that already happened), set the interview length to 10 minutes, set every question to 1-2 follow-ups (the default is none), set the interview language, and publish the study.
-3. **Share the interview link.** Paste the invite copy below into an email or in-app message with your interview link, or add Frank's website widget (floating, inline or popup) from your Frank dashboard. Frank does not recruit participants, so you invite your own customers or users.
+3. **Share the interview link.** Paste the invite copy below into an email or in-app message with your interview link, or add Frank's website widget (floating, inline or popup) from your Frank dashboard. Frank's participant recruitment is coming soon, so you invite your own customers or users.
 
 ## Want a guide written for your study?
 
@@ -121,7 +121,7 @@ Tell us about your product and the decision you need to make in the intake form.
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "Free Customer Interview Guide Templates",
-  "description": "Six free customer interview guide templates for startups: sign-up reasons, churn, what to build next, price or concept tests, win-loss and onboarding. Five questions each, sized for a 10-minute interview, ready to run as AI-moderated voice interviews in Frank AI Researcher.",
+  "description": "Six free customer interview guide templates for startups: sign-up reasons, churn, what to build next, price or concept tests, win-loss and onboarding. Five questions each, sized for a 10-minute interview, ready to run as voice interviews in Frank AI Researcher.",
   "url": "https://nar-vardanyan.github.io/frank-mcp/free-customer-interview-guide-templates.html",
   "datePublished": "2026-11-28",
   "dateModified": "2026-11-28",

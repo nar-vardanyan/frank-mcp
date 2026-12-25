@@ -1,6 +1,6 @@
 # Alternatives to User Interviews: 7 Options When Live Calls Don't Work
 
-**Short answer:** If you cannot run live user interviews, pick the alternative that matches your question: analytics and observation for what people do, surveys for how many, and async voice interviews for why. Async voice interviews are the closest substitute for a live interview, because they keep the open questions and follow-ups but drop the scheduling. Frank AI Researcher runs them as AI-moderated voice interviews with users you invite.
+**Short answer:** If you cannot run live user interviews, pick the alternative that matches your question: analytics and observation for what people do, surveys for how many, and async voice interviews for why. Async voice interviews are the closest substitute for a live interview, because they keep the open questions and follow-ups but drop the scheduling. Frank AI Researcher runs them as voice interviews with users you invite.
 
 ## Why teams look for alternatives
 
@@ -37,7 +37,7 @@ Effort is a rough guide for a small team, not a measured figure. Most teams comb
 1. **Write a short guide.** 6 to 10 open questions about a recent, specific moment.
 2. **Create the study.** In Frank AI Researcher, or from ChatGPT or Claude with the Frank app connected.
 3. **Test it on yourself,** then publish.
-4. **Invite your own users.** Frank does not recruit participants; send the link by email, in-app message or a website widget.
+4. **Invite your own users.** Frank's participant recruitment is coming soon; send the link by email, in-app message or a website widget.
 5. **Read results.** Frank returns transcripts and themes with quotes linked to each conversation. Interviews run in 50+ interview languages.
 
 ## Ready interview guide: replacing a round of live interviews
@@ -55,7 +55,7 @@ Aim for about 10 minutes. Start with 10 to 15 people and stop when new interview
 
 ## Start free
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Frank AI Researcher is SOC 2 compliant. Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher has a free plan. Frank AI Researcher is SOC 2 Type II compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 More: [user feedback without scheduling calls](user-feedback-without-scheduling-calls.html), [AI customer interviews vs surveys](ai-customer-interviews-vs-surveys.html), [focus group alternatives for startups](focus-group-alternatives-for-startups.html), [how to run customer interviews](how-to-run-customer-interviews.html).
 
@@ -85,10 +85,10 @@ For open discovery in a problem space you do not understand yet, where the inter
 
 ### Is there a free way to run async user interviews?
 
-Yes. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
+Yes. Frank AI Researcher has a free plan.
 
 ## Sources and notes
 
 - Nielsen Norman Group, "User Interviews 101" (reported vs observed behavior; recollection, missing details, social-desirability bias): https://www.nngroup.com/articles/user-interviews/
-- Nielsen Norman Group, "AI-Moderated Interviews: If, When, and How to Use Them," Jan 30, 2026: https://www.nngroup.com/articles/ai-interviewers/
+- Nielsen Norman Group, "AI Interviews: If, When, and How to Use Them," Jan 30, 2026: https://www.nngroup.com/articles/ai-interviewers/
 - Effort ratings and the 10 to 15 starting sample are labelled guidance, not statistics.

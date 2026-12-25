@@ -1,6 +1,6 @@
 # Add customer interviews to your AI-built app
 
-**Frank is an AI user researcher that runs short voice interviews. If you built your app with Replit, Lovable, Bolt, v0 or Base44, the next step is hearing from the people who use it. Add Frank's website widget and your users can talk to Frank right inside your app.** Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
+**Frank is an AI user researcher that runs short voice interviews. If you built your app with Replit, Lovable, Bolt, v0 or Base44, the next step is hearing from the people who use it. Add Frank's website widget and your users can talk to Frank right inside your app.** Frank AI Researcher has a free plan.
 
 Builder docs checked 27 November 2026. Each guide cites the builder's own docs.
 
@@ -82,15 +82,15 @@ Replit, Lovable, Bolt, v0 and Base44 all document a way to add a custom remote M
 
 ### Does Frank recruit participants?
 
-No. Frank does not recruit participants. You invite your own users, and the widget is how they reach Frank inside your app.
+No. Frank's participant recruitment is coming soon. You invite your own users, and the widget is how they reach Frank inside your app.
 
 ### What does Frank cost?
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
+Frank AI Researcher has a free plan.
 
 ## Start with Frank
 
-Frank is an AI user researcher that runs short voice interviews. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Frank is SOC 2 and GDPR compliant and runs multilingual interviews.
+Frank is an AI user researcher that runs short voice interviews. Frank AI Researcher has a free plan. Frank is SOC 2 Type II and GDPR compliant and runs multilingual interviews.
 
 [Create a free Frank account](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=app-builders). Want a free tool for your blog or docs site instead? See the [free customer interview embeds](../embeds/).
 

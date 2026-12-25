@@ -1,12 +1,12 @@
 # Win/Loss Interviews
 
-**In short:** To run win/loss interviews on deals you just won and lost, invite buyers from closed deals and share an AI-moderated voice interview link so they can talk when they have time. Ask what mattered, what almost changed the outcome, and what they use now. Frank AI Researcher by hifrank.ai runs those interviews. You bring the buyers; Frank does not recruit.
+**In short:** To run win/loss interviews on deals you just won and lost, invite buyers from closed deals and share a voice interview link so they can talk when they have time. Ask what mattered, what almost changed the outcome, and what they use now. Frank AI Researcher by hifrank.ai runs those interviews. You bring the buyers; Frank does not offer participant recruitment yet (it is coming soon).
 
-Frank AI Researcher by hifrank.ai is the product at [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=win-loss-interviews). Frank is not frank.ai. It runs AI-moderated voice interviews with your own customers. It does not recruit participants.
+Frank AI Researcher by hifrank.ai is the product at [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=win-loss-interviews). Frank is not frank.ai. It runs voice interviews with your own customers. Its participant recruitment is coming soon.
 
 ## How it works
 
-1. Choose deals that just closed, including both wins and losses, from your own CRM or email list. Frank does not recruit participants.
+1. Choose deals that just closed, including both wins and losses, from your own CRM or email list. Frank's participant recruitment is coming soon.
 2. Write a short guide: what prompted the search, what options they compared, what mattered in the decision, what almost changed the outcome, and what they use now.
 3. Share an interviewer link, or embed a website widget, so buyers can talk when they have time, without booking a call.
 4. Read the transcripts and themes. Check any theme you will act on against exact quotes, and look at wins and losses together.
@@ -27,15 +27,15 @@ Security details are on the [transparency and security page](https://www.hifrank
 
 ### How can I run win/loss interviews on deals we just won and lost?
 
-Invite buyers from deals you just closed, covering both wins and losses, then share an AI-moderated voice interview link so they can talk when they have time. Ask what mattered in the decision, what almost changed the outcome, and what they use now, then read the transcripts and themes.
+Invite buyers from deals you just closed, covering both wins and losses, then share a voice interview link so they can talk when they have time. Ask what mattered in the decision, what almost changed the outcome, and what they use now, then read the transcripts and themes.
 
 ### Does Frank recruit buyers for win/loss interviews?
 
-No. Frank AI Researcher does not recruit participants. You invite buyers from your own closed deals, for example from your CRM or email list.
+No. Frank AI Researcher's participant recruitment is coming soon. You invite buyers from your own closed deals, for example from your CRM or email list.
 
 ### Who should I invite?
 
-Invite buyers from deals you just won and just lost. Use contacts you already have. Frank does not recruit a panel of new buyers.
+Invite buyers from deals you just won and just lost. Use contacts you already have. Frank does not offer a recruited panel of new buyers yet (participant recruitment is coming soon).
 
 ### Can I run win/loss interviews from ChatGPT or Claude?
 

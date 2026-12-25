@@ -20,13 +20,15 @@ metadata:
 
 # Customer interviews
 
-Frank AI Researcher runs voice-first, AI-moderated voice interviews with your own customers. It supports 50+ interview languages and is SOC 2 and GDPR compliant. MCP is on every plan, including Free.
+Frank AI Researcher runs voice-first interviews with your own customers. It supports 50+ interview languages and is SOC 2 Type II and GDPR compliant. MCP is on every plan, including Free.
 
 Works with ChatGPT, Claude, Grok and Muse.
 
-This skill always produces a study plan and a guide. When the Frank MCP is connected, it also creates the study, and publishes a voice interview after the user explicitly approves. Frank does not recruit participants. The user shares the interviewer link or website widget with customers they can already reach.
+This skill always produces a study plan and a guide. When the Frank MCP is connected, it also creates the study, and publishes a voice interview after the user explicitly approves. Frank's participant recruitment is coming soon. The user shares the interviewer link or website widget with customers they can already reach.
 
-Frank runs voice interviews, with optional participant video. Chat interviews are Coming soon. Do not set `botTypes` to `video` or `chat`, and do not pass `prompts.video` or `prompts.chat`. This skill does not run image tests, prototype tests, or live video interviews.
+Frank runs voice interviews, with optional participant video. Participants can optionally turn on their camera during the voice interview. Chat interviews are coming soon.
+
+On `create_research`, `botTypes` is an optional array. The live tool schema accepts only `"audio"` in that array and defaults to `["audio"]`, described as a voice interview. Set `botTypes` to `["audio"]`, or leave it unset. `botTypes` has no `video` value: optional participant video is part of the voice interview, not a separate `botTypes` setting. Do not set `botTypes` to `video` or `chat`, and do not pass `prompts.video` or `prompts.chat`. This skill does not run image tests or prototype tests.
 
 Starter briefs live in `prompts/`. If the user pasted one, treat it as the brief.
 
@@ -60,7 +62,7 @@ Shape:
 - For each question, a probe the interviewer uses when the answer is thin: what happened next, what they tried, who else decided. Probes stay non-leading.
 - A short close that thanks them and does not pitch.
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. The maximum interview length depends on the plan, and paid plans allow longer interviews. Check https://www.hifrank.ai/pricing before you promise a length. Write the guide so a participant can finish inside the plan they are on. When you store that length, `duration` on `edit_research`, `publish_research`, and `get_research` is in minutes. Completed interviews are different: `list_interviews` and `get_interview` return `duration` in seconds. Convert those seconds before you report a length.
+Frank AI Researcher has a free plan. The maximum interview length depends on the plan, and paid plans allow longer interviews. Check https://www.hifrank.ai/pricing before you promise a length. Write the guide so a participant can finish inside the plan they are on. When you store that length, `duration` on `edit_research`, `publish_research`, and `get_research` is in minutes. Completed interviews are different: `list_interviews` and `get_interview` return `duration` in seconds. Convert those seconds before you report a length.
 
 Show the plan and the full guide in the chat. Wait for the user to confirm the goal and the questions before you create anything in Frank.
 
@@ -110,7 +112,7 @@ Ask the user to take the interview once before they invite customers.
 
 ### Share a link or a widget
 
-Frank does not recruit participants. Draft a short invite the user can send: who it is for, that it is a voice conversation of about N minutes, and that it is not a sales call. N is the study `duration` in minutes, not the seconds field on a completed interview. The user sends the invite from their own email, product, or cancellation flow.
+Frank's participant recruitment is coming soon. Draft a short invite the user can send: who it is for, that it is a voice conversation of about N minutes, and that it is not a sales call. N is the study `duration` in minutes, not the seconds field on a completed interview. The user sends the invite from their own email, product, or cancellation flow.
 
 For a website widget on a study:
 

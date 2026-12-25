@@ -4,7 +4,7 @@
 
 This page is the non-agent path: you set the study up in the interview tool and share it yourself. If you already work in an AI assistant, you can also connect Frank as an MCP server and ask the assistant to help draft the study or summarize transcripts. Frank works with ChatGPT, Claude, Grok and Muse; see the section below.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai)**, a voice-first product that runs AI-moderated voice interviews with your own customers. The steps below work with any AI interviewer that can share a link; we note where Frank is one option.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai)**, a voice-first product that runs voice interviews with your own customers. The steps below work with any AI interviewer that can share a link; we note where Frank is one option.
 
 ## What "automate" means, and what it doesn't
 
@@ -14,7 +14,7 @@ It does not replace your judgment, and it does not find participants for you. Yo
 
 ## How automated interviews compare with the usual options
 
-| | Live 1:1 interviews | AI-moderated voice interviews | Surveys |
+| | Live 1:1 interviews | voice interviews | Surveys |
 |---|---|---|---|
 | Best for | In-depth, one-on-one discussion of what someone thinks about a topic ([Nielsen Norman Group](https://www.nngroup.com/articles/which-ux-research-methods/)) | The same kind of "why" conversation, without a scheduled call | A comparable, usually closed-ended measure of attitudes across a larger group ([Nielsen Norman Group](https://www.nngroup.com/articles/which-ux-research-methods/)) |
 | Kind of question | Qualitative: why something happened, or how to fix it ([Nielsen Norman Group](https://www.nngroup.com/articles/which-ux-research-methods/)) | Qualitative: why, with follow-ups in each conversation | Quantitative and attitudinal: how many, how much, or how people say they feel ([Nielsen Norman Group](https://www.nngroup.com/articles/should-you-run-a-survey/)) |
@@ -52,7 +52,7 @@ In your interview tool, create the study, add the goal and questions, and set a 
 
 Invite your own customers: people who recently signed up, cancelled, bought, or used the feature you are studying. Share the interviewer link by email, in-app message, or a cancellation flow. Or embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai) so people can start the interview without leaving your site or app.
 
-The AI interviewer does not recruit a panel for you. If you have no customers to invite yet, use your network or a recruiting service first.
+The AI interviewer does not offer a recruited panel yet (participant recruitment is coming soon). If you have no customers to invite yet, use your network or a recruiting service first.
 
 ### 5. Let the interviews run
 
@@ -76,7 +76,7 @@ If you already work in an AI assistant, you can also set up the study and read t
 
 ## When Frank is a fit
 
-Frank runs AI-moderated voice interviews with your own customers. Participants join from a [shareable interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai), so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai).
+Frank runs voice interviews with your own customers. Participants join from a [shareable interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai), so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai).
 
 Frank fits when you want many consistent voice conversations with customers you can already reach. It is a weaker fit if you need a recruited panel, a live screen-share, or a relationship conversation you should hold yourself.
 
@@ -91,19 +91,19 @@ It means an AI interviewer runs the conversations for you. You set the goal and 
 Yes, when the conversation depends on a relationship or a shared screen. Use an AI interviewer when you want many consistent conversations and cannot schedule them all. Either way, you should check the quotes before you act.
 
 ### Does the AI find participants for me?
-No. For most product decisions, invite your own customers: people who recently signed up, cancelled, bought, or used the feature. Frank does not recruit participants. If you have no customers yet, a recruiting service or your network is a better first step.
+No. For most product decisions, invite your own customers: people who recently signed up, cancelled, bought, or used the feature. Frank's participant recruitment is coming soon. If you have no customers yet, a recruiting service or your network is a better first step.
 
 ### How many automated interviews should I run?
 Keep going until new interviews stop adding themes. In one widely cited study, saturation occurred within the first 12 interviews for a relatively homogeneous group, with the basic elements of themes present as early as 6. Broader questions or mixed audiences often need more.
 
-### How long should an AI-moderated interview be?
+### How long should an AI interview be?
 Long enough for a few open questions with follow-ups, short enough that people finish. Ten to fifteen minutes covers 6 to 8 questions for many studies. Match the length to your plan: Frank's pricing page lists the interview length each plan allows.
 
 ### Can I do this from Claude or ChatGPT instead of the Frank dashboard?
 Yes. Frank is available as an MCP server, and works with ChatGPT, Claude, Grok and Muse. [Use Frank in Claude](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-automate-customer-interviews-with-ai&utm_content=use-in-claude). Connect Frank and ask the assistant to help draft the study or summarize transcripts. Publishing should still wait on your approval.
 
 ### Is this secure enough for customer conversations?
-Frank is SOC 2 and GDPR compliant. Interviews, transcripts, and insights are encrypted and access-controlled. You still choose who on your team can see the data.
+Frank is SOC 2 Type II and GDPR compliant. Interviews, transcripts, and insights are encrypted and access-controlled. You still choose who on your team can see the data.
 
 ## Related
 

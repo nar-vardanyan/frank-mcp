@@ -1,8 +1,8 @@
 # ChatGPT prompts for pricing interviews
 
-**In short:** These ChatGPT prompts help you run qualitative pricing interviews: how customers describe the value they get, how they read your plans and packaging, what triggered a purchase or an upgrade, and how they compared options. They do not ask ChatGPT to guess price points or what people would pay. A model cannot know that, and people are poor at predicting it. Replace the text in [brackets] with your own details. When you want the interviews themselves to run by voice, Frank AI Researcher is available as an app in ChatGPT and runs AI-moderated voice interviews with the people you invite.
+**In short:** These ChatGPT prompts help you run qualitative pricing interviews: how customers describe the value they get, how they read your plans and packaging, what triggered a purchase or an upgrade, and how they compared options. They do not ask ChatGPT to guess price points or what people would pay. A model cannot know that, and people are poor at predicting it. Replace the text in [brackets] with your own details. When you want the interviews themselves to run by voice, Frank AI Researcher is available as an app in ChatGPT and runs voice interviews with the people you invite.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-prompts-pricing), a voice-first product that runs AI-moderated voice interviews with your own customers. Frank does not recruit participants.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-prompts-pricing), a voice-first product that runs voice interviews with your own customers. Frank's participant recruitment is coming soon.
 
 ## How to use these prompts
 
@@ -94,7 +94,7 @@ Write a one-page readout: the decision we set out to inform, how customers descr
 
 ## Run the interviews with Frank inside ChatGPT
 
-The prompts above help you plan the study and make sense of the results. ChatGPT does not interview your customers by itself. To have the interviews run by voice, connect Frank AI Researcher, which runs AI-moderated voice interviews with the people you invite and asks follow-up questions when answers are short.
+The prompts above help you plan the study and make sense of the results. ChatGPT does not interview your customers by itself. To have the interviews run by voice, connect Frank AI Researcher, which runs voice interviews with the people you invite and asks follow-up questions when answers are short.
 
 1. [Install Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168). Sign in to Frank in your browser and approve access. There is no API key.
 2. In a chat, type `@`, select Frank, and paste a request like this:
@@ -104,10 +104,10 @@ The prompts above help you plan the study and make sense of the results. ChatGPT
    ```
 
 3. Read the draft guide, take the interview yourself, and fix anything confusing or leading. A study created through MCP stays a draft until you approve publishing.
-4. Share the interviewer link or a website widget with recent buyers, customers who upgraded or downgraded, and prospects who chose not to buy, all from your own lists. People talk with the AI interviewer by voice when they have time, without booking a call. Frank does not recruit participants.
+4. Share the interviewer link or a website widget with recent buyers, customers who upgraded or downgraded, and prospects who chose not to buy, all from your own lists. People talk with the AI interviewer by voice when they have time, without booking a call. Frank's participant recruitment is coming soon.
 5. As interviews come in, ask ChatGPT to read the transcripts from Frank using the analysis and synthesis prompts above. Then open a few full transcripts and check each quote you plan to act on.
 
-, with no card required. See [Frank pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-prompts-pricing) for current plan details. Works with ChatGPT, Claude, Grok and Muse. In other MCP clients, use the MCP endpoint `https://api.hifrank.ai/mcp`.
+. See [Frank pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-prompts-pricing) for current plan details. Works with ChatGPT, Claude, Grok and Muse. In other MCP clients, use the MCP endpoint `https://api.hifrank.ai/mcp`.
 
 ## Frank AI Researcher is available as an app in ChatGPT
 
@@ -129,11 +129,11 @@ Ask about a real recent decision: what triggered the search, what they compared 
 
 ### Can ChatGPT run pricing interviews by itself?
 
-No. On its own, ChatGPT can help you plan the study, write guides and invites, and analyze transcripts you paste in. To have the interviews run by voice, connect a tool that conducts them. Frank AI Researcher is available as an app in ChatGPT and runs AI-moderated voice interviews with people you invite.
+No. On its own, ChatGPT can help you plan the study, write guides and invites, and analyze transcripts you paste in. To have the interviews run by voice, connect a tool that conducts them. Frank AI Researcher is available as an app in ChatGPT and runs voice interviews with people you invite.
 
 ### Does Frank recruit buyers for pricing research?
 
-No. Frank does not recruit participants. You invite your own customers and prospects by sharing the interviewer link.
+No. Frank's participant recruitment is coming soon. You invite your own customers and prospects by sharing the interviewer link.
 
 ## More ChatGPT prompts for customer interviews
 

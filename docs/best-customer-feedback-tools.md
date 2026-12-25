@@ -1,8 +1,8 @@
 # Best Customer Feedback Tools in 2026
 
-**In short:** The best customer feedback tool depends on the question. Use a survey tool (Typeform, Survicate) for scores and counts, a feedback board (Canny) for feature requests, and a voice-of-customer platform (Chattermill) for large volumes. For the reasons behind the numbers, Frank runs AI-moderated voice interviews with your own customers, starting free.
+**In short:** The best customer feedback tool depends on the question. Use a survey tool (Typeform, Survicate) for scores and counts, a feedback board (Canny) for feature requests, and a voice-of-customer platform (Chattermill) for large volumes. For the reasons behind the numbers, Frank runs voice interviews with your own customers, starting free.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-feedback-tools)**, a voice-first product that runs AI-moderated voice interviews with your own customers. This page compares feedback tools using each company's public pages and structured data, opened on 19 November 2026. It is not a paid ranking or a complete catalog. Prices change, so check each site before you buy. Frank does not recruit participants.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-feedback-tools)**, a voice-first product that runs voice interviews with your own customers. This page compares feedback tools using each company's public pages and structured data, opened on 19 November 2026. It is not a paid ranking or a complete catalog. Prices change, so check each site before you buy. Frank's participant recruitment is coming soon.
 
 ## Match the tool to the question
 
@@ -28,7 +28,7 @@ A popular roundup, Comms Advisor's guide (last updated 7 October 2026), names Zo
 | **Canny** | Product feedback boards | Plans from $0 to enterprise; Free includes unlimited feedback sources and 25 tracked users ([Canny pricing](https://canny.io/pricing)) |
 | **Chattermill** | Analysis of feedback at volume | Pricing by demo ([Chattermill](https://chattermill.com/)) |
 | **Zonka Feedback** | NPS and CSAT surveys | 14-day free trial; no prices on the pricing page we opened ([Zonka](https://www.zonkafeedback.com/pricing)) |
-| **Frank** | Why customers did something, in their own words | Free plan: about 4 voice interviews a week, depending on length; no card needed ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-feedback-tools)) |
+| **Frank** | Why customers did something, in their own words | Free plan available ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-feedback-tools)) |
 
 ## Surveys: Typeform, Survicate, Zonka
 
@@ -44,9 +44,9 @@ Chattermill calls itself AI-native voice-of-customer software that unifies surve
 
 ## Interviews: Frank
 
-Frank runs AI-moderated voice interviews. You share an interviewer link or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-feedback-tools) at the moment that matters, such as a cancellation page or post-onboarding email; customers answer by voice when it suits them; and each interview returns a transcript and themes you can check against the original words. Nielsen Norman Group notes participants can complete AI-moderated interviews at a time of their choosing, without a human facilitator ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)).
+Frank runs voice interviews. You share an interviewer link or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-feedback-tools) at the moment that matters, such as a cancellation page or post-onboarding email; customers answer by voice when it suits them; and each interview returns a transcript and themes you can check against the original words. Nielsen Norman Group notes participants can complete AI interviews at a time of their choosing, without a human facilitator ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)).
 
-Frank supports multilingual interviews. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-feedback-tools).
+Frank supports multilingual interviews. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-feedback-tools).
 
 Works with ChatGPT, Claude, Grok and Muse.
 
@@ -56,7 +56,7 @@ Works with ChatGPT, Claude, Grok and Muse.
 
 1. **Do you need a number or a reason?** A number points to a survey tool. A reason points to interviews.
 2. **How much feedback do you already have?** If you have thousands of comments, tickets and reviews, start with analysis. If you have very little, start by collecting it.
-3. **Who answers?** Surveys and boards reach anyone who visits. Frank interviews customers you invite; it does not recruit, so you need a way to reach them, such as email, an in-app message or your website.
+3. **Who answers?** Surveys and boards reach anyone who visits. Frank interviews customers you invite; it does not offer participant recruitment yet (it is coming soon), so you need a way to reach them, such as email, an in-app message or your website.
 4. **Who reads it?** Pick tools whose output your team will actually read every week. A theme is only useful if it links back to what a customer said.
 
 ## A simple feedback stack
@@ -75,7 +75,7 @@ Nielsen Norman Group found AI interviewers stick to the script, may probe when a
 ## FAQ
 
 ### What are the best customer feedback tools in 2026?
-Pick by job. Typeform, Survicate or Zonka Feedback for surveys; Canny for feature-request boards; Chattermill for feedback analysis at volume; Frank for AI-moderated voice interviews that explain the reasons.
+Pick by job. Typeform, Survicate or Zonka Feedback for surveys; Canny for feature-request boards; Chattermill for feedback analysis at volume; Frank for voice interviews that explain the reasons.
 
 ### What is the difference between a survey and an interview?
 Nielsen Norman Group describes quantitative questions as how many or how much, and qualitative ones as why something occurs. Surveys measure the first; interviews explain the second.
@@ -84,7 +84,7 @@ Nielsen Norman Group describes quantitative questions as how many or how much, a
 Plan and trial details for Canny, Survicate and Zonka Feedback are on each company's pricing page. For Frank, see the [pricing page](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-feedback-tools) for current plan details.
 
 ### Does Frank recruit participants?
-No. Frank does not recruit participants. You invite your own customers by link or website widget.
+No. Frank's participant recruitment is coming soon. You invite your own customers by link or website widget.
 
 ### Can I connect Frank to ChatGPT or Claude?
 Works with ChatGPT, Claude, Grok and Muse.

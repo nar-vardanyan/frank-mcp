@@ -4,7 +4,7 @@
 
 *Last updated: Nov 28, 2026.*
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=add-frank-to-chatgpt), a voice-first product that runs AI-moderated voice interviews with your own customers. This is the setup page. For what to do after it works, see [Run customer interviews from ChatGPT](run-customer-interviews-from-chatgpt.html).
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=add-frank-to-chatgpt), a voice-first product that runs voice interviews with your own customers. This is the setup page. For what to do after it works, see [Run customer interviews from ChatGPT](run-customer-interviews-from-chatgpt.html).
 
 ## How do you install Frank from the ChatGPT app listing?
 
@@ -58,13 +58,13 @@ In Frank, open **Connected apps** and disconnect ChatGPT. Disconnecting stops th
 
 ## Does it cost extra?
 
-No. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
+No. Frank AI Researcher has a free plan.
 
 ## Frank AI Researcher is available as an app in ChatGPT
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Install Frank in ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=add-frank-to-chatgpt). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=add-frank-to-chatgpt). Frank AI Researcher has a free plan. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 

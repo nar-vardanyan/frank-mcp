@@ -1,8 +1,8 @@
 # ChatGPT prompts for product-market fit customer interviews
 
-**In short:** These ChatGPT prompts help you use customer interviews to understand product-market fit: ask recent active users the Sean Ellis question, interview people from each answer group, and describe, in customers' own words, who already needs your product and what holds others back. Replace the text in [brackets] with your own details. When you want the interviews themselves to run by voice, Frank AI Researcher is available as an app in ChatGPT and runs AI-moderated voice interviews with the users you invite.
+**In short:** These ChatGPT prompts help you use customer interviews to understand product-market fit: ask recent active users the Sean Ellis question, interview people from each answer group, and describe, in customers' own words, who already needs your product and what holds others back. Replace the text in [brackets] with your own details. When you want the interviews themselves to run by voice, Frank AI Researcher is available as an app in ChatGPT and runs voice interviews with the users you invite.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-prompts-product-market-fit), a voice-first product that runs AI-moderated voice interviews with your own customers. Frank does not recruit participants.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-prompts-product-market-fit), a voice-first product that runs voice interviews with your own customers. Frank's participant recruitment is coming soon.
 
 ## How to use these prompts
 
@@ -94,7 +94,7 @@ Write a one-page readout: the survey result, who the must-have customer is, the 
 
 ## Run the interviews with Frank inside ChatGPT
 
-The prompts above help you plan the study and make sense of the results. ChatGPT does not interview your customers by itself. To have the interviews run by voice, connect Frank AI Researcher, which runs AI-moderated voice interviews with the people you invite and asks follow-up questions when answers are short.
+The prompts above help you plan the study and make sense of the results. ChatGPT does not interview your customers by itself. To have the interviews run by voice, connect Frank AI Researcher, which runs voice interviews with the people you invite and asks follow-up questions when answers are short.
 
 1. [Install Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168). Sign in to Frank in your browser and approve access. There is no API key.
 2. In a chat, type `@`, select Frank, and paste a request like this:
@@ -104,10 +104,10 @@ The prompts above help you plan the study and make sense of the results. ChatGPT
    ```
 
 3. Read the draft guide, take the interview yourself, and fix anything confusing or leading. A study created through MCP stays a draft until you approve publishing.
-4. Share the interviewer link or a website widget with recent active users, grouped by their answer to the Sean Ellis question. People talk with the AI interviewer by voice when they have time, without booking a call. Frank does not recruit participants.
+4. Share the interviewer link or a website widget with recent active users, grouped by their answer to the Sean Ellis question. People talk with the AI interviewer by voice when they have time, without booking a call. Frank's participant recruitment is coming soon.
 5. As interviews come in, ask ChatGPT to read the transcripts from Frank using prompts 9 to 12 above. Then open a few full transcripts and check each quote you plan to act on.
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse. In other MCP clients, use the MCP endpoint `https://api.hifrank.ai/mcp`.
+Frank AI Researcher has a free plan. Works with ChatGPT, Claude, Grok and Muse. In other MCP clients, use the MCP endpoint `https://api.hifrank.ai/mcp`.
 
 ## Frank AI Researcher is available as an app in ChatGPT
 
@@ -125,11 +125,11 @@ A survey such as the Sean Ellis question tells you how many recent users would b
 
 ### Can ChatGPT run product-market fit interviews by itself?
 
-No. On its own, ChatGPT can help you write the survey, guides, and invites, and analyze transcripts you paste in. To have the interviews run by voice, connect a tool that conducts them. Frank AI Researcher is available as an app in ChatGPT and runs AI-moderated voice interviews with users you invite.
+No. On its own, ChatGPT can help you write the survey, guides, and invites, and analyze transcripts you paste in. To have the interviews run by voice, connect a tool that conducts them. Frank AI Researcher is available as an app in ChatGPT and runs voice interviews with users you invite.
 
 ### Who should I interview for product-market fit?
 
-Recent active users, not people who only signed up. Interview people from the very disappointed group and the somewhat disappointed group, and compare them. Frank does not recruit participants; you invite your own users.
+Recent active users, not people who only signed up. Interview people from the very disappointed group and the somewhat disappointed group, and compare them. Frank's participant recruitment is coming soon; you invite your own users.
 
 ### Do I need a survey before the interviews?
 

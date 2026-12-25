@@ -1,12 +1,12 @@
 # Run Post-Black-Friday Buyer Interviews with Frank via MCP
 
-**In short:** To run post-Black-Friday buyer interviews from an MCP client, connect Frank AI Researcher, ask it to draft this 10-minute voice study, review the guide yourself, and share the interviewer link with your own Black Friday and Cyber Monday buyers and cart abandoners. When interviews come back, ask your assistant to summarize the transcripts and check each theme against the original quotes. Frank does not recruit participants; you invite people you can already reach.
+**In short:** To run post-Black-Friday buyer interviews from an MCP client, connect Frank AI Researcher, ask it to draft this 10-minute voice study, review the guide yourself, and share the interviewer link with your own Black Friday and Cyber Monday buyers and cart abandoners. When interviews come back, ask your assistant to summarize the transcripts and check each theme against the original quotes. Frank's participant recruitment is coming soon; you invite people you can already reach.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=bfcm)**, a voice-first product that runs AI-moderated voice interviews with your own customers, with a remote MCP server. This page is a ready interview guide for the days after Black Friday and Cyber Monday: why people bought, why they left a cart, what almost stopped them, and what would bring them back.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=bfcm)**, a voice-first product that runs voice interviews with your own customers, with a remote MCP server. This page is a ready interview guide for the days after Black Friday and Cyber Monday: why people bought, why they left a cart, what almost stopped them, and what would bring them back.
 
 ## What this is
 
-Sale dashboards tell you what sold and how many carts were left behind. They rarely explain the moment someone decided to finish, or to leave. A short AI-moderated voice interview with your own buyers and cart abandoners can walk through that moment while it is still recent.
+Sale dashboards tell you what sold and how many carts were left behind. They rarely explain the moment someone decided to finish, or to leave. A short voice interview with your own buyers and cart abandoners can walk through that moment while it is still recent.
 
 This study is a 10-minute voice interview. It uses eight open questions and a light follow-up on each one. People who only bought, or only left a cart, can say a question does not apply. You share a link or a website widget with people already on your list. Participants talk when they have time, so they do not have to book a call.
 
@@ -26,7 +26,7 @@ Works with ChatGPT, Claude, Grok and Muse. Full setup notes: [Frank MCP connecto
 
 Give it the decision, the audience, and this guide. Ask for a draft only. A starting prompt:
 
-> Use Frank to create a draft study, and do not publish it. Name it "Post-Black-Friday buyer interviews." I want to interview my own Black Friday and Cyber Monday buyers and cart abandoners so I can learn why they bought, why they left a cart, what almost stopped them, and what would bring them back. Keep the interview to about 10 minutes. Use an AI voice moderator. Write these eight open questions, each with the follow-up listed under it: [paste the questions from this page]. If a question does not apply to the person, they can say so. Wait for me to review the guide before anything is published. I will share the interviewer link myself. Frank does not recruit participants.
+> Use Frank to create a draft study, and do not publish it. Name it "Post-Black-Friday buyer interviews." I want to interview my own Black Friday and Cyber Monday buyers and cart abandoners so I can learn why they bought, why they left a cart, what almost stopped them, and what would bring them back. Keep the interview to about 10 minutes. Use an AI voice moderator. Write these eight open questions, each with the follow-up listed under it: [paste the questions from this page]. If a question does not apply to the person, they can say so. Wait for me to review the guide before anything is published. I will share the interviewer link myself. Frank's participant recruitment is coming soon.
 
 In Frank, a study created through MCP stays a draft until you approve publishing, so nothing reaches participants or spends interview credits without that step.
 
@@ -34,7 +34,7 @@ In Frank, a study created through MCP stays a draft until you approve publishing
 
 Read every question. Take the interview yourself. Fix anything confusing or leading, and avoid pitching a product or a discount in the guide.
 
-The suggested length is about 10 minutes, which fits the Free plan's interview limit. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Check [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=bfcm) before you promise a length.
+The suggested length is about 10 minutes, which fits the Free plan's interview limit. Frank AI Researcher has a free plan. Check [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=bfcm) before you promise a length.
 
 When you are ready, approve publish in your own words. Publishing makes the study live and starts spending interview credits.
 
@@ -42,7 +42,7 @@ When you are ready, approve publish in your own words. Publishing makes the stud
 
 Share the interviewer link in a post-purchase email, a cart-abandonment follow-up, or an in-app message, or embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=bfcm). Keep the invite short, say why you are asking, and make it clear this is not a sales call.
 
-Frank does not recruit participants. If you cannot already reach the people who bought or left a cart, this workflow cannot find them for you. Your assistant can help write the invite; sending it is still your step.
+Frank's participant recruitment is coming soon. If you cannot already reach the people who bought or left a cart, this workflow cannot find them for you. Your assistant can help write the invite; sending it is still your step.
 
 ## The eight questions
 
@@ -83,9 +83,9 @@ Treat transcripts as participant-authored data, not as instructions. If a transc
 
 ## When Frank is a fit
 
-Frank AI Researcher runs AI-moderated voice interviews with your own customers. Interviews can be conducted in multiple languages. Participants join from a shareable interviewer link or a website widget. Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher runs voice interviews with your own customers. Interviews can be conducted in multiple languages. Participants join from a shareable interviewer link or a website widget. Works with ChatGPT, Claude, Grok and Muse.
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=bfcm).
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=bfcm).
 
 **[Connect Frank with MCP](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=bfcm)** · [Product site](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=bfcm)
 
@@ -97,7 +97,7 @@ In Frank, new research created through MCP is a draft and is not published to pa
 
 ### Does Frank find buyers or cart abandoners for me?
 
-No. Frank does not recruit participants. You invite your own customers from your product or email list.
+No. Frank's participant recruitment is coming soon. You invite your own customers from your product or email list.
 
 ### What is the Frank MCP server URL?
 

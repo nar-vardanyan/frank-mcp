@@ -2,7 +2,7 @@
 
 **Yes. Frank AI Researcher is available as an app in ChatGPT. Draft a win-loss study in chat, send the voice interview link to buyers from deals you recently won or lost, and compare their stories with your CRM close reasons in the same chat.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-win-loss), a voice-first software product that runs AI-moderated voice interviews with your own customers. Frank does not recruit participants.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-win-loss), a voice-first software product that runs voice interviews with your own customers. Frank's participant recruitment is coming soon.
 
 ## Why an interview link works for win-loss
 
@@ -42,16 +42,16 @@ Use Frank to create a draft study, and do not publish it. I want to interview bu
 
 ## What it does not do
 
-- **No contacting buyers.** Frank does not recruit participants or reach out to buyers. You send the link.
+- **No contacting buyers.** Frank's participant recruitment is coming soon, and Frank does not reach out to buyers. You send the link.
 - **No third-party panel of buyers.** You interview people from your own deals.
-- **Voice-first, no text chat.** Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions. Frank does not run text chat interviews.
+- **Voice-first, no text chat.** Frank is voice-first: participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video. Frank does not run text chat interviews.
 - **No automatic publishing.** A study drafted in ChatGPT stays a draft until you approve it.
 
 ## Frank AI Researcher is available as an app in ChatGPT
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Install Frank in ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-win-loss). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-win-loss). Frank is voice-first, supports multilingual interviews, and is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-win-loss). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-win-loss). Frank is voice-first, supports multilingual interviews, and is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
@@ -69,7 +69,7 @@ Yes. Use a separate version of the guide that asks what made proceeding difficul
 
 ### Does Frank contact buyers for me?
 
-No. Frank does not recruit participants or contact buyers. You send the interviewer link to buyers from your own deals.
+No. Frank's participant recruitment is coming soon, and Frank does not contact buyers. You send the interviewer link to buyers from your own deals.
 
 ### Does it work in Claude too?
 

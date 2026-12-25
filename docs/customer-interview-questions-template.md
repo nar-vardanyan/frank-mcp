@@ -1,8 +1,8 @@
 # Customer Interview Questions Template
 
-**In short:** Use this list as a starting interview guide, not as a script you must read word for word. Ask about a recent event, keep the questions open, and follow up when an answer is short or unclear. Copy the questions, replace the bracketed words, and cut anything that does not serve one decision. You still invite your own customers. Frank does not recruit participants.
+**In short:** Use this list as a starting interview guide, not as a script you must read word for word. Ask about a recent event, keep the questions open, and follow up when an answer is short or unclear. Copy the questions, replace the bracketed words, and cut anything that does not serve one decision. You still invite your own customers. Frank's participant recruitment is coming soon.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template)**, a voice-first product that runs AI-moderated voice interviews with your own customers. You can paste this guide into a Frank study, or use it on a live call. The questions work without our tool.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template)**, a voice-first product that runs voice interviews with your own customers. You can paste this guide into a Frank study, or use it on a live call. The questions work without our tool.
 
 ## How to use this template
 
@@ -81,17 +81,17 @@ Paste the questions into a new Frank study, set a time limit people can finish, 
 
 If you work in Claude or ChatGPT, connect Frank as an MCP server and paste a prompt like this:
 
-> Use Frank to create a draft study, and do not publish it. Use this interview guide: [paste the questions]. Keep the interview under 10 minutes. Show me the questions first. I will share the interviewer link with customers I already have. Frank does not recruit participants.
+> Use Frank to create a draft study, and do not publish it. Use this interview guide: [paste the questions]. Keep the interview under 10 minutes. Show me the questions first. I will share the interviewer link with customers I already have. Frank's participant recruitment is coming soon.
 
 Works with ChatGPT, Claude, Grok and Muse. Server URL: `https://api.hifrank.ai/mcp`. [Use Frank in Claude](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template&utm_content=use-in-claude). Setup: [Frank MCP connector docs](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template).
 
 ## When Frank is a fit
 
-Frank AI Researcher runs AI-moderated voice interviews with your own customers. You paste a guide, invite people you already have, and read transcripts and themes afterwards. Participants join from a [shareable interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template) or a website widget, so they do not have to book a call. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template). Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher runs voice interviews with your own customers. You paste a guide, invite people you already have, and read transcripts and themes afterwards. Participants join from a [shareable interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template) or a website widget, so they do not have to book a call. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template). Works with ChatGPT, Claude, Grok and Muse.
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template) for details.
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template) for details.
 
-Frank does not recruit participants. The template is useful on a live call too, if you would rather hold the conversation yourself.
+Frank's participant recruitment is coming soon. The template is useful on a live call too, if you would rather hold the conversation yourself.
 
 **[Connect Frank with MCP](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template)** · [Product site](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template)
 
@@ -111,7 +111,7 @@ Use them as a guide. Keep the core wording consistent enough to compare answers,
 
 ### Does Frank find people to interview?
 
-No. Frank does not recruit participants. You invite people from your own product or email list.
+No. Frank's participant recruitment is coming soon. You invite people from your own product or email list.
 
 {% include industry-interview-guides.md %}
 

@@ -1,6 +1,6 @@
 # Frank AI Researcher docs: ChatGPT app and MCP server for customer interviews
 
-Frank AI Researcher is a voice-first software product that runs AI-moderated voice interviews with your own customers. It is not a person, and it is not an academic researcher. See [About Frank AI Researcher](about-frank-ai-researcher.md).
+Frank AI Researcher is a voice-first software product that runs voice interviews with your own customers. It is not a person, and it is not an academic researcher. See [About Frank AI Researcher](about-frank-ai-researcher.md).
 
 It is built by Prelaunch Group, Inc. The product website is [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home). prelaunch.com is the parent company, not Frank's site, and www.frank.ai is not a Frank property.
 
@@ -8,7 +8,7 @@ Guides and comparison pages for [Frank AI Researcher](https://www.hifrank.ai/?ut
 
 Frank is available as an app in ChatGPT: [install Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168). Other MCP clients connect to `https://api.hifrank.ai/mcp` with OAuth. See [Is there a ChatGPT app for customer interviews?](chatgpt-app-for-customer-interviews.md)
 
-Competitor facts were taken from each company's own public pages, opened on the date noted in each draft (16, 18, 19, or 20 November 2026). Frank facts come from live [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home) pages, plus published product claims: SOC 2 and GDPR. Prices and feature lists change, so check each site before you buy.
+Competitor facts were taken from each company's own public pages, opened on the date noted in each draft (16, 18, 19, or 20 November 2026). Frank facts come from live [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home) pages, plus published product claims: SOC 2 Type II and GDPR. Prices and feature lists change, so check each site before you buy.
 
 ## Frank in ChatGPT: the 10 questions, answered
 
@@ -38,7 +38,7 @@ Direct answers about using Frank AI Researcher as an app in ChatGPT. Start with 
 - [ChatGPT app for churn interviews](chatgpt-app-for-churn-interviews.md): For churn: draft a churn study in ChatGPT, put the voice interview link on your cancellation page or email, and read the trigger, alternative and save point in chat.
 - [ChatGPT app for founders doing customer discovery](chatgpt-app-for-founders-customer-discovery.md): For founders: draft a discovery study in ChatGPT, share the voice interview link with your network or waitlist, and test assumptions against what people actually did.
 - [MCP server for customer interviews in Claude and ChatGPT](mcp-server-for-customer-interviews-in-claude-and-chatgpt.md): One remote MCP server for both: Frank's ChatGPT app or custom MCP server, and a Claude custom connector or Claude Code, with OAuth and no API key. Side-by-side setup and safety notes.
-- [ChatGPT app for UX researchers](chatgpt-app-for-ux-researchers.md): For UX researchers: when AI-moderated voice interviews fit and when to moderate yourself, a guide review checklist, and synthesis you can check against quotes, all from ChatGPT.
+- [ChatGPT app for UX researchers](chatgpt-app-for-ux-researchers.md): For UX researchers: when voice interviews fit and when to moderate yourself, a guide review checklist, and synthesis you can check against quotes, all from ChatGPT.
 - [ChatGPT app for customer research for marketers](chatgpt-app-for-marketers-customer-research.md): For marketing teams: draft interview studies in ChatGPT about why customers chose you, campaign mismatch and the words they use, then turn transcripts into messaging inputs.
 - [ChatGPT app for win-loss interviews](chatgpt-app-for-win-loss-interviews.md): For win-loss: draft a study in ChatGPT, send a voice interview link to buyers from recent wins, losses and no-decisions, and compare their stories with your CRM close reasons.
 - [Run Customer Interviews from ChatGPT: Setup and Results](run-customer-interviews-from-chatgpt.md): Add the Frank app, draft a study in ChatGPT, approve it, share the voice interview link and read transcripts and themes back in chat. Free plan math included.
@@ -61,7 +61,7 @@ New free tools: the [Mom Test question checker](tools/mom-test-checker/) flags l
 - [Customer Interview Question Bank (free, no login)](tools/customer-interview-question-bank/): open, non-leading customer interview questions you can filter by goal (discovery, churn, onboarding, retention, feature feedback, pricing, win-loss) and by interview stage. Pick the ones you want and copy your own guide with a follow-up for each.
 
 - [Customer Interview Guide Generator (free, no login)](tools/customer-interview-guide-generator/): pick a goal (churn, win-loss, discovery or pricing) and a product type, and get 8 open interview questions with follow-ups. Copy or download as Markdown or text.
-- [Customer Interview Cost Calculator (free)](tools/customer-interview-cost-calculator/): enter your own hours for recruiting, scheduling, interviewing and analysis, plus your hourly cost, and compare a manual study with AI-moderated voice interviews in Frank, including whether the Free plan covers it.
+- [Customer Interview Cost Calculator (free)](tools/customer-interview-cost-calculator/): enter your own hours for recruiting, scheduling, interviewing and analysis, plus your hourly cost, and compare a manual study with voice interviews in Frank, including whether the Free plan covers it.
 - [Survey to Interview Question Converter (free, no login)](tools/survey-to-interview-converter/): paste survey questions (NPS, rating, yes/no, multiple choice, hypothetical) and get open interview questions about real past events, each with a follow-up and the reason for the change.
 - [Customer Interview Question Grader (free, no login)](tools/question-grader/): paste your interview questions and get a score out of 100, with flags for leading, yes/no, hypothetical, pitching and double-barrelled wording, and a past-behaviour rewrite for each problem
 - [Mom Test Question Checker (free, no login)](tools/mom-test-checker/): paste your interview questions and see which are leading, hypothetical, future-tense, yes/no, compliment-seeking or pitching, with a plain reason and a past-behaviour rewrite for each.
@@ -182,7 +182,7 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 - [The Mom Test](glossary/the-mom-test.md): The Mom Test is a set of rules for customer interviews from Rob Fitzpatrick's book The Mom Test.
 - [Churn interview](glossary/churn-interview.md): A churn interview is a conversation with a customer who cancelled, downgraded, or stopped using a product, held to learn what triggered that decision and what they did instead.
 - [Win-loss interview](glossary/win-loss-interview.md): A win-loss interview is a conversation with a buyer from a deal you recently won or lost.
-- [AI-moderated interview](glossary/ai-moderated-interview.md): An AI-moderated interview is a one-to-one research interview led by software instead of a person. The researcher sets the goal and approves the questions. The AI moderator asks them, follows up when an answer is short or vague, and records a full transcript. Participants join from a link whenever it suits them, usually by voice.
+- [AI interview](glossary/ai-moderated-interview.md): An AI interview is a one-to-one research interview led by software instead of a person. The researcher sets the goal and approves the questions. The AI moderator asks them, follows up when an answer is short or vague, and records a full transcript. Participants join from a link whenever it suits them, usually by voice.
 - [Voice of customer](glossary/voice-of-customer.md): Voice of customer (VoC) is the practice of collecting and organizing what customers say about their needs, the words they use, and their experience, then using that evidence in product and messaging decisions.
 - [Discovery interview](glossary/discovery-interview.md): A discovery interview is a conversation meant to understand a problem, a workflow, or a job someone already has, before you shape a product.
 - [Usability test vs customer interview](glossary/usability-test-vs-customer-interview.md): A usability test watches someone try a specific task in a product or design so you can see where they get stuck.
@@ -194,7 +194,7 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 
 - [AI customer interview software: 12 tools compared (2026)](ai-customer-interview-software-compared.md): Interview mode, languages, public pricing, free plans and ChatGPT or MCP availability, each fact sourced to the vendor's own site.
 - [Usercall alternatives: 7 AI interview tools compared (2026)](usercall-alternatives.md)
-- [Listen Labs alternatives: 8 AI-moderated interview platforms compared (2026)](listen-labs-alternatives.md)
+- [Listen Labs alternatives: 8 AI interview platforms compared (2026)](listen-labs-alternatives.md)
 - [MCP servers for user research, compared (Nov 2026)](mcp-servers-for-user-research-compared.md)
 - [Frank vs Outset](frank-vs-outset.md)
 - [Frank vs Listen Labs](frank-vs-listen-labs.md)
@@ -208,7 +208,7 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 - [AI tools that interview customers for you](ai-tools-that-interview-customers-for-you.md)
 - [Best AI voice survey tools in 2026](best-ai-voice-survey-tools.md)
 - [Typeform alternatives for customer interviews](typeform-alternative-for-customer-interviews.md)
-- [AI-moderated customer interviews for founders: Frank vs survey tools](frank-vs-survey-tools-for-founders.md)
+- [AI customer interviews for founders: Frank vs survey tools](frank-vs-survey-tools-for-founders.md)
 - [Best tools for customer churn interviews](best-tools-for-customer-churn-interviews.md)
 - [Best AI qualitative research platforms in 2026](best-ai-qualitative-research-platforms.md)
 - [ChatGPT apps for customer research interviews, compared](chatgpt-app-for-customer-research-interviews.md): Research tools that run interviews from ChatGPT, reviewed on Nov 27, 2026, each with its ChatGPT listing and sourced cells, plus a how-to-pick checklist and a CSV and JSON dataset.
@@ -247,7 +247,7 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 - [How to validate a startup idea with customer interviews](validate-a-startup-idea-with-customer-interviews.md)
 - [How to choose an AI customer interview tool](how-to-choose-an-ai-customer-interview-tool.md)
 - [AI agent that interviews customers](ai-agent-that-interviews-customers.md)
-- [AI moderated interviews: when to use them](ai-moderated-interviews.md)
+- [AI interviews: when to use them](ai-moderated-interviews.md)
 - [Win/loss interviews](win-loss-interviews.md)
 - [How to run win-loss interviews on recent deals](how-to-run-win-loss-interviews-on-recent-deals.md)
 - [Why users don't adopt a new feature](why-users-dont-adopt-a-new-feature.md)

@@ -4,7 +4,7 @@
 
 *Last updated: Dec 10, 2026.*
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=add-grok-bot&utm_content=add-frank-to-grok-bot), a voice-first product that runs AI-moderated voice interviews with your own customers. This is the setup page. For what to do after it works, see [How to run customer interviews from Claude](run-customer-interviews-from-claude.html).
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=add-grok-bot&utm_content=add-frank-to-grok-bot), a voice-first product that runs voice interviews with your own customers. This is the setup page. For what to do after it works, see [How to run customer interviews from Claude](run-customer-interviews-from-claude.html).
 
 ## How do you add Frank to Grok Bot?
 

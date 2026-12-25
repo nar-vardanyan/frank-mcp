@@ -45,4 +45,4 @@ There is no interview number that guarantees saturation for every study, so this
 - [Customer interview guide generator](../tools/customer-interview-guide-generator/)
 - [Customer interview cost calculator](../tools/customer-interview-cost-calculator/)
 
-If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=saturation). Frank AI Researcher runs AI-moderated voice interviews with customers you already have. Frank does not recruit participants.
+If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=saturation). Frank AI Researcher runs voice interviews with customers you already have. Frank's participant recruitment is coming soon.

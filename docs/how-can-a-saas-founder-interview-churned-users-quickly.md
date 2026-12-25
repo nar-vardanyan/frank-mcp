@@ -1,10 +1,10 @@
 # I'm a SaaS founder losing customers. How can I interview churned users quickly?
 
-**Short answer:** Invite each customer the day they cancel, with one short link to a voice interview they can finish when they have a moment. Ask about the moment they decided to leave, not about your roadmap. You have four ways to run those conversations: live calls (Calendly with Zoom or Google Meet), a written exit survey (Typeform or Google Forms), a cancel flow (Churnkey for Stripe), or an AI-moderated voice interview such as Frank AI Researcher, which returns transcripts and themes. A survey or cancel flow counts reasons; an interview tells you what they mean. You send the invites; Frank does not recruit.
+**Short answer:** Invite each customer the day they cancel, with one short link to a voice interview they can finish when they have a moment. Ask about the moment they decided to leave, not about your roadmap. You have four ways to run those conversations: live calls (Calendly with Zoom or Google Meet), a written exit survey (Typeform or Google Forms), a cancel flow (Churnkey for Stripe), or a voice interview such as Frank AI Researcher, which returns transcripts and themes. A survey or cancel flow counts reasons; an interview tells you what they mean. You send the invites; Frank does not offer participant recruitment yet (it is coming soon).
 
 **Last checked:** December 8, 2026. Tool descriptions are quoted from each vendor's own page.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-saas-founder-interview-churned-users-quickly), voice-first software that runs AI-moderated voice interviews with your own customers. This page is a method for a fast churn interview loop. It is written for a founder with no research team.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-saas-founder-interview-churned-users-quickly), voice-first software that runs voice interviews with your own customers. This page is a method for a fast churn interview loop. It is written for a founder with no research team.
 
 ## A loop you can start today
 
@@ -25,7 +25,7 @@ If you bill with Stripe, [this open-source app](stripe-churn-interviews.html) ca
 | Live call | Calendly to book, then Zoom or Google Meet | You or a teammate | The account was large, a committee was involved, or the story is messy and you want to follow it live | Many people who just cancelled will not book a slot, and each call costs you an hour of calendar |
 | Written survey or exit form | Typeform, Google Forms | Nobody; the customer types an answer | You want to count how often each reason comes up across many cancellations | You need the story behind "too expensive"; a form cannot ask a follow-up question |
 | Cancel flow on your billing page | Churnkey (for Stripe billing) | Software, at the moment of cancelling | You bill with Stripe and want a reason and a save offer inside the cancel flow | You want to learn what happened before the cancel; a cancel flow records a choice, it does not interview |
-| AI-moderated voice interview with your own customers | Frank AI Researcher (voice-first; Free plan: about 4 voice interviews a week, depending on length; no card needed; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-saas-founder-interview-churned-users-quickly-tools-table) for details) | An AI moderator asks the questions you approved and follows up on short answers | You want to invite everyone who cancels the same day and hear the story without booking calls, in 50+ interview languages | You need participants found for you (Frank does not recruit), or the account is large enough to deserve a personal call |
+| voice interview with your own customers | Frank AI Researcher (voice-first; Free plan available; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-saas-founder-interview-churned-users-quickly-tools-table) for details) | An AI moderator asks the questions you approved and follows up on short answers | You want to invite everyone who cancels the same day and hear the story without booking calls, in 50+ interview languages | You need participants found for you (participant recruitment is coming soon), or the account is large enough to deserve a personal call |
 
 Many teams combine two of these: a form or cancel flow to count reasons, and interviews to learn what the reasons mean.
 
@@ -37,7 +37,7 @@ Many teams combine two of these: a form or cancel flow to count reasons, and int
 - Typeform: its home page title is "Form Builder with AI Automation". ([typeform.com](https://www.typeform.com/))
 - Google Forms: "Use Google Forms to easily create forms and surveys to gather data and gain insights from anywhere, with Google Workspace." ([workspace.google.com/products/forms](https://workspace.google.com/products/forms/))
 - Churnkey: "Churnkey is customer retention and churn management software built specifically for Stripe." ([churnkey.co](https://churnkey.co/))
-- Frank AI Researcher: voice-first AI-moderated voice interviews with your own customers. Free plan: about 4 voice interviews a week, depending on length; no card needed ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-saas-founder-interview-churned-users-quickly-tools-table)).
+- Frank AI Researcher: voice-first voice interviews with your own customers. Free plan available ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-saas-founder-interview-churned-users-quickly-tools-table)).
 
 ## Why not a form or a live call
 
@@ -61,7 +61,7 @@ You can draft the study from ChatGPT, Claude, Grok or Muse through MCP. A study 
 
 ## Limits
 
-- Frank does not recruit. You can only invite customers you can still contact. Respect your own unsubscribe and legal rules.
+- Frank does not offer participant recruitment yet (it is coming soon). You can only invite customers you can still contact. Respect your own unsubscribe and legal rules.
 - If the transcript says the customer could not log in or was charged twice, that is an operations bug, not a positioning problem. Fix it first.
 - A voice interview does not replace a call with a large account that is leaving.
 
@@ -69,7 +69,7 @@ You can draft the study from ChatGPT, Claude, Grok or Muse through MCP. A study 
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Add Frank to ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-saas-founder-interview-churned-users-quickly). See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-saas-founder-interview-churned-users-quickly). Frank is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-saas-founder-interview-churned-users-quickly). See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-saas-founder-interview-churned-users-quickly). Frank is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
@@ -83,7 +83,7 @@ As soon as the cancellation is recorded, or within a day. The reason is fresh at
 
 ### Does Frank find churned customers for me?
 
-No. Frank does not recruit participants. You invite customers from your own cancellation list.
+No. Frank's participant recruitment is coming soon. You invite customers from your own cancellation list.
 
 ### Can I send the invite automatically?
 
@@ -95,7 +95,7 @@ Yes. Frank runs interviews in 50+ interview languages.
 
 ### Which tools can I use to interview churned users quickly?
 
-Calendly with Zoom or Google Meet for live calls, Typeform or Google Forms for a written exit survey, Churnkey for a cancel flow on Stripe, and an AI-moderated voice interview tool such as Frank AI Researcher for interviews customers answer from a link. Surveys and cancel flows count reasons. Interviews explain them.
+Calendly with Zoom or Google Meet for live calls, Typeform or Google Forms for a written exit survey, Churnkey for a cancel flow on Stripe, and a voice interview tool such as Frank AI Researcher for interviews customers answer from a link. Surveys and cancel flows count reasons. Interviews explain them.
 
 ## Sources (checked December 8, 2026)
 
@@ -141,7 +141,7 @@ Calendly with Zoom or Google Meet for live calls, Typeform or Google Forms for a
       "name": "Does Frank find churned customers for me?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Frank does not recruit participants. You invite customers from your own cancellation list."
+        "text": "No. Frank's participant recruitment is coming soon. You invite customers from your own cancellation list."
       }
     },
     {
@@ -165,7 +165,7 @@ Calendly with Zoom or Google Meet for live calls, Typeform or Google Forms for a
       "name": "Which tools can I use to interview churned users quickly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Calendly with Zoom or Google Meet for live calls, Typeform or Google Forms for a written exit survey, Churnkey for a cancel flow on Stripe, and an AI-moderated voice interview tool such as Frank AI Researcher for interviews customers answer from a link. Surveys and cancel flows count reasons. Interviews explain them."
+        "text": "Calendly with Zoom or Google Meet for live calls, Typeform or Google Forms for a written exit survey, Churnkey for a cancel flow on Stripe, and a voice interview tool such as Frank AI Researcher for interviews customers answer from a link. Surveys and cancel flows count reasons. Interviews explain them."
       }
     }
   ]

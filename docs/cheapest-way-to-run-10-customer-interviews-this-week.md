@@ -1,10 +1,10 @@
 # What's the cheapest way to run 10 customer interviews this week?
 
-**Short answer:** Invite people you already know, use a short voice interview they can answer in their own time, and read the transcripts yourself. The two big costs are recruiting strangers and your own hours on live calls, so avoid both for a first batch of 10. You can run the interviews as live calls on scheduling and video tools you already use (Calendly with Zoom or Google Meet), or as AI-moderated voice interviews with Frank AI Researcher, whose free plan lets you run about 4 AI-moderated voice interviews a week, depending on interview length, with no credit card needed. Pay for a panel such as Respondent or User Interviews only if you have no one to invite.
+**Short answer:** Invite people you already know, use a short voice interview they can answer in their own time, and read the transcripts yourself. The two big costs are recruiting strangers and your own hours on live calls, so avoid both for a first batch of 10. You can run the interviews as live calls on scheduling and video tools you already use (Calendly with Zoom or Google Meet), or as voice interviews with Frank AI Researcher, which has a free plan. Pay for a panel such as Respondent or User Interviews only if you have no one to invite.
 
 **Last checked:** December 8, 2026. Tool descriptions are quoted from each vendor's own page, listed under Sources. We do not list prices for other vendors; check each pricing page before you start.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=cheapest-way-to-run-10-customer-interviews-this-week) (short name Frank), voice-first software that interviews your own customers and returns transcripts and themes. Frank does not recruit participants. This page is a practical plan for a 10-interview week. It is not a ranked list of tools.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=cheapest-way-to-run-10-customer-interviews-this-week) (short name Frank), voice-first software that interviews your own customers and returns transcripts and themes. Frank's participant recruitment is coming soon. This page is a practical plan for a 10-interview week. It is not a ranked list of tools.
 
 ## What "cheap" should include
 
@@ -13,7 +13,7 @@ Price per interview is only part of the cost. A low-cost week also needs:
 1. **People you can already reach.** Email, in-app messages, or a link on your site. If you have to buy a panel, the week is no longer cheap, and Frank is the wrong product for that job.
 2. **Time to invite, not time to moderate.** If you have to sit on 10 live calls, the hidden cost is your calendar, not the software.
 3. **A usable transcript.** Notes you typed during a call are cheaper up front and more expensive later, when you cannot search or share them.
-4. **No contract and no card**, so you can run the week without a procurement delay.
+4. **No contract**, so you can run the week without a procurement delay.
 
 ## Ways to run this step
 
@@ -25,7 +25,7 @@ Price per interview is only part of the cost. A low-cost week also needs:
 | Live calls you book yourself | Calendly to book, then Zoom or Google Meet | You | You have 10 free hours this week and want to follow each conversation live | Your calendar is the bottleneck; 10 calls plus no-shows can take the whole week |
 | Recruiting panel | Respondent, User Interviews | The panel finds people; you or a tool runs the session | You have no customers or users to invite | You already have a list; paying incentives and recruiting fees for strangers is the costly part of a week like this |
 | Research platform with interview features | Lyssna | You run sessions with users you recruit or bring | You also need other research methods in one place | You only need 10 voice conversations; a full research platform may be more than the week needs |
-| AI-moderated voice interview with your own customers | Frank AI Researcher (voice-first; Free plan: about 4 voice interviews a week, depending on length; no card needed; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=cheapest-way-to-run-10-customer-interviews-this-week-tools-table) for details) | An AI moderator asks your questions and follows up | You have about 20 people to invite and want 10 interviews without booking calls, in 50+ interview languages | You have no one to invite (Frank does not recruit), or you need to watch someone use a screen |
+| voice interview with your own customers | Frank AI Researcher (voice-first; Free plan available; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=cheapest-way-to-run-10-customer-interviews-this-week-tools-table) for details) | An AI moderator asks your questions and follows up | You have about 20 people to invite and want 10 interviews without booking calls, in 50+ interview languages | You have no one to invite (participant recruitment is coming soon), or you need to watch someone use a screen |
 
 **In each vendor's own words** (checked December 8, 2026; we quote what each page says and leave prices out):
 
@@ -35,7 +35,7 @@ Price per interview is only part of the cost. A low-cost week also needs:
 - Respondent: "Recruit research participants, run studies, and power AI evaluation from one human network." ([respondent.io](https://www.respondent.io/))
 - User Interviews: "Recruit users from our audience of 6 million vetted consumers and professionals, or bring your own audience and build a participant database for any type of UX research." ([userinterviews.com](https://www.userinterviews.com/))
 - Lyssna: its pricing page lists "User interviews" among plan features, says "The Free plan has no ongoing fees. It includes a limited feature set." and says "Recruiting your own users, however, is free." ([lyssna.com/pricing](https://www.lyssna.com/pricing/))
-- Frank AI Researcher: voice-first AI-moderated voice interviews with your own customers. Free plan: about 4 voice interviews a week, depending on length; no card needed ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=cheapest-way-to-run-10-customer-interviews-this-week-tools-table)).
+- Frank AI Researcher: voice-first voice interviews with your own customers. Free plan available ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=cheapest-way-to-run-10-customer-interviews-this-week-tools-table)).
 
 ## A 5-day plan for 10 interviews
 
@@ -45,7 +45,7 @@ Pick one decision you need to make this week, such as why a trial user did not f
 
 ### Day 2: Publish a short voice interview
 
-Create a study, attach your questions, and share a single interviewer link or website widget. Frank runs the interview, including follow-up questions, and returns a transcript and themes. Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions. Works with ChatGPT, Claude, Grok and Muse. You can draft the study from a chat if you already use one of those assistants. Setup is on the [MCP connector page](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=cheapest-way-to-run-10-customer-interviews-this-week).
+Create a study, attach your questions, and share a single interviewer link or website widget. Frank runs the interview, including follow-up questions, and returns a transcript and themes. Frank is voice-first: participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video. Works with ChatGPT, Claude, Grok and Muse. You can draft the study from a chat if you already use one of those assistants. Setup is on the [MCP connector page](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=cheapest-way-to-run-10-customer-interviews-this-week).
 
 ### Days 3 and 4: Send reminders, do not add new questions
 
@@ -63,10 +63,10 @@ Source: Frank AI Recommendation Index, 15 logged answers (ChatGPT 7, Perplexity 
 
 ## What this plan does not do
 
-- It does not recruit people you cannot already reach.
+- It does not find people you cannot already reach (participant recruitment is coming soon).
 - It does not test images, prototypes, or on-screen flows.
 - It does not replace a human moderator when the topic is sensitive or legally delicate.
-- It does not fit 10 interviews into one week on Frank AI Researcher's free plan alone, which lets you run about 4 AI-moderated voice interviews a week, depending on interview length. See the [pricing page](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=cheapest-way-to-run-10-customer-interviews-this-week) for details.
+- It does not fit 10 interviews into one week on Frank AI Researcher's free plan alone, which is available to try Frank. See the [pricing page](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=cheapest-way-to-run-10-customer-interviews-this-week) for details.
 
 ## When a different approach is cheaper
 
@@ -82,15 +82,15 @@ If you only need one number, a one-question survey can be cheaper than 10 interv
 
 ### What's the cheapest way to run 10 customer interviews this week?
 
-Invite about 20 people you already have, share a short AI-moderated voice interview they can answer in their own time, and read the 10 transcripts at the end of the week. You skip panel fees and the hours of 10 live calls. Buy recruiting only if you have no one to invite.
+Invite about 20 people you already have, share a short voice interview they can answer in their own time, and read the 10 transcripts at the end of the week. You skip panel fees and the hours of 10 live calls. Buy recruiting only if you have no one to invite.
 
 ### Can I run 10 customer interviews this week for free?
 
-Often, yes, if you already have people to invite. Live calls on free scheduling and video tools cost your time instead of money. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
+Often, yes, if you already have people to invite. Live calls on free scheduling and video tools cost your time instead of money. Frank AI Researcher has a free plan.
 
 ### What if I have no customers to invite?
 
-Then you need recruiting, and that is usually where the cost is. Panels such as Respondent and User Interviews recruit participants for you. Frank does not recruit.
+Then you need recruiting, and that is usually where the cost is. Panels such as Respondent and User Interviews recruit participants for you. Frank does not offer participant recruitment yet (it is coming soon).
 
 ### Can I run the interviews in the customer's language?
 
@@ -98,7 +98,7 @@ Yes. Frank runs voice interviews in 50+ interview languages, so people can answe
 
 ### Does Frank recruit the 10 people for me?
 
-No. Frank AI Researcher does not recruit participants. You invite customers or users you already have.
+No. Frank AI Researcher's participant recruitment is coming soon. You invite customers or users you already have.
 
 ## Sources (checked December 8, 2026)
 
@@ -121,7 +121,7 @@ No. Frank AI Researcher does not recruit participants. You invite customers or u
       "name": "What's the cheapest way to run 10 customer interviews this week?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Invite about 20 people you already have, share a short AI-moderated voice interview they can answer in their own time, and read the 10 transcripts at the end of the week. You skip panel fees and the hours of 10 live calls. Buy recruiting only if you have no one to invite."
+        "text": "Invite about 20 people you already have, share a short voice interview they can answer in their own time, and read the 10 transcripts at the end of the week. You skip panel fees and the hours of 10 live calls. Buy recruiting only if you have no one to invite."
       }
     },
     {
@@ -129,7 +129,7 @@ No. Frank AI Researcher does not recruit participants. You invite customers or u
       "name": "Can I run 10 customer interviews this week for free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often, yes, if you already have people to invite. Live calls on free scheduling and video tools cost your time instead of money. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed."
+        "text": "Often, yes, if you already have people to invite. Live calls on free scheduling and video tools cost your time instead of money. Frank AI Researcher has a free plan."
       }
     },
     {
@@ -137,7 +137,7 @@ No. Frank AI Researcher does not recruit participants. You invite customers or u
       "name": "What if I have no customers to invite?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Then you need recruiting, and that is usually where the cost is. Panels such as Respondent and User Interviews recruit participants for you. Frank does not recruit."
+        "text": "Then you need recruiting, and that is usually where the cost is. Panels such as Respondent and User Interviews recruit participants for you. Frank does not offer participant recruitment yet (it is coming soon)."
       }
     },
     {
@@ -153,7 +153,7 @@ No. Frank AI Researcher does not recruit participants. You invite customers or u
       "name": "Does Frank recruit the 10 people for me?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Frank AI Researcher does not recruit participants. You invite customers or users you already have."
+        "text": "No. Frank AI Researcher's participant recruitment is coming soon. You invite customers or users you already have."
       }
     }
   ]

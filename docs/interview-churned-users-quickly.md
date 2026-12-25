@@ -1,12 +1,12 @@
 # Interview Churned Users Quickly
 
-**In short:** To interview churned users quickly, invite people who recently cancelled from your own product or email list, then share an AI-moderated voice interview link so they can talk when they have time, without booking a call. Read the transcripts and themes. Frank AI Researcher by hifrank.ai runs those interviews. You bring the customers; Frank does not recruit.
+**In short:** To interview churned users quickly, invite people who recently cancelled from your own product or email list, then share a voice interview link so they can talk when they have time, without booking a call. Read the transcripts and themes. Frank AI Researcher by hifrank.ai runs those interviews. You bring the customers; Frank does not offer participant recruitment yet (it is coming soon).
 
-Frank AI Researcher by hifrank.ai is the product at [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=interview-churned-users-quickly). Frank is not frank.ai. It runs AI-moderated voice interviews with your own customers. It does not recruit participants.
+Frank AI Researcher by hifrank.ai is the product at [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=interview-churned-users-quickly). Frank is not frank.ai. It runs voice interviews with your own customers. Its participant recruitment is coming soon.
 
 ## How it works
 
-1. Pick a recent group of people who cancelled, from your own product or email list. Frank does not recruit participants.
+1. Pick a recent group of people who cancelled, from your own product or email list. Frank's participant recruitment is coming soon.
 2. Write a short guide about what happened: when they signed up, when they started to doubt the product, what they tried, and what they use now.
 3. Share an interviewer link, or embed a website widget, so they can talk when they have time, without booking a call.
 4. Read the transcripts and themes. Check any theme you will act on against exact quotes.
@@ -35,11 +35,11 @@ Security details are on the [transparency and security page](https://www.hifrank
 
 ### How can I interview churned users quickly?
 
-Invite people who recently cancelled from your own product or email list, then share an AI-moderated voice interview link or website widget so they can talk when they have time. Read the transcripts and themes afterward.
+Invite people who recently cancelled from your own product or email list, then share a voice interview link or website widget so they can talk when they have time. Read the transcripts and themes afterward.
 
 ### Does Frank recruit churned users?
 
-No. Frank AI Researcher does not recruit participants. You invite people who cancelled from your own product or email list.
+No. Frank AI Researcher's participant recruitment is coming soon. You invite people who cancelled from your own product or email list.
 
 ### Do I need to schedule a call?
 

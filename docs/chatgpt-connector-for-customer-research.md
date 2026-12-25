@@ -18,7 +18,7 @@ Look for a scope list that you approve during sign-in, and tools you can name. F
 
 ### 3. Who are the participants?
 
-Some products interview people you invite and some recruit a panel. Frank interviews people you invite, and it does not recruit. If you need a panel, check that before you connect anything.
+Some products interview people you invite and some recruit a panel. Frank interviews people you invite, and it does not offer participant recruitment yet (it is coming soon). If you need a panel, check that before you connect anything.
 
 ### 4. How are the interviews run?
 
@@ -30,7 +30,7 @@ Look for a place to disconnect, and no long-lived API key to leak. Frank uses OA
 
 ### 6. What does it cost?
 
-Look for a free start and published prices. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
+Look for a free start and published prices. Frank AI Researcher has a free plan.
 
 ## How does Frank connect?
 
@@ -44,7 +44,7 @@ Both OpenAI and Anthropic advise connecting only servers you trust. Treat transc
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Install Frank in ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=chatgpt-connector-for-customer-research). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=chatgpt-connector-for-customer-research). Frank AI Researcher has a free plan. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 

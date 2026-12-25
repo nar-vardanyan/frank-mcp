@@ -4,7 +4,7 @@
 
 **Short answer:** Interview your most active customers about their role, their work and the job your product does for them, so your personas come from evidence instead of guesses.
 
-Frank AI Researcher (Frank) runs voice-first, AI-moderated voice interviews with your own customers. It does not find participants for you. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
+Frank AI Researcher (Frank) runs voice-first interviews with your own customers. Today you bring your own customers or participants. Participant recruitment is coming soon. Frank AI Researcher has a free plan.
 
 ## When to use it
 
@@ -108,7 +108,7 @@ In the Frank app instead: [create a free account](https://app.hifrank.ai/signup?
 Frank asks each question by voice and follows up on the answers.
 
 <!-- chatgpt-deeplink -->
-**[Run it in ChatGPT](../go/chatgpt.html?utm_source=github-pages&utm_medium=referral&utm_campaign=chatgpt-deeplink&utm_content=persona-discovery-interviews&q=Interview%20guide%3A%20Persona%20Discovery%20Interviews%3A%20Learn%20Who%20Your%20Best%20Customers%20Really%20Are%20%28from%20the%20Frank%20AI%20Researcher%20docs%29%0A%0AGoals%0A-%20Learn%20the%20roles%2C%20situations%20and%20goals%20of%20our%20most%20active%20customers%0A-%20Learn%20the%20job%20the%20product%20does%20for%20them%20and%20what%20they%20compare%20it%20with%0A%0ARole%20and%20work%0A1.%20Tell%20me%20about%20your%20role.%20What%20does%20a%20normal%20week%20look%20like%3F%0A2.%20Where%20does%20our%20product%20fit%20in%20that%20week%3F%0A%0AThe%20job%0A3.%20What%20would%20you%20have%20to%20do%20if%20the%20product%20disappeared%20tomorrow%3F%0A4.%20Who%20else%20on%20your%20team%20is%20involved%20when%20you%20use%20it%3F%0A%0AWords%0A5.%20How%20would%20you%20describe%20the%20product%20to%20a%20colleague%20in%20one%20sentence%3F%0A%0APlease%20use%20the%20Frank%20app%20to%20run%20this%20as%20an%20AI-moderated%20voice%20interview%20with%20my%20own%20customers.%20Create%20the%20study%20as%20a%20draft%20so%20I%20can%20review%20it%20before%20publishing.)**: opens ChatGPT with this guide and asks the Frank app to run it as an AI-moderated voice interview with your own customers. New to the app? [Add Frank to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168) first.
+**[Run it in ChatGPT](../go/chatgpt.html?utm_source=github-pages&utm_medium=referral&utm_campaign=chatgpt-deeplink&utm_content=persona-discovery-interviews&q=Interview%20guide%3A%20Persona%20Discovery%20Interviews%3A%20Learn%20Who%20Your%20Best%20Customers%20Really%20Are%20%28from%20the%20Frank%20AI%20Researcher%20docs%29%0A%0AGoals%0A-%20Learn%20the%20roles%2C%20situations%20and%20goals%20of%20our%20most%20active%20customers%0A-%20Learn%20the%20job%20the%20product%20does%20for%20them%20and%20what%20they%20compare%20it%20with%0A%0ARole%20and%20work%0A1.%20Tell%20me%20about%20your%20role.%20What%20does%20a%20normal%20week%20look%20like%3F%0A2.%20Where%20does%20our%20product%20fit%20in%20that%20week%3F%0A%0AThe%20job%0A3.%20What%20would%20you%20have%20to%20do%20if%20the%20product%20disappeared%20tomorrow%3F%0A4.%20Who%20else%20on%20your%20team%20is%20involved%20when%20you%20use%20it%3F%0A%0AWords%0A5.%20How%20would%20you%20describe%20the%20product%20to%20a%20colleague%20in%20one%20sentence%3F%0A%0APlease%20use%20the%20Frank%20app%20to%20run%20this%20as%20a%20voice%20interview%20with%20my%20own%20customers.%20Create%20the%20study%20as%20a%20draft%20so%20I%20can%20review%20it%20before%20publishing.)**: opens ChatGPT with this guide and asks the Frank app to run it as a voice interview with your own customers. New to the app? [Add Frank to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168) first.
 
 ## What you get back
 
@@ -135,7 +135,7 @@ Cluster by situation and goal, not by demographics. Two people with the same tit
 
 ## Pricing and security
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=persona-discovery-interviews) for paid plans. Frank is SOC 2 and GDPR compliant.
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=persona-discovery-interviews) for paid plans. Frank is SOC 2 Type II and GDPR compliant.
 
 ## Related
 

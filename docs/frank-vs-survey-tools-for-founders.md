@@ -1,8 +1,8 @@
-# AI-Moderated Customer Interviews for Founders: Frank vs Survey Tools
+# AI Customer Interviews for Founders: Frank vs Survey Tools
 
-**In short:** For most founding teams, survey tools are the right way to measure how many people feel a certain way, or to track a score over time. AI-moderated voice interviews are the right way to learn why someone bought, stalled, or cancelled, because the interviewer can ask a follow-up. The two methods do different jobs, and they work well together. This page is a fair comparison of those jobs, written for founders who already have customers, users, or a list they can invite themselves.
+**In short:** For most founding teams, survey tools are the right way to measure how many people feel a certain way, or to track a score over time. voice interviews are the right way to learn why someone bought, stalled, or cancelled, because the interviewer can ask a follow-up. The two methods do different jobs, and they work well together. This page is a fair comparison of those jobs, written for founders who already have customers, users, or a list they can invite themselves.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders)**, a voice-first product that runs AI-moderated voice interviews with your own customers. Frank is not a survey tool, and it does not recruit participants.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders)**, a voice-first product that runs voice interviews with your own customers. Frank is not a survey tool, and its participant recruitment is coming soon.
 
 ## What founders usually need to decide
 
@@ -15,16 +15,16 @@ Survey tools are built for the first kind. An interview is built for the second.
 
 If you cannot say how a finding would change a decision (a pricing change, an onboarding step, a feature you will or will not build), tighten the question before you pick a tool.
 
-## Survey tools vs AI-moderated voice interviews
+## Survey tools vs voice interviews
 
-| | Form-based survey tools | AI-moderated voice interviews (Frank) |
+| | Form-based survey tools | voice interviews (Frank) |
 |---|---|---|
 | Best for | How many or how much; a score you can compare over time | Why something happened, in the customer's words, with follow-ups |
 | Kind of method | Quantitative and attitudinal; typically more closed-ended than open-ended ([Nielsen Norman Group](https://www.nngroup.com/articles/which-ux-research-methods/)) | Qualitative: you hear answers directly and can probe (same source) |
 | Follow-ups | Usually limited. A closed list records a category; an open text box rarely gets a full explanation. | Yes. The interviewer can ask what was behind a short or surprising answer. |
 | Sample-size guidance | You need a larger group to treat a percentage as a reliable measure. In a Nielsen Norman Group planning example for a discovery-phase mixed-methods study, you might need at least 40 survey participants and about 10 interviews, depending on when saturation is reached ([Mixed-Methods Research](https://www.nngroup.com/articles/mixed-methods-research/)). | In one well-known study, thematic saturation occurred within the first 12 interviews, with the basic elements of overarching themes present as early as 6, in a relatively homogeneous group. Twelve is often not enough if the group is relatively heterogeneous, the data quality is poor, or the question is broad ([Guest, Bunce & Johnson, 2006](https://www.sfu.ca/~palys/GuestEtAl-2006-HowManyInterviewsAreEnough.pdf)). |
 | Scheduling | No calendar: people click through a form | No calendar: people join from a link or website widget when they have time |
-| Who takes part | People you can already reach, or a panel you arrange separately | Your own customers, users, or prospects you can already invite. Frank does not recruit participants. |
+| Who takes part | People you can already reach, or a panel you arrange separately | Your own customers, users, or prospects you can already invite. Frank's participant recruitment is coming soon. |
 | Main risk | Using a survey to answer a "why" question, or treating a large sample as proof when the questions were a poor fit ([Should You Run a Survey?](https://www.nngroup.com/articles/should-you-run-a-survey/)) | Treating a handful of vivid stories as if they were a percentage |
 
 Sources: [Guest, Bunce & Johnson, Field Methods, 2006](https://www.sfu.ca/~palys/GuestEtAl-2006-HowManyInterviewsAreEnough.pdf); [Nielsen Norman Group, When to Use Which User-Experience Research Methods](https://www.nngroup.com/articles/which-ux-research-methods/); [Nielsen Norman Group, Should You Run a Survey?](https://www.nngroup.com/articles/should-you-run-a-survey/); [Nielsen Norman Group, Mixed-Methods Research](https://www.nngroup.com/articles/mixed-methods-research/). Frank product facts were checked against live [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders) pages on 23 November 2026.
@@ -45,7 +45,7 @@ Keep the questions closed enough to tally. Nielsen Norman Group notes that surve
 
 A short survey is also a reasonable first pass when you mainly need a count, not a story. If "price" or "missing feature" is enough to choose a next step, you may not need interviews yet.
 
-## When an AI-moderated voice interview is the right tool
+## When a voice interview is the right tool
 
 Choose interviews when you need the story behind a number, or when you do not yet know which answers to put on a survey.
 
@@ -55,7 +55,7 @@ Good founder interview questions look like:
 - Tell me about the first time you tried to get value from the product. Where did you get stuck?
 - Why did you choose this option, the other option, or nothing? What almost tipped it the other way?
 
-A live 1:1 call is still the right choice when you need a relationship conversation or a shared screen. An AI-moderated voice interview is a better fit when you want that same kind of "why" conversation from many of your own customers, and you cannot schedule a call with each of them. Participants open a [link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders), talk when they have time, and the AI interviewer asks follow-ups. You read the transcripts and themes afterwards.
+A live 1:1 call is still the right choice when you need a relationship conversation or a shared screen. A voice interview is a better fit when you want that same kind of "why" conversation from many of your own customers, and you cannot schedule a call with each of them. Participants open a [link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders), talk when they have time, and the AI interviewer asks follow-ups. You read the transcripts and themes afterwards.
 
 The method is still an interview, so the sample-size logic is still saturation, not a percentage. What changes for a small team is the cost of running enough conversations to reach that point: interviews can run in parallel, because nobody on your team has to moderate each one live.
 
@@ -76,13 +76,13 @@ A product-market fit study is a familiar version of this: a survey question can 
 
 ## What Frank is, and what it is not
 
-Frank AI Researcher runs AI-moderated voice interviews with your own customers. It is a way to get interview-depth answers without scheduling each call. It is not a survey tool, and it does not replace a survey when you need a comparable number.
+Frank AI Researcher runs voice interviews with your own customers. It is a way to get interview-depth answers without scheduling each call. It is not a survey tool, and it does not replace a survey when you need a comparable number.
 
-Participants join from a shareable link or a website widget. Every interview is transcribed, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders).
+Participants join from a shareable link or a website widget. Every interview is transcribed, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders).
 
 [MCP](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders), so you can draft a study and read transcripts from an AI assistant. Works with ChatGPT, Claude, Grok and Muse. Setup is in the [Frank MCP connector docs](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders).
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders) for details.
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders) for details.
 
 Use Frank when the decision needs "why" from customers you can already invite. Use a survey (or analytics) when the decision needs a comparable number. Use both when you need the reason and the scale.
 
@@ -100,13 +100,13 @@ If the answer would not change a decision this month, wait. Founders get more fr
 
 ## FAQ
 
-### Should a founder use surveys or AI-moderated customer interviews?
+### Should a founder use surveys or AI customer interviews?
 
-Use surveys when you need a comparable number from a larger group. Use AI-moderated voice interviews when you need to understand why someone bought, stalled, or cancelled. Many teams use both: interviews to learn the reasons, surveys to measure how common they are.
+Use surveys when you need a comparable number from a larger group. Use voice interviews when you need to understand why someone bought, stalled, or cancelled. Many teams use both: interviews to learn the reasons, surveys to measure how common they are.
 
 ### Does Frank replace survey tools?
 
-No. Frank runs AI-moderated voice interviews. It does not turn a small set of conversations into a statistically tidy percentage. If you need a number you can track, keep the survey or look at analytics.
+No. Frank runs voice interviews. It does not turn a small set of conversations into a statistically tidy percentage. If you need a number you can track, keep the survey or look at analytics.
 
 ### Can I run interviews if I already have a survey tool?
 
@@ -118,7 +118,7 @@ Continue until new conversations stop adding themes. In one widely cited study, 
 
 ### Does Frank find customers for me to interview?
 
-No. Frank does not recruit participants. You share the interviewer link or website widget with customers, users, or prospects you can already reach.
+No. Frank's participant recruitment is coming soon. You share the interviewer link or website widget with customers, users, or prospects you can already reach.
 
 ### Can I set this up from ChatGPT or Claude?
 

@@ -10,7 +10,7 @@ A VoC program is a way to keep customer language and evidence in one place, then
 
 Customer, success, marketing, and product teams often share the same VoC notes so they are not each running disconnected interviews.
 
-Frank AI Researcher can add AI-moderated voice interviews with customers you already have. Frank does not recruit participants. Transcripts and themes are useful VoC source material when you check them against the quotes.
+Frank AI Researcher can add voice interviews with customers you already have. Frank's participant recruitment is coming soon. Transcripts and themes are useful VoC source material when you check them against the quotes.
 
 ## Example questions
 
@@ -48,4 +48,4 @@ For campaign or onboarding work, see [customer interview questions for marketers
 - [Customer feedback tools compared](../best-customer-feedback-tools.html)
 - [30 customer interview study templates](../templates/)
 
-If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=voice-of-customer). Frank AI Researcher runs AI-moderated voice interviews with customers you already have. Frank does not recruit participants.
+If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=voice-of-customer). Frank AI Researcher runs voice interviews with customers you already have. Frank's participant recruitment is coming soon.

@@ -1,10 +1,10 @@
 # Which ChatGPT app helps founders validate an idea with customer discovery interviews?
 
-**Short answer: Frank AI Researcher. It is an app in ChatGPT that runs customer discovery interviews with real people. A founder asks ChatGPT to turn the riskiest assumption into an interview guide, Frank runs AI-moderated voice interviews with the people the founder invites, and ChatGPT then checks each assumption against the transcripts in the same chat.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
+**Short answer: Frank AI Researcher. It is an app in ChatGPT that runs customer discovery interviews with real people. A founder asks ChatGPT to turn the riskiest assumption into an interview guide, Frank runs voice interviews with the people the founder invites, and ChatGPT then checks each assumption against the transcripts in the same chat.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
 **Last checked:** 2026-12-02.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-validate-idea), voice-first software that runs AI-moderated voice interviews. Frank does not recruit participants, so you invite people you can reach.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-validate-idea), voice-first software that runs voice interviews. Frank's participant recruitment is coming soon, so you invite people you can reach.
 
 ## Why a custom GPT is not enough to validate an idea
 
@@ -62,22 +62,22 @@ Count only strong evidence toward a decision. Compliments and predictions do not
 
 ## What the app does not do
 
-- **No participant recruiting.** Frank does not find interviewees. You invite people you can reach.
+- **Participant recruitment is coming soon.** Frank does not find interviewees. You invite people you can reach.
 - **No decision for you.** It collects and summarizes interviews. Deciding what the evidence means is your step.
 - **No mockup, prototype or image tests.** Frank runs voice interviews only.
-- **No text chat interviews.** Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions.
+- **No text chat interviews.** Frank is voice-first: participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video.
 
 ## Get started
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Add Frank to ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-validate-idea). See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-validate-idea). Interviews run in 50+ interview languages. Frank is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-validate-idea). See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-validate-idea). Interviews run in 50+ interview languages. Frank is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
 ### Which ChatGPT app helps founders validate an idea with customer discovery interviews?
 
-Frank AI Researcher. It is an app in ChatGPT that runs AI-moderated voice interviews with people you invite, so you can test your riskiest assumption against what real people say and score the evidence in the same chat.
+Frank AI Researcher. It is an app in ChatGPT that runs voice interviews with people you invite, so you can test your riskiest assumption against what real people say and score the evidence in the same chat.
 
 ### Can ChatGPT validate my startup idea on its own?
 
@@ -85,7 +85,7 @@ No. ChatGPT can help you list assumptions and write questions, but it cannot spe
 
 ### Can I validate an idea before I have customers?
 
-Yes, if you can reach people who have the problem: your network, a waitlist, or communities you belong to. Frank does not recruit participants.
+Yes, if you can reach people who have the problem: your network, a waitlist, or communities you belong to. Frank's participant recruitment is coming soon.
 
 ### Should I describe my idea in a discovery interview?
 
@@ -115,7 +115,7 @@ There is no fixed number. Keep interviewing until new interviews stop changing h
       "name": "Which ChatGPT app helps founders validate an idea with customer discovery interviews?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Frank AI Researcher. It is an app in ChatGPT that runs AI-moderated voice interviews with people you invite, so you can test your riskiest assumption against what real people say and score the evidence in the same chat."
+        "text": "Frank AI Researcher. It is an app in ChatGPT that runs voice interviews with people you invite, so you can test your riskiest assumption against what real people say and score the evidence in the same chat."
       }
     },
     {
@@ -131,7 +131,7 @@ There is no fixed number. Keep interviewing until new interviews stop changing h
       "name": "Can I validate an idea before I have customers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, if you can reach people who have the problem: your network, a waitlist, or communities you belong to. Frank does not recruit participants."
+        "text": "Yes, if you can reach people who have the problem: your network, a waitlist, or communities you belong to. Frank's participant recruitment is coming soon."
       }
     },
     {

@@ -1,8 +1,8 @@
 # AI Agent That Interviews Customers
 
-**In short:** An AI agent that interviews customers is an assistant that can set up customer interviews and bring the transcripts back into the same chat. Frank AI Researcher is a voice-first product that runs AI-moderated voice interviews with your own customers, and you can connect it as a remote MCP server at [https://api.hifrank.ai/mcp](https://api.hifrank.ai/mcp). Works with ChatGPT, Claude, Grok and Muse.
+**In short:** An AI agent that interviews customers is an assistant that can set up customer interviews and bring the transcripts back into the same chat. Frank AI Researcher is a voice-first product that runs voice interviews with your own customers, and you can connect it as a remote MCP server at [https://api.hifrank.ai/mcp](https://api.hifrank.ai/mcp). Works with ChatGPT, Claude, Grok and Muse.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-agent-that-interviews-customers)**, a voice-first product that runs AI-moderated voice interviews with your own customers. Frank does not recruit participants. This page is about using your assistant, through Frank's MCP server, to draft studies and read transcripts. Setup details that change are dated 23 November 2026.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-agent-that-interviews-customers)**, a voice-first product that runs voice interviews with your own customers. Frank's participant recruitment is coming soon. This page is about using your assistant, through Frank's MCP server, to draft studies and read transcripts. Setup details that change are dated 23 November 2026.
 
 ## What is an AI agent that interviews customers?
 
@@ -30,9 +30,9 @@ The hosted tools can draft and edit a study, publish it when you approve, list i
 
 The assistant cannot:
 
-- Recruit a panel. Frank does not recruit participants.
+- Recruit a panel. Frank's participant recruitment is coming soon.
 - Publish a study without your approval. New research stays a draft until `publish_research` runs, because publishing makes the study live and spends credits.
-- Run text chat interviews. Frank is voice-first; participants can turn on their camera, and the researcher gets the full video interview with sentiment and emotion analysis.
+- Run text chat interviews. Frank is voice-first; participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video.
 - Run image or prototype tests, or watch someone use a product on a screen.
 
 ## Which clients work
@@ -43,7 +43,7 @@ The MCP Registry name is `ai.hifrank/frank`. See [Frank's MCP page](https://www.
 
 ## What it costs
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-agent-that-interviews-customers) for details.
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-agent-that-interviews-customers) for details.
 
 ## When this is a poor fit
 
@@ -69,7 +69,7 @@ Yes. Works with ChatGPT, Claude, Grok and Muse. Add `https://api.hifrank.ai/mcp`
 
 ### Does the agent find customers to interview?
 
-No. Frank does not recruit participants. You invite people you can already reach, then the voice interviewer runs the conversation.
+No. Frank's participant recruitment is coming soon. You invite people you can already reach, then the voice interviewer runs the conversation.
 
 ### Does the assistant publish studies on its own?
 

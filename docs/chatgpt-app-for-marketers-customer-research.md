@@ -2,7 +2,7 @@
 
 **Yes. Frank AI Researcher is available as an app in ChatGPT. Marketing teams can draft a customer interview study in chat, invite recent customers by email or a website widget, and get back the words customers use about why they chose you.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-marketers), a voice-first software product that runs AI-moderated voice interviews with your own customers. Frank does not recruit participants.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-marketers), a voice-first software product that runs voice interviews with your own customers. Frank's participant recruitment is coming soon.
 
 ## Marketing questions interviews can answer
 
@@ -27,7 +27,7 @@ If the app is not available in your workspace, add a custom MCP server in ChatGP
 - New sign-ups from a specific campaign.
 - Customers who came through a page you are about to rewrite.
 
-Invite them by email, in-app message, or a website widget. Frank does not recruit participants or provide an audience, so the invite comes from your own lists and channels.
+Invite them by email, in-app message, or a website widget. Frank's participant recruitment is coming soon, and Frank does not provide an audience, so the invite comes from your own lists and channels.
 
 ## Turn transcripts into messaging inputs
 
@@ -51,14 +51,14 @@ Report interview findings as what the people you spoke with said, not as a share
 
 - **No audience recruiting or panel.** You invite your own customers.
 - **No ad, creative, or landing page design tests.** Frank does not show images, designs, or prototypes.
-- **Voice-first, no text chat.** Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions. Frank does not run text chat interviews.
+- **Voice-first, no text chat.** Frank is voice-first: participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video. Frank does not run text chat interviews.
 - **Not a survey tool.** Use a survey when you need to know how many people feel a certain way.
 
 ## Frank AI Researcher is available as an app in ChatGPT
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Install Frank in ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-marketers). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-marketers). Frank is voice-first, supports multilingual interviews, and is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-marketers). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-marketers). Frank is voice-first, supports multilingual interviews, and is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
@@ -76,7 +76,7 @@ No. Frank does not show images, designs, or prototypes. It runs voice interviews
 
 ### Does Frank find an audience to interview?
 
-No. Frank does not recruit participants. You invite customers from your own email list, product, or website.
+No. Frank's participant recruitment is coming soon. You invite customers from your own email list, product, or website.
 
 ### Is it free?
 

@@ -1,6 +1,6 @@
 # Focus Group Alternatives for Startups: 20 One-on-One Interviews This Week
 
-**Short answer:** Use a focus group when you want people to react to each other, such as brainstorming or hearing how a group talks about a topic. For most startup questions (why people buy, why they leave, what confuses them), one-on-one interviews answer better, because no one's opinion is shaped by the loudest person in the room. Async voice interviews let you run 20 of those in a week without booking a single call. Frank AI Researcher runs them as AI-moderated voice interviews with customers you invite.
+**Short answer:** Use a focus group when you want people to react to each other, such as brainstorming or hearing how a group talks about a topic. For most startup questions (why people buy, why they leave, what confuses them), one-on-one interviews answer better, because no one's opinion is shaped by the loudest person in the room. Async voice interviews let you run 20 of those in a week without booking a single call. Frank AI Researcher runs them as voice interviews with customers you invite.
 
 ## When a focus group is the right call
 
@@ -29,7 +29,7 @@ For a direct comparison of formats, see [AI customer interviews vs surveys](ai-c
 
 A focus group needs a facilitator, a time slot that suits 6 to 9 people, and usually an incentive for each one. Live interviews cost your own time for every call.
 
-Async voice interviews cost the tool plus any thank-you you choose to offer. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. For more interviews, see [pricing](https://www.hifrank.ai/pricing?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=focus-group-alternatives-for-startups).
+Async voice interviews cost the tool plus any thank-you you choose to offer. Frank AI Researcher has a free plan. For more interviews, see [pricing](https://www.hifrank.ai/pricing?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=focus-group-alternatives-for-startups).
 
 ## Step by step: 20 voice interviews with your own customers this week
 
@@ -37,7 +37,7 @@ Async voice interviews cost the tool plus any thank-you you choose to offer. Fra
 
 **Monday: test it.** Create the study in Frank, or from ChatGPT or Claude with the Frank app connected. Take the interview yourself and cut anything that sounds like a pitch.
 
-**Tuesday: invite 60 to 80 customers.** Frank does not recruit participants; you invite your own. Send the link by email, in-app message, or a widget on your site. A short, honest invite works: "We are trying to understand how people use [product]. Would you share your experience in a 10-minute voice conversation, whenever suits you?"
+**Tuesday: invite 60 to 80 customers.** Frank's participant recruitment is coming soon; you invite your own. Send the link by email, in-app message, or a widget on your site. A short, honest invite works: "We are trying to understand how people use [product]. Would you share your experience in a 10-minute voice conversation, whenever suits you?"
 
 **Wednesday to Friday: read as results come in.** Frank returns transcripts and themes, with quotes linked to each conversation. Read at least five full transcripts yourself.
 
@@ -78,17 +78,17 @@ When you want people to build on each other's ideas, such as early brainstorming
 
 There is no fixed ratio. Many teams start with 15 to 20 one-on-one interviews and stop when new interviews stop adding new themes.
 
-### Are AI-moderated interviews biased?
+### Are AI interviews biased?
 
 Any interview can be biased by leading questions. Write neutral, open questions and read full transcripts before trusting a theme.
 
 ### Do I need to recruit participants?
 
-With Frank AI Researcher you invite your own customers by link or website widget. Frank does not recruit participants.
+With Frank AI Researcher you invite your own customers by link or website widget. Frank's participant recruitment is coming soon.
 
 ### Can I run focus group alternatives for free?
 
-Yes. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.
+Yes. Frank AI Researcher has a free plan.
 
 ## Sources and notes
 

@@ -1,12 +1,12 @@
 # AI Customer Interviews vs Surveys: When to Use Each
 
-**In short:** Use AI-moderated voice interviews when you need to understand why customers did something. Use surveys when you need a comparable number from a larger group, such as how many people feel a certain way. The two methods answer different questions, and they work well together: interviews surface the reasons, surveys tell you how common those reasons are.
+**In short:** Use voice interviews when you need to understand why customers did something. Use surveys when you need a comparable number from a larger group, such as how many people feel a certain way. The two methods answer different questions, and they work well together: interviews surface the reasons, surveys tell you how common those reasons are.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interviews-vs-surveys)**, a voice-first product that runs AI-moderated voice interviews with your own customers. This page is about choosing a method, not about a single tool.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interviews-vs-surveys)**, a voice-first product that runs voice interviews with your own customers. This page is about choosing a method, not about a single tool.
 
 ## Interviews vs surveys, at a glance
 
-| | AI-moderated voice interviews | Surveys |
+| | voice interviews | Surveys |
 |---|---|---|
 | Best for | Why something happened, and how you might fix it | How many or how much; measuring or categorizing stated attitudes |
 | Kind of method | Qualitative: you hear answers directly and can probe ([Nielsen Norman Group](https://www.nngroup.com/articles/which-ux-research-methods/)) | Quantitative and attitudinal: typically more closed-ended than open-ended ([Nielsen Norman Group](https://www.nngroup.com/articles/which-ux-research-methods/)) |
@@ -43,7 +43,7 @@ Good interview questions look like:
 - Tell me about the first time you tried to get value from the product. Where did you get stuck?
 - Why did you choose this option, the other option, or nothing? What almost tipped it the other way?
 
-A live 1:1 interview is still the right choice when you need a relationship conversation or a shared screen. An AI-moderated voice interview is a better fit when you want that same kind of "why" conversation from many of your own customers, and you cannot schedule a call with each of them. Participants open a [link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interviews-vs-surveys) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interviews-vs-surveys), talk when they have time, and the AI interviewer asks follow-ups. You read the transcripts and themes afterwards.
+A live 1:1 interview is still the right choice when you need a relationship conversation or a shared screen. A voice interview is a better fit when you want that same kind of "why" conversation from many of your own customers, and you cannot schedule a call with each of them. Participants open a [link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interviews-vs-surveys) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interviews-vs-surveys), talk when they have time, and the AI interviewer asks follow-ups. You read the transcripts and themes afterwards.
 
 That is the main shift AI interviews introduce: the method is still an interview, so the sample-size logic is still saturation, not a percentage. What changes is the cost of running enough conversations to reach that point. With Frank, interviews can run in parallel, because nobody has to moderate each one live.
 
@@ -73,7 +73,7 @@ If you cannot say how a finding would change a decision, tighten the question be
 
 ## When Frank is a fit
 
-Frank runs AI-moderated voice interviews with your own customers. It is a way to get interview-depth answers without scheduling each call, not a survey tool. Participants join from a shareable link or a website widget. Every interview is transcribed, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interviews-vs-surveys). [MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interviews-vs-surveys), and works with ChatGPT, Claude, Grok and Muse, if you want to read transcripts from an AI assistant.
+Frank runs voice interviews with your own customers. It is a way to get interview-depth answers without scheduling each call, not a survey tool. Participants join from a shareable link or a website widget. Every interview is transcribed, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interviews-vs-surveys). [MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interviews-vs-surveys), and works with ChatGPT, Claude, Grok and Muse, if you want to read transcripts from an AI assistant.
 
 Use Frank when the decision needs "why" from customers you can already invite. Use a survey (or analytics) when the decision needs a comparable number. Use both when you need the reason and the scale.
 
@@ -89,7 +89,7 @@ AI customer interviews are qualitative conversations: an AI interviewer asks ope
 Use a survey when you need a comparable number, such as a satisfaction score or the share of people who pick a known reason. Nielsen Norman Group places surveys as a quantitative, attitudinal method, which is the right fit for those "how many" questions and a poor fit for "why" questions.
 
 ### When should I use interviews instead of a survey?
-Use interviews when you need to understand why someone cancelled, stalled, or chose another option, especially if you do not yet know what the answers will be. An AI-moderated voice interview lets many of your own customers answer without a scheduled call.
+Use interviews when you need to understand why someone cancelled, stalled, or chose another option, especially if you do not yet know what the answers will be. A voice interview lets many of your own customers answer without a scheduled call.
 
 ### Can I use both in the same study?
 Yes, and that is often the strongest design. Interview first to learn the reasons, then survey to measure how common they are, or survey (or look at analytics) first to find a drop-off, then interview that group to learn why.

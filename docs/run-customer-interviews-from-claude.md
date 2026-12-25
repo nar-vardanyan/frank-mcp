@@ -2,7 +2,7 @@
 
 **In short:** To run customer interviews from Claude, connect an AI interviewer to Claude as a custom connector (a remote MCP server), then ask Claude to draft the study, review it yourself, and share the interview link with your customers. When interviews come back, ask Claude to summarize the transcripts and check each theme against the original quotes.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude)**, a voice-first product that runs AI-moderated voice interviews with your own customers, with a remote [MCP server](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude). This page uses Frank as the example. Frank does not recruit participants.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude)**, a voice-first product that runs voice interviews with your own customers, with a remote [MCP server](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude). This page uses Frank as the example. Frank's participant recruitment is coming soon.
 
 ## What "running interviews from Claude" means
 
@@ -48,7 +48,7 @@ In Frank, new research created through MCP is a draft and is not published to pa
 
 ## Step 4: Invite your own customers
 
-Share the [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude) by email, in-app message or a cancellation flow, or embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude). Participants talk with the AI interviewer by voice whenever they have time, so nobody schedules a call. Frank does not recruit participants; you need customers you can already reach.
+Share the [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude) by email, in-app message or a cancellation flow, or embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude). Participants talk with the AI interviewer by voice whenever they have time, so nobody schedules a call. Frank's participant recruitment is coming soon; you need customers you can already reach.
 
 Claude can help write the invite email, but sending it is still your step, from your own email or product.
 
@@ -69,7 +69,7 @@ Then check. Open a few full transcripts and confirm each quote you'll act on is 
 | Draft an interview guide | Yes | Yes, created as a draft study in Frank |
 | Run voice interviews with customers | No | Yes, Frank runs them; you share the link |
 | Analyze transcripts | Only what you paste in | Yes, from your Frank studies |
-| Find participants | No | No; Frank does not recruit participants |
+| Find participants | No | No; Frank's participant recruitment coming soon |
 
 ## When this is a poor fit
 
@@ -77,7 +77,7 @@ If you need deep discovery on a messy problem, interview people yourself; Nielse
 
 ## When Frank is a fit
 
-Frank runs AI-moderated voice interviews with your own customers. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank supports multilingual interviews. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude). Works with ChatGPT, Claude, Grok and Muse.
+Frank runs voice interviews with your own customers. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank supports multilingual interviews. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude). Works with ChatGPT, Claude, Grok and Muse.
 
 **[Use Frank in Claude](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude&utm_content=use-in-claude)** · [Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude)
 
@@ -96,7 +96,7 @@ Anthropic says custom connectors are available on Free, Pro, Max, Ultra, Team an
 In Frank, new research created through MCP is a draft and is not published to participants until you approve it.
 
 ### Does Frank find people to interview?
-No. Frank does not recruit participants. You invite your own customers by link or website widget.
+No. Frank's participant recruitment is coming soon. You invite your own customers by link or website widget.
 
 ### Can I do the same from ChatGPT?
 Yes. Works with ChatGPT, Claude, Grok and Muse. See [hifrank.ai/mcp](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude).

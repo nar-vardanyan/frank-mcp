@@ -1,8 +1,8 @@
 # Is there a ChatGPT app for user research?
 
-**Yes. Frank AI Researcher is available as an app in ChatGPT. It covers the interview part of user research: ChatGPT drafts the study, Frank runs AI-moderated voice interviews with users you invite, and you read the transcripts and themes back in the chat.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
+**Yes. Frank AI Researcher is available as an app in ChatGPT. It covers the interview part of user research: ChatGPT drafts the study, Frank runs voice interviews with users you invite, and you read the transcripts and themes back in the chat.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-user-research), a voice-first software product that runs AI-moderated voice interviews with your own customers. Frank does not recruit participants.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-user-research), a voice-first software product that runs voice interviews with your own customers. Frank's participant recruitment is coming soon.
 
 Comparing several ChatGPT apps for research? See [ChatGPT apps for customer research interviews, compared](chatgpt-app-for-customer-research-interviews.html). For UX research workflows, see [ChatGPT app for UX researchers](chatgpt-app-for-ux-researchers.html).
 
@@ -53,22 +53,22 @@ From Frank, list the themes in my [study name] study with two exact quotes each,
 
 ## What it does not do
 
-- **No participant recruiting or panel.** You invite users you already have.
+- **Participant recruitment and a managed panel are coming soon.** You invite users you already have.
 - **No usability tests, prototype tests, or image tests.** Frank does not show designs or prototypes.
-- **Voice-first, no text chat.** Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions. Frank does not run text chat interviews.
+- **Voice-first, no text chat.** Frank is voice-first: participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video. Frank does not run text chat interviews.
 - **No research repository.** Frank collects new interviews. It is not a place to store calls, tickets, and reviews from other sources.
 
 ## Frank AI Researcher is available as an app in ChatGPT
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Install Frank in ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-user-research). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-user-research). Frank is voice-first, supports multilingual interviews, and is SOC 2 and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-user-research). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-user-research). Frank is voice-first, supports multilingual interviews, and is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
 ### Is there a ChatGPT app for user research?
 
-Yes. Frank AI Researcher is available as an app in ChatGPT. It covers user research interviews: ChatGPT drafts the study, Frank runs AI-moderated voice interviews with users you invite, and you read the transcripts and themes in the chat.
+Yes. Frank AI Researcher is available as an app in ChatGPT. It covers user research interviews: ChatGPT drafts the study, Frank runs voice interviews with users you invite, and you read the transcripts and themes in the chat.
 
 ### Can ChatGPT do user research on its own?
 
@@ -80,7 +80,7 @@ No. Frank does not run usability tests or show designs, prototypes, or images. I
 
 ### Does Frank recruit users to interview?
 
-No. Frank does not recruit participants. You invite your own users by link, email, in-app message, or website widget.
+No. Frank's participant recruitment is coming soon. You invite your own users by link, email, in-app message, or website widget.
 
 ### Can I interview users in other languages?
 

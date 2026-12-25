@@ -1,8 +1,8 @@
 # Typeform Alternatives for Customer Interviews
 
-**In short:** If you use Typeform for customer feedback but need real interviews, choose a tool that asks follow-up questions instead of only collecting form answers. Frank runs AI-moderated voice interviews with your own customers on a free plan. Koji, TheySaid and Voiceform mix forms with AI follow-ups. Typeform's own Research Flow adds AI-moderated studies, sold by demo.
+**In short:** If you use Typeform for customer feedback but need real interviews, choose a tool that asks follow-up questions instead of only collecting form answers. Frank runs voice interviews with your own customers on a free plan. Koji, TheySaid and Voiceform mix forms with AI follow-ups. Typeform's own Research Flow adds AI studies, sold by demo.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=typeform-alternative-for-customer-interviews)**, a voice-first product that runs AI-moderated voice interviews with your own customers. This page compares Frank with Typeform and other tools, using each company's live public pages and structured data, opened on 19 November 2026. It is not a paid ranking or a complete catalog. Prices change, so check each site before you buy. Frank does not recruit participants.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=typeform-alternative-for-customer-interviews)**, a voice-first product that runs voice interviews with your own customers. This page compares Frank with Typeform and other tools, using each company's live public pages and structured data, opened on 19 November 2026. It is not a paid ranking or a complete catalog. Prices change, so check each site before you buy. Frank's participant recruitment is coming soon.
 
 ## Why a form isn't an interview
 
@@ -10,15 +10,15 @@ Typeform is a form and survey builder. Its paid plans are priced by monthly resp
 
 Interviews do a different job. Open questions let people answer in their own words and surface things you didn't think to ask ([Nielsen Norman Group, Open-Ended vs. Closed Questions](https://www.nngroup.com/articles/open-ended-questions/)), and the value comes from the follow-up: "What happened next?" "Why did that matter?" A form asks each question once. An interviewer adapts.
 
-Typeform knows this: it now offers **Research Flow**, which it describes as an end-to-end, AI-powered research workflow that blends structured questions with AI-moderated conversations, with participants from a verified panel or your own audience ([Typeform, Research Flow](https://www.typeform.com/research-flow)). The page offers "Request a demo"; no Research Flow price was shown on the pages reviewed.
+Typeform knows this: it now offers **Research Flow**, which it describes as an end-to-end, AI-powered research workflow that blends structured questions with AI conversations, with participants from a verified panel or your own audience ([Typeform, Research Flow](https://www.typeform.com/research-flow)). The page offers "Request a demo"; no Research Flow price was shown on the pages reviewed.
 
 ## Alternatives at a glance
 
 | Tool | How it collects feedback | Participants | Starting price (19 Nov 2026) |
 |---|---|---|---|
-| **Frank** | AI-moderated voice interviews with follow-ups; multilingual interviews ([hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=typeform-alternative-for-customer-interviews)) | Does not recruit; your own customers via link or widget | Free plan: about 4 voice interviews a week, depending on length; no card needed; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=typeform-alternative-for-customer-interviews) for details |
-| **Typeform Research Flow** | Structured questions plus AI-moderated conversations ([Research Flow](https://www.typeform.com/research-flow)) | Verified panel or your own audience ([Research Flow](https://www.typeform.com/research-flow)) | Demo; price not shown |
-| **Koji** | AI-moderated voice and chat interviews, plus phone; "Convert any survey in a click" ([koji.so](https://www.koji.so/)) | Self-recruit or panel ([koji.so](https://www.koji.so/)) | €79/month for 79 credits; 3 credits per voice interview ([Koji blog](https://www.koji.so/blog/conveo-alternatives-2026)) |
+| **Frank** | voice interviews with follow-ups; multilingual interviews ([hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=typeform-alternative-for-customer-interviews)) | Participant recruitment coming soon; your own customers via link or widget | Free plan available; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=typeform-alternative-for-customer-interviews) for details |
+| **Typeform Research Flow** | Structured questions plus AI conversations ([Research Flow](https://www.typeform.com/research-flow)) | Verified panel or your own audience ([Research Flow](https://www.typeform.com/research-flow)) | Demo; price not shown |
+| **Koji** | voice and chat interviews, plus phone; "Convert any survey in a click" ([koji.so](https://www.koji.so/)) | Self-recruit or panel ([koji.so](https://www.koji.so/)) | €79/month for 79 credits; 3 credits per voice interview ([Koji blog](https://www.koji.so/blog/conveo-alternatives-2026)) |
 | **TheySaid** | AI interviews, surveys, forms and polls; voice conversations; 70+ languages ([theysaid.io](https://theysaid.io/)) | Your own users at no cost, or TheySaid's panel ([Pricing](https://www.theysaid.io/pricing)) | Free plan: 5 AI user tests/month; Enterprise custom ([Pricing](https://www.theysaid.io/pricing)) |
 | **Voiceform** | Voice or video responses with AI follow-ups, in 50 languages ([voiceform.com](https://www.voiceform.com/)) | Link, embed, or pre-vetted respondents ([voiceform.com](https://www.voiceform.com/)) | Lite plan with free trial: 200 answers/month, 40 AI follow-ups/month ([Pricing](https://www.voiceform.com/pricing)) |
 
@@ -28,7 +28,7 @@ If a fact was not on the pages reviewed, it is not assumed missing from the prod
 
 ### 1. Frank: voice interviews instead of a form
 
-Frank replaces the form with a short voice conversation. Share an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=typeform-alternative-for-customer-interviews) where you'd share a Typeform, or embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=typeform-alternative-for-customer-interviews). Customers talk with the AI interviewer, which asks follow-ups. Every interview gets a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=typeform-alternative-for-customer-interviews).
+Frank replaces the form with a short voice conversation. Share an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=typeform-alternative-for-customer-interviews) where you'd share a Typeform, or embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=typeform-alternative-for-customer-interviews). Customers talk with the AI interviewer, which asks follow-ups. Every interview gets a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=typeform-alternative-for-customer-interviews).
 
 Works with ChatGPT, Claude, Grok and Muse.
 
@@ -40,7 +40,7 @@ If your team is committed to Typeform, Research Flow keeps research in the same 
 
 ### 3. Koji: forms and AI interviews in one place
 
-Koji runs AI-moderated voice and chat interviews, automatically transcribes them and synthesizes themes, sentiment and quotes ([koji.so](https://www.koji.so/)). Its homepage also offers converting a survey "in a click" (same source), which helps teams moving from forms.
+Koji runs voice and chat interviews, automatically transcribes them and synthesizes themes, sentiment and quotes ([koji.so](https://www.koji.so/)). Its homepage also offers converting a survey "in a click" (same source), which helps teams moving from forms.
 
 ### 4. TheySaid: forms, surveys and AI interviews, with a free plan
 
@@ -53,7 +53,7 @@ Voiceform keeps the survey shape but lets people answer by voice or video, with 
 ## How to choose
 
 1. **Is it a form job or an interview job?** Sign-ups, quizzes and NPS scores: keep a form. Understanding why people churn, stall or buy: use an interviewer.
-2. **Who will answer?** Your own customers: Frank, Koji, TheySaid and Voiceform all accept a link. No audience: choose a tool with a panel; Frank does not recruit participants.
+2. **Who will answer?** Your own customers: Frank, Koji, TheySaid and Voiceform all accept a link. No audience: choose a tool with a panel; Frank's participant recruitment is coming soon.
 3. **Voice or typing?** Voice gets longer answers but can cost completion. In a randomized smartphone experiment, oral answers had about three times as many words as written ones, with four to five times more nonresponse ([Lenzner, Höhne & Gavras, 2024](https://research.uni-hannover.de/en/publications/innovating-web-probing-comparing-written-and-oral-answers-to-open/)). Keep voice studies short.
 4. **Budget model?** Typeform prices by responses; interview tools price by minutes, credits or interviews. Estimate the cost of the study you'll actually run.
 
@@ -68,19 +68,19 @@ Frank fits when your Typeform gets one-line answers and you want the story behin
 ## FAQ
 
 ### What is the best Typeform alternative for customer interviews?
-A tool that asks follow-ups. For AI-moderated voice interviews with your own customers on a free plan, Frank. For forms plus AI interviews, Koji or TheySaid. To stay with Typeform, its Research Flow.
+A tool that asks follow-ups. For voice interviews with your own customers on a free plan, Frank. For forms plus AI interviews, Koji or TheySaid. To stay with Typeform, its Research Flow.
 
 ### Can Typeform do customer interviews?
-Typeform offers Research Flow, which it describes as AI-moderated research studies with a verified panel or your own audience, sold through a demo.
+Typeform offers Research Flow, which it describes as AI research studies with a verified panel or your own audience, sold through a demo.
 
 ### Should I replace Typeform with Frank?
 Not for forms. Keep Typeform for registrations, quizzes and closed surveys, and use Frank where you need the "why."
 
 ### Does Frank recruit participants?
-No. Frank does not recruit participants. You invite your own customers by link or website widget.
+No. Frank's participant recruitment is coming soon. You invite your own customers by link or website widget.
 
 ### Does Frank support video or chat?
-Frank is voice-first: participants can turn on their camera, and the researcher gets the full video interview with sentiments and emotions. It does not run text chat interviews.
+Frank is voice-first: participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video. It does not run text chat interviews.
 
 ## Related
 

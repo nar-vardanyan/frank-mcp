@@ -2,7 +2,7 @@
 
 **In short:** Pick one decision the feedback should change, then choose a method that can change it. Use analytics or tickets to see what is happening, a short survey to count how many people feel a certain way, and interviews to learn why. An AI agent such as Claude or ChatGPT can help draft the questions and summarize answers, but it cannot invent your customers or replace your judgment. You invite people you already know, and you check the quotes before you act.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-get-customer-feedback)**, a voice-first product that runs AI-moderated voice interviews with your own customers and connects to AI agents through MCP. This guide names other approaches too, and the method works without our tool.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-get-customer-feedback)**, a voice-first product that runs voice interviews with your own customers and connects to AI agents through MCP. This guide names other approaches too, and the method works without our tool.
 
 ## Choose a method that can change the decision
 
@@ -12,16 +12,16 @@ Write one sentence: we will collect feedback from [who] to decide [what]. If a f
 |---|---|---|
 | See what is happening in the product | Analytics, tickets, or session data | These show what people did, not why |
 | Count how many people chose a category | A short survey | Surveys are typically more closed-ended than interviews ([Nielsen Norman Group, Should You Run a Survey?](https://www.nngroup.com/articles/should-you-run-a-survey/)) |
-| Understand why something happened | Interviews, including AI-moderated voice interviews | Open questions let people answer in their own words, and an interviewer can follow up ([Nielsen Norman Group, Open-Ended vs. Closed Questions](https://www.nngroup.com/articles/open-ended-questions/)) |
+| Understand why something happened | Interviews, including voice interviews | Open questions let people answer in their own words, and an interviewer can follow up ([Nielsen Norman Group, Open-Ended vs. Closed Questions](https://www.nngroup.com/articles/open-ended-questions/)) |
 
 For a fuller comparison, see [AI customer interviews vs surveys](ai-customer-interviews-vs-surveys.md). For SaaS teams, start with people who recently signed up, activated, or cancelled, because they can talk about a specific recent episode, not a general opinion ([Nielsen Norman Group, The Critical Incident Technique in UX](https://www.nngroup.com/articles/critical-incident-technique/)).
 
 ## A six-step way to collect it
 
 1. **Name the decision.** Tell yourself, or an AI agent, the one decision this feedback should change, such as why trial users do not activate or why people cancel.
-2. **Pick the method.** Use analytics for what is happening, a survey for a count, and interviews for why. AI-moderated voice interviews let people answer from a link, without a scheduled call. See [How to get user feedback without scheduling calls](user-feedback-without-scheduling-calls.md).
+2. **Pick the method.** Use analytics for what is happening, a survey for a count, and interviews for why. voice interviews let people answer from a link, without a scheduled call. See [How to get user feedback without scheduling calls](user-feedback-without-scheduling-calls.md).
 3. **Draft 6 to 8 open questions about recent behavior.** Ask "Tell me about the last time you…" rather than "Would you use…?" or "How much would you pay…?" A starting list is in [Customer interview questions template](customer-interview-questions-template.md).
-4. **Invite your own customers.** Share an interview link, a survey, or a website widget with people who recently did the thing you are studying. Frank does not recruit participants, and neither should you expect an AI agent to find them.
+4. **Invite your own customers.** Share an interview link, a survey, or a website widget with people who recently did the thing you are studying. Frank's participant recruitment is coming soon, and neither should you expect an AI agent to find them.
 5. **Read every answer and group themes.** If an AI agent drafts the readout, ask for one exact quote per theme, then open a few full transcripts and check the quote is real and in context.
 6. **Decide, then stop or tighten.** Write a one-page readout: what you heard, what you will do, and what you will not. Stop when new conversations stop adding themes, or run a tighter follow-up.
 
@@ -39,7 +39,7 @@ An AI agent such as Claude or ChatGPT can help with planning and analysis. On it
 
 A starting prompt, once Frank is connected:
 
-> Use Frank to create a draft study, and do not publish it. I want feedback from customers who signed up in the last 30 days so I can decide what to fix in onboarding. Keep the interview under 10 minutes. Write 6 to 8 open questions about recent events. Wait for me to review the guide. I will share the interviewer link myself. Frank does not recruit participants.
+> Use Frank to create a draft study, and do not publish it. I want feedback from customers who signed up in the last 30 days so I can decide what to fix in onboarding. Keep the interview under 10 minutes. Write 6 to 8 open questions about recent events. Wait for me to review the guide. I will share the interviewer link myself. Frank's participant recruitment is coming soon.
 
 Works with ChatGPT, Claude, Grok and Muse. Setup: [Frank MCP connector docs](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-get-customer-feedback). Server URL: `https://api.hifrank.ai/mcp` (OAuth, no API key). In Frank, a study created through MCP stays a draft until you approve publishing.
 
@@ -51,11 +51,11 @@ Interview counts are not a measure of how many customers feel a certain way. Use
 
 ## When Frank is a fit
 
-Frank AI Researcher runs AI-moderated voice interviews with your own customers. Participants join from a [shareable interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-get-customer-feedback) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-get-customer-feedback), so they do not have to book a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-get-customer-feedback). Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher runs voice interviews with your own customers. Participants join from a [shareable interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-get-customer-feedback) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-get-customer-feedback), so they do not have to book a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-get-customer-feedback). Works with ChatGPT, Claude, Grok and Muse.
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-get-customer-feedback) for details.
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-get-customer-feedback) for details.
 
-Frank fits when you want consistent voice conversations with customers you can already reach. It is a weaker fit if you need a recruited panel, a live screen-share, or a relationship conversation you should hold yourself. Frank does not recruit participants.
+Frank fits when you want consistent voice conversations with customers you can already reach. It is a weaker fit if you need a recruited panel, a live screen-share, or a relationship conversation you should hold yourself. Frank's participant recruitment is coming soon.
 
 **[Connect Frank with MCP](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-get-customer-feedback)** · [Product site](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-get-customer-feedback)
 
@@ -71,7 +71,7 @@ Not on their own. They can help you plan questions and summarize answers you giv
 
 ### Does Frank find customers for me?
 
-No. Frank does not recruit participants. You invite people from your own product or email list.
+No. Frank's participant recruitment is coming soon. You invite people from your own product or email list.
 
 ### How do I get customer feedback for a SaaS product?
 

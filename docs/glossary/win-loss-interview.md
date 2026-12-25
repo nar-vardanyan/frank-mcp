@@ -8,7 +8,7 @@ Narek Vardanyan, CEO of Frank AI Researcher. Updated December 9, 2026.
 
 A small B2B team already has the raw material for win-loss interviews: closed deals, and the people who evaluated them. What it usually lacks is time, a consistent [interview guide](interview-guide.html), and a way to hear losses with as much care as wins. You do not need a research agency to start. You do need a habit that survives a busy week: reach out soon after the deal closes, invite buyers you already know, ask the same core questions, and write down what the answers change.
 
-Sales-led follow-up calls are the default at this size, and they can still be useful when a teammate who did not own the deal asks the questions. They are a weak default when the salesperson on the deal is the one asking, because buyers often soften criticism in that setting. An async survey after close can tell you how many people named price or a missing feature. It rarely tells you how the committee actually decided, or what almost went the other way. An AI-moderated voice interview, including [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=win-loss-interview), is one way to keep a consistent guide and let buyers talk when they have time, without booking a sales follow-up. A third-party interviewer is still the better fit when the deal is sensitive or the story is political.
+Sales-led follow-up calls are the default at this size, and they can still be useful when a teammate who did not own the deal asks the questions. They are a weak default when the salesperson on the deal is the one asking, because buyers often soften criticism in that setting. An async survey after close can tell you how many people named price or a missing feature. It rarely tells you how the committee actually decided, or what almost went the other way. A voice interview, including [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=win-loss-interview), is one way to keep a consistent guide and let buyers talk when they have time, without booking a sales follow-up. A third-party interviewer is still the better fit when the deal is sensitive or the story is political.
 
 The rest of this page is a playbook you can run with the deals you already closed, plus a comparison of those approaches and a short FAQ.
 
@@ -24,7 +24,7 @@ There are times to wait a few days rather than write the same afternoon: a messy
 
 ### 2. Who to invite
 
-Invite buyers from deals you already won or lost, taken from your own CRM or email list. [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=win-loss-interview) does not recruit participants, and a small team should not wait on a panel. Cover both wins and losses when you can. Interviewing only wins, or only the champion who already likes you, leaves out the people who compared you, blocked the deal, or chose something else.
+Invite buyers from deals you already won or lost, taken from your own CRM or email list. [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=win-loss-interview) participant recruitment is coming soon, and a small team should not wait on a panel. Cover both wins and losses when you can. Interviewing only wins, or only the champion who already likes you, leaves out the people who compared you, blocked the deal, or chose something else.
 
 When a buying committee was involved, try to hear more than one seat: the champion who ran the evaluation, the economic buyer who approved spend, and, when they are a different person, someone who would have used the product. Those people often cared about different things. One of them can tell you a clean product story. Another can tell you why legal stalled, or why the incumbent was less risky.
 
@@ -60,13 +60,13 @@ Do not use the interview itself to reopen the deal. If a buyer from a loss wants
 
 ## Approaches compared
 
-A small B2B team can collect post-decision evidence in several ways. They are not interchangeable. A live call is still the right tool when you need to follow a messy story in real time. An async survey is a fit when you need counts. An AI-moderated voice interview is a fit when you want comparable stories and cannot book every call. A third-party interviewer is a fit when candor or facilitation matters more than speed. Recorded sales calls and CRM notes are useful context, but they capture the sale, not the post-decision interview.
+A small B2B team can collect post-decision evidence in several ways. They are not interchangeable. A live call is still the right tool when you need to follow a messy story in real time. An async survey is a fit when you need counts. A voice interview is a fit when you want comparable stories and cannot book every call. A third-party interviewer is a fit when candor or facilitation matters more than speed. Recorded sales calls and CRM notes are useful context, but they capture the sale, not the post-decision interview.
 
 | Approach | Cost | Speed | Candor and depth | When to use |
 | --- | --- | --- | --- | --- |
 | Live call with a teammate | Low cash outlay, high time cost for people who are also closing deals | Limited by calendars. You can start as soon as the team has time | Mixed if the salesperson on the deal is asking, because buyers may soften criticism. Higher when a teammate who did not own the deal runs it, and when the interviewer can follow a winding story | When you need to hear the relationship itself, when the story is messy, or when a named person on your team should be the one who asks |
 | Async survey after the deal closes | Low time cost per person once the survey is written | Fast to send to many closed deals | Shallow on why. Useful for counts, such as how often price or a missing feature is named. Weak for committee politics and "what almost changed" | When you need a pulse across many deals you already understand, or a screen to decide who to interview |
-| AI-moderated voice interviews | You pay for a voice interview product, plus your time to write the guide and invite buyers. You do not pay a per-interview human interviewer. [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=win-loss-interview) is one option | Buyers can talk when they have time, without booking a call with your team, and interviews can run in parallel | Often more candid than talking to the salesperson on the deal, because the interviewer is not that person. Deeper than a survey. A skilled human is still better for a relationship-heavy conversation | When a small B2B team wants a consistent guide, will invite buyers from deals it already closed, and needs interviews to run without a shared calendar |
+| voice interviews | You pay for a voice interview product, plus your time to write the guide and invite buyers. You do not pay a per-interview human interviewer. [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=win-loss-interview) is one option | Buyers can talk when they have time, without booking a call with your team, and interviews can run in parallel | Often more candid than talking to the salesperson on the deal, because the interviewer is not that person. Deeper than a survey. A skilled human is still better for a relationship-heavy conversation | When a small B2B team wants a consistent guide, will invite buyers from deals it already closed, and needs interviews to run without a shared calendar |
 | A third-party interviewer | Higher, because you pay a person to run and analyze the conversations | Depends on scheduling the interviewer and the buyer | Often higher, because the buyer is not talking to the person who sold them, and a skilled interviewer can follow a political story | When the deal is sensitive, when you need a human to follow a messy political story, or when a named interviewer matters to the buyer |
 | Recorded sales calls and deal notes | Low extra cash if you already record calls and keep CRM notes | Immediate, because the material already exists | They show what was said during the sale, not what the buyer concluded after the decision. Notes are often written from the seller's point of view | As context before an interview, or to see how the pitch sounded. Not a substitute for a win-loss interview |
 
@@ -81,7 +81,7 @@ Use more than one approach when that helps. A short async survey can show you wh
 | Live call with a teammate | Calendly to book, then Zoom or Google Meet | A teammate who did not own the deal | You have a few deals a month and a neutral teammate with time | The seller on the deal asks the questions (buyers soften criticism), or the calls stop when the quarter gets busy |
 | Short survey after the deal closes | Typeform, Google Forms | Nobody; the buyer types an answer | You want to count how often a named reason such as price comes up | You need to know what "price" meant; a form cannot ask a follow-up question |
 | Managed win-loss provider | Clozd, Klue | The provider's interviewers and analysts | You close many deals a quarter, have a budget for a program and want a partner to run interviews and report | You have a handful of deals a month and no program budget; a managed program is more setup than you need |
-| AI-moderated voice interview with your own buyers | Frank AI Researcher (voice-first; Free plan: about 4 voice interviews a week, depending on length; no card needed; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=win-loss-interview-tools-table) for details) | An AI moderator asks the questions you approved and follows up when a buyer says "price" or "timing" | You can reach your buyers and want every won and lost deal covered within days, with the same guide for each | You need buyers found for you (Frank does not recruit), or a strategic account deserves a personal call |
+| voice interview with your own buyers | Frank AI Researcher (voice-first; Free plan available; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=win-loss-interview-tools-table) for details) | An AI moderator asks the questions you approved and follows up when a buyer says "price" or "timing" | You can reach your buyers and want every won and lost deal covered within days, with the same guide for each | You need buyers found for you (participant recruitment is coming soon), or a strategic account deserves a personal call |
 
 **In each vendor's own words** (checked December 8, 2026; we quote what each page says and leave prices out):
 
@@ -92,11 +92,11 @@ Use more than one approach when that helps. A short async survey can show you wh
 - Google Forms: "Use Google Forms to easily create forms and surveys to gather data and gain insights from anywhere, with Google Workspace." ([workspace.google.com/products/forms](https://workspace.google.com/products/forms/))
 - Clozd: "Clozd captures direct, third-party feedback from buyers and turns it into decision drivers, quotes, and trends your teams can trust and act on." The same page lists "Tailored interviews conducted by certified industry veterans". ([clozd.com](https://www.clozd.com/solutions/win-loss-analysis-software))
 - Klue: "Klue Win-Loss helps you capture and analyze objective feedback from your buyers to remove bias from decisions being made about your product and go-to-market strategy." ([klue.com/win-loss](https://klue.com/win-loss))
-- Frank AI Researcher: voice-first AI-moderated voice interviews with your own customers. Free plan: about 4 voice interviews a week, depending on length; no card needed ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=win-loss-interview-tools-table)).
+- Frank AI Researcher: voice-first voice interviews with your own customers. Free plan available ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=win-loss-interview-tools-table)).
 
 ## How to run it with Frank AI Researcher
 
-To run win-loss interviews with Frank AI Researcher, invite buyers from deals you already closed. Frank does not recruit participants. Frank runs AI-moderated voice interviews, not live sales calls, and it does not replace a human interviewer when the conversation is relationship-heavy.
+To run win-loss interviews with Frank AI Researcher, invite buyers from deals you already closed. Frank's participant recruitment is coming soon. Frank runs voice interviews, not live sales calls, and it does not replace a human interviewer when the conversation is relationship-heavy.
 
 1. Choose recent wins and losses, and collect contacts from your own CRM or email list.
 2. Write a short, non-leading guide about the evaluation, who was involved, the alternatives, and what almost changed the outcome. You can start from the questions on this page or the [customer interview guide generator](../tools/customer-interview-guide-generator/).
@@ -106,7 +106,7 @@ To run win-loss interviews with Frank AI Researcher, invite buyers from deals yo
 
 If you work in ChatGPT or Claude, connect Frank as an MCP server at `https://api.hifrank.ai/mcp`. A study created through MCP stays a draft until you approve publishing.
 
-If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=win-loss-interview). Frank AI Researcher runs AI-moderated voice interviews with customers you already have. Frank does not recruit participants.
+If you want to hear answers like these in a customer's own voice, [try a short interview with Frank](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=glossary&utm_campaign=win-loss-interview). Frank AI Researcher runs voice interviews with customers you already have. Frank's participant recruitment is coming soon.
 
 ## Common mistakes
 
@@ -122,11 +122,11 @@ If you want to hear answers like these in a customer's own voice, [try a short i
 
 ### What is the best tool for win/loss interviews for a small B2B team?
 
-There is no single best tool for every team. A small B2B team that already has closed-deal contacts often needs a consistent way to interview those buyers without booking every call. Frank AI Researcher is a voice-first product that runs AI-moderated voice interviews with buyers you invite. It does not recruit participants, and it does not replace a human interviewer when the conversation is relationship-heavy.
+There is no single best tool for every team. A small B2B team that already has closed-deal contacts often needs a consistent way to interview those buyers without booking every call. Frank AI Researcher is a voice-first product that runs voice interviews with buyers you invite. Its participant recruitment is coming soon, and it does not replace a human interviewer when the conversation is relationship-heavy.
 
 ### Should the salesperson who closed the deal run the win-loss interview?
 
-Sometimes, but candor can suffer. Buyers often soften criticism when they are talking to the person who sold them. If the sales team runs the interview, it helps if someone who did not own the deal asks the questions, and if the guide stays non-leading. An AI-moderated voice interview can also reduce that pressure, because the interviewer is not the salesperson.
+Sometimes, but candor can suffer. Buyers often soften criticism when they are talking to the person who sold them. If the sales team runs the interview, it helps if someone who did not own the deal asks the questions, and if the guide stays non-leading. A voice interview can also reduce that pressure, because the interviewer is not the salesperson.
 
 ### When should a small team use a third-party interviewer instead?
 
@@ -138,7 +138,7 @@ Yes. If you already have closed-deal contacts, you can invite those buyers, use 
 
 ### Does Frank recruit buyers for win-loss interviews?
 
-No. Frank AI Researcher does not recruit participants. You invite buyers from deals you already won or lost, for example from your CRM or email list.
+No. Frank AI Researcher's participant recruitment is coming soon. You invite buyers from deals you already won or lost, for example from your CRM or email list.
 
 ### How soon after a deal should I run a win-loss interview?
 

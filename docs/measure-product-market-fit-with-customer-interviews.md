@@ -1,8 +1,8 @@
 # How to Measure Product-Market Fit with Customer Interviews
 
-**In short:** A product-market fit survey can tell you whether people would miss your product. It usually cannot tell you why. Ask recent users the Sean Ellis question, then interview them about the benefit, the alternative, and what is missing. Use the score to see if you are close; use the interviews to decide what to protect or fix. You invite your own users. Frank does not recruit participants.
+**In short:** A product-market fit survey can tell you whether people would miss your product. It usually cannot tell you why. Ask recent users the Sean Ellis question, then interview them about the benefit, the alternative, and what is missing. Use the score to see if you are close; use the interviews to decide what to protect or fix. You invite your own users. Frank's participant recruitment is coming soon.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=measure-product-market-fit-with-customer-interviews)**, a voice-first product that runs AI-moderated voice interviews with your own customers and connects to AI agents through MCP. You can also run this as a form plus a few live calls. The method does not require our tool.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=measure-product-market-fit-with-customer-interviews)**, a voice-first product that runs voice interviews with your own customers and connects to AI agents through MCP. You can also run this as a form plus a few live calls. The method does not require our tool.
 
 ## What the score can and cannot tell you
 
@@ -43,7 +43,7 @@ Open questions let people answer in their own words ([Nielsen Norman Group, Open
 
 Connect Frank as an MCP server, then ask your assistant to draft a study and, later, to group transcripts by the Sean Ellis answer. In Frank, a study created through MCP stays a draft until you approve publishing.
 
-> Use Frank to create a draft study, and do not publish it. I want to interview recent users of [product] about product-market fit. Start with the Sean Ellis question (very disappointed, somewhat disappointed, or not disappointed), then ask about the main benefit, the last time it helped, the alternative, and what is missing. Keep the interview under 10 minutes. Wait for me to review the guide. I will share the interviewer link with users I already have. Frank does not recruit participants.
+> Use Frank to create a draft study, and do not publish it. I want to interview recent users of [product] about product-market fit. Start with the Sean Ellis question (very disappointed, somewhat disappointed, or not disappointed), then ask about the main benefit, the last time it helped, the alternative, and what is missing. Keep the interview under 10 minutes. Wait for me to review the guide. I will share the interviewer link with users I already have. Frank's participant recruitment is coming soon.
 
 After interviews come back:
 
@@ -53,11 +53,11 @@ Works with ChatGPT, Claude, Grok and Muse. Server URL: `https://api.hifrank.ai/m
 
 ## When Frank is a fit
 
-Frank AI Researcher runs AI-moderated voice interviews with your own customers. You can ask the Sean Ellis question in a voice conversation and follow up while the reason is still in the person's own words. Participants join from a [shareable interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=measure-product-market-fit-with-customer-interviews) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=measure-product-market-fit-with-customer-interviews). Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=measure-product-market-fit-with-customer-interviews). Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher runs voice interviews with your own customers. You can ask the Sean Ellis question in a voice conversation and follow up while the reason is still in the person's own words. Participants join from a [shareable interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=measure-product-market-fit-with-customer-interviews) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=measure-product-market-fit-with-customer-interviews). Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=measure-product-market-fit-with-customer-interviews). Works with ChatGPT, Claude, Grok and Muse.
 
-Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=measure-product-market-fit-with-customer-interviews) for details.
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=measure-product-market-fit-with-customer-interviews) for details.
 
-Frank fits when you already have users you can invite and you want the "why" behind a PMF score. It is a weaker fit if you have no users yet, or if you only need a form that counts the three answers. Frank does not calculate a product-market fit score for you; you count the closed answers and read the themes. Frank does not recruit participants.
+Frank fits when you already have users you can invite and you want the "why" behind a PMF score. It is a weaker fit if you have no users yet, or if you only need a form that counts the three answers. Frank does not calculate a product-market fit score for you; you count the closed answers and read the themes. Frank's participant recruitment is coming soon.
 
 **[Connect Frank with MCP](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=measure-product-market-fit-with-customer-interviews)** · [Product site](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=measure-product-market-fit-with-customer-interviews)
 

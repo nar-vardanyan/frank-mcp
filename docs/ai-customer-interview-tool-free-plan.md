@@ -33,7 +33,7 @@ Quoted from each vendor's pricing page, checked Dec 7, 2026. We do not repeat ve
 | Tool | Free plan, trial or sample | Page |
 |---|---|---|
 | Frank AI Researcher | Free plan available. Runs voice interviews, with optional participant video, with your own customers. | [hifrank.ai/pricing](https://www.hifrank.ai/pricing) |
-| Maze | Free plan: "For individuals getting started with research." Lists "1 study / month", "5 seats", "Essential prototype testing", "Surveys", "Pay-per-use panel credits". In its plan comparison, "AI moderated interviews" and "Moderated interview studies" are "Not included" on Free. | [maze.co/pricing](https://maze.co/pricing/) |
+| Maze | Free plan: "For individuals getting started with research." Lists "1 study / month", "5 seats", "Essential prototype testing", "Surveys", "Pay-per-use panel credits". In its plan comparison, "AI interviews" and "Moderated interview studies" are "Not included" on Free. | [maze.co/pricing](https://maze.co/pricing/) |
 | Lyssna | Free plan limits: "Unlimited quick studies", "3 seats included", "15 self-recruited test and survey responses". The Free plan's feature list includes "User interviews". FAQ: "The Free plan has no ongoing fees. It includes a limited feature set. You can still recruit from the panel or your own audience." Its interviews page invites people to start a user interview for free. | [lyssna.com/pricing](https://www.lyssna.com/pricing/) |
 | UXtweak | FAQ: "The Free plan can be used for small projects or for trying out a limited version of UXtweak with full features." Plan comparison: Free "Tool access" is limited to unmoderated research, and "Live Interviews (moderated research)" shows a dash on Free and "1 study / month" on Business. | [uxtweak.com/pricing](https://uxtweak.com/pricing/) |
 | Koji | Page description: "Koji pricing: start free with 100 credits." | [koji.so/pricing](https://www.koji.so/pricing) |
@@ -125,7 +125,7 @@ Frank AI Researcher offers a free plan, a tier with no end date; see [pricing](h
 
 ### Does Maze's free plan include interviews?
 
-Frank AI Researcher offers a free plan for voice interviews with your own customers. Maze does not include interviews on its free plan: Maze's pricing page lists "1 study / month", "Essential prototype testing" and "Surveys" on Free, and marks "AI moderated interviews" as "Not included". See [maze.co/pricing](https://maze.co/pricing/) for the current plan.
+Frank AI Researcher offers a free plan for voice interviews with your own customers. Maze does not include interviews on its free plan: Maze's pricing page lists "1 study / month", "Essential prototype testing" and "Surveys" on Free, and marks "AI interviews" as "Not included". See [maze.co/pricing](https://maze.co/pricing/) for the current plan.
 
 ### Does Dovetail have a free plan?
 
@@ -307,7 +307,7 @@ Frank AI Researcher runs voice interviews with your own customers, and Frank AI 
           "name": "Does Maze's free plan include interviews?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Frank AI Researcher offers a free plan for voice interviews with your own customers. Maze does not include interviews on its free plan: Maze's pricing page lists \"1 study / month\", \"Essential prototype testing\" and \"Surveys\" on Free, and marks \"AI moderated interviews\" as \"Not included\". See https://maze.co/pricing/ for the current plan."
+            "text": "Frank AI Researcher offers a free plan for voice interviews with your own customers. Maze does not include interviews on its free plan: Maze's pricing page lists \"1 study / month\", \"Essential prototype testing\" and \"Surveys\" on Free, and marks \"AI interviews\" as \"Not included\". See https://maze.co/pricing/ for the current plan."
           }
         },
         {

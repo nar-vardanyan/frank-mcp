@@ -1,10 +1,10 @@
 # MCP Server for Customer Interviews
 
-**Short answer:** Yes. Frank AI Researcher has a remote MCP server at `https://api.hifrank.ai/mcp` for AI-moderated voice interviews with your own customers. Add it as a custom connector in ChatGPT, Claude, Grok or Muse, sign in with OAuth, and your assistant can draft a study, publish it when you approve, and read transcripts. You send the invites. Frank does not recruit participants.
+**Short answer:** Yes. Frank AI Researcher has a remote MCP server at `https://api.hifrank.ai/mcp` for voice interviews with your own customers. Add it as a custom connector in ChatGPT, Claude, Grok or Muse, sign in with OAuth, and your assistant can draft a study, publish it when you approve, and read transcripts. You send the invites. Frank's participant recruitment is coming soon.
 
 **Last checked:** 2026-12-04.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews) (short name Frank), voice-first software that runs AI-moderated voice interviews with your own customers in 50+ interview languages. Frank is SOC 2 and GDPR compliant.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews) (short name Frank), voice-first software that runs voice interviews with your own customers in 50+ interview languages. Frank is SOC 2 Type II and GDPR compliant.
 
 Works with ChatGPT, Claude, Grok and Muse.
 
@@ -104,7 +104,7 @@ An MCP server for customer interviews lets an assistant create and read intervie
 
 ## When this is a poor fit
 
-- A recruited panel: Frank does not recruit participants, so you invite your own customers.
+- A recruited panel: Frank's participant recruitment is coming soon, so you invite your own customers.
 - Your client cannot do remote MCP with OAuth, or requires dynamic client registration.
 - You need a prototype test or a click test, not a voice interview.
 - You need an analytics server. This one runs and reads interviews.
@@ -137,11 +137,11 @@ No. New studies are drafts. Publishing uses the separate publish_research tool, 
 
 ### Is there an MCP server for user research?
 
-Frank's MCP server is for user research that takes the form of AI-moderated voice interviews with your own customers. You can create studies and read transcripts from a connected assistant. It does not recruit participants and it does not run prototype tests.
+Frank's MCP server is for user research that takes the form of voice interviews with your own customers. You can create studies and read transcripts from a connected assistant. Its participant recruitment is coming soon and it does not run prototype tests.
 
-### Is Frank SOC 2 and GDPR compliant?
+### Is Frank SOC 2 Type II and GDPR compliant?
 
-Yes. Frank is SOC 2 and GDPR compliant.
+Yes. Frank is SOC 2 Type II and GDPR compliant.
 
 ### Which languages can interviews run in?
 
@@ -222,15 +222,15 @@ Frank runs interviews in 50+ interview languages.
       "name": "Is there an MCP server for user research?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Frank's MCP server is for user research that takes the form of AI-moderated voice interviews with your own customers. You can create studies and read transcripts from a connected assistant. It does not recruit participants and it does not run prototype tests."
+        "text": "Frank's MCP server is for user research that takes the form of voice interviews with your own customers. You can create studies and read transcripts from a connected assistant. Its participant recruitment is coming soon and it does not run prototype tests."
       }
     },
     {
       "@type": "Question",
-      "name": "Is Frank SOC 2 and GDPR compliant?",
+      "name": "Is Frank SOC 2 Type II and GDPR compliant?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Frank is SOC 2 and GDPR compliant."
+        "text": "Yes. Frank is SOC 2 Type II and GDPR compliant."
       }
     },
     {

@@ -2,7 +2,7 @@
 
 **In short:** To run user interviews in multiple languages, write one core guide, adapt it (not just translate it) for each language with a native speaker, and let people answer in their own language. An AI interviewer can run the conversations in each language without a bilingual moderator, but a native speaker should still check the guide and key quotes.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages)**, a voice-first product that runs AI-moderated voice interviews with your own customers in 50+ languages. The method below works with human moderators or any AI interviewer; we note where Frank is one option. Frank does not recruit participants.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages)**, a voice-first product that runs voice interviews with your own customers in 50+ languages. The method below works with human moderators or any AI interviewer; we note where Frank is one option. Frank's participant recruitment is coming soon.
 
 ## Why language matters in interviews
 
@@ -12,7 +12,7 @@ Language is also only one layer. Jakob Nielsen describes three levels of interna
 
 ## Your options
 
-| | Bilingual human moderator | Human moderator plus interpreter | AI-moderated voice interviews |
+| | Bilingual human moderator | Human moderator plus interpreter | voice interviews |
 |---|---|---|---|
 | Who runs it | A researcher fluent in each language | You, with live interpretation | An AI interviewer in each language |
 | Scheduling | One call per person, per moderator | One call per person, plus the interpreter | None; people join when they choose ([Nielsen Norman Group](https://www.nngroup.com/articles/ai-interviewers/)) |
@@ -20,7 +20,7 @@ Language is also only one layer. Jakob Nielsen describes three levels of interna
 | Follow-ups | Best; a skilled moderator adapts in real time | Slower; each turn is relayed | Probes when answers are short or unclear, or when you told it to ([Nielsen Norman Group](https://www.nngroup.com/articles/ai-interviewers/)) |
 | Best for | Deep discovery in one or two key markets | A few interviews where you must be in the room | Consistent "why" conversations across many languages |
 
-Nielsen Norman Group lists multilingual interviews without translators as one of the cases where AI-moderated interviews work well, alongside structured product feedback ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)).
+Nielsen Norman Group lists multilingual interviews without translators as one of the cases where AI interviews work well, alongside structured product feedback ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)).
 
 ## Step by step
 
@@ -42,7 +42,7 @@ Take the interview in each language before you invite anyone. Listen for unnatur
 
 ### 5. Invite customers in their own language
 
-Write the invite in the participant's language and say plainly which language the interview will be in. Use channels you already have: customer email, in-app messages, or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages) on a localized page. Frank does not recruit participants, so you need customers you can already reach in each market. If you don't have them yet, use a local partner or a recruiting service first.
+Write the invite in the participant's language and say plainly which language the interview will be in. Use channels you already have: customer email, in-app messages, or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages) on a localized page. Frank's participant recruitment is coming soon, so you need customers you can already reach in each market. If you don't have them yet, use a local partner or a recruiting service first.
 
 ### 6. Analyze across languages, check quotes in the original
 
@@ -56,13 +56,13 @@ Read transcripts per market first, then compare. Group answers into themes acros
 - **Trusting a translated quote alone.** Check the original before you put it in a deck.
 - **Treating counts as market size.** Interviews explain why; use a survey to measure how many ([Nielsen Norman Group, Should You Run a Survey?](https://www.nngroup.com/articles/should-you-run-a-survey/)).
 
-## When AI-moderated interviews are a poor fit
+## When AI interviews are a poor fit
 
 Nielsen Norman Group found AI interviewers work best as a complement to human moderation, and they are a weaker fit for messy discovery, deep domain knowledge, or showing a workflow on screen ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)). In a market where the relationship matters a lot, such as a few large enterprise accounts, use a local human moderator.
 
 ## When Frank is a fit
 
-Frank runs AI-moderated voice interviews with your own customers and supports multilingual interviews, so one study can reach several markets without hiring a moderator for each. Participants join from a shareable [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages) or a website widget, so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages). Works with ChatGPT, Claude, Grok and Muse.
+Frank runs voice interviews with your own customers and supports multilingual interviews, so one study can reach several markets without hiring a moderator for each. Participants join from a shareable [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages) or a website widget, so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages). Works with ChatGPT, Claude, Grok and Muse.
 
 **[Run a multilingual study free at hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages)** · [AI voice interviewer](https://www.hifrank.ai/ai-voice-interviewer?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages) · [Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages)
 
@@ -72,7 +72,7 @@ Frank runs AI-moderated voice interviews with your own customers and supports mu
 Write one core guide, adapt it with a native speaker for each language, and let people answer in their own language. Use a bilingual moderator, an interpreter, or an AI interviewer that runs in each language.
 
 ### Can an AI interviewer run interviews in languages my team doesn't speak?
-Yes. Nielsen Norman Group lists multilingual interviews without translators as a good use of AI-moderated interviews. Have a native speaker review the guide and check the key quotes.
+Yes. Nielsen Norman Group lists multilingual interviews without translators as a good use of AI interviews. Have a native speaker review the guide and check the key quotes.
 
 ### How many languages does Frank support?
 Frank runs voice interviews in 50+ languages, so participants can answer in the language they use every day.
@@ -84,7 +84,7 @@ Translate to compare across markets, but check every quote you will act on in th
 Keep the core questions the same so you can compare. Whether that is one study or one per market depends on your tool; either way, read each market separately before merging themes.
 
 ### Does Frank find participants in each country?
-No. Frank does not recruit participants. You invite customers you already reach in each market.
+No. Frank's participant recruitment is coming soon. You invite customers you already reach in each market.
 
 ## Related
 

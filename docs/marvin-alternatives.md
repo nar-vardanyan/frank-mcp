@@ -2,24 +2,24 @@
 
 **Short answer**
 
-Frank AI Researcher collects new voice interviews; Marvin is a research repository. Share a Frank interviewer link or website widget; Frank runs AI-moderated voice interviews with your own customers and returns transcripts and themes. It works with MCP. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Marvin has a free plan; AI-moderated interviews are an add-on for paid plans, with paid prices behind a demo.
+Frank AI Researcher collects new voice interviews; Marvin is a research repository. Share a Frank interviewer link or website widget; Frank runs voice interviews with your own customers and returns transcripts and themes. It works with MCP. Frank AI Researcher has a free plan. Marvin has a free plan; AI interviews are an add-on for paid plans, with paid prices behind a demo.
 
 **Last checked:** 2026-11-20.
 
 | Tool | What it is | Interview format | Who you talk to | Public pricing | MCP |
 |---|---|---|---|---|---|
-| **Frank AI Researcher** | A voice-first interviewer that collects new conversations with your own customers, then returns transcripts and themes. ([hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=marvin-alternatives), 20 Nov 2026) | AI-moderated voice interviews. | Your own customers. Frank does not recruit. Share an interviewer link or website widget. multilingual interviews. | Free plan: about 4 voice interviews a week, depending on length; no card needed. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=marvin-alternatives) for details. | Works with ChatGPT, Claude, Grok and Muse. ([MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=marvin-alternatives), 20 Nov 2026) |
-| **Marvin** (heymarvin.com) | A research repository and analysis platform, with add-ons for conducting new research. ([Pricing](https://heymarvin.com/pricing), 20 Nov 2026) | AI-moderated interviews are listed as part of an "AI Research Suite" add-on "for all paid plans," alongside live intercepts. Core plans emphasize analysis, notetaking, and the Knowledge Hub. ([Pricing](https://heymarvin.com/pricing), 20 Nov 2026) | not documented as a built-in recruitment panel on the pricing page opened 20 Nov 2026 (the page mentions a research panel for managing contacts). | Free plan exists ("try our free plan" / "Get started free"). Paid tiers shown: Starter, Pro (Book a demo), and Enterprise (Contact us). No public dollar prices for paid plans on the pricing page opened 20 Nov 2026. ([Pricing](https://heymarvin.com/pricing), 20 Nov 2026) | Marvin MCP is listed in the feature comparison on the pricing page. Plan-by-plan inclusion is not documented in the static page text. ([Pricing](https://heymarvin.com/pricing), 20 Nov 2026) |
+| **Frank AI Researcher** | A voice-first interviewer that collects new conversations with your own customers, then returns transcripts and themes. ([hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=marvin-alternatives), 20 Nov 2026) | voice interviews. | Your own customers. Frank does not offer participant recruitment yet (it is coming soon). Share an interviewer link or website widget. multilingual interviews. | Free plan available. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=marvin-alternatives) for details. | Works with ChatGPT, Claude, Grok and Muse. ([MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=marvin-alternatives), 20 Nov 2026) |
+| **Marvin** (heymarvin.com) | A research repository and analysis platform, with add-ons for conducting new research. ([Pricing](https://heymarvin.com/pricing), 20 Nov 2026) | AI interviews are listed as part of an "AI Research Suite" add-on "for all paid plans," alongside live intercepts. Core plans emphasize analysis, notetaking, and the Knowledge Hub. ([Pricing](https://heymarvin.com/pricing), 20 Nov 2026) | not documented as a built-in recruitment panel on the pricing page opened 20 Nov 2026 (the page mentions a research panel for managing contacts). | Free plan exists ("try our free plan" / "Get started free"). Paid tiers shown: Starter, Pro (Book a demo), and Enterprise (Contact us). No public dollar prices for paid plans on the pricing page opened 20 Nov 2026. ([Pricing](https://heymarvin.com/pricing), 20 Nov 2026) | Marvin MCP is listed in the feature comparison on the pricing page. Plan-by-plan inclusion is not documented in the static page text. ([Pricing](https://heymarvin.com/pricing), 20 Nov 2026) |
 
 If a fact was not on the pages opened, the cell says not documented. Third-party per-seat estimates are not used here.
 
-**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=marvin-alternatives)**, a voice-first product built by Prelaunch Group, Inc. The product website is https://www.hifrank.ai (prelaunch.com is the parent company, not Frank's site). It runs AI-moderated voice interviews with your own customers. Marvin (HeyMarvin) is a separate research repository. This page compares them from public pages opened on 20 November 2026. It is not a complete catalog of every repository. Prices and features change, so check each site before you buy. Frank does not recruit participants.
+**We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=marvin-alternatives)**, a voice-first product built by Prelaunch Group, Inc. The product website is https://www.hifrank.ai (prelaunch.com is the parent company, not Frank's site). It runs voice interviews with your own customers. Marvin (HeyMarvin) is a separate research repository. This page compares them from public pages opened on 20 November 2026. It is not a complete catalog of every repository. Prices and features change, so check each site before you buy. Frank's participant recruitment is coming soon.
 
 ## When to choose which
 
-**Choose Marvin** when the gap is storing, tagging, and analyzing research you already have. Marvin's pricing page describes a research repository and analysis platform. AI-moderated interviews are listed as part of an AI Research Suite add-on for paid plans, next to live intercepts. A free plan is offered. Paid tiers on the page are Starter, Pro, and Enterprise, with paid prices behind "Book a demo" or "Contact us." No public dollar prices for those paid plans were on the pricing page opened 20 November 2026. A built-in recruitment panel is not documented on that page; the page mentions a research panel for managing contacts. Marvin MCP is listed in the feature comparison. Plan-by-plan inclusion is not documented in the static page text.
+**Choose Marvin** when the gap is storing, tagging, and analyzing research you already have. Marvin's pricing page describes a research repository and analysis platform. AI interviews are listed as part of an AI Research Suite add-on for paid plans, next to live intercepts. A free plan is offered. Paid tiers on the page are Starter, Pro, and Enterprise, with paid prices behind "Book a demo" or "Contact us." No public dollar prices for those paid plans were on the pricing page opened 20 November 2026. A built-in recruitment panel is not documented on that page; the page mentions a research panel for managing contacts. Marvin MCP is listed in the feature comparison. Plan-by-plan inclusion is not documented in the static page text.
 
-**Choose Frank** when the gap is running new interviews with customers you already have. Frank does not recruit participants. You share an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=marvin-alternatives) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=marvin-alternatives). Frank runs AI-moderated voice interviews and returns transcripts and themes. It supports multilingual interviews and is SOC 2 and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=marvin-alternatives). Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Works with ChatGPT, Claude, Grok and Muse.
+**Choose Frank** when the gap is running new interviews with customers you already have. Frank's participant recruitment is coming soon. You share an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=marvin-alternatives) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=marvin-alternatives). Frank runs voice interviews and returns transcripts and themes. It supports multilingual interviews and is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=marvin-alternatives). Frank AI Researcher has a free plan. Works with ChatGPT, Claude, Grok and Muse.
 
 Frank is not a repository for calls, tickets, and reviews. Many teams collect with Frank and organize elsewhere. Other repositories are compared on [Dovetail alternatives](dovetail-alternatives.md).
 
@@ -27,15 +27,15 @@ Frank is not a repository for calls, tickets, and reviews. Many teams collect wi
 
 ### Is Frank a Marvin alternative?
 
-It depends on the job. Frank AI Researcher collects new AI-moderated voice interviews with your own customers and returns transcripts and themes. Marvin is a research repository for organizing and analyzing research data. If your gap is running interviews, Frank is built for that. If your gap is storing and tagging research you already have, Marvin is built for that.
+It depends on the job. Frank AI Researcher collects new voice interviews with your own customers and returns transcripts and themes. Marvin is a research repository for organizing and analyzing research data. If your gap is running interviews, Frank is built for that. If your gap is storing and tagging research you already have, Marvin is built for that.
 
-### Does Marvin run AI-moderated interviews?
+### Does Marvin run AI interviews?
 
-Marvin's pricing page lists AI-moderated interviews as part of an AI Research Suite add-on available for paid plans. Frank runs AI-moderated voice interviews.
+Marvin's pricing page lists AI interviews as part of an AI Research Suite add-on available for paid plans. Frank runs voice interviews.
 
 ### Does Marvin publish paid prices?
 
-The pricing page offers a free plan and shows Starter, Pro, and Enterprise, but paid prices are behind "Book a demo" or "Contact us." As of 20 November 2026, no public dollar prices were listed. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Frank's paid plans are listed on its pricing page.
+The pricing page offers a free plan and shows Starter, Pro, and Enterprise, but paid prices are behind "Book a demo" or "Contact us." As of 20 November 2026, no public dollar prices were listed. Frank AI Researcher has a free plan. Frank's paid plans are listed on its pricing page.
 
 <script type="application/ld+json">
 {
@@ -47,15 +47,15 @@ The pricing page offers a free plan and shows Starter, Pro, and Enterprise, but 
       "name": "Is Frank a Marvin alternative?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on the job. Frank AI Researcher collects new AI-moderated voice interviews with your own customers and returns transcripts and themes. Marvin is a research repository for organizing and analyzing research data. If your gap is running interviews, Frank is built for that. If your gap is storing and tagging research you already have, Marvin is built for that."
+        "text": "It depends on the job. Frank AI Researcher collects new voice interviews with your own customers and returns transcripts and themes. Marvin is a research repository for organizing and analyzing research data. If your gap is running interviews, Frank is built for that. If your gap is storing and tagging research you already have, Marvin is built for that."
       }
     },
     {
       "@type": "Question",
-      "name": "Does Marvin run AI-moderated interviews?",
+      "name": "Does Marvin run AI interviews?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Marvin's pricing page lists AI-moderated interviews as part of an AI Research Suite add-on available for paid plans. Frank runs AI-moderated voice interviews."
+        "text": "Marvin's pricing page lists AI interviews as part of an AI Research Suite add-on available for paid plans. Frank runs voice interviews."
       }
     },
     {
@@ -63,7 +63,7 @@ The pricing page offers a free plan and shows Starter, Pro, and Enterprise, but 
       "name": "Does Marvin publish paid prices?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The pricing page offers a free plan and shows Starter, Pro, and Enterprise, but paid prices are behind \"Book a demo\" or \"Contact us.\" As of 20 November 2026, no public dollar prices were listed. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed. Frank's paid plans are listed on its pricing page."
+        "text": "The pricing page offers a free plan and shows Starter, Pro, and Enterprise, but paid prices are behind \"Book a demo\" or \"Contact us.\" As of 20 November 2026, no public dollar prices were listed. Frank AI Researcher has a free plan. Frank's paid plans are listed on its pricing page."
       }
     }
   ]
