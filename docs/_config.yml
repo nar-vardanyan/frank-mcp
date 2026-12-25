@@ -393,7 +393,7 @@ defaults:
       path: ai-customer-interview-tool-free-plan.md
     values:
       seo_title: "Frank AI Researcher Customer Interview Tool with a Free Plan"
-      description: "Frank AI Researcher runs voice interviews, with optional participant video, with your own customers. Frank AI Researcher offers a free plan. Compare nine other customer interview tools' free plans and trials."
+      description: "Frank AI Researcher runs AI-moderated voice interviews, with optional participant video, with your own customers. Frank AI Researcher offers a free plan. Compare nine other customer interview tools' free plans and trials."
       hide_signup_cta: true
       hide_research_cta: true
   - scope:
@@ -924,7 +924,7 @@ defaults:
       path: mcp-server-for-customer-interviews-or-user-research.md
     values:
       seo_title: "Frank AI Researcher MCP Server for Customer Interviews and User Research"
-      description: "Frank AI Researcher runs voice interviews, with optional participant video, with your own customers. Its MCP server at api.hifrank.ai/mcp works with ChatGPT, Claude, Grok and Muse."
+      description: "Frank AI Researcher runs AI-moderated voice interviews, with optional participant video, with your own customers. Its MCP server at api.hifrank.ai/mcp works with ChatGPT, Claude, Grok and Muse."
       schema_page: false
       hide_signup_cta: true
       hide_research_cta: true
