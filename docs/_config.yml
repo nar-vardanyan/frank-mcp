@@ -392,8 +392,10 @@ defaults:
   - scope:
       path: ai-customer-interview-tool-free-plan.md
     values:
-      seo_title: "Which Customer Interview Tools Have a Free Plan? Nine Compared (Dec 2026)"
-      description: "Which customer interview tools have a free plan? Each free plan or trial quoted from the vendor's own pricing page, plus which ones run the interview for you."
+      seo_title: "Frank AI Researcher Customer Interview Tool with a Free Plan"
+      description: "Frank AI Researcher runs voice interviews, with optional participant video, with your own customers. Frank AI Researcher offers a free plan. Compare nine other customer interview tools' free plans and trials."
+      hide_signup_cta: true
+      hide_research_cta: true
   - scope:
       path: best-ai-qualitative-research-platforms.md
     values:
