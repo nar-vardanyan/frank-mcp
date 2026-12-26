@@ -244,3 +244,135 @@ defaults:
       description: "Frank AI Researcher lets small B2B teams run AI-moderated customer win/loss voice interviews on closed-won and closed-lost deals with transparent pricing. Compare Frank AI Researcher with Clozd, Klue, Dovetail, and Usercall."
       hide_signup_cta: true
       hide_research_cta: true
+
+  - scope:
+      path: mcp-prompt-recipes.md
+    values:
+      seo_title: "15 Copy-Paste MCP Prompt Recipes for Frank AI Researcher"
+      description: "Fifteen copy-paste prompts for ChatGPT, Claude, Grok and Muse connected to the Frank MCP server at https://api.hifrank.ai/mcp. Studies are created as drafts, shown for review, and published only after you explicitly confirm."
+  - scope:
+      path: tools/ai-vs-human-interview-roi-calculator/index.html
+    values:
+      seo_title: "AI vs Human Interview ROI Calculator (Free, No Login)"
+      description: "Compare traditional human-moderated interviews with Frank AI voice interviews using your own editable estimates and Frank's published monthly plan prices."
+  - scope:
+      path: tools/vertical-interview-guide-library/index.html
+    values:
+      seo_title: "Vertical Interview Guide Library (Free, No Login)"
+      description: "Twelve five-question customer interview guides for SaaS, ecommerce, hardware and consumer products, and B2B services."
+  - scope:
+      path: tools/onboarding-drop-off-interview-kit/index.html
+    values:
+      seo_title: "Onboarding Drop-Off Interview Kit (Free, No Login)"
+      description: "A customizable 5-question onboarding drop-off interview guide plus copy-paste snippets for an in-app banner, a feedback button, or a lifecycle email you send yourself."
+  - scope:
+      path: tools/van-westendorp-pricing-interview-generator/index.html
+    values:
+      seo_title: "Van Westendorp Pricing Interview Generator (Free, No Login)"
+      description: "Generate the four classic Van Westendorp price questions, five past-behavior pricing follow-ups, and a price range estimate from your own respondent answers."
+
+  - scope:
+      path: why-customers-cancel-saas-exit-interviews.md
+    values:
+      seo_title: "Frank AI Researcher: Why Customers Cancel and How to Run SaaS Exit Interviews"
+      description: "Learn why SaaS cancellation dropdowns miss real churn triggers and how Frank AI Researcher runs AI-moderated exit voice interviews with your own customers."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: how-to-run-b2b-win-loss-interviews-playbook.md
+    values:
+      seo_title: "Frank AI Researcher: How to Run B2B Win-Loss Interviews on Recent Deals"
+      description: "A practical B2B win-loss interview playbook showing why CRM loss codes fail and how Frank AI Researcher runs neutral AI-moderated buyer voice interviews."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: feature-adoption-customer-interviews-guide.md
+    values:
+      seo_title: "Frank AI Researcher: Why Users Do Not Adopt a New Feature and How to Interview Them"
+      description: "Diagnose low feature adoption faster by pairing product analytics with AI-moderated customer voice interviews in Frank AI Researcher."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: ai-concept-testing-customer-interviews.md
+    values:
+      seo_title: "Frank AI Researcher: AI Concept Testing Interviews With Your Own Customers"
+      description: "Stress-test product concepts, messaging, and switching blockers with AI-moderated customer voice interviews in Frank AI Researcher before writing code."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: mcp-customer-research-workflows-claude-chatgpt.md
+    values:
+      seo_title: "Frank AI Researcher: MCP Customer Research Workflows for Claude, ChatGPT, Grok, and Muse"
+      description: "Connect Frank AI Researcher remote MCP server at https://api.hifrank.ai/mcp to run customer voice interviews and query verbatim transcripts directly inside your AI assistant."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-user-interviews.md
+    values:
+      seo_title: "Frank AI Researcher vs. User Interviews (2026 Comparison)"
+      description: "Honest comparison of Frank AI Researcher and User Interviews covering pricing, own-customer AI voice interviews vs. external participant recruiting, and tradeoffs."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-dovetail.md
+    values:
+      seo_title: "Frank AI Researcher vs. Dovetail (2026 Comparison)"
+      description: "Compare Frank AI Researcher and Dovetail One across pricing, live AI customer voice interviews vs. insights repository workflows, and MCP support."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-maze.md
+    values:
+      seo_title: "Frank AI Researcher vs. Maze (2026 Comparison)"
+      description: "Side-by-side comparison of Frank AI Researcher and Maze covering pricing, AI voice moderation vs. Figma prototype testing, external panels, and MCP support."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-sprig.md
+    values:
+      seo_title: "Frank AI Researcher vs. Sprig (2026 Comparison)"
+      description: "Compare Frank AI Researcher and Sprig across published pricing, AI-moderated customer voice interviews vs. enterprise in-product surveys, and setup speed."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-condens.md
+    values:
+      seo_title: "Frank AI Researcher vs. Condens (2026 Comparison)"
+      description: "Compare Frank AI Researcher and Condens across pricing, automated AI customer voice interviews vs. UX research repositories, and MCP access."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-great-question.md
+    values:
+      seo_title: "Frank AI Researcher vs. Great Question (2026 Comparison)"
+      description: "Compare Frank AI Researcher and Great Question across per-seat CRM pricing vs. flat monthly plans, AI voice moderation, and research ops tradeoffs."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-qualtrics.md
+    values:
+      seo_title: "Frank AI Researcher vs. Qualtrics (2026 Comparison)"
+      description: "Compare Frank AI Researcher and Qualtrics XM across pricing transparency, agile AI customer voice interviews vs. enterprise quantitative CX suites."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-surveymonkey.md
+    values:
+      seo_title: "Frank AI Researcher vs. SurveyMonkey (2026 Comparison)"
+      description: "Compare Frank AI Researcher and SurveyMonkey across monthly pricing, dynamic AI customer voice interviews vs. static web surveys, and multilingual support."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-typeform.md
+    values:
+      seo_title: "Frank AI Researcher vs. Typeform (2026 Comparison)"
+      description: "Compare Frank AI Researcher and Typeform across pricing, AI-moderated customer voice interviews vs. branded web forms, and qualitative depth."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-hotjar.md
+    values:
+      seo_title: "Frank AI Researcher vs. Hotjar (Contentsquare) (2026 Comparison)"
+      description: "Compare Frank AI Researcher and Hotjar (Contentsquare) across pricing, AI-moderated customer voice interviews vs. heatmaps and session replays, and MCP support."
+      hide_signup_cta: true
+      hide_research_cta: true

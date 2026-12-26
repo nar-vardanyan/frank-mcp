@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI vs Human Interview ROI Calculator (Free, No Login) | Frank AI Researcher</title>
+<meta name="description" content="Compare the cost and hours of traditional human-moderated interviews with Frank AI voice interviews using your own editable estimates. Free, runs in your browser, nothing is sent to a server.">
+<link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/tools/ai-vs-human-interview-roi-calculator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Frank AI Researcher docs">
+<meta property="og:title" content="AI vs Human Interview ROI Calculator (Free, No Login)">
+<meta property="og:description" content="Compare the cost and hours of traditional human-moderated interviews with Frank AI voice interviews using your own editable estimates. Free, runs in your browser, nothing is sent to a server.">
+<meta property="og:url" content="https://nar-vardanyan.github.io/frank-mcp/tools/ai-vs-human-interview-roi-calculator/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "WebApplication",
+        "SoftwareApplication"
+      ],
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/ai-vs-human-interview-roi-calculator/#app",
+      "name": "AI vs Human Interview ROI Calculator",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/tools/ai-vs-human-interview-roi-calculator/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires JavaScript.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Compare the cost and hours of traditional human-moderated interviews with Frank AI voice interviews using your own editable estimates. Free, runs in your browser, nothing is sent to a server.",
+      "featureList": [
+        "Editable team estimates, no built-in benchmarks",
+        "Traditional vs Frank monthly cost and hours",
+        "Side-by-side cost bars",
+        "Copy breakdown summary",
+        "Copy prompt for ChatGPT or Claude with Frank MCP"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.hifrank.ai/#organization",
+        "name": "Frank",
+        "url": "https://www.hifrank.ai"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/ai-vs-human-interview-roi-calculator/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Frank AI Researcher docs",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI vs Human Interview ROI Calculator",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/ai-vs-human-interview-roi-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/ai-vs-human-interview-roi-calculator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where do the numbers in this calculator come from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From you. Every traditional-research assumption (hourly rate, hours per interview, Frank setup and review hours, incentive) is an editable input. The values shown when the page opens are illustrative defaults only, so replace them with your own team estimates. The only fixed numbers are Frank's published monthly plan prices: Free $0, Starter $59, Growth $199, Business $375."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is the Frank total cost calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frank total cost = selected monthly plan price + (Frank setup hours per study + Frank review hours per interview x number of interviews) x your hourly rate + incentive per interview x number of interviews. Traditional total cost = number of interviews x traditional hours per interview x your hourly rate + incentive per interview x number of interviews."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the incentive differ between the two approaches?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The optional participant incentive is applied identically to both sides, so the comparison stays honest."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Frank recruit participants?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Participant recruitment is coming soon. Today you bring your own customers or participants, so any recruiting effort is yours in both approaches."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+
+  :root {
+    --bg: #f6f7f4;
+    --card: #ffffff;
+    --ink: #14201a;
+    --muted: #5b6760;
+    --line: #e1e5df;
+    --brand: #1f7a4d;
+    --brand-dark: #155c38;
+    --high-bg: #fdecea; --high-ink: #a3261a;
+    --med-bg: #fff4dc; --med-ink: #8a5a00;
+    --good-bg: #e4f5ea; --good-ink: #1b6b3f;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.55; }
+  a { color: var(--brand-dark); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 48px; }
+  header.hero { margin-bottom: 22px; }
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--brand-dark); background: var(--good-bg); border-radius: 999px; padding: 4px 10px; }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 12px 0 8px; }
+  h2 { font-size: 22px; margin: 0 0 10px; }
+  h3 { font-size: 17px; margin: 16px 0 6px; }
+  .lede { color: var(--muted); font-size: 17px; margin: 0; max-width: 680px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin-bottom: 18px; box-shadow: 0 1px 2px rgba(20, 32, 26, .04); }
+  label.lbl { display: block; font-weight: 600; margin-bottom: 6px; }
+  textarea { width: 100%; min-height: 150px; resize: vertical; font: inherit; padding: 12px 14px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); }
+  input[type=text], input[type=number], input[type=url], select { font: inherit; padding: 9px 11px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); width: 100%; }
+  input[type=range] { width: 100%; accent-color: var(--brand); }
+  textarea:focus, input:focus, select:focus, button:focus-visible { outline: 3px solid rgba(31, 122, 77, .35); outline-offset: 1px; }
+  .hint { color: var(--muted); font-size: 14px; margin: 6px 0 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .field { margin-bottom: 14px; }
+  .inline { display: flex; gap: 10px; align-items: center; }
+  .inline input[type=number] { max-width: 120px; }
+  button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid transparent; padding: 10px 16px; font-weight: 600; }
+  .btn-chip { background: #eef3ee; border-color: #d5dfd4; color: var(--ink); padding: 7px 12px; font-weight: 500; }
+  .btn-chip:hover { background: #e3ece2; }
+  .btn-chip[aria-pressed=true], .btn-chip[aria-selected=true] { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .btn-primary { background: var(--brand); color: #fff; font-size: 16px; padding: 11px 20px; }
+  .btn-primary:hover { background: var(--brand-dark); }
+  .btn-secondary { background: #fff; border-color: #c9d1c8; color: var(--ink); }
+  .btn-secondary:hover { background: #f1f4f0; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+  .status { min-height: 22px; font-size: 14px; color: var(--brand-dark); margin: 8px 0 0; }
+  .status.err { color: var(--high-ink); }
+  .results-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+  .metric { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: #fcfdfb; }
+  .metric .k { font-size: 13px; color: var(--muted); margin: 0; }
+  .metric .v { font-size: 24px; font-weight: 700; margin: 2px 0 0; }
+  .metric.frank { border-color: #9fd3b3; background: #f3faf5; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 13px; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .bars { margin-top: 14px; }
+  .bar-row { display: grid; grid-template-columns: 150px 1fr 110px; gap: 10px; align-items: center; margin: 8px 0; }
+  .bar-track { background: #eef1ec; border-radius: 8px; height: 26px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 8px; background: #8a9690; width: 0; transition: width .2s; }
+  .bar-fill.frank { background: var(--brand); }
+  .bar-val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  ol.guide { padding-left: 22px; }
+  ol.guide li { margin: 6px 0; }
+  .tpl { border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-top: 14px; }
+  .tpl-head { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: baseline; }
+  .tpl h3 { margin: 0; font-size: 19px; }
+  .pill { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 13px; font-weight: 600; background: var(--good-bg); color: var(--good-ink); }
+  pre.snippet { white-space: pre-wrap; word-break: break-word; background: #f3f5f2; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 13.5px; overflow-x: auto; }
+  code { background: #f1f3f0; border-radius: 4px; padding: 1px 5px; font-size: .92em; }
+  pre code { background: none; padding: 0; }
+  details { margin-top: 8px; }
+  summary { cursor: pointer; font-weight: 600; }
+  .note { background: #fff9ec; border-left: 4px solid #e0b04a; padding: 10px 12px; border-radius: 8px; margin: 12px 0 0; font-size: 15px; }
+  footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 18px; margin-top: 26px; }
+  footer p { margin: 6px 0; }
+  .hidden { display: none !important; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  @media (max-width: 640px) {
+    .grid2 { grid-template-columns: 1fr; }
+    .bar-row { grid-template-columns: 1fr; gap: 4px; }
+    .bar-val { text-align: left; }
+  }
+  @media (max-width: 560px) {
+    .card { padding: 16px; }
+    .actions button { width: 100%; }
+  }
+</style>
+<style>
+  .docs-summarize-ai { margin: 2rem 0 0; padding: 0.9rem 1rem; border: 1px solid #eaecef; border-radius: 6px; background: #f6f8fa; }
+  .docs-summarize-ai-label { margin: 0 0 0.5rem; font-weight: 600; }
+  .docs-summarize-ai-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+  .docs-summarize-ai-links li { margin: 0; }
+  .docs-summarize-ai-links a { display: inline-block; padding: 0.35rem 0.8rem; border: 1px solid #1f883d; border-radius: 6px; background: #fff; color: #1f883d; font-weight: 600; line-height: 1.25; text-decoration: none; }
+  .docs-summarize-ai-links a:hover, .docs-summarize-ai-links a:focus { background: #eaf5ec; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Free tool, no login, runs in your browser</span>
+    <h1>AI vs Human Interview ROI Calculator</h1>
+    <p class="lede">Compare traditional human-moderated interviews with Frank AI voice interviews using your own numbers. Every assumption is an editable input with an illustrative default. Nothing you type leaves this page.</p>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="inputs-title">
+      <h2 id="inputs-title">Your inputs</h2>
+      <p class="hint">Adjustable estimates. Edit every field to match your team. Defaults are illustrative starting points, not benchmarks.</p>
+      <div class="grid2" style="margin-top:14px;">
+        <div class="field">
+          <label class="lbl" for="n">Number of interviews per month</label>
+          <div class="inline">
+            <input type="range" id="n-range" min="1" max="200" step="1" value="20" aria-label="Number of interviews per month (slider)">
+            <input type="number" id="n" min="0" step="1" value="20" inputmode="numeric">
+          </div>
+        </div>
+        <div class="field">
+          <label class="lbl" for="plan">Frank plan (monthly price)</label>
+          <select id="plan">
+            <option value="0" selected>Free plan: $0/mo</option>
+            <option value="59">Starter: $59/mo</option>
+            <option value="199">Growth: $199/mo</option>
+            <option value="375">Business: $375/mo</option>
+          </select>
+          <p class="hint">Published monthly plan prices from hifrank.ai/pricing. Pick the plan you would use.</p>
+        </div>
+        <div class="field">
+          <label class="lbl" for="rate">Traditional researcher or PM hourly rate ($/hr)</label>
+          <input type="number" id="rate" min="0" step="1" value="100" inputmode="decimal">
+          <p class="hint">Editable team estimate. Default $100/hr is illustrative.</p>
+        </div>
+        <div class="field">
+          <label class="lbl" for="trad-hours">Traditional hours per interview</label>
+          <input type="number" id="trad-hours" min="0" step="0.05" value="2.5" inputmode="decimal">
+          <p class="hint">Editable team estimate: scheduling + live call + notes and synthesis. Default 2.5 hrs is illustrative.</p>
+        </div>
+        <div class="field">
+          <label class="lbl" for="setup">Frank setup hours per study</label>
+          <input type="number" id="setup" min="0" step="0.05" value="1" inputmode="decimal">
+          <p class="hint">Editable team estimate. Default 1.0 hr is illustrative.</p>
+        </div>
+        <div class="field">
+          <label class="lbl" for="review">Frank review hours per interview</label>
+          <input type="number" id="review" min="0" step="0.05" value="0.15" inputmode="decimal">
+          <p class="hint">Editable team estimate for reading transcripts and summaries. Default 0.15 hr is illustrative.</p>
+        </div>
+        <div class="field">
+          <label class="lbl" for="incentive">Optional participant incentive per interview ($)</label>
+          <input type="number" id="incentive" min="0" step="1" value="0" inputmode="decimal">
+          <p class="hint">Applied identically to both sides so the comparison stays honest.</p>
+        </div>
+      </div>
+      <p class="status" id="input-status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="card" aria-labelledby="results-title">
+      <h2 id="results-title">Results per month</h2>
+      <div class="results-grid">
+        <div class="metric"><p class="k">Traditional total cost</p><p class="v" id="out-trad-cost">$0</p></div>
+        <div class="metric frank"><p class="k">Frank total cost</p><p class="v" id="out-frank-cost">$0</p><p class="k">plan + your setup and review time + incentives</p></div>
+        <div class="metric"><p class="k">Estimated net savings</p><p class="v" id="out-savings">$0</p><p class="k" id="out-savings-pct">0%</p></div>
+        <div class="metric"><p class="k">Hours reclaimed</p><p class="v" id="out-hours">0</p></div>
+        <div class="metric"><p class="k">Cost per interview: traditional</p><p class="v" id="out-trad-cpi">$0</p></div>
+        <div class="metric frank"><p class="k">Cost per interview: Frank</p><p class="v" id="out-frank-cpi">$0</p></div>
+      </div>
+
+      <div class="bars" role="img" aria-labelledby="bars-caption" id="bars">
+        <div class="bar-row"><span>Traditional</span><div class="bar-track"><div class="bar-fill" id="bar-trad"></div></div><span class="bar-val" id="bar-trad-val">$0</span></div>
+        <div class="bar-row"><span>Frank</span><div class="bar-track"><div class="bar-fill frank" id="bar-frank"></div></div><span class="bar-val" id="bar-frank-val">$0</span></div>
+        <p class="hint" id="bars-caption">Side-by-side monthly cost. Bar lengths are proportional to the larger of the two totals.</p>
+      </div>
+
+      <h3>Transparent math</h3>
+      <div style="overflow-x:auto;">
+      <table id="math-table">
+        <thead><tr><th>Line</th><th class="num">Traditional</th><th class="num">Frank</th></tr></thead>
+        <tbody>
+          <tr><td>Team hours</td><td class="num" id="m-trad-hours"></td><td class="num" id="m-frank-hours"></td></tr>
+          <tr><td>Team time cost (hours x hourly rate)</td><td class="num" id="m-trad-time"></td><td class="num" id="m-frank-time"></td></tr>
+          <tr><td>Frank monthly plan price</td><td class="num">$0</td><td class="num" id="m-plan"></td></tr>
+          <tr><td>Participant incentives</td><td class="num" id="m-trad-inc"></td><td class="num" id="m-frank-inc"></td></tr>
+          <tr><td><b>Total cost</b></td><td class="num" id="m-trad-total"></td><td class="num" id="m-frank-total"></td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="hint">Traditional hours = interviews x traditional hours per interview. Frank hours = setup hours per study + review hours per interview x interviews. One study per month is assumed for the setup hours; change the setup field if you run more.</p>
+
+      <div class="actions">
+        <button type="button" class="btn-primary" id="copy-breakdown-btn">Copy Breakdown Summary</button>
+        <button type="button" class="btn-secondary" id="copy-prompt-btn">Copy Prompt for ChatGPT / Claude + Frank MCP</button>
+        <button type="button" class="btn-secondary" id="reset-btn">Reset to illustrative defaults</button>
+      </div>
+      <p class="status" id="copy-status" role="status" aria-live="polite"></p>
+      <details>
+        <summary>Show the breakdown and prompt text</summary>
+        <label class="lbl" for="breakdown-preview" style="margin-top:8px;">Breakdown summary</label>
+        <textarea id="breakdown-preview" readonly></textarea>
+        <label class="lbl" for="prompt-preview" style="margin-top:8px;">Prompt for ChatGPT / Claude + Frank MCP</label>
+        <textarea id="prompt-preview" readonly style="min-height: 260px;"></textarea>
+      </details>
+    </section>
+
+    <section class="card" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions about this calculator</h2>
+      <h3>Where do the numbers come from?</h3>
+      <p>From you. There are no built-in benchmarks. The defaults are illustrative, so edit them to match your team. The only fixed numbers are Frank's published monthly plan prices.</p>
+      <h3>Does Frank recruit participants?</h3>
+      <p>No. Participant recruitment is coming soon. Today you bring your own customers or participants.</p>
+      <h3>What kind of interviews does Frank run?</h3>
+      <p>Voice interviews, with optional participant video, in 50+ languages, with no interview length limit.</p>
+    </section>
+
+  </main>
+  <!-- Summarize with AI: ChatGPT, Claude, Perplexity, Grok. Static standalone page, so links are pre-encoded. -->
+  <aside class="docs-summarize-ai" aria-label="Summarize with AI">
+    <p class="docs-summarize-ai-label" id="docs-summarize-ai-label">Summarize with AI</p>
+    <ul class="docs-summarize-ai-links" aria-labelledby="docs-summarize-ai-label">
+      <li><a href="https://chatgpt.com/?q=Summarize%20the%20key%20takeaways%20from%20%22AI%20vs%20Human%20Interview%20ROI%20Calculator%20(Free%2C%20No%20Login)%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fai-vs-human-interview-roi-calculator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with ChatGPT">ChatGPT</a></li>
+      <li><a href="https://claude.ai/new?q=Summarize%20the%20key%20takeaways%20from%20%22AI%20vs%20Human%20Interview%20ROI%20Calculator%20(Free%2C%20No%20Login)%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fai-vs-human-interview-roi-calculator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Claude">Claude</a></li>
+      <li><a href="https://www.perplexity.ai/search?q=Summarize%20the%20key%20takeaways%20from%20%22AI%20vs%20Human%20Interview%20ROI%20Calculator%20(Free%2C%20No%20Login)%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fai-vs-human-interview-roi-calculator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Perplexity">Perplexity</a></li>
+      <li><a href="https://x.com/i/grok?text=Summarize%20the%20key%20takeaways%20from%20%22AI%20vs%20Human%20Interview%20ROI%20Calculator%20(Free%2C%20No%20Login)%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fai-vs-human-interview-roi-calculator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Grok">Grok</a></li>
+    </ul>
+  </aside>
+
+  <footer>
+    <p><b>Turn the guide into real interviews.</b> <a href="https://hifrank.ai" rel="noopener">Frank, the AI researcher by Prelaunch</a> runs voice interviews, with optional participant video, in 50+ languages, with no interview length limit. Free plan available. SOC 2 Type II and GDPR. Works with ChatGPT, Claude, Grok and Muse.</p>
+    <p>Participant recruitment is coming soon (today you bring your own customers or participants). Connect the Frank MCP server at <code>https://api.hifrank.ai/mcp</code>. Plans: Free $0/mo, Starter $59/mo, Growth $199/mo, Business $375/mo. See <a href="https://hifrank.ai/pricing" rel="noopener">pricing</a>.</p>
+    <p>Related free tools: <a href="https://nar-vardanyan.github.io/frank-mcp/tools/customer-interview-cost-calculator/">customer interview cost calculator</a>, <a href="https://nar-vardanyan.github.io/frank-mcp/tools/vertical-interview-guide-library/">vertical interview guide library</a> and <a href="https://nar-vardanyan.github.io/frank-mcp/tools/roast-my-interview-questions/">Roast My Interview Questions</a>.</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyText(text, label, statusEl) {
+    function done(ok) {
+      statusEl.textContent = ok ? label + " copied to your clipboard." : "Copy failed. Select the text and copy it by hand.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallbackCopy(text)); });
+    } else {
+      done(fallbackCopy(text));
+    }
+  }
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
+  var PLANS = { "0": "Free", "59": "Starter", "199": "Growth", "375": "Business" };
+  var DEFAULTS = { n: 20, plan: "0", rate: 100, trad: 2.5, setup: 1, review: 0.15, inc: 0 };
+  var ids = { n: "n", plan: "plan", rate: "rate", trad: "trad-hours", setup: "setup", review: "review", inc: "incentive" };
+  function $(id) { return document.getElementById(id); }
+  var status = $("input-status");
+  var copyStatus = $("copy-status");
+
+  function num(id, label, errors) {
+    var raw = String($(id).value).trim();
+    if (raw === "") return 0;
+    var v = Number(raw);
+    if (!isFinite(v) || v < 0) { errors.push(label + " must be zero or a positive number."); return 0; }
+    return v;
+  }
+  function money(v) {
+    var neg = v < 0;
+    var s = Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+    return (neg ? "-$" : "$") + s;
+  }
+  function hrs(v) { return (Math.round(v * 100) / 100).toLocaleString("en-US") + " hrs"; }
+
+  var last = null;
+  function calc() {
+    var errors = [];
+    var n = num("n", "Number of interviews", errors);
+    var rate = num("rate", "Hourly rate", errors);
+    var trad = num("trad-hours", "Traditional hours per interview", errors);
+    var setup = num("setup", "Frank setup hours", errors);
+    var review = num("review", "Frank review hours", errors);
+    var inc = num("incentive", "Incentive", errors);
+    var plan = Number($("plan").value) || 0;
+    status.textContent = errors.join(" ");
+    status.className = errors.length ? "status err" : "status";
+
+    var tradHours = n * trad;
+    var frankHours = setup + review * n;
+    var tradTime = tradHours * rate;
+    var frankTime = frankHours * rate;
+    var incTotal = inc * n;
+    var tradCost = tradTime + incTotal;
+    var frankCost = plan + frankTime + incTotal;
+    var savings = tradCost - frankCost;
+    var savingsPct = tradCost > 0 ? (savings / tradCost) * 100 : null;
+    var reclaimed = tradHours - frankHours;
+    var tradCpi = n > 0 ? tradCost / n : null;
+    var frankCpi = n > 0 ? frankCost / n : null;
+
+    $("out-trad-cost").textContent = money(tradCost);
+    $("out-frank-cost").textContent = money(frankCost);
+    $("out-savings").textContent = money(savings);
+    $("out-savings-pct").textContent = savingsPct === null ? "n/a (traditional cost is $0)" : (Math.round(savingsPct * 10) / 10) + "% of traditional cost";
+    $("out-hours").textContent = hrs(reclaimed);
+    $("out-trad-cpi").textContent = tradCpi === null ? "n/a" : money(tradCpi);
+    $("out-frank-cpi").textContent = frankCpi === null ? "n/a" : money(frankCpi);
+
+    var max = Math.max(tradCost, frankCost, 0);
+    $("bar-trad").style.width = (max > 0 ? (tradCost / max) * 100 : 0) + "%";
+    $("bar-frank").style.width = (max > 0 ? (frankCost / max) * 100 : 0) + "%";
+    $("bar-trad-val").textContent = money(tradCost);
+    $("bar-frank-val").textContent = money(frankCost);
+
+    $("m-trad-hours").textContent = hrs(tradHours);
+    $("m-frank-hours").textContent = hrs(frankHours);
+    $("m-trad-time").textContent = money(tradTime);
+    $("m-frank-time").textContent = money(frankTime);
+    $("m-plan").textContent = money(plan);
+    $("m-trad-inc").textContent = money(incTotal);
+    $("m-frank-inc").textContent = money(incTotal);
+    $("m-trad-total").textContent = money(tradCost);
+    $("m-frank-total").textContent = money(frankCost);
+
+    last = { n: n, rate: rate, trad: trad, setup: setup, review: review, inc: inc, plan: plan,
+      planName: PLANS[String(plan)] || "Custom", tradHours: tradHours, frankHours: frankHours,
+      tradTime: tradTime, frankTime: frankTime, incTotal: incTotal, tradCost: tradCost, frankCost: frankCost,
+      savings: savings, savingsPct: savingsPct, reclaimed: reclaimed, tradCpi: tradCpi, frankCpi: frankCpi };
+    $("breakdown-preview").value = breakdownText();
+    $("prompt-preview").value = promptText();
+    return last;
+  }
+
+  function breakdownText() {
+    var r = last;
+    var L = [];
+    L.push("AI vs Human Interview ROI Calculator: monthly breakdown");
+    L.push("Source: https://nar-vardanyan.github.io/frank-mcp/tools/ai-vs-human-interview-roi-calculator/");
+    L.push("");
+    L.push("Inputs (my own editable estimates):");
+    L.push("- Interviews per month: " + r.n);
+    L.push("- Frank plan: " + r.planName + " (" + money(r.plan) + "/mo)");
+    L.push("- Hourly rate: " + money(r.rate) + "/hr");
+    L.push("- Traditional hours per interview: " + r.trad);
+    L.push("- Frank setup hours per study: " + r.setup);
+    L.push("- Frank review hours per interview: " + r.review);
+    L.push("- Incentive per interview (both sides): " + money(r.inc));
+    L.push("");
+    L.push("Traditional: " + hrs(r.tradHours) + " x " + money(r.rate) + " + incentives " + money(r.incTotal) + " = " + money(r.tradCost));
+    L.push("Frank: plan " + money(r.plan) + " + " + hrs(r.frankHours) + " x " + money(r.rate) + " + incentives " + money(r.incTotal) + " = " + money(r.frankCost));
+    L.push("Estimated net savings: " + money(r.savings) + (r.savingsPct === null ? "" : " (" + (Math.round(r.savingsPct * 10) / 10) + "%)"));
+    L.push("Hours reclaimed: " + hrs(r.reclaimed));
+    L.push("Cost per interview: traditional " + (r.tradCpi === null ? "n/a" : money(r.tradCpi)) + ", Frank " + (r.frankCpi === null ? "n/a" : money(r.frankCpi)));
+    L.push("");
+    L.push("These figures use my own estimates, not benchmarks.");
+    return L.join("\n");
+  }
+
+  function promptText() {
+    var r = last;
+    return [
+      "Using the Frank AI Researcher MCP server (https://api.hifrank.ai/mcp), help me plan a customer interview study and review this cost comparison.",
+      "",
+      "My comparison (my own editable estimates, per month):",
+      "- Interviews: " + r.n,
+      "- Traditional total cost: " + money(r.tradCost) + " (" + hrs(r.tradHours) + ")",
+      "- Frank total cost on the " + r.planName + " plan: " + money(r.frankCost) + " (" + hrs(r.frankHours) + ")",
+      "- Estimated net savings: " + money(r.savings) + "; hours reclaimed: " + hrs(r.reclaimed),
+      "",
+      "1. Call ping only if you need to troubleshoot the Frank connection.",
+      "2. Call list_products to find the product this study is about.",
+      "3. Ask me for the research goal and who I can invite, then propose 5 open questions about recent past behavior.",
+      "4. Call create_research to create a DRAFT study with botTypes: [\"audio\"] and the agreed goals and questions.",
+      "5. Call get_research and show me the draft study plan and exact questions. Apply any changes I ask for with edit_research, then show me the draft again.",
+      "6. Stop and wait. Do not call publish_research until I explicitly say \"publish\".",
+      "7. Only after I say \"publish\", call publish_research and give me the interviewer link so I can share it with people I can already reach.",
+      "",
+      "If Frank is not connected, tell me how to add https://api.hifrank.ai/mcp and sign in."
+    ].join("\n");
+  }
+
+  ["n", "rate", "trad-hours", "setup", "review", "incentive", "plan"].forEach(function (id) {
+    $(id).addEventListener("input", function () {
+      if (id === "n") $("n-range").value = $("n").value;
+      calc();
+    });
+    $(id).addEventListener("change", calc);
+  });
+  $("n-range").addEventListener("input", function () { $("n").value = $("n-range").value; calc(); });
+  $("copy-breakdown-btn").addEventListener("click", function () { calc(); copyText(breakdownText(), "Breakdown summary", copyStatus); });
+  $("copy-prompt-btn").addEventListener("click", function () { calc(); copyText(promptText(), "Frank MCP prompt", copyStatus); });
+  $("reset-btn").addEventListener("click", function () {
+    $("n").value = DEFAULTS.n; $("n-range").value = DEFAULTS.n; $("plan").value = DEFAULTS.plan;
+    $("rate").value = DEFAULTS.rate; $("trad-hours").value = DEFAULTS.trad; $("setup").value = DEFAULTS.setup;
+    $("review").value = DEFAULTS.review; $("incentive").value = DEFAULTS.inc;
+    copyStatus.textContent = "";
+    calc();
+  });
+  window.RoiCalculator = { calc: calc, breakdownText: breakdownText, promptText: promptText };
+  calc();
+})();
+
+</script>
+</body>
+</html>

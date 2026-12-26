@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Van Westendorp Pricing Interview Generator (Free, No Login) | Frank AI Researcher</title>
+<meta name="description" content="Free generator for the four classic Van Westendorp Price Sensitivity Meter questions, five past-behavior pricing follow-up questions, and a transparent price range estimator from your own respondent answers.">
+<link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/tools/van-westendorp-pricing-interview-generator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Frank AI Researcher docs">
+<meta property="og:title" content="Van Westendorp Pricing Interview Generator (Free, No Login)">
+<meta property="og:description" content="Free generator for the four classic Van Westendorp Price Sensitivity Meter questions, five past-behavior pricing follow-up questions, and a transparent price range estimator from your own respondent answers.">
+<meta property="og:url" content="https://nar-vardanyan.github.io/frank-mcp/tools/van-westendorp-pricing-interview-generator/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "WebApplication",
+        "SoftwareApplication"
+      ],
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/van-westendorp-pricing-interview-generator/#app",
+      "name": "Van Westendorp Pricing Interview Generator",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/tools/van-westendorp-pricing-interview-generator/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires JavaScript.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Free generator for the four classic Van Westendorp Price Sensitivity Meter questions, five past-behavior pricing follow-up questions, and a transparent price range estimator from your own respondent answers.",
+      "featureList": [
+        "Four classic Van Westendorp questions tailored to your product",
+        "Five past-behavior pricing follow-ups",
+        "Price range estimator from your own respondent answers",
+        "Copy prompt for ChatGPT or Claude with Frank MCP"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.hifrank.ai/#organization",
+        "name": "Frank",
+        "url": "https://www.hifrank.ai"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/van-westendorp-pricing-interview-generator/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Frank AI Researcher docs",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Van Westendorp Pricing Interview Generator",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/van-westendorp-pricing-interview-generator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/van-westendorp-pricing-interview-generator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are the four Van Westendorp questions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Too cheap: at what price would it be so cheap that you would doubt its quality? Bargain: at what price would it be a bargain, a great buy for the money? Getting expensive: at what price would it start to seem expensive, so that you would have to think about buying it? Too expensive: at what price would it be so expensive that you would not consider buying it?"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why add past-behavior follow-up questions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The four classic questions ask about hypothetical prices. The five follow-up questions ask about real past purchases, comparisons, and budget decisions, so you hear what people actually did. Each follow-up scored 100/100 with no flags in the rule-based Roast My Interview Questions engine."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do the price range results come from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only from the respondent answers you enter. The estimator has no built-in benchmarks. It plots the four cumulative curves and reports where they cross."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Frank recruit participants?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Participant recruitment is coming soon. Today you bring your own customers or participants."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+
+  :root {
+    --bg: #f6f7f4;
+    --card: #ffffff;
+    --ink: #14201a;
+    --muted: #5b6760;
+    --line: #e1e5df;
+    --brand: #1f7a4d;
+    --brand-dark: #155c38;
+    --high-bg: #fdecea; --high-ink: #a3261a;
+    --med-bg: #fff4dc; --med-ink: #8a5a00;
+    --good-bg: #e4f5ea; --good-ink: #1b6b3f;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.55; }
+  a { color: var(--brand-dark); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 48px; }
+  header.hero { margin-bottom: 22px; }
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--brand-dark); background: var(--good-bg); border-radius: 999px; padding: 4px 10px; }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 12px 0 8px; }
+  h2 { font-size: 22px; margin: 0 0 10px; }
+  h3 { font-size: 17px; margin: 16px 0 6px; }
+  .lede { color: var(--muted); font-size: 17px; margin: 0; max-width: 680px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin-bottom: 18px; box-shadow: 0 1px 2px rgba(20, 32, 26, .04); }
+  label.lbl { display: block; font-weight: 600; margin-bottom: 6px; }
+  textarea { width: 100%; min-height: 150px; resize: vertical; font: inherit; padding: 12px 14px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); }
+  input[type=text], input[type=number], input[type=url], select { font: inherit; padding: 9px 11px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); width: 100%; }
+  input[type=range] { width: 100%; accent-color: var(--brand); }
+  textarea:focus, input:focus, select:focus, button:focus-visible { outline: 3px solid rgba(31, 122, 77, .35); outline-offset: 1px; }
+  .hint { color: var(--muted); font-size: 14px; margin: 6px 0 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .field { margin-bottom: 14px; }
+  .inline { display: flex; gap: 10px; align-items: center; }
+  .inline input[type=number] { max-width: 120px; }
+  button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid transparent; padding: 10px 16px; font-weight: 600; }
+  .btn-chip { background: #eef3ee; border-color: #d5dfd4; color: var(--ink); padding: 7px 12px; font-weight: 500; }
+  .btn-chip:hover { background: #e3ece2; }
+  .btn-chip[aria-pressed=true], .btn-chip[aria-selected=true] { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .btn-primary { background: var(--brand); color: #fff; font-size: 16px; padding: 11px 20px; }
+  .btn-primary:hover { background: var(--brand-dark); }
+  .btn-secondary { background: #fff; border-color: #c9d1c8; color: var(--ink); }
+  .btn-secondary:hover { background: #f1f4f0; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+  .status { min-height: 22px; font-size: 14px; color: var(--brand-dark); margin: 8px 0 0; }
+  .status.err { color: var(--high-ink); }
+  .results-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+  .metric { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: #fcfdfb; }
+  .metric .k { font-size: 13px; color: var(--muted); margin: 0; }
+  .metric .v { font-size: 24px; font-weight: 700; margin: 2px 0 0; }
+  .metric.frank { border-color: #9fd3b3; background: #f3faf5; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 13px; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .bars { margin-top: 14px; }
+  .bar-row { display: grid; grid-template-columns: 150px 1fr 110px; gap: 10px; align-items: center; margin: 8px 0; }
+  .bar-track { background: #eef1ec; border-radius: 8px; height: 26px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 8px; background: #8a9690; width: 0; transition: width .2s; }
+  .bar-fill.frank { background: var(--brand); }
+  .bar-val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  ol.guide { padding-left: 22px; }
+  ol.guide li { margin: 6px 0; }
+  .tpl { border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-top: 14px; }
+  .tpl-head { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: baseline; }
+  .tpl h3 { margin: 0; font-size: 19px; }
+  .pill { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 13px; font-weight: 600; background: var(--good-bg); color: var(--good-ink); }
+  pre.snippet { white-space: pre-wrap; word-break: break-word; background: #f3f5f2; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 13.5px; overflow-x: auto; }
+  code { background: #f1f3f0; border-radius: 4px; padding: 1px 5px; font-size: .92em; }
+  pre code { background: none; padding: 0; }
+  details { margin-top: 8px; }
+  summary { cursor: pointer; font-weight: 600; }
+  .note { background: #fff9ec; border-left: 4px solid #e0b04a; padding: 10px 12px; border-radius: 8px; margin: 12px 0 0; font-size: 15px; }
+  footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 18px; margin-top: 26px; }
+  footer p { margin: 6px 0; }
+  .hidden { display: none !important; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  @media (max-width: 640px) {
+    .grid2 { grid-template-columns: 1fr; }
+    .bar-row { grid-template-columns: 1fr; gap: 4px; }
+    .bar-val { text-align: left; }
+  }
+  @media (max-width: 560px) {
+    .card { padding: 16px; }
+    .actions button { width: 100%; }
+  }
+</style>
+<style>
+  .docs-summarize-ai { margin: 2rem 0 0; padding: 0.9rem 1rem; border: 1px solid #eaecef; border-radius: 6px; background: #f6f8fa; }
+  .docs-summarize-ai-label { margin: 0 0 0.5rem; font-weight: 600; }
+  .docs-summarize-ai-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+  .docs-summarize-ai-links li { margin: 0; }
+  .docs-summarize-ai-links a { display: inline-block; padding: 0.35rem 0.8rem; border: 1px solid #1f883d; border-radius: 6px; background: #fff; color: #1f883d; font-weight: 600; line-height: 1.25; text-decoration: none; }
+  .docs-summarize-ai-links a:hover, .docs-summarize-ai-links a:focus { background: #eaf5ec; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Free tool, no login, runs in your browser</span>
+    <h1>Van Westendorp Pricing Interview Generator</h1>
+    <p class="lede">Generate the four classic Van Westendorp Price Sensitivity Meter questions for your product, plus five follow-up questions about real past purchases. Then enter your own respondent answers to estimate the price range transparently. Nothing you type leaves this page.</p>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="setup-title">
+      <h2 id="setup-title">1. Your product</h2>
+      <div class="grid2">
+        <div class="field">
+          <label class="lbl" for="product">Product name</label>
+          <input type="text" id="product" placeholder="[Product Name]" maxlength="80" autocomplete="off">
+        </div>
+        <div class="field">
+          <label class="lbl" for="unit">Billing unit</label>
+          <input type="text" id="unit" placeholder="for example: per seat per month" maxlength="80" autocomplete="off">
+        </div>
+        <div class="field">
+          <label class="lbl" for="buyer">Target buyer</label>
+          <input type="text" id="buyer" placeholder="for example: operations managers at small agencies" maxlength="120" autocomplete="off">
+        </div>
+        <div class="field">
+          <label class="lbl" for="anchor">Current price anchor (optional)</label>
+          <input type="text" id="anchor" placeholder="for example: $29" maxlength="40" autocomplete="off">
+          <p class="hint">Shown for your reference only. It is not used in any calculation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="vw-title">
+      <h2 id="vw-title">2. The four classic Van Westendorp questions</h2>
+      <p class="hint">These are the standard Price Sensitivity Meter questions. They ask about hypothetical prices, which is how the method works. Use the follow-ups below to ground the conversation in real past behavior.</p>
+      <ol class="guide" id="vw-list"></ol>
+      <h3>Five past-behavior pricing follow-ups</h3>
+      <ol class="guide" id="followup-list"></ol>
+      <div class="actions">
+        <button type="button" class="btn-primary" id="copy-guide-btn">Copy Interview Guide</button>
+        <button type="button" class="btn-secondary" id="copy-prompt-btn">Copy ChatGPT / Claude + Frank MCP Prompt</button>
+      </div>
+      <p class="status" id="copy-status" role="status" aria-live="polite"></p>
+      <details>
+        <summary>Show the prompt text</summary>
+        <label class="sr-only" for="prompt-preview">Prompt text</label>
+        <textarea id="prompt-preview" readonly style="min-height: 280px; margin-top: 8px;"></textarea>
+      </details>
+    </section>
+
+    <section class="card" aria-labelledby="psm-title">
+      <h2 id="psm-title">3. Price Range Estimator (optional)</h2>
+      <p class="hint">Enter one respondent per line: too cheap, bargain, getting expensive, too expensive. Separate numbers with commas, tabs, or spaces. Results come only from the answers you enter.</p>
+      <label class="lbl" for="responses">Respondent answers</label>
+      <textarea id="responses" spellcheck="false" placeholder="10, 20, 35, 50&#10;12, 22, 30, 45"></textarea>
+      <div class="actions">
+        <button type="button" class="btn-primary" id="calc-btn">Estimate Price Range</button>
+        <button type="button" class="btn-secondary" id="example-btn">Load example rows (replace with your respondents)</button>
+        <button type="button" class="btn-secondary" id="clear-psm-btn">Clear</button>
+      </div>
+      <p class="status" id="psm-status" role="status" aria-live="polite"></p>
+      <div id="psm-results" class="hidden">
+        <div style="overflow-x:auto;">
+        <table id="psm-table">
+          <thead><tr><th>Point</th><th>Where the curves cross</th><th class="num">Price</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        </div>
+        <div id="psm-chart" style="margin-top:14px;"></div>
+        <p class="hint">Curves: Too cheap and Bargain are plotted as the share of respondents at or above each price. Getting expensive and Too expensive are plotted as the share at or below each price. Crossings are found by straight-line interpolation between neighboring prices.</p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions about this generator</h2>
+      <h3>Why add past-behavior follow-up questions?</h3>
+      <p>The four classic questions ask about hypothetical prices. The five follow-ups ask about real past purchases, comparisons, and budget decisions.</p>
+      <h3>Does Frank recruit participants?</h3>
+      <p>No. Participant recruitment is coming soon. Today you bring your own customers or participants.</p>
+    </section>
+
+  </main>
+  <!-- Summarize with AI: ChatGPT, Claude, Perplexity, Grok. Static standalone page, so links are pre-encoded. -->
+  <aside class="docs-summarize-ai" aria-label="Summarize with AI">
+    <p class="docs-summarize-ai-label" id="docs-summarize-ai-label">Summarize with AI</p>
+    <ul class="docs-summarize-ai-links" aria-labelledby="docs-summarize-ai-label">
+      <li><a href="https://chatgpt.com/?q=Summarize%20the%20key%20takeaways%20from%20%22Van%20Westendorp%20Pricing%20Interview%20Generator%20(Free%2C%20No%20Login)%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fvan-westendorp-pricing-interview-generator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with ChatGPT">ChatGPT</a></li>
+      <li><a href="https://claude.ai/new?q=Summarize%20the%20key%20takeaways%20from%20%22Van%20Westendorp%20Pricing%20Interview%20Generator%20(Free%2C%20No%20Login)%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fvan-westendorp-pricing-interview-generator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Claude">Claude</a></li>
+      <li><a href="https://www.perplexity.ai/search?q=Summarize%20the%20key%20takeaways%20from%20%22Van%20Westendorp%20Pricing%20Interview%20Generator%20(Free%2C%20No%20Login)%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fvan-westendorp-pricing-interview-generator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Perplexity">Perplexity</a></li>
+      <li><a href="https://x.com/i/grok?text=Summarize%20the%20key%20takeaways%20from%20%22Van%20Westendorp%20Pricing%20Interview%20Generator%20(Free%2C%20No%20Login)%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fvan-westendorp-pricing-interview-generator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Grok">Grok</a></li>
+    </ul>
+  </aside>
+
+  <footer>
+    <p><b>Turn the guide into real interviews.</b> <a href="https://hifrank.ai" rel="noopener">Frank, the AI researcher by Prelaunch</a> runs voice interviews, with optional participant video, in 50+ languages, with no interview length limit. Free plan available. SOC 2 Type II and GDPR. Works with ChatGPT, Claude, Grok and Muse.</p>
+    <p>Participant recruitment is coming soon (today you bring your own customers or participants). Connect the Frank MCP server at <code>https://api.hifrank.ai/mcp</code>. Plans: Free $0/mo, Starter $59/mo, Growth $199/mo, Business $375/mo. See <a href="https://hifrank.ai/pricing" rel="noopener">pricing</a>.</p>
+    <p>Related free tools: <a href="https://nar-vardanyan.github.io/frank-mcp/tools/vertical-interview-guide-library/">vertical interview guide library</a>, <a href="https://nar-vardanyan.github.io/frank-mcp/tools/ai-vs-human-interview-roi-calculator/">AI vs human interview ROI calculator</a> and <a href="https://nar-vardanyan.github.io/frank-mcp/tools/roast-my-interview-questions/">Roast My Interview Questions</a>.</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyText(text, label, statusEl) {
+    function done(ok) {
+      statusEl.textContent = ok ? label + " copied to your clipboard." : "Copy failed. Select the text and copy it by hand.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallbackCopy(text)); });
+    } else {
+      done(fallbackCopy(text));
+    }
+  }
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
+  var FOLLOWUPS = ["Tell me about the last time you paid for something like this. How did you decide it was worth the cost?", "Walk me through the most recent time you compared prices before you bought. What did you look at?", "Describe the last time a price felt too high and you walked away. What happened next?", "Tell me about the last time you chose a cheaper option over a more expensive one. What led up to it?", "Walk me through the most recent budget decision for this kind of purchase. Who else was involved?"];
+  var copyStatus = document.getElementById("copy-status");
+  function $(id) { return document.getElementById(id); }
+  function clean(v, fallback) { v = String(v || "").replace(/\s+/g, " ").trim(); return v || fallback; }
+  function product() { return clean($("product").value, "[Product Name]"); }
+  function unit() { return clean($("unit").value, "[billing unit]"); }
+  function buyer() { return clean($("buyer").value, "[target buyer]"); }
+  function anchor() { return clean($("anchor").value, ""); }
+
+  function vwQuestions() {
+    var p = product(), u = unit();
+    return [
+      { key: "Too cheap", text: "At what price (" + u + ") would " + p + " be so cheap that you would doubt its quality?" },
+      { key: "Bargain", text: "At what price (" + u + ") would " + p + " be a bargain, a great buy for the money?" },
+      { key: "Getting expensive", text: "At what price (" + u + ") would " + p + " start to seem expensive, so that you would have to think about buying it?" },
+      { key: "Too expensive", text: "At what price (" + u + ") would " + p + " be so expensive that you would not consider buying it?" }
+    ];
+  }
+
+  function guideText() {
+    var L = ["Van Westendorp pricing interview guide for " + product(), "", "Target buyer: " + buyer(), "Billing unit: " + unit()];
+    if (anchor()) L.push("Current price anchor (reference only): " + anchor());
+    L.push("", "Part 1: Van Westendorp Price Sensitivity Meter");
+    vwQuestions().forEach(function (q, i) { L.push((i + 1) + ". " + q.key + ": " + q.text); });
+    L.push("", "Part 2: Past-behavior pricing follow-ups");
+    FOLLOWUPS.forEach(function (q, i) { L.push((i + 1) + ". " + q); });
+    L.push("", "Source: https://nar-vardanyan.github.io/frank-mcp/tools/van-westendorp-pricing-interview-generator/");
+    return L.join("\n");
+  }
+
+  function promptText() {
+    var L = [];
+    L.push("Using the Frank AI Researcher MCP server (https://api.hifrank.ai/mcp), set up a voice interview pricing study for " + product() + " with " + buyer() + ".");
+    L.push("");
+    L.push("1. Call ping to confirm the Frank connection.");
+    L.push("2. Call list_products to find the product this study is about. If none fits, ask me before calling create_product.");
+    L.push("3. Call create_research to create a DRAFT study with:");
+    L.push("   - name: \"" + product() + " pricing interviews (Van Westendorp)\"");
+    L.push("   - description: \"Voice interviews that ask the four Van Westendorp price questions (" + unit() + ") and follow up on real past purchases and budget decisions.\"");
+    L.push("   - goals: [\"Estimate an acceptable price range for " + product() + " from respondent answers\", \"Learn how buyers decided past purchases were worth the cost\"]");
+    L.push("   - researchType: \"discovery\"");
+    L.push("   - botTypes: [\"audio\"]");
+    L.push("   - topics: two sections:");
+    L.push("     Section \"Price Sensitivity Meter\":");
+    vwQuestions().forEach(function (q, i) { L.push("     " + (i + 1) + ". " + q.text); });
+    L.push("     Section \"Past purchases and budget decisions\":");
+    FOLLOWUPS.forEach(function (q, i) { L.push("     " + (i + 1) + ". " + q); });
+    L.push("4. Call get_research and show me the study plan and the exact interview questions. If I ask for changes, apply them with edit_research and show me the draft again.");
+    L.push("5. Stop and wait. Do not call publish_research until I explicitly say \"publish\".");
+    L.push("6. Only after I say \"publish\", call publish_research with the draft researchId and language \"[LANGUAGE, for example en]\", then give me the shareable interviewer link so I can send it to people I can already reach.");
+    L.push("7. After interviews come in, I may ask you to call list_interviews and get_interview to collect the four price answers per respondent.");
+    L.push("");
+    L.push("If Frank is not connected, tell me how to add https://api.hifrank.ai/mcp and sign in.");
+    return L.join("\n");
+  }
+
+  function renderGuide() {
+    var ol = $("vw-list"); ol.textContent = "";
+    vwQuestions().forEach(function (q) { var li = document.createElement("li"); li.textContent = q.key + ": " + q.text; ol.appendChild(li); });
+    var fl = $("followup-list"); fl.textContent = "";
+    FOLLOWUPS.forEach(function (q) { var li = document.createElement("li"); li.textContent = q; fl.appendChild(li); });
+    $("prompt-preview").value = promptText();
+  }
+
+  // ---- Price Sensitivity Meter ----
+  function parseResponses(text) {
+    var rows = [], errors = [], warnings = [];
+    String(text || "").replace(/\r/g, "").split("\n").forEach(function (line, idx) {
+      var s = line.trim();
+      if (!s) return;
+      var parts = s.split(/[,;\t ]+/).filter(Boolean).map(function (x) { return x.replace(/^\$/, ""); });
+      if (parts.length !== 4) { errors.push("Line " + (idx + 1) + ": expected 4 numbers, found " + parts.length + "."); return; }
+      var nums = parts.map(Number);
+      if (nums.some(function (v) { return !isFinite(v) || v < 0; })) { errors.push("Line " + (idx + 1) + ": all 4 values must be zero or positive numbers."); return; }
+      if (!(nums[0] <= nums[1] && nums[1] <= nums[2] && nums[2] <= nums[3])) warnings.push("Line " + (idx + 1) + ": prices are not in ascending order (too cheap, bargain, getting expensive, too expensive). Included as entered.");
+      rows.push({ tc: nums[0], bg: nums[1], ex: nums[2], te: nums[3] });
+    });
+    return { rows: rows, errors: errors, warnings: warnings };
+  }
+
+  function curves(rows) {
+    var n = rows.length;
+    var prices = [];
+    rows.forEach(function (r) { [r.tc, r.bg, r.ex, r.te].forEach(function (p) { if (prices.indexOf(p) === -1) prices.push(p); }); });
+    prices.sort(function (a, b) { return a - b; });
+    function share(fn) { return prices.map(function (p) { return rows.filter(function (r) { return fn(r, p); }).length / n * 100; }); }
+    return {
+      prices: prices,
+      tc: share(function (r, p) { return r.tc >= p; }),
+      bg: share(function (r, p) { return r.bg >= p; }),
+      ex: share(function (r, p) { return r.ex <= p; }),
+      te: share(function (r, p) { return r.te <= p; })
+    };
+  }
+
+  // First crossing of curves a and b, linear interpolation between neighboring prices.
+  function crossing(prices, a, b) {
+    for (var i = 0; i < prices.length; i++) {
+      var d = a[i] - b[i];
+      if (Math.abs(d) < 1e-9) return prices[i];
+      if (i + 1 < prices.length) {
+        var d2 = a[i + 1] - b[i + 1];
+        if (d * d2 < 0) {
+          var t = d / (d - d2);
+          return prices[i] + t * (prices[i + 1] - prices[i]);
+        }
+      }
+    }
+    return null;
+  }
+
+  function fmt(v) { return v === null ? "No crossing in the entered range" : (Math.round(v * 100) / 100).toLocaleString("en-US"); }
+
+  function chart(c) {
+    var W = 640, H = 300, L = 44, R = 12, T = 12, B = 36;
+    var minP = c.prices[0], maxP = c.prices[c.prices.length - 1];
+    if (maxP === minP) maxP = minP + 1;
+    function x(p) { return L + (p - minP) / (maxP - minP) * (W - L - R); }
+    function y(v) { return T + (100 - v) / 100 * (H - T - B); }
+    var series = [["tc", "Too cheap", "#a3261a"], ["bg", "Bargain", "#8a5a00"], ["ex", "Getting expensive", "#1f5f8a"], ["te", "Too expensive", "#1f7a4d"]];
+    var s = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="100%" role="img" aria-label="Van Westendorp cumulative curves from your respondent answers" xmlns="http://www.w3.org/2000/svg">';
+    s += '<line x1="' + L + '" y1="' + y(0) + '" x2="' + (W - R) + '" y2="' + y(0) + '" stroke="#c9d1c8"/>';
+    s += '<line x1="' + L + '" y1="' + y(0) + '" x2="' + L + '" y2="' + y(100) + '" stroke="#c9d1c8"/>';
+    [0, 50, 100].forEach(function (v) { s += '<text x="' + (L - 6) + '" y="' + (y(v) + 4) + '" font-size="11" text-anchor="end" fill="#5b6760">' + v + '%</text>'; });
+    s += '<text x="' + x(minP) + '" y="' + (H - 14) + '" font-size="11" text-anchor="middle" fill="#5b6760">' + fmt(minP) + '</text>';
+    s += '<text x="' + x(maxP) + '" y="' + (H - 14) + '" font-size="11" text-anchor="middle" fill="#5b6760">' + fmt(maxP) + '</text>';
+    series.forEach(function (sr) {
+      var pts = c.prices.map(function (p, i) { return x(p).toFixed(1) + "," + y(c[sr[0]][i]).toFixed(1); }).join(" ");
+      s += '<polyline fill="none" stroke="' + sr[2] + '" stroke-width="2" points="' + pts + '"><title>' + sr[1] + '</title></polyline>';
+    });
+    s += '</svg>';
+    var legend = '<p class="hint">' + series.map(function (sr) { return '<span style="color:' + sr[2] + '; font-weight:600;">&#9632; ' + sr[1] + '</span>'; }).join(" &nbsp; ") + '</p>';
+    return s + legend;
+  }
+
+  var lastPsm = null;
+  function estimate() {
+    var parsed = parseResponses($("responses").value);
+    var st = $("psm-status");
+    var msgs = parsed.errors.concat(parsed.warnings);
+    if (parsed.rows.length < 2) {
+      msgs.unshift("Enter at least 2 respondents to estimate crossings.");
+      st.textContent = msgs.join(" ");
+      st.className = "status err";
+      $("psm-results").classList.add("hidden");
+      lastPsm = null;
+      return null;
+    }
+    var c = curves(parsed.rows);
+    var res = {
+      n: parsed.rows.length,
+      pmc: crossing(c.prices, c.tc, c.ex),
+      opp: crossing(c.prices, c.tc, c.te),
+      idp: crossing(c.prices, c.bg, c.ex),
+      pme: crossing(c.prices, c.te, c.bg)
+    };
+    var tb = document.querySelector("#psm-table tbody");
+    tb.textContent = "";
+    [
+      ["Point of marginal cheapness", "Too cheap crosses getting expensive", res.pmc],
+      ["Optimal price point", "Too cheap crosses too expensive", res.opp],
+      ["Indifference price point", "Bargain crosses getting expensive", res.idp],
+      ["Point of marginal expensiveness", "Too expensive crosses bargain", res.pme]
+    ].forEach(function (r) {
+      var tr = document.createElement("tr");
+      [r[0], r[1]].forEach(function (v) { var td = document.createElement("td"); td.textContent = v; tr.appendChild(td); });
+      var td = document.createElement("td"); td.className = "num"; td.textContent = fmt(r[2]); tr.appendChild(td);
+      tb.appendChild(tr);
+    });
+    $("psm-chart").innerHTML = chart(c);
+    $("psm-results").classList.remove("hidden");
+    st.textContent = "Estimated from " + res.n + " respondents you entered." + (msgs.length ? " " + msgs.join(" ") : "");
+    st.className = parsed.errors.length ? "status err" : "status";
+    lastPsm = res;
+    return res;
+  }
+
+  ["product", "unit", "buyer", "anchor"].forEach(function (id) { $(id).addEventListener("input", renderGuide); });
+  $("copy-guide-btn").addEventListener("click", function () { copyText(guideText(), "Interview guide", copyStatus); });
+  $("copy-prompt-btn").addEventListener("click", function () { copyText(promptText(), "Frank MCP prompt", copyStatus); });
+  $("calc-btn").addEventListener("click", estimate);
+  $("example-btn").addEventListener("click", function () {
+    $("responses").value = ["8, 15, 30, 45", "10, 18, 28, 40", "12, 20, 32, 50", "9, 16, 26, 38", "11, 22, 35, 55", "10, 19, 30, 42"].join("\n");
+    estimate();
+  });
+  $("clear-psm-btn").addEventListener("click", function () {
+    $("responses").value = "";
+    $("psm-results").classList.add("hidden");
+    $("psm-status").textContent = "";
+  });
+  window.VanWestendorp = { vwQuestions: vwQuestions, followups: FOLLOWUPS, guideText: guideText, promptText: promptText, estimate: estimate, parseResponses: parseResponses };
+  renderGuide();
+})();
+
+</script>
+</body>
+</html>

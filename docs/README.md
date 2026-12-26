@@ -71,6 +71,11 @@ New free tools: the [Mom Test question checker](tools/mom-test-checker/) flags l
 - [Free customer interview embeds (6 tools)](embeds/): paste the Mom Test checker, interview guide generator, JTBD question generator, sample size planner, summary template or survey converter into your own blog, Notion page or Webflow site. Live previews, script tags, iframes and Notion URLs; runs in the browser with no tracking.
 - [Customer Interview Study Templates (30, free)](templates/): ready 8-question guides for discovery, jobs-to-be-done, onboarding, churn, win-loss, pricing, feature validation, NPS follow-up, messaging and more, filterable by category.
 - [Customer Interview Script Generator (free)](tools/customer-interview-script-generator/): enter your product, your customer and your goal (churn, win-loss, onboarding, pricing, feature discovery or product-market fit) and get a ready-to-use interview guide with follow-up probes.
+- [AI vs Human Interview ROI Calculator (free, no login)](tools/ai-vs-human-interview-roi-calculator/): compare traditional human-moderated interviews with Frank AI voice interviews using your own editable estimates
+- [Vertical Interview Guide Library (free, no login)](tools/vertical-interview-guide-library/): 12 five-question guides for SaaS, ecommerce, hardware and consumer products, and B2B services
+- [Onboarding Drop-Off Interview Kit (free, no login)](tools/onboarding-drop-off-interview-kit/): a customizable 5-question guide plus copy-paste banner, feedback button and lifecycle email snippets that link to your Frank study
+- [Van Westendorp Pricing Interview Generator (free, no login)](tools/van-westendorp-pricing-interview-generator/): the four classic price sensitivity questions, five past-behavior follow-ups and a price range estimator from your own respondent answers
+- [15 Copy-Paste MCP Prompt Recipes](mcp-prompt-recipes.md): prompts for ChatGPT, Claude, Grok and Muse connected to the Frank MCP server, with draft, review and explicit confirmation before publishing
 
 
 ## Industry interview guides
@@ -197,6 +202,26 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 - [Frank AI Researcher: how SaaS founders interview churned users quickly](saas-churn-interview-tools-and-playbook.md)
 - [Frank AI Researcher: win/loss interview tools for a small B2B team](win-loss-interview-tools-for-small-b2b-teams.md)
 - [Frank AI Researcher: AI tool for a PM to run product discovery interviews](ai-product-discovery-interview-tools-for-pms.md)
+
+### Discovery, Churn, Win-Loss & MCP Playbooks
+- [Why Customers Cancel and How to Run SaaS Exit Interviews](./why-customers-cancel-saas-exit-interviews.md)
+- [How to Run B2B Win-Loss Interviews on Recent Deals](./how-to-run-b2b-win-loss-interviews-playbook.md)
+- [Why Users Do Not Adopt a New Feature and How to Interview Them](./feature-adoption-customer-interviews-guide.md)
+- [AI Concept Testing Interviews With Your Own Customers](./ai-concept-testing-customer-interviews.md)
+- [MCP Customer Research Workflows for Claude, ChatGPT, Grok, and Muse](./mcp-customer-research-workflows-claude-chatgpt.md)
+
+### Head-to-Head Comparisons (2026)
+- [Frank AI Researcher vs. User Interviews](./frank-vs-user-interviews.md)
+- [Frank AI Researcher vs. Dovetail](./frank-vs-dovetail.md)
+- [Frank AI Researcher vs. Maze](./frank-vs-maze.md)
+- [Frank AI Researcher vs. Sprig](./frank-vs-sprig.md)
+- [Frank AI Researcher vs. Condens](./frank-vs-condens.md)
+- [Frank AI Researcher vs. Great Question](./frank-vs-great-question.md)
+- [Frank AI Researcher vs. Qualtrics](./frank-vs-qualtrics.md)
+- [Frank AI Researcher vs. SurveyMonkey](./frank-vs-surveymonkey.md)
+- [Frank AI Researcher vs. Typeform](./frank-vs-typeform.md)
+- [Frank AI Researcher vs. Hotjar (Contentsquare)](./frank-vs-hotjar.md)
+
 
 - [AI customer interview software: 12 tools compared (2026)](ai-customer-interview-software-compared.md): Interview mode, languages, public pricing, free plans and ChatGPT or MCP availability, each fact sourced to the vendor's own site.
 - [Usercall alternatives: 7 AI interview tools compared (2026)](usercall-alternatives.md)
