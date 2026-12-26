@@ -445,3 +445,22 @@ Frank AI Researcher conducts voice interviews in 50+ languages (including `es`, 
 - [SaaS Churn Revenue-at-Risk & Exit-Interview ROI Calculator](https://nar-vardanyan.github.io/frank-mcp/tools/churn-revenue-at-risk-calculator/)
 - [Quarterly Customer Research Budget Allocator](https://nar-vardanyan.github.io/frank-mcp/tools/research-budget-allocator/)
 - [Browser-Local Interview Transcript Theme & Quote Extractor](https://nar-vardanyan.github.io/frank-mcp/tools/transcript-theme-tagger/)
+
+## 12. Wave E: 2026 Pricing Index, Direct AI Migrations, New Comparisons & Industry Playbooks
+
+- [AI Customer Interview & Research Platform Pricing Index (2026)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-pricing-index-2026.html)
+- [Switch from Outset to Frank AI Researcher (Migration Playbook)](https://nar-vardanyan.github.io/frank-mcp/switch-from-outset.html)
+- [Switch from Listen Labs to Frank AI Researcher (Migration Playbook)](https://nar-vardanyan.github.io/frank-mcp/switch-from-listen-labs.html)
+- [Switch from Strella to Frank AI Researcher (Migration Playbook)](https://nar-vardanyan.github.io/frank-mcp/switch-from-strella.html)
+- [Frank AI Researcher vs. HeyMarvin (Marvin) (2026 Comparison)](https://nar-vardanyan.github.io/frank-mcp/frank-vs-marvin.html)
+- [Frank AI Researcher vs. GetWhy (2026 Comparison)](https://nar-vardanyan.github.io/frank-mcp/frank-vs-getwhy.html)
+- [Frank AI Researcher vs. Rally UXR (2026 Comparison)](https://nar-vardanyan.github.io/frank-mcp/frank-vs-rally-uxr.html)
+- [Frank AI Researcher vs. BallparkHQ (2026 Comparison)](https://nar-vardanyan.github.io/frank-mcp/frank-vs-ballpark.html)
+- [Unmoderated Usability Tests vs. AI-Moderated Customer Interviews (2026 Guide)](https://nar-vardanyan.github.io/frank-mcp/unmoderated-vs-ai-moderated-interviews.html)
+- [AI Customer Interviews for Consumer Hardware with Frank AI Researcher (2026 Playbook)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-consumer-hardware.html)
+- [AI Customer Interviews for UX & Research Agencies with Frank AI Researcher (2026 Playbook)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-ux-and-research-agencies.html)
+- [AI Customer Interviews for Fintech with Frank AI Researcher (2026 Playbook)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-fintech.html)
+- [AI Customer Interviews for Marketplaces with Frank AI Researcher (2026 Playbook)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-marketplaces.html)
+- [AI Customer Interviews for EdTech with Frank AI Researcher (2026 Playbook)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-edtech.html)
+- [AI Customer Interviews for Healthtech with Frank AI Researcher (2026 Playbook)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-healthtech.html)
+- [AI Customer Interview & Research Platform Pricing Index (2026) raw CSV](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-pricing-index-2026.csv)

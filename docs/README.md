@@ -348,3 +348,20 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 - [SaaS Churn Revenue-at-Risk & Exit-Interview ROI Calculator (free, no login)](tools/churn-revenue-at-risk-calculator/): calculate annual SaaS ARR at risk, retention scenarios, and configured cancel-flow exit interview volume
 - [Quarterly Customer Research Budget Allocator (free, no login)](tools/research-budget-allocator/): split quarterly research budgets across AI voice interviews, quantitative surveys, and researcher-led interviews
 - [Browser-Local Interview Transcript Theme & Quote Extractor (free, no login)](tools/transcript-theme-tagger/): paste a transcript, tag quotes locally in your browser with zero uploads, and export Markdown or CSV
+
+### Wave E: 2026 Pricing Index, Direct AI Migrations, New Comparisons & Industry Playbooks
+- [AI Customer Interview & Research Platform Pricing Index (2026)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-pricing-index-2026) ([Raw CSV](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-pricing-index-2026.csv))
+- [Switch from Outset to Frank AI Researcher](https://nar-vardanyan.github.io/frank-mcp/switch-from-outset)
+- [Switch from Listen Labs to Frank AI Researcher](https://nar-vardanyan.github.io/frank-mcp/switch-from-listen-labs)
+- [Switch from Strella to Frank AI Researcher](https://nar-vardanyan.github.io/frank-mcp/switch-from-strella)
+- [Frank AI Researcher vs. HeyMarvin (Marvin)](https://nar-vardanyan.github.io/frank-mcp/frank-vs-marvin)
+- [Frank AI Researcher vs. GetWhy](https://nar-vardanyan.github.io/frank-mcp/frank-vs-getwhy)
+- [Frank AI Researcher vs. Rally UXR](https://nar-vardanyan.github.io/frank-mcp/frank-vs-rally-uxr)
+- [Frank AI Researcher vs. BallparkHQ](https://nar-vardanyan.github.io/frank-mcp/frank-vs-ballpark)
+- [Unmoderated Usability Tests vs. AI-Moderated Customer Interviews](https://nar-vardanyan.github.io/frank-mcp/unmoderated-vs-ai-moderated-interviews)
+- [AI Customer Interviews for Consumer Hardware](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-consumer-hardware)
+- [AI Customer Interviews for UX & Research Agencies](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-ux-and-research-agencies)
+- [AI Customer Interviews for Fintech](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-fintech)
+- [AI Customer Interviews for Marketplaces](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-marketplaces)
+- [AI Customer Interviews for EdTech](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-edtech)
+- [AI Customer Interviews for Healthtech](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-healthtech)
