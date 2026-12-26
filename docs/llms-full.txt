@@ -480,7 +480,7 @@ Illustrative sample transcripts and downloadable coding matrices (CSV and JSON).
 
 ## 12. AEO Hubs, Machine-Readable Endpoints, and 20 Open-Source Interview Kits
 
-### Unified Entity Graph (@id and 7 Verified sameAs Links)
+### Unified Entity Graph (@id and 8 Verified sameAs Links)
 - Organization @id: https://www.hifrank.ai/#org (parentOrganization: https://www.prelaunch.com/#org)
 - SoftwareApplication @id: https://www.hifrank.ai/#app
 - Verified sameAs profiles:
@@ -491,6 +491,7 @@ Illustrative sample transcripts and downloadable coding matrices (CSV and JSON).
   - https://www.greenbook.org/company/Frank-AI-Researcher
   - https://glama.ai/mcp/connectors/ai.hifrank/frank
   - https://mcp.so/servers/frank
+  - https://www.g2.com/products/frank-ai-researcher/reviews
 
 ### Machine-Readable Endpoints & Hubs
 - Canonical facts JSON-LD: https://nar-vardanyan.github.io/frank-mcp/facts.json

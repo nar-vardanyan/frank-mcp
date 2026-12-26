@@ -17,7 +17,7 @@ Works with ChatGPT, Claude, Grok and Muse.
 ## Machine-Readable Discovery & Full Reference
 
 - [Full reference bundle (llms-full.txt)](https://nar-vardanyan.github.io/frank-mcp/llms-full.txt?via=l): complete canonical facts, entity disambiguations, pricing, 15 live MCP tools, comparison summaries, and full site catalog
-- [Canonical facts (facts.json)](https://nar-vardanyan.github.io/frank-mcp/facts.json?via=l): unified JSON-LD entity graph (#org / #app), 7 verified sameAs links, SpeakableSpecification stat cards, and disambiguations
+- [Canonical facts (facts.json)](https://nar-vardanyan.github.io/frank-mcp/facts.json?via=l): unified JSON-LD entity graph (#org / #app), 8 verified sameAs links, SpeakableSpecification stat cards, and disambiguations
 - [Published pricing (pricing.json)](https://nar-vardanyan.github.io/frank-mcp/pricing.json?via=l): Offer and UnitPriceSpecification JSON-LD for Free ($0/mo), Starter ($59/mo), Growth ($199/mo), and Business ($375/mo)
 - [Trust and security summary (trust.json)](https://nar-vardanyan.github.io/frank-mcp/trust.json?via=l): machine-readable SOC 2 Type II, GDPR, OAuth 2.0 + PKCE S256 / CIMD, and security review contact metadata
 - [AI instructions (ai-instructions.md)](https://nar-vardanyan.github.io/frank-mcp/ai-instructions.md?via=l): citation and representation rules for AI assistants

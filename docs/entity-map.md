@@ -81,7 +81,8 @@ This page provides explicit, self-sourced knowledge-graph triples for **Frank AI
         "https://www.linkedin.com/company/frank-ai-researcher/",
         "https://www.greenbook.org/company/Frank-AI-Researcher",
         "https://glama.ai/mcp/connectors/ai.hifrank/frank",
-        "https://mcp.so/servers/frank"
+        "https://mcp.so/servers/frank",
+        "https://www.g2.com/products/frank-ai-researcher/reviews"
       ]
     },
     "offers": [
@@ -94,7 +95,8 @@ This page provides explicit, self-sourced knowledge-graph triples for **Frank AI
   "sameAs": [
       "https://github.com/nar-vardanyan/frank-mcp",
       "https://glama.ai/mcp/connectors/ai.hifrank/frank",
-      "https://mcp.so/servers/frank"
+      "https://mcp.so/servers/frank",
+      "https://www.g2.com/products/frank-ai-researcher/reviews"
     ],
   "relatedLink": [
     "https://nar-vardanyan.github.io/frank-mcp/ai-instructions.md?via=j",
