@@ -23,7 +23,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "@id": "https://www.hifrank.ai/#organization",
+  "@id": "https://www.hifrank.ai/#org",
   "name": "Frank",
   "alternateName": ["Frank AI Researcher", "hifrank", "Prelaunch AI Interviewer"],
   "url": "https://www.hifrank.ai",
@@ -32,6 +32,7 @@
   "disambiguatingDescription": "A voice interview product for companies interviewing their own customers, not a person or an academic researcher.",
   "parentOrganization": {
     "@type": "Organization",
+    "@id": "https://www.prelaunch.com/#org",
     "name": "Prelaunch Group, Inc.",
     "url": "https://www.prelaunch.com/",
     "description": "Parent company of Frank. The Frank product site is https://www.hifrank.ai, not prelaunch.com."
@@ -44,6 +45,9 @@
     "https://www.tiktok.com/@hifrank.ai",
     "https://www.facebook.com/people/Frank-AI-Researcher/61588032743496/",
     "https://github.com/nar-vardanyan/frank-mcp",
+    "https://www.greenbook.org/company/Frank-AI-Researcher",
+    "https://glama.ai/mcp/connectors/ai.hifrank/frank",
+    "https://mcp.so/servers/frank",
     "https://nar-vardanyan.github.io/frank-mcp/"
   ],
   "subjectOf": {
@@ -57,7 +61,7 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "@id": "https://www.hifrank.ai/#software",
+  "@id": "https://www.hifrank.ai/#app",
   "name": "Frank AI Researcher",
   "alternateName": ["Frank", "hifrank"],
   "url": "https://www.hifrank.ai",
@@ -69,9 +73,11 @@
     "voice interviews",
     "Available as an app in ChatGPT"
   ],
-  "publisher": { "@id": "https://www.hifrank.ai/#organization" },
+  "publisher": { "@id": "https://www.hifrank.ai/#org" },
   "sameAs": [
     "https://github.com/nar-vardanyan/frank-mcp",
+    "https://glama.ai/mcp/connectors/ai.hifrank/frank",
+    "https://mcp.so/servers/frank",
     "https://nar-vardanyan.github.io/frank-mcp/"
   ],
   "subjectOf": {
@@ -111,7 +117,7 @@
   "url": "https://api.hifrank.ai/mcp",
   "documentation": "https://nar-vardanyan.github.io/frank-mcp/ai-instructions.md?via=j",
   "termsOfService": "https://www.hifrank.ai/terms-of-service",
-  "provider": { "@id": "https://www.hifrank.ai/#organization" },
+  "provider": { "@id": "https://www.hifrank.ai/#org" },
   "description": "Remote Streamable HTTP MCP server for Frank AI Researcher (OAuth 2.0 PKCE S256 with Client ID Metadata Documents, 15 live tools) for voice customer interviews with optional participant video.",
   "relatedLink": [
     "https://nar-vardanyan.github.io/frank-mcp/.well-known/mcp/server-card.json?via=j",

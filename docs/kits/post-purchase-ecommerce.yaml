@@ -1,0 +1,25 @@
+id: post-purchase-ecommerce
+format: yaml
+title: Post-Purchase Ecommerce Interview Kit
+category: Customer Experience
+vertical: Ecommerce & DTC
+summary: Capture buying triggers, comparison shopping habits, and unboxing
+  reality right after delivery.
+targetAudience: First-time buyers 7 to 14 days after order delivery
+mcpEndpoint: https://api.hifrank.ai/mcp
+botTypes:
+  - audio
+workflowTools:
+  - ping
+  - create_research
+  - edit_research
+  - publish_research
+  - list_interviews
+  - get_interview
+questions:
+  - What happened right before you started looking for this product?
+  - Which other brands or stores did you check before placing your order?
+  - What almost stopped you from completing checkout?
+  - Walk me through the first time you used the product after it arrived.
+  - What surprised you compared to what you saw on the product page?
+followUpGuidance: Ask for exact hesitations at checkout and specific details from first use.

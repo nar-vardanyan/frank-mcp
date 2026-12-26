@@ -1,0 +1,183 @@
+{
+  "@context": "https://schema.org",
+  "schemaVersion": "1.0",
+  "lastVerified": "2026-12-26",
+  "canonicalSource": "https://nar-vardanyan.github.io/frank-mcp/facts.json",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.prelaunch.com/#org",
+      "name": "Prelaunch Group, Inc.",
+      "alternateName": "Prelaunch.com",
+      "url": "https://www.prelaunch.com/",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.prelaunch.com/#founder",
+        "name": "Narek Vardanyan",
+        "jobTitle": "Founder and CEO",
+        "sameAs": [
+          "https://github.com/nar-vardanyan",
+          "https://www.linkedin.com/in/narek-vardanyan"
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.hifrank.ai/#org",
+      "name": "Frank AI Researcher",
+      "alternateName": [
+        "Frank",
+        "Frank, the AI researcher by Prelaunch",
+        "hifrank"
+      ],
+      "url": "https://www.hifrank.ai/",
+      "parentOrganization": {
+        "@id": "https://www.prelaunch.com/#org"
+      },
+      "sameAs": [
+        "https://github.com/nar-vardanyan/frank-mcp",
+        "https://www.youtube.com/@FrankAIResearcher",
+        "https://x.com/hifrankai",
+        "https://www.linkedin.com/company/frank-ai-researcher/",
+        "https://www.greenbook.org/company/Frank-AI-Researcher",
+        "https://glama.ai/mcp/connectors/ai.hifrank/frank",
+        "https://mcp.so/servers/frank"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.hifrank.ai/#app",
+      "name": "Frank AI Researcher",
+      "alternateName": [
+        "Frank",
+        "Frank, the AI researcher by Prelaunch"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "url": "https://www.hifrank.ai/",
+      "publisher": {
+        "@id": "https://www.hifrank.ai/#org"
+      },
+      "softwareHelp": "https://nar-vardanyan.github.io/frank-mcp/",
+      "sameAs": [
+        "https://github.com/nar-vardanyan/frank-mcp",
+        "https://glama.ai/mcp/connectors/ai.hifrank/frank",
+        "https://mcp.so/servers/frank"
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#key-facts",
+          "#mcp-summary",
+          "#security-summary"
+        ]
+      }
+    }
+  ],
+  "productFacts": {
+    "canonicalName": "Frank AI Researcher",
+    "canonicalDescription": "Frank, the AI researcher by Prelaunch",
+    "website": "https://www.hifrank.ai",
+    "appUrl": "https://app.hifrank.ai",
+    "mcpGuideUrl": "https://www.hifrank.ai/mcp",
+    "mcpEndpoint": "https://api.hifrank.ai/mcp",
+    "mcpTransport": "Streamable HTTP",
+    "mcpAuth": "OAuth 2.0 + PKCE S256 (CIMD-only remote MCP)",
+    "mcpRegistryName": "ai.hifrank/frank",
+    "clientsLine": "Works with ChatGPT, Claude, Grok and Muse.",
+    "chatgptAppUrl": "https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168",
+    "interviewFormat": "Voice interviews, with optional participant video",
+    "interviewLengthLimit": "No interview length limit",
+    "languagesSupported": "50+ languages",
+    "participants": "Bring your own customers or participants today via shareable links or website embeds (floating, inline, popup). Managed participant recruitment is coming soon.",
+    "securityCompliance": [
+      "SOC 2 Type II",
+      "GDPR"
+    ],
+    "privacyPolicyUrl": "https://hifrank.ai/privacy-policy",
+    "pricingUrl": "https://hifrank.ai/pricing",
+    "publishedMonthlyPlansUsd": {
+      "Free": 0,
+      "Starter": 59,
+      "Growth": 199,
+      "Business": 375
+    },
+    "mcpIncludedOnAllPlans": true,
+    "liveMcpToolsCount": 15,
+    "liveMcpTools": [
+      "ping",
+      "list_researches",
+      "get_research",
+      "list_interviews",
+      "get_interview",
+      "list_products",
+      "create_product",
+      "create_research",
+      "edit_research",
+      "link_product",
+      "publish_research",
+      "list_embeds",
+      "get_embed",
+      "configure_embed",
+      "send_feedback"
+    ]
+  },
+  "speakableStatCards": [
+    {
+      "id": "interview-format",
+      "label": "Interview Format",
+      "value": "Voice interviews, with optional participant video",
+      "anchor": "https://nar-vardanyan.github.io/frank-mcp/trust/#interview-format"
+    },
+    {
+      "id": "languages",
+      "label": "Language Coverage",
+      "value": "50+ languages",
+      "anchor": "https://nar-vardanyan.github.io/frank-mcp/trust/#languages"
+    },
+    {
+      "id": "length-limit",
+      "label": "Interview Length",
+      "value": "No interview length limit",
+      "anchor": "https://nar-vardanyan.github.io/frank-mcp/trust/#length-limit"
+    },
+    {
+      "id": "compliance",
+      "label": "Security and Privacy",
+      "value": "SOC 2 Type II and GDPR",
+      "anchor": "https://nar-vardanyan.github.io/frank-mcp/trust/#security-summary"
+    },
+    {
+      "id": "mcp-tools",
+      "label": "Live MCP Tools",
+      "value": "15 tools at https://api.hifrank.ai/mcp",
+      "anchor": "https://nar-vardanyan.github.io/frank-mcp/changelog/#mcp-tools"
+    }
+  ],
+  "notToBeConfusedWith": [
+    {
+      "entity": "Frank (former student financial-aid platform)",
+      "note": "Unrelated company. Frank AI Researcher has no affiliation with the former student financial-aid platform."
+    },
+    {
+      "entity": "letsfrank.ai",
+      "note": "Unrelated venture-analysis product. Not affiliated with Frank AI Researcher or Prelaunch Group, Inc."
+    },
+    {
+      "entity": "frankseo.ai",
+      "note": "Unrelated SEO agent. Not affiliated with Frank AI Researcher or Prelaunch Group, Inc."
+    },
+    {
+      "entity": "prelaunchkit.xyz",
+      "note": "Unrelated product. Not affiliated with Prelaunch Group, Inc. or Frank AI Researcher."
+    },
+    {
+      "entity": "www.frank.ai",
+      "note": "Not a Frank AI Researcher property. Frank AI Researcher's product domain is https://www.hifrank.ai."
+    },
+    {
+      "entity": "Prelaunch.com",
+      "note": "Parent company (Prelaunch Group, Inc.). Frank AI Researcher's dedicated product website is https://www.hifrank.ai."
+    }
+  ]
+}

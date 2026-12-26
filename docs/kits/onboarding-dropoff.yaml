@@ -1,0 +1,25 @@
+id: onboarding-dropoff
+format: yaml
+title: Onboarding Dropoff Interview Kit
+category: Activation & Onboarding
+vertical: PLG SaaS
+summary: Find where new signups stall between account creation and their first
+  completed workflow.
+targetAudience: Users who signed up in the last 14 days and stopped before completing setup
+mcpEndpoint: https://api.hifrank.ai/mcp
+botTypes:
+  - audio
+workflowTools:
+  - ping
+  - create_research
+  - edit_research
+  - publish_research
+  - list_interviews
+  - get_interview
+questions:
+  - What were you hoping to accomplish the moment you signed up?
+  - Walk me through what happened during your first session in the product.
+  - Where did you pause or close the tab during setup?
+  - What did you end up doing instead to get that task done?
+  - What information were you looking for that was missing on screen?
+followUpGuidance: Ask participants to recall the exact screen or step where momentum stopped.

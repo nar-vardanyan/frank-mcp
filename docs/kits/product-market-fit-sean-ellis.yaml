@@ -1,0 +1,26 @@
+id: product-market-fit-sean-ellis
+format: yaml
+title: Product-Market Fit Deep-Dive Kit
+category: Discovery & PMF
+vertical: Startups & Growth
+summary: Go deeper than a survey score by interviewing active users on core
+  value, substitutes, and gaps.
+targetAudience: Users who have used the core product at least twice in the last two weeks
+mcpEndpoint: https://api.hifrank.ai/mcp
+botTypes:
+  - audio
+workflowTools:
+  - ping
+  - create_research
+  - edit_research
+  - publish_research
+  - list_interviews
+  - get_interview
+questions:
+  - Tell me about the last time you opened the product for real work.
+  - What would you use instead if the product disappeared tomorrow?
+  - Which part of your week has changed most since adopting it?
+  - Who on your team gets the most out of it right now?
+  - Where does the product still leave you doing manual work?
+followUpGuidance: Separate high-intensity core users from casual users by
+  probing frequency and alternatives.

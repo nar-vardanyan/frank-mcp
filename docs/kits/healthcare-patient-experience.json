@@ -1,0 +1,29 @@
+{
+  "id": "healthcare-patient-experience",
+  "format": "json",
+  "title": "Patient & Care Experience Interview Kit",
+  "category": "Customer Experience",
+  "vertical": "Digital Health",
+  "summary": "Gather respectful, non-leading feedback on booking, intake, and follow-up care journeys.",
+  "targetAudience": "Patients or caregivers who completed an intake or visit flow in the last 30 days",
+  "mcpEndpoint": "https://api.hifrank.ai/mcp",
+  "botTypes": [
+    "audio"
+  ],
+  "workflowTools": [
+    "ping",
+    "create_research",
+    "edit_research",
+    "publish_research",
+    "list_interviews",
+    "get_interview"
+  ],
+  "questions": [
+    "Walk me through how you scheduled your most recent appointment.",
+    "Which part of the intake process felt clear and which part felt confusing?",
+    "Tell me about any moment when you were unsure what would happen next.",
+    "How did you handle follow-up instructions after the visit?",
+    "What information did you wish you had before the appointment started?"
+  ],
+  "followUpGuidance": "Keep tone empathetic and focus on process clarity rather than clinical advice."
+}

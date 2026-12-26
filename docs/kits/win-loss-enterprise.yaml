@@ -1,0 +1,26 @@
+id: win-loss-enterprise
+format: yaml
+title: Enterprise Win-Loss Interview Kit
+category: Revenue & GTM
+vertical: Enterprise SaaS
+summary: Learn why enterprise buyers chose your product or went with an
+  alternative after a full evaluation.
+targetAudience: Economic buyers or champions from closed-won or closed-lost
+  deals in the last 45 days
+mcpEndpoint: https://api.hifrank.ai/mcp
+botTypes:
+  - audio
+workflowTools:
+  - ping
+  - create_research
+  - edit_research
+  - publish_research
+  - list_interviews
+  - get_interview
+questions:
+  - What triggered your team to start evaluating new vendors this quarter?
+  - Which other products made your shortlist during the evaluation?
+  - Walk me through the moment your team narrowed down to the final choice.
+  - What concerns came up during security, legal, or procurement review?
+  - What weighed heaviest in the final decision?
+followUpGuidance: Explore internal buying committee dynamics and specific evaluation blockers.

@@ -1,0 +1,29 @@
+{
+  "id": "hardware-prelaunch-validation",
+  "format": "json",
+  "title": "Hardware Prelaunch Validation Kit",
+  "category": "Discovery & PMF",
+  "vertical": "Consumer Hardware",
+  "summary": "Validate product positioning, daily use context, and buyer objections before manufacturing or crowdfunding.",
+  "targetAudience": "Waitlist subscribers and early product reservation holders",
+  "mcpEndpoint": "https://api.hifrank.ai/mcp",
+  "botTypes": [
+    "audio"
+  ],
+  "workflowTools": [
+    "ping",
+    "create_research",
+    "edit_research",
+    "publish_research",
+    "list_interviews",
+    "get_interview"
+  ],
+  "questions": [
+    "What made you join the waitlist when you first saw the product?",
+    "Walk me through how you currently handle this job at home or work.",
+    "Which existing device or accessory have you bought for this in the past?",
+    "What questions or doubts came up while reading the product page?",
+    "Where in your daily routine would this product actually sit?"
+  ],
+  "followUpGuidance": "Probe real past purchases and concrete daily routines rather than hypothetical promises."
+}

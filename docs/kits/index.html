@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>20 Open-Source Customer Interview Kits (YAML & JSON) + Agent Skill</title>
+  <meta name="description" content="20 open-source YAML and JSON customer interview kits plus an installable SKILL.md for coding agents using Frank AI Researcher remote MCP at https://api.hifrank.ai/mcp.">
+  <link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/kits/">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.prelaunch.com/#org",
+      "name": "Prelaunch Group, Inc.",
+      "url": "https://www.prelaunch.com/"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.hifrank.ai/#org",
+      "name": "Frank AI Researcher",
+      "alternateName": [
+        "Frank",
+        "Frank, the AI researcher by Prelaunch"
+      ],
+      "url": "https://www.hifrank.ai/",
+      "parentOrganization": {
+        "@id": "https://www.prelaunch.com/#org"
+      },
+      "sameAs": [
+        "https://github.com/nar-vardanyan/frank-mcp",
+        "https://www.youtube.com/@FrankAIResearcher",
+        "https://x.com/hifrankai",
+        "https://www.linkedin.com/company/frank-ai-researcher/",
+        "https://www.greenbook.org/company/Frank-AI-Researcher",
+        "https://glama.ai/mcp/connectors/ai.hifrank/frank",
+        "https://mcp.so/servers/frank"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.hifrank.ai/#app",
+      "name": "Frank AI Researcher",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "url": "https://www.hifrank.ai/",
+      "publisher": {
+        "@id": "https://www.hifrank.ai/#org"
+      },
+      "sameAs": [
+        "https://github.com/nar-vardanyan/frank-mcp",
+        "https://glama.ai/mcp/connectors/ai.hifrank/frank",
+        "https://mcp.so/servers/frank"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/kits/#source",
+      "name": "Frank Customer Interviews Skill & Open-Source YAML/JSON Interview Kits",
+      "codeRepository": "https://github.com/nar-vardanyan/frank-mcp",
+      "programmingLanguage": [
+        "YAML",
+        "JSON",
+        "Markdown"
+      ],
+      "license": "https://opensource.org/licenses/MIT",
+      "author": {
+        "@id": "https://www.hifrank.ai/#org"
+      },
+      "targetProduct": {
+        "@id": "https://www.hifrank.ai/#app"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/kits/#webpage",
+      "name": "20 Open-Source Customer Interview Kits (YAML & JSON) + Agent Skill",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/kits/",
+      "dateModified": "2026-12-26",
+      "publisher": {
+        "@id": "https://www.hifrank.ai/#org"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "numberOfItems": 20,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Agency Client Retrospective Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/agency-client-retro.json"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "AI Product Adoption & Trust Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/ai-product-adoption.json"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "B2B Customer Discovery Interview Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/b2b-discovery.yaml"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "New Concept Validation Interview Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/concept-validation.yaml"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Developer Tool Workflow Friction Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/devtool-workflow-friction.json"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "EdTech Learner Retention Interview Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/edtech-learner-retention.json"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Feature Adoption Gap Interview Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/feature-adoption-gap.yaml"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Fintech Trust & Verification Interview Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/fintech-trust-onboarding.json"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Hardware Prelaunch Validation Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/hardware-prelaunch-validation.json"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Patient & Care Experience Interview Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/healthcare-patient-experience.json"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Marketplace Demand-Side Interview Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/marketplace-demand-side.json"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "Marketplace Supply-Side Interview Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/marketplace-supply-side.json"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "Multilingual Market Expansion Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/multilingual-expansion.json"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "name": "Onboarding Dropoff Interview Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/onboarding-dropoff.yaml"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "name": "Post-Purchase Ecommerce Interview Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/post-purchase-ecommerce.yaml"
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "name": "Pricing & Packaging Research Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/pricing-willingness-to-pay.yaml"
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "name": "Product-Market Fit Deep-Dive Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/product-market-fit-sean-ellis.yaml"
+          },
+          {
+            "@type": "ListItem",
+            "position": 18,
+            "name": "SaaS Churn Exit Interview Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/saas-churn-exit.yaml"
+          },
+          {
+            "@type": "ListItem",
+            "position": 19,
+            "name": "Trial-to-Paid Conversion Interview Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/trial-to-paid-conversion.yaml"
+          },
+          {
+            "@type": "ListItem",
+            "position": 20,
+            "name": "Enterprise Win-Loss Interview Kit",
+            "url": "https://nar-vardanyan.github.io/frank-mcp/kits/win-loss-enterprise.yaml"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Frank MCP Docs",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Interview Kits",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/kits/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I use these YAML and JSON interview kits with Frank AI Researcher?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Download any YAML or JSON kit directly or install skills/frank-customer-interviews/SKILL.md in Claude Code, Cursor, or Codex. Connect to https://api.hifrank.ai/mcp, call ping, draft the study with create_research (botTypes: [\"audio\"]), review with edit_research, and call publish_research after explicit user confirmation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the interview questions non-leading?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every question across all 20 kits focuses on real past behavior and concrete episodes rather than hypothetical promises or leading phrasing."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --border: #d8dee4;
+      --text: #1f2328;
+      --muted: #57606a;
+      --accent: #1f883d;
+      --accent-hover: #1a7f37;
+      --accent-soft: #eaf5ec;
+      --link: #0969da;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-x: hidden; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover, a:focus { text-decoration: underline; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 20px 16px 56px; }
+    .topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--border); margin-bottom: 24px; }
+    .brand { font-weight: 700; font-size: 1.05rem; color: var(--text); }
+    .topnav { display: flex; flex-wrap: wrap; gap: 12px; font-size: 0.9rem; }
+    .crumb { font-size: 0.85rem; color: var(--muted); margin: 0 0 12px; }
+    h1 { font-size: 1.85rem; line-height: 1.25; margin: 0 0 10px; }
+    h2 { font-size: 1.3rem; line-height: 1.3; margin: 28px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+    h3 { font-size: 1.05rem; line-height: 1.35; margin: 0 0 6px; }
+    .lead { font-size: 1.02rem; color: var(--muted); margin: 0 0 18px; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+    .pill { display: inline-block; padding: 4px 10px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); font-size: 0.82rem; font-weight: 600; color: var(--text); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin: 16px 0; }
+    .card { border: 1px solid var(--border); border-radius: 8px; padding: 16px; background: var(--bg); }
+    .card-soft { background: var(--surface); }
+    .meta { font-size: 0.82rem; color: var(--muted); margin: 0 0 6px; }
+    .cta-box { margin: 28px 0 20px; padding: 18px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 6px; font-weight: 600; font-size: 0.94rem; border: 1px solid var(--accent); text-align: center; }
+    .btn-primary { background: var(--accent); color: #ffffff; }
+    .btn-primary:hover, .btn-primary:focus { background: var(--accent-hover); color: #ffffff; text-decoration: none; }
+    .btn-secondary { background: #ffffff; color: var(--accent); }
+    .btn-secondary:hover, .btn-secondary:focus { background: var(--accent-soft); text-decoration: none; }
+    .summarize-ai { margin: 24px 0 0; padding: 14px 16px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); }
+    .summarize-ai-label { margin: 0 0 8px; font-weight: 600; font-size: 0.92rem; }
+    .summarize-ai-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+    .summarize-ai-links a { display: inline-block; padding: 6px 12px; border: 1px solid var(--accent); border-radius: 6px; background: #ffffff; color: var(--accent); font-weight: 600; font-size: 0.88rem; }
+    .summarize-ai-links a:hover, .summarize-ai-links a:focus { background: var(--accent-soft); text-decoration: none; }
+    .table-wrap { width: 100%; overflow-x: auto; margin: 12px 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { text-align: left; padding: 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--surface); font-weight: 600; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.88em; background: var(--surface); padding: 2px 5px; border-radius: 4px; word-break: break-word; }
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 18px; }
+    .filter-btn { padding: 6px 12px; border: 1px solid var(--border); border-radius: 999px; background: #ffffff; color: var(--text); font-size: 0.84rem; font-weight: 600; cursor: pointer; }
+    .filter-btn.active { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+    footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); }
+    @media (max-width: 600px) {
+      h1 { font-size: 1.5rem; }
+      .cta-actions { flex-direction: column; }
+      .btn { width: 100%; }
+    }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="https://nar-vardanyan.github.io/frank-mcp/">Frank AI Researcher Docs</a>
+      <nav class="topnav" aria-label="Primary navigation">
+        <a href="https://nar-vardanyan.github.io/frank-mcp/tools/">Tools</a>
+        <a href="https://nar-vardanyan.github.io/frank-mcp/kits/">Interview Kits</a>
+        <a href="https://nar-vardanyan.github.io/frank-mcp/trust/">Trust &amp; Security</a>
+        <a href="https://nar-vardanyan.github.io/frank-mcp/changelog/">Changelog</a>
+        <a href="https://www.hifrank.ai/mcp">MCP Guide</a>
+      </nav>
+    </header>
+    <p class="crumb"><a href="https://nar-vardanyan.github.io/frank-mcp/">Docs</a> / Interview Kits</p>
+    <h1>20 Open-Source Customer Interview Kits (YAML & JSON) + Agent Skill</h1>
+    <p class="lead">20 structured, non-leading customer interview guides (10 YAML + 10 JSON) ready to load into Frank, the AI researcher by Prelaunch, via the remote MCP server at <code>https://api.hifrank.ai/mcp</code>.</p>
+
+    <section class="card card-soft" style="margin-bottom:20px;">
+      <h2>Installable Coding-Agent Skill</h2>
+      <p style="margin:0 0 8px;">Install <code>skills/frank-customer-interviews/SKILL.md</code> in Claude Code, Cursor, or Codex to run the safe draft-confirm-publish workflow using only the 15 verified <code>user-frank</code> MCP tools (<code>ping</code>, <code>create_research</code>, <code>edit_research</code>, <code>publish_research</code>, <code>list_interviews</code>, <code>get_interview</code>).</p>
+      <div class="pill-row" style="margin:10px 0 0;">
+        <a class="pill" href="https://github.com/nar-vardanyan/frank-mcp/blob/main/skills/frank-customer-interviews/SKILL.md">View SKILL.md on GitHub</a>
+        <a class="pill" href="https://raw.githubusercontent.com/nar-vardanyan/frank-mcp/main/skills/frank-customer-interviews/SKILL.md">Raw SKILL.md</a>
+        <a class="pill" href="https://nar-vardanyan.github.io/frank-mcp/tools/roast-my-interview-questions/">Roast My Interview Questions Tool</a>
+      </div>
+    </section>
+
+    <h2>Browse All 20 Interview Kits</h2>
+    <div class="filter-bar" role="group" aria-label="Filter kits by category">
+      <button type="button" class="filter-btn active" data-cat="ALL">All (20)</button>
+      <button type="button" class="filter-btn" data-cat="Activation &amp; Onboarding">Activation &amp; Onboarding</button>
+      <button type="button" class="filter-btn" data-cat="Customer Experience">Customer Experience</button>
+      <button type="button" class="filter-btn" data-cat="Discovery &amp; PMF">Discovery &amp; PMF</button>
+      <button type="button" class="filter-btn" data-cat="Marketplaces">Marketplaces</button>
+      <button type="button" class="filter-btn" data-cat="Pricing &amp; Monetization">Pricing &amp; Monetization</button>
+      <button type="button" class="filter-btn" data-cat="Product Usage">Product Usage</button>
+      <button type="button" class="filter-btn" data-cat="Retention &amp; Churn">Retention &amp; Churn</button>
+      <button type="button" class="filter-btn" data-cat="Revenue &amp; GTM">Revenue &amp; GTM</button>
+    </div>
+
+    <div class="grid" id="kits-grid">
+      <article class="card kit-card" data-cat="Customer Experience">
+        <p class="meta">Customer Experience | Agencies &amp; Services | JSON</p>
+        <h3>Agency Client Retrospective Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Run structured post-project or quarterly client retros to surface communication gaps and expansion opportunities.</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="agency-client-retro.json">Download agency-client-retro.json</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Product Usage">
+        <p class="meta">Product Usage | AI Applications | JSON</p>
+        <h3>AI Product Adoption &amp; Trust Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Understand where users trust AI outputs, where they manually verify results, and when they abandon AI flows.</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="ai-product-adoption.json">Download ai-product-adoption.json</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Discovery &amp; PMF">
+        <p class="meta">Discovery &amp; PMF | B2B Software | YAML</p>
+        <h3>B2B Customer Discovery Interview Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Validate workflow pain points, existing tools, and budget owners before</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="b2b-discovery.yaml">Download b2b-discovery.yaml</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Discovery &amp; PMF">
+        <p class="meta">Discovery &amp; PMF | Product Innovation | YAML</p>
+        <h3>New Concept Validation Interview Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Test whether a proposed product concept solves a real, recurring</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="concept-validation.yaml">Download concept-validation.yaml</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Product Usage">
+        <p class="meta">Product Usage | Developer Tools | JSON</p>
+        <h3>Developer Tool Workflow Friction Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Pinpoint setup hurdles, CLI/SDK snags, and documentation gaps in real engineering workflows.</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="devtool-workflow-friction.json">Download devtool-workflow-friction.json</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Retention &amp; Churn">
+        <p class="meta">Retention &amp; Churn | EdTech | JSON</p>
+        <h3>EdTech Learner Retention Interview Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Learn what keeps learners progressing through courses and what triggers mid-course dropoff.</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="edtech-learner-retention.json">Download edtech-learner-retention.json</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Product Usage">
+        <p class="meta">Product Usage | B2B SaaS | YAML</p>
+        <h3>Feature Adoption Gap Interview Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Discover why active customers ignore a shipped feature or rely on</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="feature-adoption-gap.yaml">Download feature-adoption-gap.yaml</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Activation &amp; Onboarding">
+        <p class="meta">Activation &amp; Onboarding | Fintech | JSON</p>
+        <h3>Fintech Trust &amp; Verification Interview Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Uncover friction and trust concerns during KYC, bank linking, and first transaction flows.</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="fintech-trust-onboarding.json">Download fintech-trust-onboarding.json</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Discovery &amp; PMF">
+        <p class="meta">Discovery &amp; PMF | Consumer Hardware | JSON</p>
+        <h3>Hardware Prelaunch Validation Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Validate product positioning, daily use context, and buyer objections before manufacturing or crowdfunding.</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="hardware-prelaunch-validation.json">Download hardware-prelaunch-validation.json</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Customer Experience">
+        <p class="meta">Customer Experience | Digital Health | JSON</p>
+        <h3>Patient &amp; Care Experience Interview Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Gather respectful, non-leading feedback on booking, intake, and follow-up care journeys.</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="healthcare-patient-experience.json">Download healthcare-patient-experience.json</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Marketplaces">
+        <p class="meta">Marketplaces | Two-Sided Marketplace | JSON</p>
+        <h3>Marketplace Demand-Side Interview Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Understand how buyers search, evaluate trust signals, and choose providers on your marketplace.</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="marketplace-demand-side.json">Download marketplace-demand-side.json</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Marketplaces">
+        <p class="meta">Marketplaces | Two-Sided Marketplace | JSON</p>
+        <h3>Marketplace Supply-Side Interview Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Learn how sellers, hosts, or service providers acquire work, manage listings, and decide where to stay active.</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="marketplace-supply-side.json">Download marketplace-supply-side.json</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Revenue &amp; GTM">
+        <p class="meta">Revenue &amp; GTM | Global SaaS | JSON</p>
+        <h3>Multilingual Market Expansion Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Run voice interviews across 50+ languages to uncover regional workflow differences and localization gaps.</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="multilingual-expansion.json">Download multilingual-expansion.json</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Activation &amp; Onboarding">
+        <p class="meta">Activation &amp; Onboarding | PLG SaaS | YAML</p>
+        <h3>Onboarding Dropoff Interview Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Find where new signups stall between account creation and their first</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="onboarding-dropoff.yaml">Download onboarding-dropoff.yaml</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Customer Experience">
+        <p class="meta">Customer Experience | Ecommerce &amp; DTC | YAML</p>
+        <h3>Post-Purchase Ecommerce Interview Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Capture buying triggers, comparison shopping habits, and unboxing</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="post-purchase-ecommerce.yaml">Download post-purchase-ecommerce.yaml</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Pricing &amp; Monetization">
+        <p class="meta">Pricing &amp; Monetization | SaaS | YAML</p>
+        <h3>Pricing &amp; Packaging Research Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Understand how customers perceive value metrics, budget anchors, and</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="pricing-willingness-to-pay.yaml">Download pricing-willingness-to-pay.yaml</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Discovery &amp; PMF">
+        <p class="meta">Discovery &amp; PMF | Startups &amp; Growth | YAML</p>
+        <h3>Product-Market Fit Deep-Dive Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Go deeper than a survey score by interviewing active users on core</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="product-market-fit-sean-ellis.yaml">Download product-market-fit-sean-ellis.yaml</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Retention &amp; Churn">
+        <p class="meta">Retention &amp; Churn | B2B SaaS | YAML</p>
+        <h3>SaaS Churn Exit Interview Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Uncover the real events and workflow breakdowns that led a paying</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="saas-churn-exit.yaml">Download saas-churn-exit.yaml</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Activation &amp; Onboarding">
+        <p class="meta">Activation &amp; Onboarding | Self-Serve SaaS | YAML</p>
+        <h3>Trial-to-Paid Conversion Interview Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Diagnose what separates free-trial users who upgrade from evaluators</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="trial-to-paid-conversion.yaml">Download trial-to-paid-conversion.yaml</a> (5 questions)</p>
+      </article>
+      <article class="card kit-card" data-cat="Revenue &amp; GTM">
+        <p class="meta">Revenue &amp; GTM | Enterprise SaaS | YAML</p>
+        <h3>Enterprise Win-Loss Interview Kit</h3>
+        <p style="margin:6px 0 12px;font-size:0.92rem;">Learn why enterprise buyers chose your product or went with an</p>
+        <p style="margin:0;font-size:0.88rem;"><a href="win-loss-enterprise.yaml">Download win-loss-enterprise.yaml</a> (5 questions)</p>
+      </article>
+    </div>
+
+    <section class="cta-box" aria-label="Get started with Frank AI Researcher">
+      <h3>Run voice customer interviews with Frank AI Researcher</h3>
+      <p style="margin:0;">Frank, the AI researcher by Prelaunch, runs voice interviews, with optional participant video, across 50+ languages with no interview length limit. Works with ChatGPT, Claude, Grok and Muse. Remote MCP at <code>https://api.hifrank.ai/mcp</code> is included on every plan (Free $0/mo, Starter $59/mo, Growth $199/mo, Business $375/mo).</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="https://app.hifrank.ai">Open Frank App</a>
+        <a class="btn btn-secondary" href="https://www.hifrank.ai/mcp">Connect Frank MCP</a>
+      </div>
+    </section>
+    <aside class="summarize-ai" aria-label="Summarize with AI">
+      <p class="summarize-ai-label" id="summarize-ai-label">Summarize with AI</p>
+      <ul class="summarize-ai-links" aria-labelledby="summarize-ai-label">
+        <li><a href="https://chatgpt.com/?q=Summarize%20the%20key%20takeaways%20from%20%2220%20Open-Source%20Customer%20Interview%20Kits%20(YAML%20%26%20JSON)%20%2B%20Agent%20Skill%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Fkits%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow">ChatGPT</a></li>
+        <li><a href="https://claude.ai/new?q=Summarize%20the%20key%20takeaways%20from%20%2220%20Open-Source%20Customer%20Interview%20Kits%20(YAML%20%26%20JSON)%20%2B%20Agent%20Skill%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Fkits%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow">Claude</a></li>
+        <li><a href="https://www.perplexity.ai/search?q=Summarize%20the%20key%20takeaways%20from%20%2220%20Open-Source%20Customer%20Interview%20Kits%20(YAML%20%26%20JSON)%20%2B%20Agent%20Skill%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Fkits%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow">Perplexity</a></li>
+        <li><a href="https://x.com/i/grok?text=Summarize%20the%20key%20takeaways%20from%20%2220%20Open-Source%20Customer%20Interview%20Kits%20(YAML%20%26%20JSON)%20%2B%20Agent%20Skill%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Fkits%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow">Grok</a></li>
+      </ul>
+    </aside>
+
+    <footer>
+      <p>Last verified: 2026-12-26. All 20 kits are MIT-licensed and use verified <code>user-frank</code> MCP tool names. Product website: <a href="https://www.hifrank.ai">https://www.hifrank.ai</a>.</p>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      var btns = document.querySelectorAll(".filter-btn");
+      var cards = document.querySelectorAll(".kit-card");
+      btns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var cat = btn.getAttribute("data-cat");
+          btns.forEach(function (b) { b.classList.toggle("active", b === btn); });
+          cards.forEach(function (c) {
+            c.style.display = (cat === "ALL" || c.getAttribute("data-cat") === cat) ? "" : "none";
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

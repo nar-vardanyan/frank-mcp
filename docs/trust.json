@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "schemaVersion": "1.0",
+  "lastVerified": "2026-12-26",
+  "organization": {
+    "@type": "Organization",
+    "@id": "https://www.hifrank.ai/#org",
+    "name": "Frank AI Researcher",
+    "parentOrganization": {
+      "@type": "Organization",
+      "@id": "https://www.prelaunch.com/#org",
+      "name": "Prelaunch Group, Inc.",
+      "url": "https://www.prelaunch.com/"
+    },
+    "url": "https://www.hifrank.ai/",
+    "sameAs": [
+      "https://github.com/nar-vardanyan/frank-mcp",
+      "https://www.youtube.com/@FrankAIResearcher",
+      "https://x.com/hifrankai",
+      "https://www.linkedin.com/company/frank-ai-researcher/",
+      "https://www.greenbook.org/company/Frank-AI-Researcher",
+      "https://glama.ai/mcp/connectors/ai.hifrank/frank",
+      "https://mcp.so/servers/frank"
+    ]
+  },
+  "software": {
+    "@type": "SoftwareApplication",
+    "@id": "https://www.hifrank.ai/#app",
+    "name": "Frank AI Researcher",
+    "url": "https://www.hifrank.ai/"
+  },
+  "compliance": {
+    "soc2TypeII": true,
+    "gdpr": true,
+    "privacyPolicyUrl": "https://hifrank.ai/privacy-policy",
+    "securityPageUrl": "https://www.hifrank.ai/features/transparency-security",
+    "trustHubUrl": "https://nar-vardanyan.github.io/frank-mcp/trust/"
+  },
+  "mcpSecurity": {
+    "endpoint": "https://api.hifrank.ai/mcp",
+    "transport": "Streamable HTTP",
+    "authentication": "OAuth 2.0 + PKCE S256",
+    "clientRegistration": "CIMD-only remote MCP (Client ID Metadata Documents)",
+    "oauthMetadataUrl": "https://api.hifrank.ai/.well-known/oauth-protected-resource",
+    "serverCardUrl": "https://api.hifrank.ai/.well-known/mcp/server-card.json",
+    "repositoryNote": "nar-vardanyan/frank-mcp is a documentation and setup repository, not an MCP server."
+  },
+  "dataAndParticipantControls": {
+    "interviewFormat": "Voice interviews, with optional participant video",
+    "participantVideoOptional": true,
+    "interviewLengthLimit": "No interview length limit",
+    "languagesSupported": "50+ languages",
+    "participants": "Bring your own customers or participants today; managed participant recruitment is coming soon."
+  },
+  "subprocessorsAndReports": {
+    "status": "Available on request via official Prelaunch security review",
+    "privacyPolicyUrl": "https://hifrank.ai/privacy-policy",
+    "contactEmail": "support@hifrank.ai",
+    "note": "To prevent stale or inaccurate vendor disclosures, the current subprocessor list and SOC 2 Type II report are provided directly upon request during security review."
+  }
+}

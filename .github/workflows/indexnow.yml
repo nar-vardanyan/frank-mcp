@@ -1,0 +1,68 @@
+name: IndexNow Sitemap Ping
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "docs/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping-indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Submit docs sitemap URLs to IndexNow
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: |
+          if [ -z "$INDEXNOW_KEY" ]; then
+            echo "INDEXNOW_KEY secret is not configured yet. Skipping IndexNow ping gracefully."
+            exit 0
+          fi
+
+          python3 - <<'PY'
+          import json
+          import os
+          import urllib.request
+          import xml.etree.ElementTree as ET
+
+          key = os.environ["INDEXNOW_KEY"].strip()
+          host = "nar-vardanyan.github.io"
+          key_location = f"https://{host}/{key}.txt"
+
+          tree = ET.parse("docs/sitemap.xml")
+          root = tree.getroot()
+          ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          urls = [
+              el.text.strip()
+              for el in root.findall("sm:url/sm:loc", ns)
+              if el.text and el.text.strip().startswith(f"https://{host}/")
+          ]
+
+          if not urls:
+              print("No sitemap URLs found to submit.")
+              raise SystemExit(0)
+
+          payload = json.dumps({
+              "host": host,
+              "key": key,
+              "keyLocation": key_location,
+              "urlList": urls[:10000],
+          }).encode("utf-8")
+
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=payload,
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST",
+          )
+          with urllib.request.urlopen(req, timeout=30) as resp:
+              print(f"IndexNow submitted {len(urls)} URLs: HTTP {resp.status}")
+          PY

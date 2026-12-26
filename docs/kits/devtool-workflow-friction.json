@@ -1,0 +1,29 @@
+{
+  "id": "devtool-workflow-friction",
+  "format": "json",
+  "title": "Developer Tool Workflow Friction Kit",
+  "category": "Product Usage",
+  "vertical": "Developer Tools",
+  "summary": "Pinpoint setup hurdles, CLI/SDK snags, and documentation gaps in real engineering workflows.",
+  "targetAudience": "Developers who installed or integrated the SDK/CLI in the last 30 days",
+  "mcpEndpoint": "https://api.hifrank.ai/mcp",
+  "botTypes": [
+    "audio"
+  ],
+  "workflowTools": [
+    "ping",
+    "create_research",
+    "edit_research",
+    "publish_research",
+    "list_interviews",
+    "get_interview"
+  ],
+  "questions": [
+    "Walk me through the last time you integrated or updated our tool in your repo.",
+    "Which part of the documentation did you have to read more than once?",
+    "Tell me about the last error message or debugging session you hit with it.",
+    "What scripts or tools sit right before and after us in your pipeline?",
+    "What workarounds did you write to make it fit your stack?"
+  ],
+  "followUpGuidance": "Ask for concrete commands, config files, and debugging moments."
+}

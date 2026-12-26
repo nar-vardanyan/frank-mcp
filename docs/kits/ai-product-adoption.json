@@ -1,0 +1,29 @@
+{
+  "id": "ai-product-adoption",
+  "format": "json",
+  "title": "AI Product Adoption & Trust Kit",
+  "category": "Product Usage",
+  "vertical": "AI Applications",
+  "summary": "Understand where users trust AI outputs, where they manually verify results, and when they abandon AI flows.",
+  "targetAudience": "Users who ran at least three AI workflows in the last 14 days",
+  "mcpEndpoint": "https://api.hifrank.ai/mcp",
+  "botTypes": [
+    "audio"
+  ],
+  "workflowTools": [
+    "ping",
+    "create_research",
+    "edit_research",
+    "publish_research",
+    "list_interviews",
+    "get_interview"
+  ],
+  "questions": [
+    "Walk me through the last task you handed to the AI feature.",
+    "How did you check whether the output was accurate before using it?",
+    "Tell me about a recent time you threw away the result and did it yourself.",
+    "Which repetitive tasks do you still refuse to hand to AI right now?",
+    "What made the best output you got this week stand out?"
+  ],
+  "followUpGuidance": "Probe verification habits and the boundary between trusted and untrusted tasks."
+}

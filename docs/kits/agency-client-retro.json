@@ -1,0 +1,29 @@
+{
+  "id": "agency-client-retro",
+  "format": "json",
+  "title": "Agency Client Retrospective Kit",
+  "category": "Customer Experience",
+  "vertical": "Agencies & Services",
+  "summary": "Run structured post-project or quarterly client retros to surface communication gaps and expansion opportunities.",
+  "targetAudience": "Client stakeholders after a project milestone or quarterly business review",
+  "mcpEndpoint": "https://api.hifrank.ai/mcp",
+  "botTypes": [
+    "audio"
+  ],
+  "workflowTools": [
+    "ping",
+    "create_research",
+    "edit_research",
+    "publish_research",
+    "list_interviews",
+    "get_interview"
+  ],
+  "questions": [
+    "Walk me through the milestone this quarter that mattered most to your team.",
+    "Where did communication between our teams work well over the last month?",
+    "Tell me about a moment when an update or deliverable missed your expectations.",
+    "How did your internal leadership react to the results we shared?",
+    "What priorities are coming up next quarter that we have not discussed yet?"
+  ],
+  "followUpGuidance": "Encourage candid examples of specific deliverables and handoffs."
+}

@@ -1,0 +1,25 @@
+id: feature-adoption-gap
+format: yaml
+title: Feature Adoption Gap Interview Kit
+category: Product Usage
+vertical: B2B SaaS
+summary: Discover why active customers ignore a shipped feature or rely on
+  external workarounds instead.
+targetAudience: Active accounts who have access to the feature but have not used it in 30 days
+mcpEndpoint: https://api.hifrank.ai/mcp
+botTypes:
+  - audio
+workflowTools:
+  - ping
+  - create_research
+  - edit_research
+  - publish_research
+  - list_interviews
+  - get_interview
+questions:
+  - How does your team handle this task right now?
+  - When was the last time you noticed this feature inside the product?
+  - Walk me through what happened if you ever tried opening it.
+  - What tools outside our product are currently doing that job for you?
+  - What would have to change in your workflow for your team to switch?
+followUpGuidance: Avoid pitching the feature; learn how the job is currently done today.

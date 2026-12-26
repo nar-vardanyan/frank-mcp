@@ -1,0 +1,29 @@
+{
+  "id": "multilingual-expansion",
+  "format": "json",
+  "title": "Multilingual Market Expansion Kit",
+  "category": "Revenue & GTM",
+  "vertical": "Global SaaS",
+  "summary": "Run voice interviews across 50+ languages to uncover regional workflow differences and localization gaps.",
+  "targetAudience": "Prospects or customers in a target international market",
+  "mcpEndpoint": "https://api.hifrank.ai/mcp",
+  "botTypes": [
+    "audio"
+  ],
+  "workflowTools": [
+    "ping",
+    "create_research",
+    "edit_research",
+    "publish_research",
+    "list_interviews",
+    "get_interview"
+  ],
+  "questions": [
+    "How do teams in your region typically handle this workflow today?",
+    "Which local tools or vendors do you rely on alongside global software?",
+    "Walk me through the last time a localized product felt awkward to use.",
+    "What compliance or billing requirements come up when your company buys software?",
+    "Where do you usually discover new tools for your team?"
+  ],
+  "followUpGuidance": "Conduct in the participant's preferred language using Frank's 50+ language voice support."
+}

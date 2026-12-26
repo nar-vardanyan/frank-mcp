@@ -1,0 +1,29 @@
+{
+  "id": "fintech-trust-onboarding",
+  "format": "json",
+  "title": "Fintech Trust & Verification Interview Kit",
+  "category": "Activation & Onboarding",
+  "vertical": "Fintech",
+  "summary": "Uncover friction and trust concerns during KYC, bank linking, and first transaction flows.",
+  "targetAudience": "Users who started or completed account verification in the last 14 days",
+  "mcpEndpoint": "https://api.hifrank.ai/mcp",
+  "botTypes": [
+    "audio"
+  ],
+  "workflowTools": [
+    "ping",
+    "create_research",
+    "edit_research",
+    "publish_research",
+    "list_interviews",
+    "get_interview"
+  ],
+  "questions": [
+    "What prompted you to open an account with us this week?",
+    "Walk me through the verification steps you completed during signup.",
+    "At which point did you pause to double-check security or privacy details?",
+    "What happened during your first transfer or funding attempt?",
+    "What other financial accounts do you still keep alongside this one?"
+  ],
+  "followUpGuidance": "Keep questions strictly focused on experience and trust signals; never ask for sensitive credentials."
+}

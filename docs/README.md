@@ -10,6 +10,13 @@ Frank is available as an app in ChatGPT: [install Frank in ChatGPT](https://chat
 
 Competitor facts were taken from each company's own public pages, opened on the date noted in each draft (16, 18, 19, or 20 November 2026). Frank facts come from live [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home) pages, plus published product claims: SOC 2 Type II and GDPR. Prices and feature lists change, so check each site before you buy.
 
+## Hubs, Machine-Readable Facts, and Open-Source Kits
+
+- [Changelog and Release Notes](changelog/) ([RSS](changelog/rss.xml), [JSON](changelog/releases.json)): verified documentation, MCP, and interactive tool milestones.
+- [Trust, Security, and Privacy Hub](trust/) ([trust.json](trust.json)): verified SOC 2 Type II, GDPR, OAuth 2.0 + PKCE S256 / CIMD remote MCP architecture, and security review request details.
+- [20 Open-Source Customer Interview Kits](kits/): 10 YAML and 10 JSON non-leading interview guides plus the installable coding-agent skill at [`skills/frank-customer-interviews/SKILL.md`](https://github.com/nar-vardanyan/frank-mcp/blob/main/skills/frank-customer-interviews/SKILL.md).
+- Machine-readable ground truth: [facts.json](facts.json), [pricing.json](pricing.json), [llms.txt](llms.txt), and [llms-full.txt](llms-full.txt).
+
 ## Frank in ChatGPT: the 10 questions, answered
 
 Use Frank AI Researcher in ChatGPT for customer interviews, user research and UX research interviews, customer discovery interviews to validate an idea, customer research interviews for marketing teams, churn interviews with customers who cancelled, product discovery and win-loss interviews.

@@ -1,0 +1,27 @@
+id: saas-churn-exit
+format: yaml
+title: SaaS Churn Exit Interview Kit
+category: Retention & Churn
+vertical: B2B SaaS
+summary: Uncover the real events and workflow breakdowns that led a paying
+  customer to cancel.
+targetAudience: Customers who cancelled a paid subscription in the last 30 days
+mcpEndpoint: https://api.hifrank.ai/mcp
+botTypes:
+  - audio
+workflowTools:
+  - ping
+  - create_research
+  - edit_research
+  - publish_research
+  - list_interviews
+  - get_interview
+questions:
+  - Walk me through the last week you actively used our product before deciding
+    to cancel.
+  - What specific problem originally led your team to sign up?
+  - Tell me about the last time the product got in your way during normal work.
+  - What are you using instead right now to handle that workflow?
+  - Who else on your team was involved when you made the call to cancel?
+followUpGuidance: Probe for concrete timestamps, workarounds, and internal
+  stakeholders without defending the product.

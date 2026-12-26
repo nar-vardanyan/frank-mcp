@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Frank AI Researcher Changelog</title>
+    <link>https://nar-vardanyan.github.io/frank-mcp/changelog/</link>
+    <description>Verified documentation, MCP ecosystem, interactive tool, and developer kit releases for Frank, the AI researcher by Prelaunch (https://www.hifrank.ai).</description>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 26 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <atom:link href="https://nar-vardanyan.github.io/frank-mcp/changelog/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AEO Hubs, 20 Open-Source Interview Kits, Trust Center, and Machine-Readable Facts</title>
+      <link>https://nar-vardanyan.github.io/frank-mcp/changelog/#2026-12-26-wave-e</link>
+      <guid isPermaLink="false">2026-12-26-wave-e</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Documentation &amp; Developer Ecosystem</category>
+      <description>Published /changelog/ with RSS 2.0 and JSON feeds, /trust/ compliance hub, /kits/ library with 20 open-source YAML/JSON interview kits, installable skills/frank-customer-interviews/SKILL.md, /facts.json, /pricing.json, unified entity JSON-LD, and IndexNow workflow.</description>
+    </item>
+    <item>
+      <title>29 Ungated Research Tools and Developer MCP Client Guides</title>
+      <link>https://nar-vardanyan.github.io/frank-mcp/tools/</link>
+      <guid isPermaLink="false">2026-12-26-wave-e-tools</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Interactive Tools &amp; MCP Guides</category>
+      <description>Expanded the /tools/ hub to 29 client-side research tools including competitor cost comparison, research procurement checklist generator, churn revenue-at-risk calculator, browser-local transcript theme tagger, and budget allocator, plus MCP setup guides for Cursor, Claude Code, and VS Code Copilot.</description>
+    </item>
+    <item>
+      <title>Multilingual hreflang Hubs (ES, DE, FR, JA) and Migration Playbooks</title>
+      <link>https://nar-vardanyan.github.io/frank-mcp/es/</link>
+      <guid isPermaLink="false">2026-12-26-wave-d</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Internationalization &amp; Playbooks</category>
+      <description>Shipped localized documentation hubs and ROI calculators in Spanish, German, French, and Japanese with reciprocal hreflang tags, alongside 9 migration playbooks.</description>
+    </item>
+    <item>
+      <title>Full Reference Bundle (llms-full.txt), /tools/ Hub, and MCP Config Generator</title>
+      <link>https://nar-vardanyan.github.io/frank-mcp/llms-full.txt</link>
+      <guid isPermaLink="false">2026-12-26-wave-c</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Agent Discovery &amp; Tools</category>
+      <description>Published llms-full.txt, the categorized /tools/ hub, the 1-click MCP config generator, and the interview sample size calculator.</description>
+    </item>
+    <item>
+      <title>Agent Discovery Endpoints, AI Instructions, Entity Map, and Summarize with AI</title>
+      <link>https://nar-vardanyan.github.io/frank-mcp/entity-map.html</link>
+      <guid isPermaLink="false">2026-12-26-aeo-foundation</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Agent Discovery</category>
+      <description>Published /.well-known/api-catalog, /.well-known/ard.json, /.well-known/ai-catalog.json, /.well-known/mcp/server-card.json (15 live tools), ai-instructions.md, entity-map.md, and the 4-engine Summarize with AI bar.</description>
+    </item>
+    <item>
+      <title>Roast My Interview Questions Tool and Cancel-Flow Exit Kit</title>
+      <link>https://nar-vardanyan.github.io/frank-mcp/tools/roast-my-interview-questions/</link>
+      <guid isPermaLink="false">2026-12-25-roast-and-cancel</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Interactive Tools</category>
+      <description>Launched the client-side interview question grader (Roast My Interview Questions), the Connect Your First MCP Server guide, and the SaaS cancel-flow exit interview kit.</description>
+    </item>
+    <item>
+      <title>Verified 15-Tool Remote MCP Reference</title>
+      <link>https://nar-vardanyan.github.io/frank-mcp/</link>
+      <guid isPermaLink="false">2026-12-24-15-tool-table</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <category>MCP Reference</category>
+      <description>Documented all 15 live user-frank MCP tools exposed over Streamable HTTP with OAuth 2.0 + PKCE S256 and CIMD at https://api.hifrank.ai/mcp.</description>
+    </item>
+    <item>
+      <title>Grok and Muse MCP Setup Guides</title>
+      <link>https://nar-vardanyan.github.io/frank-mcp/</link>
+      <guid isPermaLink="false">2026-12-21-grok-muse-docs</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Client Integrations</category>
+      <description>Added setup documentation covering ChatGPT, Claude, Grok and Muse connections to https://api.hifrank.ai/mcp.</description>
+    </item>
+    <item>
+      <title>Claude Directory Listing Metadata Update</title>
+      <link>https://nar-vardanyan.github.io/frank-mcp/</link>
+      <guid isPermaLink="false">2026-12-13-claude-directory</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Client Integrations</category>
+      <description>Updated Claude Directory branding metadata with the Frank glasses logo and canonical Frank AI Researcher display name.</description>
+    </item>
+  </channel>
+</rss>

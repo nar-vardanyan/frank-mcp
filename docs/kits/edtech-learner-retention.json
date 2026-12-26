@@ -1,0 +1,29 @@
+{
+  "id": "edtech-learner-retention",
+  "format": "json",
+  "title": "EdTech Learner Retention Interview Kit",
+  "category": "Retention & Churn",
+  "vertical": "EdTech",
+  "summary": "Learn what keeps learners progressing through courses and what triggers mid-course dropoff.",
+  "targetAudience": "Learners who completed a module or paused for 14+ days",
+  "mcpEndpoint": "https://api.hifrank.ai/mcp",
+  "botTypes": [
+    "audio"
+  ],
+  "workflowTools": [
+    "ping",
+    "create_research",
+    "edit_research",
+    "publish_research",
+    "list_interviews",
+    "get_interview"
+  ],
+  "questions": [
+    "What goal made you enroll in this course in the first place?",
+    "Walk me through the last study session you completed.",
+    "What happened during the week you first missed a planned session?",
+    "Where did you go when you got stuck on a lesson or exercise?",
+    "Which part of the course have you already applied in real life?"
+  ],
+  "followUpGuidance": "Focus on real study habits, schedules, and moments of confusion."
+}

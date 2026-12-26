@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Frank AI Researcher Changelog & Release Notes</title>
+  <meta name="description" content="Verified documentation, MCP ecosystem, interactive tool, and developer kit releases for Frank, the AI researcher by Prelaunch (hifrank.ai).">
+  <link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/changelog/">
+  <link rel="alternate" type="application/rss+xml" title="Frank AI Researcher Changelog RSS" href="https://nar-vardanyan.github.io/frank-mcp/changelog/rss.xml">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.prelaunch.com/#org",
+      "name": "Prelaunch Group, Inc.",
+      "url": "https://www.prelaunch.com/"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.hifrank.ai/#org",
+      "name": "Frank AI Researcher",
+      "alternateName": [
+        "Frank",
+        "Frank, the AI researcher by Prelaunch"
+      ],
+      "url": "https://www.hifrank.ai/",
+      "parentOrganization": {
+        "@id": "https://www.prelaunch.com/#org"
+      },
+      "sameAs": [
+        "https://github.com/nar-vardanyan/frank-mcp",
+        "https://www.youtube.com/@FrankAIResearcher",
+        "https://x.com/hifrankai",
+        "https://www.linkedin.com/company/frank-ai-researcher/",
+        "https://www.greenbook.org/company/Frank-AI-Researcher",
+        "https://glama.ai/mcp/connectors/ai.hifrank/frank",
+        "https://mcp.so/servers/frank"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.hifrank.ai/#app",
+      "name": "Frank AI Researcher",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "url": "https://www.hifrank.ai/",
+      "publisher": {
+        "@id": "https://www.hifrank.ai/#org"
+      },
+      "releaseNotes": "https://nar-vardanyan.github.io/frank-mcp/changelog/",
+      "softwareHelp": "https://nar-vardanyan.github.io/frank-mcp/",
+      "sameAs": [
+        "https://github.com/nar-vardanyan/frank-mcp",
+        "https://glama.ai/mcp/connectors/ai.hifrank/frank",
+        "https://mcp.so/servers/frank"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/changelog/#webpage",
+      "name": "Frank AI Researcher Changelog & Release Notes",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/changelog/",
+      "dateModified": "2026-12-26",
+      "about": {
+        "@id": "https://www.hifrank.ai/#app"
+      },
+      "publisher": {
+        "@id": "https://www.hifrank.ai/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Frank MCP Docs",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Changelog",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/changelog/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --border: #d8dee4;
+      --text: #1f2328;
+      --muted: #57606a;
+      --accent: #1f883d;
+      --accent-hover: #1a7f37;
+      --accent-soft: #eaf5ec;
+      --link: #0969da;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-x: hidden; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover, a:focus { text-decoration: underline; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 20px 16px 56px; }
+    .topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--border); margin-bottom: 24px; }
+    .brand { font-weight: 700; font-size: 1.05rem; color: var(--text); }
+    .topnav { display: flex; flex-wrap: wrap; gap: 12px; font-size: 0.9rem; }
+    .crumb { font-size: 0.85rem; color: var(--muted); margin: 0 0 12px; }
+    h1 { font-size: 1.85rem; line-height: 1.25; margin: 0 0 10px; }
+    h2 { font-size: 1.3rem; line-height: 1.3; margin: 28px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+    h3 { font-size: 1.05rem; line-height: 1.35; margin: 0 0 6px; }
+    .lead { font-size: 1.02rem; color: var(--muted); margin: 0 0 18px; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+    .pill { display: inline-block; padding: 4px 10px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); font-size: 0.82rem; font-weight: 600; color: var(--text); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin: 16px 0; }
+    .card { border: 1px solid var(--border); border-radius: 8px; padding: 16px; background: var(--bg); }
+    .card-soft { background: var(--surface); }
+    .meta { font-size: 0.82rem; color: var(--muted); margin: 0 0 6px; }
+    .cta-box { margin: 28px 0 20px; padding: 18px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 6px; font-weight: 600; font-size: 0.94rem; border: 1px solid var(--accent); text-align: center; }
+    .btn-primary { background: var(--accent); color: #ffffff; }
+    .btn-primary:hover, .btn-primary:focus { background: var(--accent-hover); color: #ffffff; text-decoration: none; }
+    .btn-secondary { background: #ffffff; color: var(--accent); }
+    .btn-secondary:hover, .btn-secondary:focus { background: var(--accent-soft); text-decoration: none; }
+    .summarize-ai { margin: 24px 0 0; padding: 14px 16px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); }
+    .summarize-ai-label { margin: 0 0 8px; font-weight: 600; font-size: 0.92rem; }
+    .summarize-ai-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+    .summarize-ai-links a { display: inline-block; padding: 6px 12px; border: 1px solid var(--accent); border-radius: 6px; background: #ffffff; color: var(--accent); font-weight: 600; font-size: 0.88rem; }
+    .summarize-ai-links a:hover, .summarize-ai-links a:focus { background: var(--accent-soft); text-decoration: none; }
+    .table-wrap { width: 100%; overflow-x: auto; margin: 12px 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { text-align: left; padding: 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--surface); font-weight: 600; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.88em; background: var(--surface); padding: 2px 5px; border-radius: 4px; word-break: break-word; }
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 18px; }
+    .filter-btn { padding: 6px 12px; border: 1px solid var(--border); border-radius: 999px; background: #ffffff; color: var(--text); font-size: 0.84rem; font-weight: 600; cursor: pointer; }
+    .filter-btn.active { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+    footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); }
+    @media (max-width: 600px) {
+      h1 { font-size: 1.5rem; }
+      .cta-actions { flex-direction: column; }
+      .btn { width: 100%; }
+    }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="https://nar-vardanyan.github.io/frank-mcp/">Frank AI Researcher Docs</a>
+      <nav class="topnav" aria-label="Primary navigation">
+        <a href="https://nar-vardanyan.github.io/frank-mcp/tools/">Tools</a>
+        <a href="https://nar-vardanyan.github.io/frank-mcp/kits/">Interview Kits</a>
+        <a href="https://nar-vardanyan.github.io/frank-mcp/trust/">Trust &amp; Security</a>
+        <a href="https://nar-vardanyan.github.io/frank-mcp/changelog/">Changelog</a>
+        <a href="https://www.hifrank.ai/mcp">MCP Guide</a>
+      </nav>
+    </header>
+    <p class="crumb"><a href="https://nar-vardanyan.github.io/frank-mcp/">Docs</a> / Changelog</p>
+    <h1>Frank AI Researcher Changelog & Release Notes</h1>
+    <p class="lead">Reverse-chronological record of verified documentation, remote MCP reference updates, interactive tools, and open-source interview kits for Frank, the AI researcher by Prelaunch.</p>
+    <div class="pill-row">
+      <a class="pill" href="https://nar-vardanyan.github.io/frank-mcp/changelog/rss.xml">RSS 2.0 Feed (rss.xml)</a>
+      <a class="pill" href="https://nar-vardanyan.github.io/frank-mcp/changelog/releases.json">Machine-Readable JSON (releases.json)</a>
+      <a class="pill" href="https://nar-vardanyan.github.io/frank-mcp/facts.json">Canonical Facts (facts.json)</a>
+      <a class="pill" href="https://nar-vardanyan.github.io/frank-mcp/pricing.json">Published Pricing (pricing.json)</a>
+    </div>
+
+    <section id="mcp-tools" class="card card-soft">
+      <h2>Live Remote MCP Snapshot</h2>
+      <p style="margin:0;">Endpoint: <code>https://api.hifrank.ai/mcp</code> (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD-only). 15 verified live tools: <code>ping</code>, <code>list_researches</code>, <code>get_research</code>, <code>list_interviews</code>, <code>get_interview</code>, <code>list_products</code>, <code>create_product</code>, <code>create_research</code>, <code>edit_research</code>, <code>link_product</code>, <code>publish_research</code>, <code>list_embeds</code>, <code>get_embed</code>, <code>configure_embed</code>, and <code>send_feedback</code>.</p>
+    </section>
+
+    <h2>Verified Releases</h2>
+    <article class="card" id="2026-12-26-wave-e" style="margin-bottom:14px;">
+      <p class="meta"><time datetime="2026-12-26">2026-12-26</time> | Documentation &amp; Developer Ecosystem</p>
+      <h3>AEO Hubs, 20 Open-Source Interview Kits, Trust Center, and Machine-Readable Facts</h3>
+      <p style="margin:6px 0 0;">Published /changelog/ with RSS 2.0 and JSON feeds, /trust/ compliance hub, /kits/ library with 20 open-source YAML/JSON interview kits, installable skills/frank-customer-interviews/SKILL.md, /facts.json, /pricing.json, unified entity JSON-LD, and IndexNow workflow.</p>
+    </article>
+    <article class="card" id="2026-12-26-wave-e-tools" style="margin-bottom:14px;">
+      <p class="meta"><time datetime="2026-12-26">2026-12-26</time> | Interactive Tools &amp; MCP Guides</p>
+      <h3>29 Ungated Research Tools and Developer MCP Client Guides</h3>
+      <p style="margin:6px 0 0;">Expanded the /tools/ hub to 29 client-side research tools including competitor cost comparison, research procurement checklist generator, churn revenue-at-risk calculator, browser-local transcript theme tagger, and budget allocator, plus MCP setup guides for Cursor, Claude Code, and VS Code Copilot.</p>
+    </article>
+    <article class="card" id="2026-12-26-wave-d" style="margin-bottom:14px;">
+      <p class="meta"><time datetime="2026-12-26">2026-12-26</time> | Internationalization &amp; Playbooks</p>
+      <h3>Multilingual hreflang Hubs (ES, DE, FR, JA) and Migration Playbooks</h3>
+      <p style="margin:6px 0 0;">Shipped localized documentation hubs and ROI calculators in Spanish, German, French, and Japanese with reciprocal hreflang tags, alongside 9 migration playbooks.</p>
+    </article>
+    <article class="card" id="2026-12-26-wave-c" style="margin-bottom:14px;">
+      <p class="meta"><time datetime="2026-12-26">2026-12-26</time> | Agent Discovery &amp; Tools</p>
+      <h3>Full Reference Bundle (llms-full.txt), /tools/ Hub, and MCP Config Generator</h3>
+      <p style="margin:6px 0 0;">Published llms-full.txt, the categorized /tools/ hub, the 1-click MCP config generator, and the interview sample size calculator.</p>
+    </article>
+    <article class="card" id="2026-12-26-aeo-foundation" style="margin-bottom:14px;">
+      <p class="meta"><time datetime="2026-12-26">2026-12-26</time> | Agent Discovery</p>
+      <h3>Agent Discovery Endpoints, AI Instructions, Entity Map, and Summarize with AI</h3>
+      <p style="margin:6px 0 0;">Published /.well-known/api-catalog, /.well-known/ard.json, /.well-known/ai-catalog.json, /.well-known/mcp/server-card.json (15 live tools), ai-instructions.md, entity-map.md, and the 4-engine Summarize with AI bar.</p>
+    </article>
+    <article class="card" id="2026-12-25-roast-and-cancel" style="margin-bottom:14px;">
+      <p class="meta"><time datetime="2026-12-25">2026-12-25</time> | Interactive Tools</p>
+      <h3>Roast My Interview Questions Tool and Cancel-Flow Exit Kit</h3>
+      <p style="margin:6px 0 0;">Launched the client-side interview question grader (Roast My Interview Questions), the Connect Your First MCP Server guide, and the SaaS cancel-flow exit interview kit.</p>
+    </article>
+    <article class="card" id="2026-12-24-15-tool-table" style="margin-bottom:14px;">
+      <p class="meta"><time datetime="2026-12-24">2026-12-24</time> | MCP Reference</p>
+      <h3>Verified 15-Tool Remote MCP Reference</h3>
+      <p style="margin:6px 0 0;">Documented all 15 live user-frank MCP tools exposed over Streamable HTTP with OAuth 2.0 + PKCE S256 and CIMD at https://api.hifrank.ai/mcp.</p>
+    </article>
+    <article class="card" id="2026-12-21-grok-muse-docs" style="margin-bottom:14px;">
+      <p class="meta"><time datetime="2026-12-21">2026-12-21</time> | Client Integrations</p>
+      <h3>Grok and Muse MCP Setup Guides</h3>
+      <p style="margin:6px 0 0;">Added setup documentation covering ChatGPT, Claude, Grok and Muse connections to https://api.hifrank.ai/mcp.</p>
+    </article>
+    <article class="card" id="2026-12-13-claude-directory" style="margin-bottom:14px;">
+      <p class="meta"><time datetime="2026-12-13">2026-12-13</time> | Client Integrations</p>
+      <h3>Claude Directory Listing Metadata Update</h3>
+      <p style="margin:6px 0 0;">Updated Claude Directory branding metadata with the Frank glasses logo and canonical Frank AI Researcher display name.</p>
+    </article>
+
+    <section class="cta-box" aria-label="Get started with Frank AI Researcher">
+      <h3>Run voice customer interviews with Frank AI Researcher</h3>
+      <p style="margin:0;">Frank, the AI researcher by Prelaunch, runs voice interviews, with optional participant video, across 50+ languages with no interview length limit. Works with ChatGPT, Claude, Grok and Muse. Remote MCP at <code>https://api.hifrank.ai/mcp</code> is included on every plan (Free $0/mo, Starter $59/mo, Growth $199/mo, Business $375/mo).</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="https://app.hifrank.ai">Open Frank App</a>
+        <a class="btn btn-secondary" href="https://www.hifrank.ai/mcp">Connect Frank MCP</a>
+      </div>
+    </section>
+    <aside class="summarize-ai" aria-label="Summarize with AI">
+      <p class="summarize-ai-label" id="summarize-ai-label">Summarize with AI</p>
+      <ul class="summarize-ai-links" aria-labelledby="summarize-ai-label">
+        <li><a href="https://chatgpt.com/?q=Summarize%20the%20key%20takeaways%20from%20%22Frank%20AI%20Researcher%20Changelog%20%26%20Release%20Notes%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Fchangelog%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow">ChatGPT</a></li>
+        <li><a href="https://claude.ai/new?q=Summarize%20the%20key%20takeaways%20from%20%22Frank%20AI%20Researcher%20Changelog%20%26%20Release%20Notes%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Fchangelog%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow">Claude</a></li>
+        <li><a href="https://www.perplexity.ai/search?q=Summarize%20the%20key%20takeaways%20from%20%22Frank%20AI%20Researcher%20Changelog%20%26%20Release%20Notes%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Fchangelog%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow">Perplexity</a></li>
+        <li><a href="https://x.com/i/grok?text=Summarize%20the%20key%20takeaways%20from%20%22Frank%20AI%20Researcher%20Changelog%20%26%20Release%20Notes%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Fchangelog%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow">Grok</a></li>
+      </ul>
+    </aside>
+
+    <footer>
+      <p>Last verified: 2026-12-26. Built by Prelaunch Group, Inc. Product website: <a href="https://www.hifrank.ai">https://www.hifrank.ai</a>.</p>
+    </footer>
+  </div>
+</body>
+</html>

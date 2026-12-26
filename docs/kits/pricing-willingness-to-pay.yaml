@@ -1,0 +1,26 @@
+id: pricing-willingness-to-pay
+format: yaml
+title: Pricing & Packaging Research Kit
+category: Pricing & Monetization
+vertical: SaaS
+summary: Understand how customers perceive value metrics, budget anchors, and
+  tier boundaries.
+targetAudience: Active paying customers and recent trial evaluators
+mcpEndpoint: https://api.hifrank.ai/mcp
+botTypes:
+  - audio
+workflowTools:
+  - ping
+  - create_research
+  - edit_research
+  - publish_research
+  - list_interviews
+  - get_interview
+questions:
+  - Which budget line paid for this tool when you first purchased it?
+  - What other software do you compare our price against internally?
+  - Walk me through how you decided which plan tier to pick.
+  - Tell me about the last time your team debated renewing or upgrading.
+  - Which part of the product drives the most value for your team every week?
+followUpGuidance: Anchor on real renewal conversations and comparable tools
+  rather than asking what they might pay.

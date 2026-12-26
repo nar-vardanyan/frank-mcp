@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://www.hifrank.ai/#app",
+  "name": "Frank AI Researcher",
+  "alternateName": "Frank, the AI researcher by Prelaunch",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "url": "https://www.hifrank.ai/pricing",
+  "lastVerified": "2026-12-26",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.hifrank.ai/#org",
+    "name": "Frank AI Researcher",
+    "url": "https://www.hifrank.ai/"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "#pricing-summary",
+      "#plan-tiers"
+    ]
+  },
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Free",
+      "url": "https://www.hifrank.ai/pricing",
+      "price": "0",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "description": "Free plan available for getting started with Frank AI Researcher voice interviews and remote MCP access. See https://www.hifrank.ai/pricing for current plan details.",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": 0,
+        "priceCurrency": "USD",
+        "billingIncrement": 1,
+        "unitCode": "MON"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Starter",
+      "url": "https://www.hifrank.ai/pricing",
+      "price": "59",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "description": "Starter monthly plan for teams running recurring customer voice interviews with optional participant video and remote MCP access. See https://www.hifrank.ai/pricing for current plan details.",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": 59,
+        "priceCurrency": "USD",
+        "billingIncrement": 1,
+        "unitCode": "MON"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Growth",
+      "url": "https://www.hifrank.ai/pricing",
+      "price": "199",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "description": "Growth monthly plan for product and research teams scaling customer voice interviews across 50+ languages with remote MCP access. See https://www.hifrank.ai/pricing for current plan details.",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": 199,
+        "priceCurrency": "USD",
+        "billingIncrement": 1,
+        "unitCode": "MON"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Business",
+      "url": "https://www.hifrank.ai/pricing",
+      "price": "375",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "description": "Business monthly plan for organizations running continuous voice customer research with SOC 2 Type II and GDPR compliance and remote MCP access. See https://www.hifrank.ai/pricing for current plan details.",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": 375,
+        "priceCurrency": "USD",
+        "billingIncrement": 1,
+        "unitCode": "MON"
+      }
+    }
+  ],
+  "notes": [
+    "All published monthly plan prices are verified against https://www.hifrank.ai/pricing.",
+    "Remote MCP access at https://api.hifrank.ai/mcp is included on every plan.",
+    "See https://www.hifrank.ai/pricing for current plan details and billing options."
+  ]
+}

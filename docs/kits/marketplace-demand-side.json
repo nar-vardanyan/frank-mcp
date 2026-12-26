@@ -1,0 +1,29 @@
+{
+  "id": "marketplace-demand-side",
+  "format": "json",
+  "title": "Marketplace Demand-Side Interview Kit",
+  "category": "Marketplaces",
+  "vertical": "Two-Sided Marketplace",
+  "summary": "Understand how buyers search, evaluate trust signals, and choose providers on your marketplace.",
+  "targetAudience": "Buyers who searched or booked within the last 30 days",
+  "mcpEndpoint": "https://api.hifrank.ai/mcp",
+  "botTypes": [
+    "audio"
+  ],
+  "workflowTools": [
+    "ping",
+    "create_research",
+    "edit_research",
+    "publish_research",
+    "list_interviews",
+    "get_interview"
+  ],
+  "questions": [
+    "Walk me through the last time you searched for a provider on our platform.",
+    "How did you narrow down the options you saw?",
+    "What details on a profile gave you confidence to move forward?",
+    "Tell me about a moment when you hesitated before booking.",
+    "What did you do after the service was completed?"
+  ],
+  "followUpGuidance": "Listen for trust signals, comparison friction, and off-platform leakage."
+}

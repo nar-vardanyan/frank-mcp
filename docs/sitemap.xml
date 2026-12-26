@@ -9,23 +9,19 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/.well-known/ai-catalog.json</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/.well-known/api-catalog</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/.well-known/ard.json</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/.well-known/mcp/server-card.json</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/about-frank-ai-researcher.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-claude-code.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-cursor.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-vscode-copilot.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
@@ -49,6 +45,10 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-pricing-index-2026.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-software-compared.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
@@ -57,11 +57,35 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-consumer-hardware.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-edtech.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-fintech.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-healthtech.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-marketplaces.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-product-managers.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-startup-founders.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-ux-and-research-agencies.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
@@ -182,6 +206,10 @@
   </url>
   <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/best-win-loss-analysis-software.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/changelog/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
@@ -425,6 +453,10 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/datasets/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/de/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
@@ -485,6 +517,10 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/frank-vs-ballpark.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/frank-vs-condens.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
@@ -498,6 +534,10 @@
   </url>
   <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/frank-vs-dscout.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/frank-vs-getwhy.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
@@ -521,6 +561,10 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/frank-vs-marvin.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/frank-vs-maze.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
@@ -534,6 +578,10 @@
   </url>
   <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/frank-vs-qualtrics.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/frank-vs-rally-uxr.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
@@ -741,15 +789,11 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/listen-labs-alternatives.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/llms-full.txt</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/llms.txt</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
@@ -861,11 +905,23 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/switch-from-listen-labs.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/switch-from-maze.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/switch-from-outset.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/switch-from-qualtrics.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/switch-from-strella.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
@@ -914,6 +970,14 @@
   </url>
   <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/tools/churn-interview-widget/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/tools/churn-revenue-at-risk-calculator/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/tools/competitor-cost-comparison-calculator/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
@@ -977,11 +1041,23 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/tools/research-budget-allocator/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/tools/research-procurement-checklist-generator/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/tools/roast-my-interview-questions/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/tools/survey-to-interview-converter/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/tools/transcript-theme-tagger/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
@@ -997,7 +1073,43 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/transcripts/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/transcripts/b2b-saas-churn-exit/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/transcripts/consumer-hardware-concept-test/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/transcripts/enterprise-buyer-committee/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/transcripts/fintech-onboarding-friction/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/transcripts/marketplace-supply-side-discovery/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/transcripts/pricing-willingness-to-pay/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/trust/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/typeform-alternative-for-customer-interviews.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/unmoderated-vs-ai-moderated-interviews.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
@@ -1086,130 +1198,6 @@
   </url>
   <url>
     <loc>https://nar-vardanyan.github.io/frank-mcp/win-loss-interviews.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/tools/competitor-cost-comparison-calculator/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/tools/research-procurement-checklist-generator/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/tools/churn-revenue-at-risk-calculator/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/tools/research-budget-allocator/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/tools/transcript-theme-tagger/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-cursor.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-claude-code.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-vscode-copilot.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-pricing-index-2026.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/switch-from-outset.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/switch-from-listen-labs.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/switch-from-strella.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/frank-vs-marvin.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/frank-vs-getwhy.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/frank-vs-rally-uxr.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/frank-vs-ballpark.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/unmoderated-vs-ai-moderated-interviews.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-consumer-hardware.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-ux-and-research-agencies.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-fintech.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-marketplaces.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-edtech.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-healthtech.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/transcripts/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/transcripts/b2b-saas-churn-exit/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/transcripts/pricing-willingness-to-pay/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/transcripts/consumer-hardware-concept-test/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/transcripts/fintech-onboarding-friction/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/transcripts/enterprise-buyer-committee/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/transcripts/marketplace-supply-side-discovery/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://nar-vardanyan.github.io/frank-mcp/datasets/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
 </urlset>

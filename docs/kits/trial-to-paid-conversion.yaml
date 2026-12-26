@@ -1,0 +1,25 @@
+id: trial-to-paid-conversion
+format: yaml
+title: Trial-to-Paid Conversion Interview Kit
+category: Activation & Onboarding
+vertical: Self-Serve SaaS
+summary: Diagnose what separates free-trial users who upgrade from evaluators
+  who let the trial expire.
+targetAudience: Users whose free trial ended within the last 14 days
+mcpEndpoint: https://api.hifrank.ai/mcp
+botTypes:
+  - audio
+workflowTools:
+  - ping
+  - create_research
+  - edit_research
+  - publish_research
+  - list_interviews
+  - get_interview
+questions:
+  - What goal did you set for yourself when you started the trial?
+  - Walk me through what you actually tested during the trial period.
+  - What got in the way of finishing your evaluation?
+  - Who else needed to sign off before moving to a paid plan?
+  - What happened the day your trial expired?
+followUpGuidance: Identify both product gaps and organizational approval bottlenecks.

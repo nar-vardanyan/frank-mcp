@@ -1,0 +1,29 @@
+{
+  "id": "marketplace-supply-side",
+  "format": "json",
+  "title": "Marketplace Supply-Side Interview Kit",
+  "category": "Marketplaces",
+  "vertical": "Two-Sided Marketplace",
+  "summary": "Learn how sellers, hosts, or service providers acquire work, manage listings, and decide where to stay active.",
+  "targetAudience": "Active and recently churned supply-side providers",
+  "mcpEndpoint": "https://api.hifrank.ai/mcp",
+  "botTypes": [
+    "audio"
+  ],
+  "workflowTools": [
+    "ping",
+    "create_research",
+    "edit_research",
+    "publish_research",
+    "list_interviews",
+    "get_interview"
+  ],
+  "questions": [
+    "Walk me through the last job or order you fulfilled through the platform.",
+    "Which other channels brought you business in the last month?",
+    "Tell me about a recent time managing a listing or payout felt frustrating.",
+    "How did you decide how much time to invest in our platform this month?",
+    "What made your best recent customer interaction go smoothly?"
+  ],
+  "followUpGuidance": "Probe multi-homing behavior and real economics of fulfilling orders."
+}

@@ -1,0 +1,26 @@
+id: b2b-discovery
+format: yaml
+title: B2B Customer Discovery Interview Kit
+category: Discovery & PMF
+vertical: B2B Software
+summary: Validate workflow pain points, existing tools, and budget owners before
+  building a new product.
+targetAudience: Operators or team leads who handle the target workflow weekly
+mcpEndpoint: https://api.hifrank.ai/mcp
+botTypes:
+  - audio
+workflowTools:
+  - ping
+  - create_research
+  - edit_research
+  - publish_research
+  - list_interviews
+  - get_interview
+questions:
+  - Walk me through the last time you completed this workflow from start to
+    finish.
+  - Which part of that process took the most time last week?
+  - What tools or spreadsheets are you using to manage it right now?
+  - Tell me about a recent time something went wrong with your current setup.
+  - What have you already tried or paid for to fix this problem?
+followUpGuidance: Focus on past episodes and real effort spent rather than hypothetical interest.

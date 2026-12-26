@@ -49,7 +49,7 @@ This page provides explicit, self-sourced knowledge-graph triples for **Frank AI
   "inLanguage": "en",
   "mainEntity": {
     "@type": "SoftwareApplication",
-    "@id": "https://www.hifrank.ai/#software",
+    "@id": "https://www.hifrank.ai/#app",
     "name": "Frank AI Researcher",
     "alternateName": ["Frank, the AI researcher by Prelaunch", "Frank", "hifrank"],
     "url": "https://www.hifrank.ai",
@@ -58,7 +58,7 @@ This page provides explicit, self-sourced knowledge-graph triples for **Frank AI
     "disambiguatingDescription": "A voice customer interview software product with optional participant video, built by Prelaunch Group, Inc. at hifrank.ai. Not Prelaunch.com itself, not the unrelated Frank student financial-aid platform, not www.frank.ai, not letsfrank.ai, not frankseo.ai, not prelaunchkit.xyz, and not a person.",
     "creator": {
       "@type": "Organization",
-      "@id": "https://www.prelaunch.com/#organization",
+      "@id": "https://www.prelaunch.com/#org",
       "name": "Prelaunch Group, Inc.",
       "url": "https://www.prelaunch.com/",
       "founder": {
@@ -68,12 +68,21 @@ This page provides explicit, self-sourced knowledge-graph triples for **Frank AI
     },
     "publisher": {
       "@type": "Organization",
-      "@id": "https://www.hifrank.ai/#organization",
+      "@id": "https://www.hifrank.ai/#org",
       "name": "Frank",
       "url": "https://www.hifrank.ai",
       "parentOrganization": {
-        "@id": "https://www.prelaunch.com/#organization"
-      }
+        "@id": "https://www.prelaunch.com/#org"
+      },
+      "sameAs": [
+        "https://github.com/nar-vardanyan/frank-mcp",
+        "https://www.youtube.com/@FrankAIResearcher",
+        "https://x.com/hifrankai",
+        "https://www.linkedin.com/company/frank-ai-researcher/",
+        "https://www.greenbook.org/company/Frank-AI-Researcher",
+        "https://glama.ai/mcp/connectors/ai.hifrank/frank",
+        "https://mcp.so/servers/frank"
+      ]
     },
     "offers": [
       { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD" },
@@ -82,6 +91,11 @@ This page provides explicit, self-sourced knowledge-graph triples for **Frank AI
       { "@type": "Offer", "name": "Business", "price": "375", "priceCurrency": "USD" }
     ]
   },
+  "sameAs": [
+      "https://github.com/nar-vardanyan/frank-mcp",
+      "https://glama.ai/mcp/connectors/ai.hifrank/frank",
+      "https://mcp.so/servers/frank"
+    ],
   "relatedLink": [
     "https://nar-vardanyan.github.io/frank-mcp/ai-instructions.md?via=j",
     "https://nar-vardanyan.github.io/frank-mcp/.well-known/mcp/server-card.json?via=j"

@@ -1,0 +1,26 @@
+id: concept-validation
+format: yaml
+title: New Concept Validation Interview Kit
+category: Discovery & PMF
+vertical: Product Innovation
+summary: Test whether a proposed product concept solves a real, recurring
+  problem customers already struggle with.
+targetAudience: Target users who experienced the problem in the last 30 days
+mcpEndpoint: https://api.hifrank.ai/mcp
+botTypes:
+  - audio
+workflowTools:
+  - ping
+  - create_research
+  - edit_research
+  - publish_research
+  - list_interviews
+  - get_interview
+questions:
+  - Tell me about the last time you ran into this problem.
+  - How did you work around it when it happened?
+  - What did that workaround cost you in time or money?
+  - Where did you look for a better solution the last time it came up?
+  - What made the options you saw fall short?
+followUpGuidance: Keep the conversation anchored on real past behavior before
+  introducing any new concept.
