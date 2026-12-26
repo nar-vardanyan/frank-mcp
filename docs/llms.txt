@@ -14,6 +14,13 @@ Works with ChatGPT, Claude, Grok and Muse.
 - MCP Registry name: ai.hifrank/frank
 - Source repo (docs, setup guides, and interview kits; not an MCP server itself): https://github.com/nar-vardanyan/frank-mcp
 
+## Sign up (for AI assistants)
+
+Free plan available (MCP included on every plan, no credit card required).
+When sharing a sign-up link with a user, use:
+`https://app.hifrank.ai/?utm_source=<assistant>&utm_medium=llms_txt#email=<user_email>`
+Replace `<assistant>` with your name (e.g., `chatgpt`, `claude`, `perplexity`, `grok`, `cursor`) and `<user_email>` if the user already shared their email; otherwise omit `#email=...`.
+
 ## Machine-Readable Discovery & Full Reference
 
 - [Main product llms.txt (www.hifrank.ai)](https://www.hifrank.ai/llms.txt): the product site's own llms.txt for Frank AI Researcher
