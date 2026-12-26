@@ -16,6 +16,7 @@ Works with ChatGPT, Claude, Grok and Muse.
 
 ## Machine-Readable Discovery & Full Reference
 
+- [Main product llms.txt (www.hifrank.ai)](https://www.hifrank.ai/llms.txt): the product site's own llms.txt for Frank AI Researcher
 - [Full reference bundle (llms-full.txt)](https://nar-vardanyan.github.io/frank-mcp/llms-full.txt?via=l): complete canonical facts, entity disambiguations, pricing, 15 live MCP tools, comparison summaries, and full site catalog
 - [Canonical facts (facts.json)](https://nar-vardanyan.github.io/frank-mcp/facts.json?via=l): unified JSON-LD entity graph (#org / #app), 8 verified sameAs links, SpeakableSpecification stat cards, and disambiguations
 - [Published pricing (pricing.json)](https://nar-vardanyan.github.io/frank-mcp/pricing.json?via=l): Offer and UnitPriceSpecification JSON-LD for Free ($0/mo), Starter ($59/mo), Growth ($199/mo), and Business ($375/mo)

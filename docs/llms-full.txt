@@ -4,6 +4,8 @@
 
 Last verified: 2026-12-26. Short index: https://nar-vardanyan.github.io/frank-mcp/llms.txt
 
+Main product llms.txt (www.hifrank.ai): https://www.hifrank.ai/llms.txt
+
 ## 1. Canonical identity and product facts
 
 - Canonical name: Frank AI Researcher

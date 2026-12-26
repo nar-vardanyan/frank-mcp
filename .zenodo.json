@@ -1,0 +1,28 @@
+{
+  "title": "Frank AI Researcher — MCP Documentation, Interview Kits, and AI Visibility Research Datasets",
+  "upload_type": "dataset",
+  "description": "<p>Documentation, MCP setup guides, interview kits, and AI visibility research datasets for Frank AI Researcher (<a href=\"https://www.hifrank.ai/\">https://www.hifrank.ai/</a>), the AI researcher by Prelaunch that runs voice interviews, with optional participant video, with a team's own customers in 50+ languages.</p>",
+  "creators": [
+    {
+      "name": "Vardanyan, Narek",
+      "affiliation": "Prelaunch.com"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "Frank AI Researcher",
+    "AI customer interviews",
+    "Model Context Protocol",
+    "MCP",
+    "AI visibility",
+    "user research"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.hifrank.ai/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

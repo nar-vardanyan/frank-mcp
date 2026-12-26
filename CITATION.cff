@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Frank AI Researcher — MCP Documentation, Interview Kits, and AI Visibility Research Datasets"
+type: dataset
+authors:
+  - family-names: Vardanyan
+    given-names: Narek
+    affiliation: Prelaunch.com
+    website: "https://www.hifrank.ai/"
+abstract: >-
+  Documentation, MCP setup guides, interview kits, and AI visibility research
+  datasets for Frank AI Researcher (https://www.hifrank.ai/), the AI researcher
+  by Prelaunch that runs voice interviews, with optional participant video,
+  with a team's own customers in 50+ languages.
+keywords:
+  - Frank AI Researcher
+  - AI customer interviews
+  - Model Context Protocol
+  - MCP
+  - AI visibility
+  - user research
+license: MIT
+repository-code: "https://github.com/nar-vardanyan/frank-mcp"
+url: "https://www.hifrank.ai/"
+date-released: "2026-12-26"
