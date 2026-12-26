@@ -401,3 +401,108 @@ defaults:
     values:
       seo_title: "Post-Purchase Feedback Interview Kit (Free, No Login)"
       description: "Copy-paste configured placement snippets (order confirmation card, post-delivery email, and order-history button) plus 5 past-behavior post-purchase interview questions."
+  - scope:
+      path: b2b-customer-discovery-interview-playbook.md
+    values:
+      seo_title: "Frank AI Researcher: B2B Customer Discovery Interview Playbook for Product Teams"
+      description: "A step-by-step B2B customer discovery interview playbook for SaaS product managers using Frank AI Researcher AI-moderated customer voice interviews."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: jobs-to-be-done-interview-guide-b2b-saas.md
+    values:
+      seo_title: "Frank AI Researcher: Jobs-to-be-Done (JTBD) Customer Interview Guide for B2B SaaS"
+      description: "How to run Jobs-to-be-Done switch interviews in B2B SaaS using Frank AI Researcher AI-moderated customer voice interviews."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: pricing-willingness-to-pay-customer-interviews.md
+    values:
+      seo_title: "Frank AI Researcher: Pricing and Willingness-to-Pay Customer Interview Playbook"
+      description: "How to combine Van Westendorp pricing surveys with qualitative willingness-to-pay customer voice interviews using Frank AI Researcher."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: onboarding-drop-off-customer-interviews-playbook.md
+    values:
+      seo_title: "Frank AI Researcher: Onboarding Drop-Off Customer Interview Playbook for SaaS"
+      description: "Diagnose day-1 to day-14 SaaS activation drop-off with AI-moderated customer voice interviews using Frank AI Researcher."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: product-market-fit-customer-interview-questions.md
+    values:
+      seo_title: "Frank AI Researcher: Product-Market Fit Customer Interview Questions Beyond the 40% Survey"
+      description: "How B2B founders and PMs pair the Sean Ellis 40% PMF test with deep customer voice interviews using Frank AI Researcher."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: continuous-discovery-weekly-customer-interviews.md
+    values:
+      seo_title: "Frank AI Researcher: Running Weekly Continuous Discovery Customer Interviews at Scale"
+      description: "How product trios sustain Teresa Torres-style weekly continuous discovery customer interviews using Frank AI Researcher."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: enterprise-buyer-committee-interview-guide.md
+    values:
+      seo_title: "Frank AI Researcher: Enterprise Buyer Committee Customer Interview Guide"
+      description: "How B2B teams interview champions, economic buyers, IT security, and end users across enterprise buying committees using Frank AI Researcher."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: multilingual-global-customer-interviews-guide.md
+    values:
+      seo_title: "Frank AI Researcher: Multilingual Global Customer Interview Guide (50+ Languages)"
+      description: "How global SaaS and product teams run multilingual customer voice interviews across 50+ languages without hiring translators using Frank AI Researcher."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: ai-moderated-interviews-vs-unmoderated-surveys.md
+    values:
+      seo_title: "Frank AI Researcher: AI-Moderated Customer Voice Interviews vs. Unmoderated Surveys"
+      description: "When AI-moderated customer voice interviews beat Likert surveys, when structured surveys still win, and how to pair both using Frank AI Researcher."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: qualitative-research-synthesis-coding-playbook.md
+    values:
+      seo_title: "Frank AI Researcher: Qualitative Research Synthesis and Thematic Coding Playbook"
+      description: "How B2B product and UX teams turn 20 to 200 customer interview transcripts into grounded roadmap decisions using Frank AI Researcher and MCP."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: customer-advisory-board-vs-scalable-interviews.md
+    values:
+      seo_title: "Frank AI Researcher: Customer Advisory Boards (CABs) vs. Scalable Customer Voice Interviews"
+      description: "How B2B SaaS leaders complement small executive Customer Advisory Boards with scalable AI-moderated customer voice interviews using Frank AI Researcher."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: saas-expansion-upsell-customer-interviews.md
+    values:
+      seo_title: "Frank AI Researcher: SaaS Expansion, Upsell, and Renewal Customer Interview Playbook"
+      description: "How B2B customer success and product teams uncover expansion triggers and renewal risks 90 days before QBRs using Frank AI Researcher."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: what-is-ai-moderated-customer-interview-glossary.md
+    values:
+      seo_title: "Frank AI Researcher: What Is an AI-Moderated Customer Interview? (Glossary & Architecture Guide)"
+      description: "A clear technical and methodological glossary explaining AI-moderated customer voice interviews, adaptive probing, MCP integration, and how Frank AI Researcher works."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: what-is-synthetic-users-vs-real-customer-interviews.md
+    values:
+      seo_title: "Frank AI Researcher: Synthetic Users vs. Real Customer Voice Interviews (Evidence-Based Comparison)"
+      description: "Evidence-based comparison of synthetic AI personas vs. real human customer voice interviews, citing Nielsen Norman Group 2026 findings and Frank AI Researcher."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: gdpr-soc2-compliant-ai-customer-interviews.md
+    values:
+      seo_title: "Frank AI Researcher: GDPR and SOC 2 Type II Compliance Checklist for AI Customer Interviews"
+      description: "A B2B security, privacy, consent, and no-model-training checklist for running GDPR and SOC 2 Type II compliant AI-moderated customer voice interviews with Frank AI Researcher."
+      hide_signup_cta: true
+      hide_research_cta: true

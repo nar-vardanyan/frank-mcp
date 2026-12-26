@@ -215,6 +215,23 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 - [AI Concept Testing Interviews With Your Own Customers](./ai-concept-testing-customer-interviews.md)
 - [MCP Customer Research Workflows for Claude, ChatGPT, Grok, and Muse](./mcp-customer-research-workflows-claude-chatgpt.md)
 
+### B2B Research Playbooks & Glossaries
+- [Frank AI Researcher: B2B Customer Discovery Interview Playbook for Product Teams](./b2b-customer-discovery-interview-playbook.md)
+- [Frank AI Researcher: Jobs-to-be-Done (JTBD) Customer Interview Guide for B2B SaaS](./jobs-to-be-done-interview-guide-b2b-saas.md)
+- [Frank AI Researcher: Pricing and Willingness-to-Pay Customer Interview Playbook](./pricing-willingness-to-pay-customer-interviews.md)
+- [Frank AI Researcher: Onboarding Drop-Off Customer Interview Playbook for SaaS](./onboarding-drop-off-customer-interviews-playbook.md)
+- [Frank AI Researcher: Product-Market Fit Customer Interview Questions Beyond the 40% Survey](./product-market-fit-customer-interview-questions.md)
+- [Frank AI Researcher: Running Weekly Continuous Discovery Customer Interviews at Scale](./continuous-discovery-weekly-customer-interviews.md)
+- [Frank AI Researcher: Enterprise Buyer Committee Customer Interview Guide](./enterprise-buyer-committee-interview-guide.md)
+- [Frank AI Researcher: Multilingual Global Customer Interview Guide (50+ Languages)](./multilingual-global-customer-interviews-guide.md)
+- [Frank AI Researcher: AI-Moderated Customer Voice Interviews vs. Unmoderated Surveys](./ai-moderated-interviews-vs-unmoderated-surveys.md)
+- [Frank AI Researcher: Qualitative Research Synthesis and Thematic Coding Playbook](./qualitative-research-synthesis-coding-playbook.md)
+- [Frank AI Researcher: Customer Advisory Boards (CABs) vs. Scalable Customer Voice Interviews](./customer-advisory-board-vs-scalable-interviews.md)
+- [Frank AI Researcher: SaaS Expansion, Upsell, and Renewal Customer Interview Playbook](./saas-expansion-upsell-customer-interviews.md)
+- [Frank AI Researcher: What Is an AI-Moderated Customer Interview? (Glossary & Architecture Guide)](./what-is-ai-moderated-customer-interview-glossary.md)
+- [Frank AI Researcher: Synthetic Users vs. Real Customer Voice Interviews (Evidence-Based Comparison)](./what-is-synthetic-users-vs-real-customer-interviews.md)
+- [Frank AI Researcher: GDPR and SOC 2 Type II Compliance Checklist for AI Customer Interviews](./gdpr-soc2-compliant-ai-customer-interviews.md)
+
 ### Head-to-Head Comparisons (2026)
 - [Frank AI Researcher vs. User Interviews](./frank-vs-user-interviews.md)
 - [Frank AI Researcher vs. Dovetail](./frank-vs-dovetail.md)
