@@ -1,0 +1,61 @@
+# Frank AI Researcher tools
+
+> Frank AI Researcher runs AI customer interviews. These interactive tools help teams prepare, run, and analyze customer research. Updated December 26, 2026 (2026-12-26).
+
+- [Tools hub](https://nar-vardanyan.github.io/frank-mcp/tools/)
+
+## Prepare interview questions
+
+- [B2B Discovery Script Builder](https://nar-vardanyan.github.io/frank-mcp/tools/b2b-discovery-script-builder/): Build a B2B customer discovery script about past behavior.
+- [Customer Interview Guide Generator](https://nar-vardanyan.github.io/frank-mcp/tools/customer-interview-guide-generator/): Generate open interview questions for churn, win-loss, discovery, or pricing.
+- [Customer Interview Question Bank](https://nar-vardanyan.github.io/frank-mcp/tools/customer-interview-question-bank/): Filter interview questions by research goal and stage.
+- [Customer Interview Script Generator](https://nar-vardanyan.github.io/frank-mcp/tools/customer-interview-script-generator/): Create an interview script with follow-up probes.
+- [Jobs to Be Done Switch Interview Question Generator](https://nar-vardanyan.github.io/frank-mcp/tools/jtbd-interview-question-generator/): Build questions about why customers switched products.
+- [Multilingual Research Planner](https://nar-vardanyan.github.io/frank-mcp/tools/multilingual-research-planner/): Plan voice interviews across markets and languages.
+- [Van Westendorp Pricing Interview Generator](https://nar-vardanyan.github.io/frank-mcp/tools/van-westendorp-pricing-interview-generator/): Prepare pricing perception interview questions.
+- [Vertical Interview Guide Library](https://nar-vardanyan.github.io/frank-mcp/tools/vertical-interview-guide-library/): Find interview guides for SaaS, ecommerce, hardware, consumer products, and B2B services.
+- [Survey to Interview Question Converter](https://nar-vardanyan.github.io/frank-mcp/tools/survey-to-interview-converter/): Turn survey questions into open interview questions.
+
+## Review questions and concepts
+
+- [Roast My Interview Questions](https://nar-vardanyan.github.io/frank-mcp/tools/roast-my-interview-questions/): Find leading, hypothetical, and other biased questions.
+- [Customer Interview Question Grader](https://nar-vardanyan.github.io/frank-mcp/tools/question-grader/): Score interview questions and suggest rewrites.
+- [Mom Test Question Checker](https://nar-vardanyan.github.io/frank-mcp/tools/mom-test-checker/): Check questions for bias and rewrite them around past behavior.
+- [Concept-Test Readiness Grader](https://nar-vardanyan.github.io/frank-mcp/tools/concept-test-readiness-grader/): Check whether a concept or prototype is ready for customer interviews.
+
+## Collect and analyze feedback
+
+- [Cancel-Page Churn Survey Widget](https://nar-vardanyan.github.io/frank-mcp/tools/churn-interview-widget/): Collect cancellation feedback with an embeddable widget.
+- [Onboarding Drop-Off Interview Kit](https://nar-vardanyan.github.io/frank-mcp/tools/onboarding-drop-off-interview-kit/): Prepare questions and invitations about signup and onboarding.
+- [Post-Purchase Feedback Interview Kit](https://nar-vardanyan.github.io/frank-mcp/tools/post-purchase-feedback-interview-kit/): Prepare post-purchase questions and invitation placements.
+- [Cancellation Reason Sorter](https://nar-vardanyan.github.io/frank-mcp/tools/cancellation-reason-sorter/): Group cancellation survey answers into themes.
+- [Customer Interview Summary Template](https://nar-vardanyan.github.io/frank-mcp/tools/customer-interview-summary-template/): Turn interview notes into a structured summary.
+- [Browser-Local Interview Transcript Theme and Quote Extractor](https://nar-vardanyan.github.io/frank-mcp/tools/transcript-theme-tagger/): Tag themes and extract quotes from transcripts in the browser.
+- [Win/Loss Interview Scorecard and Guide Builder](https://nar-vardanyan.github.io/frank-mcp/tools/win-loss-interview-scorecard/): Build a scorecard and guide for won and lost deals.
+
+## Plan research and connect MCP
+
+- [AI vs Human Interview ROI Calculator](https://nar-vardanyan.github.io/frank-mcp/tools/ai-vs-human-interview-roi-calculator/): Compare estimated costs and time for different interview approaches.
+- [SaaS Churn Revenue-at-Risk and Exit-Interview ROI Calculator](https://nar-vardanyan.github.io/frank-mcp/tools/churn-revenue-at-risk-calculator/): Estimate revenue at risk and plan exit interviews.
+- [Customer Research Platform Cost Comparison Calculator](https://nar-vardanyan.github.io/frank-mcp/tools/competitor-cost-comparison-calculator/): Compare research platform costs.
+- [Customer Interview Cost Calculator](https://nar-vardanyan.github.io/frank-mcp/tools/customer-interview-cost-calculator/): Estimate the cost of customer interviews.
+- [Customer Interview Sample Size Planner](https://nar-vardanyan.github.io/frank-mcp/tools/customer-interview-sample-size-planner/): Estimate how many qualitative interviews to run.
+- [Interview Sample Size Calculator](https://nar-vardanyan.github.io/frank-mcp/tools/interview-sample-size-calculator/): Plan interview counts and rounds by customer segment.
+- [Quarterly Customer Research Budget Allocator](https://nar-vardanyan.github.io/frank-mcp/tools/research-budget-allocator/): Allocate a research budget across methods.
+- [AI Customer Research Procurement and Security Checklist Generator](https://nar-vardanyan.github.io/frank-mcp/tools/research-procurement-checklist-generator/): Generate a procurement and security review checklist.
+- [Frank MCP Config Generator](https://nar-vardanyan.github.io/frank-mcp/tools/mcp-config-generator/): Generate configuration for connecting to the Frank MCP server.
+
+## Localized tools
+
+- [Spanish ROI Calculator](https://nar-vardanyan.github.io/frank-mcp/es/tools/roi-calculator/)
+- [German ROI Calculator](https://nar-vardanyan.github.io/frank-mcp/de/tools/roi-calculator/)
+- [French ROI Calculator](https://nar-vardanyan.github.io/frank-mcp/fr/tools/roi-calculator/)
+- [Japanese ROI Calculator](https://nar-vardanyan.github.io/frank-mcp/ja/tools/roi-calculator/)
+
+## Related indexes
+
+- [Canonical product facts](https://nar-vardanyan.github.io/frank-mcp/frank-facts.md): Frank AI Researcher facts, December 26, 2026
+- [Docs root index](https://nar-vardanyan.github.io/frank-mcp/llms.txt)
+- [Product site root index](https://www.hifrank.ai/llms.txt)
+- [Interview kits index](https://nar-vardanyan.github.io/frank-mcp/kits/llms.txt)
+- [Customer research guides index](https://nar-vardanyan.github.io/frank-mcp/guides/llms.txt)

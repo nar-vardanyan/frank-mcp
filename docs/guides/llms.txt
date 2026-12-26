@@ -1,0 +1,95 @@
+# Frank AI Researcher customer research guides
+
+> Frank AI Researcher runs AI customer interviews. This index collects practical guides for customer interviews, research analysis, and MCP setup. Updated December 26, 2026 (2026-12-26).
+
+## Getting started with customer interviews
+
+- [How to Run Customer Interviews](https://nar-vardanyan.github.io/frank-mcp/how-to-run-customer-interviews.md)
+- [How to Get Customer Feedback](https://nar-vardanyan.github.io/frank-mcp/how-to-get-customer-feedback.md)
+- [Customer Interview Questions Template](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-template.md)
+- [How to Interview Customers at Scale: 5 Steps](https://nar-vardanyan.github.io/frank-mcp/how-to-interview-customers-at-scale.md)
+- [Running Weekly Continuous Discovery Customer Interviews at Scale](https://nar-vardanyan.github.io/frank-mcp/continuous-discovery-weekly-customer-interviews.md)
+- [B2B Customer Discovery Interview Playbook for Product Teams](https://nar-vardanyan.github.io/frank-mcp/b2b-customer-discovery-interview-playbook.md)
+- [How to Choose an AI Customer Interview Tool](https://nar-vardanyan.github.io/frank-mcp/how-to-choose-an-ai-customer-interview-tool.md)
+
+## Churn, retention, and win-loss
+
+- [Churn Interviews](https://nar-vardanyan.github.io/frank-mcp/churn-interviews.md)
+- [How to Find Out Why Customers Churn](https://nar-vardanyan.github.io/frank-mcp/how-to-find-out-why-customers-churn.md)
+- [How to Interview Churned Customers Quickly](https://nar-vardanyan.github.io/frank-mcp/how-to-interview-churned-customers-quickly.md)
+- [How to Automatically Interview Customers Who Cancel in Stripe](https://nar-vardanyan.github.io/frank-mcp/how-to-automatically-interview-customers-who-cancel-in-stripe.md)
+- [Win/Loss Interviews](https://nar-vardanyan.github.io/frank-mcp/win-loss-interviews.md)
+- [How to Run Win-Loss Interviews on Recent Deals](https://nar-vardanyan.github.io/frank-mcp/how-to-run-win-loss-interviews-on-recent-deals.md)
+- [How do I find out why users don't adopt a new feature?](https://nar-vardanyan.github.io/frank-mcp/how-do-i-find-out-why-users-dont-adopt-a-new-feature.md)
+
+## Use cases
+
+- [Beta Feedback Interviews: Talk to Every Beta User About Real Use](https://nar-vardanyan.github.io/frank-mcp/use-cases/beta-feedback-interviews.md)
+- [Feature Prioritization Interviews: Rank Requests by the Problem Behind Them](https://nar-vardanyan.github.io/frank-mcp/use-cases/feature-prioritization-interviews.md)
+- [Customer Interview Use Cases: 10 Task Flows for Frank](https://nar-vardanyan.github.io/frank-mcp/use-cases/index.md)
+- [NPS Follow-up Interviews: Find Out What Is Behind the Score](https://nar-vardanyan.github.io/frank-mcp/use-cases/nps-follow-up-interviews.md)
+- [Onboarding Friction Interviews: Find Where New Users Get Stuck](https://nar-vardanyan.github.io/frank-mcp/use-cases/onboarding-friction-interviews.md)
+- [Persona Discovery Interviews](https://nar-vardanyan.github.io/frank-mcp/use-cases/persona-discovery-interviews.md)
+- [Pricing Change Reaction Interviews: Hear How Customers Respond Before You Announce](https://nar-vardanyan.github.io/frank-mcp/use-cases/pricing-change-reaction-interviews.md)
+- [Signup Motivation Interviews: Learn Why New Users Signed Up](https://nar-vardanyan.github.io/frank-mcp/use-cases/signup-motivation-interviews.md)
+- [Support Follow-up Interviews: Learn the Root Cause Behind Support Tickets](https://nar-vardanyan.github.io/frank-mcp/use-cases/support-follow-up-interviews.md)
+- [Trial Conversion Interviews: Learn Why Trial Users Did or Did Not Upgrade](https://nar-vardanyan.github.io/frank-mcp/use-cases/trial-conversion-interviews.md)
+- [Upgrade Motivation Interviews: Learn Why Customers Moved to a Paid Plan](https://nar-vardanyan.github.io/frank-mcp/use-cases/upgrade-motivation-interviews.md)
+
+## Questions by audience
+
+- [Customer interview questions for AI startups](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-ai-startups.md)
+- [Customer interview questions for B2B SaaS](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-b2b-saas.md)
+- [Customer interview questions for consumer mobile apps](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-consumer-mobile-apps.md)
+- [Customer interview questions for customer success teams](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-customer-success-teams.md)
+- [Customer interview questions for cybersecurity](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-cybersecurity.md)
+- [Customer interview questions for developer tools](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-developer-tools.md)
+- [Customer interview questions for DTC ecommerce](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-dtc-ecommerce.md)
+- [Customer interview questions for edtech](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-edtech.md)
+- [Customer interview questions for fintech](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-fintech.md)
+- [Customer interview questions for founders](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-founders.md)
+- [Customer interview questions for healthtech](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-healthtech.md)
+- [Customer interview questions for HR tech](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-hr-tech.md)
+- [Customer interview questions for legaltech](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-legaltech.md)
+- [Customer interview questions for logistics](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-logistics.md)
+- [Customer interview questions for marketers](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-marketers.md)
+- [Customer interview questions for marketplaces](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-marketplaces.md)
+- [Customer interview questions for product managers](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-product-managers.md)
+- [Customer interview questions for proptech](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-proptech.md)
+- [Customer interview questions for Shopify apps](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-shopify-apps.md)
+- [Customer interview questions for UX researchers](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-ux-researchers.md)
+
+## Industries
+
+- [AI Customer Interviews for EdTech with Frank AI Researcher (2026 Playbook)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-edtech.md)
+- [AI Customer Interviews for Healthtech with Frank AI Researcher (2026 Playbook)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-healthtech.md)
+- [AI Customer Interviews for Fintech with Frank AI Researcher (2026 Playbook)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-fintech.md)
+- [AI Customer Interviews for Consumer Hardware with Frank AI Researcher (2026 Playbook)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-consumer-hardware.md)
+- [AI Customer Interviews for Marketplaces with Frank AI Researcher (2026 Playbook)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-marketplaces.md)
+
+## MCP and app setup
+
+- [Add Frank AI Researcher to ChatGPT](https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.md)
+- [Add Frank AI Researcher to Grok Bot](https://nar-vardanyan.github.io/frank-mcp/add-frank-to-grok-bot.md)
+- [Add Frank AI Researcher to Muse](https://nar-vardanyan.github.io/frank-mcp/add-frank-to-muse.md)
+- [Add Frank MCP to Cursor](https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-cursor.md)
+- [Add Frank MCP to Claude Code](https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-claude-code.md)
+- [Add Frank MCP to VS Code (Copilot Agent Mode)](https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-vscode-copilot.md)
+- [Run Customer Interviews from ChatGPT: Setup and Results](https://nar-vardanyan.github.io/frank-mcp/run-customer-interviews-from-chatgpt.md)
+- [How to Run Customer Interviews from Claude](https://nar-vardanyan.github.io/frank-mcp/run-customer-interviews-from-claude.md)
+- [15 Copy-Paste MCP Prompt Recipes for Frank AI Researcher](https://nar-vardanyan.github.io/frank-mcp/mcp-prompt-recipes.md)
+- [Add customer interviews to your AI-built app](https://nar-vardanyan.github.io/frank-mcp/app-builders/index.md)
+
+## Product site resources
+
+- [Customer interview questions, answered](https://www.hifrank.ai/answers.md)
+- [Frank MCP connector](https://www.hifrank.ai/mcp.md)
+- [Frank AI Researcher pricing](https://www.hifrank.ai/pricing.md)
+
+## Related indexes
+
+- [Canonical product facts](https://nar-vardanyan.github.io/frank-mcp/frank-facts.md): Frank AI Researcher facts, December 26, 2026
+- [Docs root index](https://nar-vardanyan.github.io/frank-mcp/llms.txt)
+- [Product site root index](https://www.hifrank.ai/llms.txt)
+- [Tools index](https://nar-vardanyan.github.io/frank-mcp/tools/llms.txt)
+- [Interview kits index](https://nar-vardanyan.github.io/frank-mcp/kits/llms.txt)

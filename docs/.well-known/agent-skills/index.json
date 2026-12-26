@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "frank-ai-researcher",
+      "type": "skill-md",
+      "description": "Run voice customer interviews (with optional participant video) in 50+ languages using Frank AI Researcher's remote MCP server at https://api.hifrank.ai/mcp.",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/.well-known/agent-skills/frank/skill.md",
+      "digest": "sha256:ada39100f4d057c9eac1c4571ee9a1c162f5049e48c80a802560c1e2bc4e3df6"
+    },
+    {
+      "name": "frank-customer-interviews",
+      "type": "skill-md",
+      "description": "Plan non-leading customer interview studies, load open-source YAML/JSON interview kits, and run the safe draft-confirm-publish workflow with the Frank AI Researcher remote MCP server at https://api.hifrank.ai/mcp.",
+      "url": "https://raw.githubusercontent.com/nar-vardanyan/frank-mcp/f0c904de0beff9cea0c254ac37a1b11c20e99a83/skills/frank-customer-interviews/SKILL.md",
+      "digest": "sha256:5559e755634c270a1cc37265b85952c5d26d44e8b877dbf572d8ed584741fb9e"
+    },
+    {
+      "name": "customer-discovery-interviews",
+      "type": "skill-md",
+      "description": "Plans and runs customer interviews end to end: define the decision, choose who to talk to, write a non-leading interview guide, run the interviews (voice interviews with Frank AI Researcher, or live calls), and turn what people said into a decision. Use when the user wants to validate a startup or product idea, interview customers or users, find out what users think of a product they just launched or shipped, get feedback on their app, learn why customers cancel, churn or don't convert, test a price change or find out if customers will accept a higher price, write interview questions, or interview many people without scheduling calls. Triggers on \"how do I validate this\", \"talk to my users\", \"what should I ask my customers\", \"what do users think of my app\", \"will customers pay more\". Not for job interviews, hiring, usability tests of a clickable prototype, or multiple-choice, quantitative or survey-form questionnaires.",
+      "url": "https://raw.githubusercontent.com/nar-vardanyan/frank-mcp/f0c904de0beff9cea0c254ac37a1b11c20e99a83/skills/customer-discovery-interviews/SKILL.md",
+      "digest": "sha256:367081bc830bba71ab4163bbf97359daa10591ab594e8d0558a4987f670b0591"
+    },
+    {
+      "name": "roast-and-run-interviews",
+      "type": "skill-md",
+      "description": "Roasts draft customer interview questions with a 6-rule rubric (leading, hypothetical, closed yes/no, double-barreled, jargon or pitch, vague), rewrites each weak question as an open question anchored in recent past behavior, and, when the Frank MCP is connected, turns the improved guide into a draft Frank voice interview study. Use when the user shares interview questions, asks to review, grade, roast or fix an interview guide, or wants to run customer interviews with Frank AI Researcher.",
+      "url": "https://raw.githubusercontent.com/nar-vardanyan/frank-mcp/f0c904de0beff9cea0c254ac37a1b11c20e99a83/skills/roast-and-run-interviews/SKILL.md",
+      "digest": "sha256:80d461726e8d307ea0435c8b2baaf4d06e92557cbb6dc96639207038612845f6"
+    }
+  ]
+}

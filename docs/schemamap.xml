@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:sf="http://schema.org/schemas/schemafeed/0.1" xmlns:frank="https://www.hifrank.ai/vocabulary#">
+  <!-- Schema map for Frank AI Researcher. Individual interview kits are plain templates, not schema.org feeds. -->
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/facts.json</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>structuredData/schema.org</sf:contentType>
+    <frank:kind>facts</frank:kind>
+    <frank:title>Canonical entities and product facts</frank:title>
+    <frank:mediaType>application/ld+json</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/pricing.json</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>structuredData/schema.org</sf:contentType>
+    <frank:kind>pricing</frank:kind>
+    <frank:title>Published monthly plans</frank:title>
+    <frank:mediaType>application/ld+json</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/trust.json</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>structuredData/schema.org</sf:contentType>
+    <frank:kind>trust</frank:kind>
+    <frank:title>Security, privacy, and MCP authentication</frank:title>
+    <frank:mediaType>application/ld+json</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/taxonomy.json</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>structuredData/schema.org</sf:contentType>
+    <frank:kind>taxonomy</frank:kind>
+    <frank:title>Products, capabilities, aliases, release stages, and deprecations</frank:title>
+    <frank:mediaType>application/ld+json</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/changelog/releases.json</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>structuredData/schema.org</sf:contentType>
+    <frank:kind>changelog</frank:kind>
+    <frank:title>Documentation and product release notes</frank:title>
+    <frank:mediaType>application/ld+json</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>structuredData/schema.org</sf:contentType>
+    <frank:kind>kits-index</frank:kind>
+    <frank:title>Index of open-source interview kits</frank:title>
+    <frank:mediaType>text/html</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/agency-client-retro.json</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: agency-client-retro</frank:title>
+    <frank:mediaType>application/json</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/ai-product-adoption.json</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: ai-product-adoption</frank:title>
+    <frank:mediaType>application/json</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/b2b-discovery.yaml</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: b2b-discovery</frank:title>
+    <frank:mediaType>application/yaml</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/concept-validation.yaml</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: concept-validation</frank:title>
+    <frank:mediaType>application/yaml</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/devtool-workflow-friction.json</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: devtool-workflow-friction</frank:title>
+    <frank:mediaType>application/json</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/edtech-learner-retention.json</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: edtech-learner-retention</frank:title>
+    <frank:mediaType>application/json</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/feature-adoption-gap.yaml</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: feature-adoption-gap</frank:title>
+    <frank:mediaType>application/yaml</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/fintech-trust-onboarding.json</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: fintech-trust-onboarding</frank:title>
+    <frank:mediaType>application/json</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/hardware-prelaunch-validation.json</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: hardware-prelaunch-validation</frank:title>
+    <frank:mediaType>application/json</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/healthcare-patient-experience.json</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: healthcare-patient-experience</frank:title>
+    <frank:mediaType>application/json</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/marketplace-demand-side.json</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: marketplace-demand-side</frank:title>
+    <frank:mediaType>application/json</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/marketplace-supply-side.json</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: marketplace-supply-side</frank:title>
+    <frank:mediaType>application/json</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/multilingual-expansion.json</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: multilingual-expansion</frank:title>
+    <frank:mediaType>application/json</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/onboarding-dropoff.yaml</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: onboarding-dropoff</frank:title>
+    <frank:mediaType>application/yaml</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/post-purchase-ecommerce.yaml</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: post-purchase-ecommerce</frank:title>
+    <frank:mediaType>application/yaml</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/pricing-willingness-to-pay.yaml</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: pricing-willingness-to-pay</frank:title>
+    <frank:mediaType>application/yaml</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/product-market-fit-sean-ellis.yaml</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: product-market-fit-sean-ellis</frank:title>
+    <frank:mediaType>application/yaml</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/saas-churn-exit.yaml</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: saas-churn-exit</frank:title>
+    <frank:mediaType>application/yaml</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/trial-to-paid-conversion.yaml</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: trial-to-paid-conversion</frank:title>
+    <frank:mediaType>application/yaml</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+  <url>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/kits/win-loss-enterprise.yaml</loc>
+    <lastmod>2026-12-26</lastmod>
+    <sf:contentType>interviewKit</sf:contentType>
+    <frank:kind>interview-kit</frank:kind>
+    <frank:title>Interview kit: win-loss-enterprise</frank:title>
+    <frank:mediaType>application/yaml</frank:mediaType>
+    <frank:about>https://www.hifrank.ai/#app</frank:about>
+    <frank:publisher>https://www.hifrank.ai/#org</frank:publisher>
+    <frank:parentOrganization>https://www.prelaunch.com/#org</frank:parentOrganization>
+  </url>
+</urlset>

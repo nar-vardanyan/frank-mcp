@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run Frank interviews to understand a PostHog drop-off | Frank AI Researcher docs</title>
+<meta name="description" content="Use PostHog to find a funnel drop-off or churn cohort, then prepare a targeted Frank AI Researcher study and choose where to place the interview link or widget.">
+<link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/workflows/frank-to-posthog/">
+<link rel="alternate" type="text/markdown" href="./index.md">
+<link rel="alternate" type="application/json" href="./workflow.json">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.prelaunch.com/#org",
+      "name": "Prelaunch Group, Inc.",
+      "url": "https://www.prelaunch.com/"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.hifrank.ai/#org",
+      "name": "Frank AI Researcher",
+      "alternateName": "Frank, the AI researcher by Prelaunch",
+      "url": "https://www.hifrank.ai/",
+      "parentOrganization": {
+        "@id": "https://www.prelaunch.com/#org"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.hifrank.ai/#app",
+      "name": "Frank AI Researcher",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "url": "https://www.hifrank.ai/",
+      "publisher": {
+        "@id": "https://www.hifrank.ai/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/workflows/frank-to-posthog/",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/workflows/frank-to-posthog/",
+      "name": "Run Frank interviews to understand a PostHog drop-off",
+      "about": {
+        "@id": "https://www.hifrank.ai/#app"
+      },
+      "publisher": {
+        "@id": "https://www.hifrank.ai/#org"
+      },
+      "mainEntity": {
+        "@id": "https://nar-vardanyan.github.io/frank-mcp/workflows/frank-to-posthog/#howto"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/workflows/frank-to-posthog/#howto",
+      "name": "Run Frank interviews to understand a PostHog drop-off",
+      "description": "Use PostHog to find a funnel drop-off or churn cohort, then prepare a targeted Frank AI Researcher study and choose where to place the interview link or widget.",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/workflows/frank-to-posthog/",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://www.hifrank.ai/#app"
+      },
+      "author": {
+        "@id": "https://www.hifrank.ai/#org"
+      },
+      "publisher": {
+        "@id": "https://www.hifrank.ai/#org"
+      },
+      "tool": [
+        {
+          "@type": "HowToTool",
+          "name": "Frank AI Researcher",
+          "url": "https://www.hifrank.ai/",
+          "@id": "https://www.hifrank.ai/#app"
+        },
+        {
+          "@type": "HowToTool",
+          "name": "PostHog"
+        },
+        {
+          "@type": "HowToTool",
+          "name": "PostHog MCP server or PostHog API"
+        }
+      ],
+      "supply": [
+        {
+          "@type": "HowToSupply",
+          "name": "Read access to a PostHog project"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "A funnel or churn cohort to investigate"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Your own customers or participants to invite"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "A page or message where you will place the interview"
+        }
+      ],
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Identify the drop-off or churn cohort",
+          "text": "Use read-only PostHog access to inspect a funnel or an existing churn cohort. Agree on the project, events, and date range with the user. In PostHog MCP, use query-funnel for ordered funnel conversion or execute-sql for a custom query, following the input schema advertised by your connection. The example below uses the PostHog Query API and returns aggregate counts only.",
+          "url": "https://nar-vardanyan.github.io/frank-mcp/workflows/frank-to-posthog/#step-1-identify-the-drop-off-or-churn-cohort"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Agree on the research questions",
+          "text": "Show the user the observed drop-off or cohort definition and propose neutral, open questions. Call list_researches to check for an existing study on the same question. Confirm the goals and questions with the user before creating a draft. Frank MCP tools: list_researches.",
+          "url": "https://nar-vardanyan.github.io/frank-mcp/workflows/frank-to-posthog/#step-2-agree-on-the-research-questions"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Create a draft voice interview study",
+          "text": "Call create_research with the agreed goals and questions and set botTypes to [\"audio\"]. Pass only an aggregate description of the segment. Do not copy participant email addresses or individual PostHog records into the study. Frank MCP tools: create_research.",
+          "url": "https://nar-vardanyan.github.io/frank-mcp/workflows/frank-to-posthog/#step-3-create-a-draft-voice-interview-study"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Review the draft",
+          "text": "Use the new study ID from the creation result, or find the draft with list_researches. Call get_research and show the user the full interview guide and publishing settings. Stop here until the user explicitly confirms, in their own words, that this specific study should be published. Frank MCP tools: get_research.",
+          "url": "https://nar-vardanyan.github.io/frank-mcp/workflows/frank-to-posthog/#step-4-review-the-draft"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Publish after explicit confirmation",
+          "text": "Only after that confirmation, call publish_research with researchId and language. Publishing cannot be reversed through this tool. Save the interviewer link returned by Frank. Frank MCP tools: publish_research.",
+          "url": "https://nar-vardanyan.github.io/frank-mcp/workflows/frank-to-posthog/#step-5-publish-after-explicit-confirmation"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Choose and configure a placement",
+          "text": "Call list_embeds for the published study. Ask the user whether to share the interviewer link or place a widget on a specific page. If the user chooses a widget, show the proposed settings and wait for approval before calling configure_embed. Frank MCP tools: list_embeds, configure_embed.",
+          "url": "https://nar-vardanyan.github.io/frank-mcp/workflows/frank-to-posthog/#step-6-choose-and-configure-a-placement"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
+          "name": "Place the link or widget",
+          "text": "For a link, give the user the interviewer link to add to a chosen page, email, or in-product message. For a widget, call get_embed and use its install snippet exactly as returned. If runnable is false, report the blockers before installation. The user manages protected domains and the widget's on/off switch in the Frank dashboard. Frank MCP tools: get_embed.",
+          "url": "https://nar-vardanyan.github.io/frank-mcp/workflows/frank-to-posthog/#step-7-place-the-link-or-widget"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root { --bg: #ffffff; --surface: #f6f8fa; --border: #d8dee4; --text: #1f2328; --muted: #57606a; --accent: #1f883d; --link: #0969da; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; }
+a { color: var(--link); text-decoration: none; }
+a:hover, a:focus { text-decoration: underline; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 20px 16px 56px; }
+.topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--border); margin-bottom: 24px; }
+.brand { font-weight: 700; font-size: 1.05rem; color: var(--text); }
+.topnav { display: flex; flex-wrap: wrap; gap: 12px; font-size: .9rem; }
+h1 { font-size: 1.85rem; line-height: 1.25; margin: 0 0 12px; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 28px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+h3 { font-size: 1.05rem; line-height: 1.35; margin: 22px 0 6px; }
+code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .9em; background: var(--surface); padding: 2px 4px; border-radius: 4px; overflow-wrap: anywhere; }
+pre { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 14px; overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+pre code { padding: 0; background: none; }
+.table-wrap { overflow-x: auto; margin: 14px 0; }
+table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--surface); }
+footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--border); font-size: .85rem; color: var(--muted); }
+@media (max-width: 600px) { h1 { font-size: 1.5rem; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="topbar"><a class="brand" href="https://nar-vardanyan.github.io/frank-mcp/">Frank AI Researcher Docs</a><nav class="topnav" aria-label="Primary navigation"><a href="https://nar-vardanyan.github.io/frank-mcp/workflows/">Workflows</a><a href="https://nar-vardanyan.github.io/frank-mcp/tools/">Tools</a><a href="https://nar-vardanyan.github.io/frank-mcp/kits/">Interview Kits</a><a href="https://nar-vardanyan.github.io/frank-mcp/trust/">Trust &amp; Security</a></nav></header>
+<main id="content">
+<h1 id="run-frank-interviews-to-understand-a-posthog-drop-off">Run Frank interviews to understand a PostHog drop-off</h1>
+<p>Use PostHog to find a funnel drop-off or churn cohort, then prepare a targeted Frank AI Researcher study and choose where to place the interview link or widget.</p>
+<p><a href="../index.html">All workflows</a> | <a href="./index.md">Markdown version</a> | <a href="./workflow.json">Workflow JSON</a></p>
+<h2 id="before-you-start">Before you start</h2>
+<p>Connect your AI client to the Frank remote MCP server at <code>https://api.hifrank.ai/mcp</code> and sign in with OAuth 2.0. Connect PostHog separately. Frank scopes used by this workflow: <code>research:read</code>, <code>research:write</code>, <code>research:publish</code>, <code>embed:write</code>.</p>
+<p>This workflow starts when you run it. Third-party product names identify the services used; they do not imply an endorsement.</p>
+<p>Tools: Frank AI Researcher; PostHog; PostHog MCP server or PostHog API.</p>
+<p>What you need:</p>
+<ul><li>Read access to a PostHog project</li><li>A funnel or churn cohort to investigate</li><li>Your own customers or participants to invite</li><li>A page or message where you will place the interview</li></ul>
+<h2 id="copy-and-run-this-prompt">Copy and run this prompt</h2>
+<pre><code class="language-text">Use PostHog with read-only access to help me investigate why customers sign up but do not create a project, or why a churn cohort I select stopped using the product. Show me aggregate findings and ask which segment to research. Use Frank AI Researcher list_researches to check for existing studies, then propose neutral interview goals and questions. After I agree, call create_research with botTypes set to [&quot;audio&quot;]. Call get_research and show me the saved draft. Do not publish until I explicitly confirm that this specific study should go live. After confirmation, call publish_research with the language I choose. Then call list_embeds and ask whether I want to share the interviewer link or place a widget. If I choose a widget, ask for approval before configure_embed and retrieve its snippet with get_embed. Do not send invitations or install anything without my approval.</code></pre>
+<h2 id="steps">Steps</h2>
+<h3 id="step-1-identify-the-drop-off-or-churn-cohort">Step 1: Identify the drop-off or churn cohort</h3>
+<p>Use read-only PostHog access to inspect a funnel or an existing churn cohort. Agree on the project, events, and date range with the user. In PostHog MCP, use <code>query-funnel</code> for ordered funnel conversion or <code>execute-sql</code> for a custom query, following the input schema advertised by your connection. The example below uses the PostHog Query API and returns aggregate counts only.</p>
+<h3 id="step-2-agree-on-the-research-questions">Step 2: Agree on the research questions</h3>
+<p>Show the user the observed drop-off or cohort definition and propose neutral, open questions. Call <code>list_researches</code> to check for an existing study on the same question. Confirm the goals and questions with the user before creating a draft.</p>
+<p>Frank MCP tools: <code>list_researches</code>.</p>
+<h3 id="step-3-create-a-draft-voice-interview-study">Step 3: Create a draft voice interview study</h3>
+<p>Call <code>create_research</code> with the agreed goals and questions and set <code>botTypes</code> to <code>[&quot;audio&quot;]</code>. Pass only an aggregate description of the segment. Do not copy participant email addresses or individual PostHog records into the study.</p>
+<p>Frank MCP tools: <code>create_research</code>.</p>
+<h3 id="step-4-review-the-draft">Step 4: Review the draft</h3>
+<p>Use the new study ID from the creation result, or find the draft with <code>list_researches</code>. Call <code>get_research</code> and show the user the full interview guide and publishing settings. Stop here until the user explicitly confirms, in their own words, that this specific study should be published.</p>
+<p>Frank MCP tools: <code>get_research</code>.</p>
+<h3 id="step-5-publish-after-explicit-confirmation">Step 5: Publish after explicit confirmation</h3>
+<p>Only after that confirmation, call <code>publish_research</code> with <code>researchId</code> and <code>language</code>. Publishing cannot be reversed through this tool. Save the interviewer link returned by Frank.</p>
+<p>Frank MCP tools: <code>publish_research</code>.</p>
+<h3 id="step-6-choose-and-configure-a-placement">Step 6: Choose and configure a placement</h3>
+<p>Call <code>list_embeds</code> for the published study. Ask the user whether to share the interviewer link or place a widget on a specific page. If the user chooses a widget, show the proposed settings and wait for approval before calling <code>configure_embed</code>.</p>
+<p>Frank MCP tools: <code>list_embeds</code>, <code>configure_embed</code>.</p>
+<h3 id="step-7-place-the-link-or-widget">Step 7: Place the link or widget</h3>
+<p>For a link, give the user the interviewer link to add to a chosen page, email, or in-product message. For a widget, call <code>get_embed</code> and use its install snippet exactly as returned. If <code>runnable</code> is false, report the blockers before installation. The user manages protected domains and the widget's on/off switch in the Frank dashboard.</p>
+<p>Frank MCP tools: <code>get_embed</code>.</p>
+<h2 id="mcp-tool-call-sequence">MCP tool-call sequence</h2>
+<p>Run the entries in order, following each entry's conditions. The IDs, destinations, and findings below are illustrative examples. Replace them with values from your own accounts as described in <code>bindings</code>. Send only <code>params</code> as the parameters of an MCP <code>tools/call</code> request; the other fields are instructions for the agent. For HTTP entries, authenticate through your own connection and never paste credentials into the prompt.</p>
+<pre><code class="language-json">[
+  {
+    &quot;order&quot;: 1,
+    &quot;id&quot;: &quot;call-1&quot;,
+    &quot;step&quot;: 1,
+    &quot;server&quot;: &quot;posthog&quot;,
+    &quot;type&quot;: &quot;http&quot;,
+    &quot;request&quot;: {
+      &quot;method&quot;: &quot;POST&quot;,
+      &quot;url&quot;: &quot;https://us.posthog.com/api/projects/12345/query/&quot;,
+      &quot;body&quot;: {
+        &quot;query&quot;: {
+          &quot;kind&quot;: &quot;FunnelsQuery&quot;,
+          &quot;series&quot;: [
+            {
+              &quot;kind&quot;: &quot;EventsNode&quot;,
+              &quot;event&quot;: &quot;user_signed_up&quot;,
+              &quot;name&quot;: &quot;user_signed_up&quot;
+            },
+            {
+              &quot;kind&quot;: &quot;EventsNode&quot;,
+              &quot;event&quot;: &quot;project_created&quot;,
+              &quot;name&quot;: &quot;project_created&quot;
+            }
+          ],
+          &quot;dateRange&quot;: {
+            &quot;date_from&quot;: &quot;-30d&quot;
+          },
+          &quot;funnelsFilter&quot;: {
+            &quot;funnelWindowInterval&quot;: 14,
+            &quot;funnelWindowIntervalUnit&quot;: &quot;day&quot;
+          }
+        }
+      }
+    },
+    &quot;note&quot;: &quot;Read-only funnel query. Use https://eu.posthog.com for EU Cloud. Replace event names and project ID.&quot;,
+    &quot;bindings&quot;: {
+      &quot;url&quot;: &quot;Query endpoint for the user's PostHog region and project&quot;,
+      &quot;query.series&quot;: &quot;Funnel events agreed with the user&quot;
+    }
+  },
+  {
+    &quot;order&quot;: 2,
+    &quot;id&quot;: &quot;call-2&quot;,
+    &quot;step&quot;: 1,
+    &quot;server&quot;: &quot;posthog&quot;,
+    &quot;type&quot;: &quot;http&quot;,
+    &quot;request&quot;: {
+      &quot;method&quot;: &quot;GET&quot;,
+      &quot;url&quot;: &quot;https://us.posthog.com/api/projects/12345/cohorts/&quot;
+    },
+    &quot;note&quot;: &quot;Alternative or additional read: list existing cohorts so the user can select a churn cohort.&quot;,
+    &quot;bindings&quot;: {
+      &quot;url&quot;: &quot;Cohorts endpoint for the user's PostHog region and project&quot;
+    }
+  },
+  {
+    &quot;order&quot;: 3,
+    &quot;id&quot;: &quot;call-3&quot;,
+    &quot;step&quot;: 2,
+    &quot;server&quot;: &quot;frank&quot;,
+    &quot;method&quot;: &quot;tools/call&quot;,
+    &quot;params&quot;: {
+      &quot;name&quot;: &quot;list_researches&quot;,
+      &quot;arguments&quot;: {}
+    },
+    &quot;note&quot;: &quot;Check for existing studies before creating a new draft.&quot;
+  },
+  {
+    &quot;order&quot;: 4,
+    &quot;id&quot;: &quot;call-4&quot;,
+    &quot;step&quot;: 3,
+    &quot;server&quot;: &quot;frank&quot;,
+    &quot;method&quot;: &quot;tools/call&quot;,
+    &quot;params&quot;: {
+      &quot;name&quot;: &quot;create_research&quot;,
+      &quot;arguments&quot;: {
+        &quot;name&quot;: &quot;Understanding onboarding drop-off&quot;,
+        &quot;description&quot;: &quot;Research with customers who signed up but did not create a project.&quot;,
+        &quot;goals&quot;: [
+          &quot;Understand what prevented customers from creating their first project&quot;,
+          &quot;Learn what customers expected after signing up&quot;
+        ],
+        &quot;researchType&quot;: &quot;product_experience&quot;,
+        &quot;botTypes&quot;: [
+          &quot;audio&quot;
+        ],
+        &quot;topics&quot;: [
+          {
+            &quot;name&quot;: &quot;Getting started&quot;,
+            &quot;message&quot;: &quot;We would like to hear about your experience getting started.&quot;,
+            &quot;questions&quot;: [
+              {
+                &quot;text&quot;: &quot;What were you hoping to do when you signed up?&quot;
+              },
+              {
+                &quot;text&quot;: &quot;Can you walk me through what happened after you created your account?&quot;
+              },
+              {
+                &quot;text&quot;: &quot;Was there anything that made it difficult to continue?&quot;
+              }
+            ]
+          }
+        ],
+        &quot;greetingMessage&quot;: {
+          &quot;audio&quot;: &quot;Hello, thanks for taking the time to share your experience.&quot;
+        }
+      }
+    },
+    &quot;note&quot;: &quot;Creates a draft only. For a churn cohort, use researchType retention_growth and questions about the reasons for leaving.&quot;,
+    &quot;requiresApproval&quot;: &quot;approve-draft&quot;
+  },
+  {
+    &quot;order&quot;: 5,
+    &quot;id&quot;: &quot;call-5&quot;,
+    &quot;step&quot;: 4,
+    &quot;server&quot;: &quot;frank&quot;,
+    &quot;method&quot;: &quot;tools/call&quot;,
+    &quot;params&quot;: {
+      &quot;name&quot;: &quot;get_research&quot;,
+      &quot;arguments&quot;: {
+        &quot;researchId&quot;: &quot;3f6c2a10-8b4d-4e21-9a57-1c2d3e4f5a60&quot;
+      }
+    },
+    &quot;note&quot;: &quot;Review the saved draft with the user.&quot;,
+    &quot;bindings&quot;: {
+      &quot;researchId&quot;: &quot;ID of the draft created in this workflow&quot;
+    }
+  },
+  {
+    &quot;order&quot;: 6,
+    &quot;id&quot;: &quot;call-6&quot;,
+    &quot;step&quot;: 5,
+    &quot;server&quot;: &quot;frank&quot;,
+    &quot;method&quot;: &quot;tools/call&quot;,
+    &quot;params&quot;: {
+      &quot;name&quot;: &quot;publish_research&quot;,
+      &quot;arguments&quot;: {
+        &quot;researchId&quot;: &quot;3f6c2a10-8b4d-4e21-9a57-1c2d3e4f5a60&quot;,
+        &quot;language&quot;: &quot;en&quot;,
+        &quot;persona&quot;: &quot;frank&quot;
+      }
+    },
+    &quot;note&quot;: &quot;Publish only the reviewed study after explicit user confirmation.&quot;,
+    &quot;requiresApproval&quot;: &quot;approve-publish&quot;,
+    &quot;bindings&quot;: {
+      &quot;researchId&quot;: &quot;ID of the draft created in this workflow&quot;,
+      &quot;language&quot;: &quot;Language code chosen by the user&quot;
+    }
+  },
+  {
+    &quot;order&quot;: 7,
+    &quot;id&quot;: &quot;call-7&quot;,
+    &quot;step&quot;: 6,
+    &quot;server&quot;: &quot;frank&quot;,
+    &quot;method&quot;: &quot;tools/call&quot;,
+    &quot;params&quot;: {
+      &quot;name&quot;: &quot;list_embeds&quot;,
+      &quot;arguments&quot;: {
+        &quot;researchId&quot;: &quot;3f6c2a10-8b4d-4e21-9a57-1c2d3e4f5a60&quot;
+      }
+    },
+    &quot;note&quot;: &quot;List the available floating, inline, and popup widget formats.&quot;,
+    &quot;bindings&quot;: {
+      &quot;researchId&quot;: &quot;ID of the draft created in this workflow&quot;
+    }
+  },
+  {
+    &quot;order&quot;: 8,
+    &quot;id&quot;: &quot;call-8&quot;,
+    &quot;step&quot;: 6,
+    &quot;server&quot;: &quot;frank&quot;,
+    &quot;method&quot;: &quot;tools/call&quot;,
+    &quot;params&quot;: {
+      &quot;name&quot;: &quot;configure_embed&quot;,
+      &quot;arguments&quot;: {
+        &quot;researchId&quot;: &quot;3f6c2a10-8b4d-4e21-9a57-1c2d3e4f5a60&quot;,
+        &quot;type&quot;: &quot;inline&quot;,
+        &quot;identityMode&quot;: &quot;anonymous&quot;,
+        &quot;startingContent&quot;: {
+          &quot;title&quot;: &quot;Tell us about getting started&quot;,
+          &quot;description&quot;: &quot;Share your experience setting up your account in a voice interview.&quot;,
+          &quot;ctaLabel&quot;: &quot;Start interview&quot;
+        },
+        &quot;consent&quot;: {
+          &quot;recordingConsent&quot;: true
+        }
+      }
+    },
+    &quot;note&quot;: &quot;Optional widget route. Skip if the user chooses to share a link.&quot;,
+    &quot;requiresApproval&quot;: &quot;approve-placement&quot;,
+    &quot;condition&quot;: &quot;The user chooses a widget&quot;,
+    &quot;bindings&quot;: {
+      &quot;researchId&quot;: &quot;ID of the draft created in this workflow&quot;
+    }
+  },
+  {
+    &quot;order&quot;: 9,
+    &quot;id&quot;: &quot;call-9&quot;,
+    &quot;step&quot;: 7,
+    &quot;server&quot;: &quot;frank&quot;,
+    &quot;method&quot;: &quot;tools/call&quot;,
+    &quot;params&quot;: {
+      &quot;name&quot;: &quot;get_embed&quot;,
+      &quot;arguments&quot;: {
+        &quot;researchId&quot;: &quot;3f6c2a10-8b4d-4e21-9a57-1c2d3e4f5a60&quot;,
+        &quot;type&quot;: &quot;inline&quot;
+      }
+    },
+    &quot;note&quot;: &quot;Retrieve the configured widget's install snippet and check whether it can run.&quot;,
+    &quot;condition&quot;: &quot;The user chooses a widget&quot;,
+    &quot;bindings&quot;: {
+      &quot;researchId&quot;: &quot;ID of the draft created in this workflow&quot;,
+      &quot;type&quot;: &quot;Widget format chosen by the user&quot;
+    }
+  }
+]</code></pre>
+<h2 id="approval-checkpoints">Approval checkpoints</h2>
+<ul><li><code>approve-draft</code>: The user agrees on the goals and questions before the draft is created.</li><li><code>approve-publish</code>: After reviewing the saved draft, the user explicitly asks to publish this specific study.</li><li><code>approve-placement</code>: The user approves the widget settings and the location where the widget will be placed.</li></ul>
+<h2 id="frank-mcp-tool-reference">Frank MCP tool reference</h2>
+<p>The following inputs match the <a href="https://api.hifrank.ai/.well-known/mcp/server-card.json">Frank MCP server card</a>, checked on December 26, 2026. If a call fails because of missing access or invalid input, stop and show the error to the user. If the connection itself fails, use <code>ping</code> to check it.</p>
+<h3 id="list-researches">list_researches</h3>
+<p>This tool takes no parameters.</p>
+<h3 id="create-research">create_research</h3>
+<div class="table-wrap"><table><thead><tr><th>Parameter</th><th>Requirement</th><th>Type</th></tr></thead><tbody><tr><td><code>name</code></td><td>Required</td><td>string</td></tr><tr><td><code>description</code></td><td>Required</td><td>string</td></tr><tr><td><code>goals</code></td><td>Required</td><td>array of string</td></tr><tr><td><code>topics</code></td><td>Required</td><td>array of object</td></tr><tr><td><code>topics[].name</code></td><td>Required</td><td>string</td></tr><tr><td><code>topics[].message</code></td><td>Optional</td><td>string</td></tr><tr><td><code>topics[].questions</code></td><td>Required</td><td>array of object</td></tr><tr><td><code>topics[].questions[].text</code></td><td>Required</td><td>string</td></tr><tr><td><code>topics[].questions[].followUpDepth</code></td><td>Optional</td><td>string</td></tr><tr><td><code>topics[].questions[].probing</code></td><td>Optional</td><td>string</td></tr><tr><td><code>topics[].questions[].tags</code></td><td>Optional</td><td>string</td></tr><tr><td><code>researchType</code></td><td>Optional</td><td>string: discovery, product_experience, retention_growth</td></tr><tr><td><code>botTypes</code></td><td>Optional</td><td>array of &quot;audio&quot;</td></tr><tr><td><code>greetingMessage</code></td><td>Optional</td><td>object</td></tr><tr><td><code>greetingMessage.audio</code></td><td>Optional</td><td>string</td></tr><tr><td><code>prompts</code></td><td>Optional</td><td>object</td></tr><tr><td><code>prompts.voice</code></td><td>Optional</td><td>string</td></tr><tr><td><code>prompts.tts_style</code></td><td>Optional</td><td>string</td></tr></tbody></table></div>
+<h3 id="get-research">get_research</h3>
+<div class="table-wrap"><table><thead><tr><th>Parameter</th><th>Requirement</th><th>Type</th></tr></thead><tbody><tr><td><code>researchId</code></td><td>Required</td><td>string</td></tr></tbody></table></div>
+<h3 id="publish-research">publish_research</h3>
+<div class="table-wrap"><table><thead><tr><th>Parameter</th><th>Requirement</th><th>Type</th></tr></thead><tbody><tr><td><code>researchId</code></td><td>Required</td><td>string</td></tr><tr><td><code>language</code></td><td>Required</td><td>string: zh, en, fr, de, it, ja, ko, pt, es, multi</td></tr><tr><td><code>persona</code></td><td>Optional</td><td>string: olivia, frank</td></tr><tr><td><code>duration</code></td><td>Optional</td><td>number: 5, 10, 15, 20, 30</td></tr><tr><td><code>prompts</code></td><td>Optional</td><td>object</td></tr><tr><td><code>prompts.voice</code></td><td>Optional</td><td>string</td></tr><tr><td><code>prompts.tts_style</code></td><td>Optional</td><td>string</td></tr></tbody></table></div>
+<h3 id="list-embeds">list_embeds</h3>
+<div class="table-wrap"><table><thead><tr><th>Parameter</th><th>Requirement</th><th>Type</th></tr></thead><tbody><tr><td><code>researchId</code></td><td>Required</td><td>string</td></tr></tbody></table></div>
+<h3 id="configure-embed">configure_embed</h3>
+<div class="table-wrap"><table><thead><tr><th>Parameter</th><th>Requirement</th><th>Type</th></tr></thead><tbody><tr><td><code>researchId</code></td><td>Required</td><td>string</td></tr><tr><td><code>type</code></td><td>Required</td><td>string: floating, inline, popup</td></tr><tr><td><code>floatingAlign</code></td><td>Optional</td><td>string: left, center, right, middle-left, middle-right</td></tr><tr><td><code>identityMode</code></td><td>Optional</td><td>string: email, anonymous, variable</td></tr><tr><td><code>connect</code></td><td>Optional</td><td>object</td></tr><tr><td><code>connect.name</code></td><td>Optional</td><td>object</td></tr><tr><td><code>connect.name.enabled</code></td><td>Required</td><td>boolean</td></tr><tr><td><code>connect.email</code></td><td>Optional</td><td>object</td></tr><tr><td><code>connect.email.enabled</code></td><td>Required</td><td>boolean</td></tr><tr><td><code>connect.participantId</code></td><td>Optional</td><td>object</td></tr><tr><td><code>connect.participantId.enabled</code></td><td>Required</td><td>boolean</td></tr><tr><td><code>startingContent</code></td><td>Optional</td><td>object</td></tr><tr><td><code>startingContent.title</code></td><td>Optional</td><td>string</td></tr><tr><td><code>startingContent.description</code></td><td>Optional</td><td>string</td></tr><tr><td><code>startingContent.ctaLabel</code></td><td>Optional</td><td>string or null</td></tr><tr><td><code>startingContent.buttonLabel</code></td><td>Optional</td><td>string or null</td></tr><tr><td><code>consent</code></td><td>Optional</td><td>object</td></tr><tr><td><code>consent.ageConfirmation</code></td><td>Optional</td><td>boolean</td></tr><tr><td><code>consent.recordingConsent</code></td><td>Optional</td><td>boolean</td></tr><tr><td><code>appearance</code></td><td>Optional</td><td>object</td></tr><tr><td><code>appearance.fontFamily</code></td><td>Optional</td><td>string: Geist, Inter, Roboto, Open Sans, Lato, Montserrat, Poppins, DM Sans, Lora, Playfair Display, Merriweather</td></tr><tr><td><code>appearance.light</code></td><td>Optional</td><td>object</td></tr><tr><td><code>appearance.light.buttonColor</code></td><td>Optional</td><td>string</td></tr><tr><td><code>appearance.light.buttonText</code></td><td>Optional</td><td>string</td></tr><tr><td><code>appearance.light.widgetBackground</code></td><td>Optional</td><td>string</td></tr><tr><td><code>appearance.light.widgetText</code></td><td>Optional</td><td>string</td></tr><tr><td><code>appearance.dark</code></td><td>Optional</td><td>object</td></tr><tr><td><code>appearance.dark.buttonColor</code></td><td>Optional</td><td>string</td></tr><tr><td><code>appearance.dark.buttonText</code></td><td>Optional</td><td>string</td></tr><tr><td><code>appearance.dark.widgetBackground</code></td><td>Optional</td><td>string</td></tr><tr><td><code>appearance.dark.widgetText</code></td><td>Optional</td><td>string</td></tr></tbody></table></div>
+<h3 id="get-embed">get_embed</h3>
+<div class="table-wrap"><table><thead><tr><th>Parameter</th><th>Requirement</th><th>Type</th></tr></thead><tbody><tr><td><code>researchId</code></td><td>Required</td><td>string</td></tr><tr><td><code>type</code></td><td>Required</td><td>string: floating, inline, popup</td></tr></tbody></table></div>
+<h2 id="publishing-languages">Publishing languages</h2>
+<p><code>publish_research</code> requires <code>researchId</code> and <code>language</code>. The accepted <code>language</code> codes are <code>zh</code>, <code>en</code>, <code>fr</code>, <code>de</code>, <code>it</code>, <code>ja</code>, <code>ko</code>, <code>pt</code>, <code>es</code>, and <code>multi</code>. Approval to create a draft is not approval to publish it.</p>
+<h2 id="configured-placement-only">Configured placement only</h2>
+<p>You decide where to place the interview. This workflow does not add the link or widget to your product, and it does not send invitations to the PostHog cohort.</p>
+<p>If you want only a particular segment to see an in-product link, your own application must apply that visibility rule. Otherwise, share the interviewer link directly with the customers you choose. An example participant link has this form: <code>https://app.hifrank.ai/research/3f6c2a10-8b4d-4e21-9a57-1c2d3e4f5a60/interview?botType=audio</code>. Use the actual interviewer link returned by Frank.</p>
+<p>For a churn cohort, select an existing cohort and use its definition to frame the research questions. The PostHog Query API requires a personal API key with Query Read permission; reading cohorts requires permission to read cohorts.</p>
+<h2 id="references">References</h2>
+<ul><li><a href="https://api.hifrank.ai/.well-known/mcp/server-card.json">Frank MCP server card</a></li><li><a href="https://posthog.com/docs/product-analytics/surfaces/mcp">PostHog product analytics MCP</a></li><li><a href="https://posthog.com/docs/api/queries">PostHog Query API</a></li></ul>
+<h2 id="about-frank-ai-researcher">About Frank AI Researcher</h2>
+<p>Frank, the AI researcher by Prelaunch (<a href="https://www.hifrank.ai/">hifrank.ai</a>) runs voice interviews, with optional participant video. Frank supports 50+ languages, with no interview length limit. Works with ChatGPT, Claude, Grok and Muse.</p>
+<p>Today you bring your own customers or participants. Managed participant recruitment is coming soon.</p>
+<p>Free plan available ($0/mo). Paid plans: Starter $59/mo, Growth $199/mo, Business $375/mo. See <a href="https://hifrank.ai/pricing">Frank pricing</a>. Security and privacy: SOC 2 Type II and GDPR. See the <a href="https://nar-vardanyan.github.io/frank-mcp/trust/">trust and security page</a>.</p>
+</main>
+<footer><p>Last verified: 2026-12-26. Parent company: Prelaunch Group, Inc. (<a href="https://www.prelaunch.com/">prelaunch.com</a>). Product website: <a href="https://www.hifrank.ai">https://www.hifrank.ai</a>.</p></footer>
+</div>
+</body>
+</html>

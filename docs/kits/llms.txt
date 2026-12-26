@@ -1,0 +1,64 @@
+# Frank AI Researcher interview kits
+
+> Frank AI Researcher runs AI customer interviews. These 20 open-source interview kits provide non-leading customer interview questions in YAML or JSON. Updated December 26, 2026 (2026-12-26).
+
+- [Interview kits hub](https://nar-vardanyan.github.io/frank-mcp/kits/)
+
+## Activation & Onboarding
+
+- [Fintech Trust & Verification Interview Kit](https://nar-vardanyan.github.io/frank-mcp/kits/fintech-trust-onboarding.json): Uncover friction and trust concerns during KYC, bank linking, and initial transaction flows.
+- [Onboarding Dropoff Interview Kit](https://nar-vardanyan.github.io/frank-mcp/kits/onboarding-dropoff.yaml): Find where new signups stall between account creation and their initial completed workflow.
+- [Trial-to-Paid Conversion Interview Kit](https://nar-vardanyan.github.io/frank-mcp/kits/trial-to-paid-conversion.yaml): Diagnose what separates free-trial users who upgrade from evaluators who let the trial expire.
+
+## Customer Experience
+
+- [Agency Client Retrospective Kit](https://nar-vardanyan.github.io/frank-mcp/kits/agency-client-retro.json): Run structured post-project or quarterly client retros to surface communication gaps and expansion opportunities.
+- [Patient & Care Experience Interview Kit](https://nar-vardanyan.github.io/frank-mcp/kits/healthcare-patient-experience.json): Gather respectful, non-leading feedback on booking, intake, and follow-up care journeys. Use de-identified feedback; do not submit protected health information.
+- [Post-Purchase Ecommerce Interview Kit](https://nar-vardanyan.github.io/frank-mcp/kits/post-purchase-ecommerce.yaml): Capture buying triggers, comparison shopping habits, and unboxing reality right after delivery.
+
+## Discovery & PMF
+
+- [B2B Customer Discovery Interview Kit](https://nar-vardanyan.github.io/frank-mcp/kits/b2b-discovery.yaml): Validate workflow pain points, existing tools, and budget owners before building a new product.
+- [New Concept Validation Interview Kit](https://nar-vardanyan.github.io/frank-mcp/kits/concept-validation.yaml): Test whether a proposed product concept solves a real, recurring problem customers already struggle with.
+- [Hardware Prelaunch Validation Kit](https://nar-vardanyan.github.io/frank-mcp/kits/hardware-prelaunch-validation.json): Validate product positioning, daily use context, and buyer objections before manufacturing or crowdfunding.
+- [Product-Market Fit Deep-Dive Kit](https://nar-vardanyan.github.io/frank-mcp/kits/product-market-fit-sean-ellis.yaml): Go deeper than a survey score by interviewing active users on core value, substitutes, and gaps.
+
+## Marketplaces
+
+- [Marketplace Demand-Side Interview Kit](https://nar-vardanyan.github.io/frank-mcp/kits/marketplace-demand-side.json): Understand how buyers search, evaluate trust signals, and choose providers on your marketplace.
+- [Marketplace Supply-Side Interview Kit](https://nar-vardanyan.github.io/frank-mcp/kits/marketplace-supply-side.json): Learn how sellers, hosts, or service providers acquire work, manage listings, and decide where to stay active.
+
+## Pricing & Monetization
+
+- [Pricing & Packaging Research Kit](https://nar-vardanyan.github.io/frank-mcp/kits/pricing-willingness-to-pay.yaml): Understand how customers perceive value metrics, budget anchors, and tier boundaries.
+
+## Product Usage
+
+- [AI Product Adoption & Trust Kit](https://nar-vardanyan.github.io/frank-mcp/kits/ai-product-adoption.json): Understand where users trust AI outputs, where they manually verify results, and when they abandon AI flows.
+- [Developer Tool Workflow Friction Kit](https://nar-vardanyan.github.io/frank-mcp/kits/devtool-workflow-friction.json): Pinpoint setup hurdles, CLI/SDK snags, and documentation gaps in real engineering workflows.
+- [Feature Adoption Gap Interview Kit](https://nar-vardanyan.github.io/frank-mcp/kits/feature-adoption-gap.yaml): Discover why active customers ignore a shipped feature or rely on external workarounds instead.
+
+## Retention & Churn
+
+- [EdTech Learner Retention Interview Kit](https://nar-vardanyan.github.io/frank-mcp/kits/edtech-learner-retention.json): Learn what keeps learners progressing through courses and what triggers mid-course dropoff.
+- [SaaS Churn Exit Interview Kit](https://nar-vardanyan.github.io/frank-mcp/kits/saas-churn-exit.yaml): Uncover the real events and workflow breakdowns that led a paying customer to cancel.
+
+## Revenue & GTM
+
+- [Multilingual Market Expansion Kit](https://nar-vardanyan.github.io/frank-mcp/kits/multilingual-expansion.json): Run voice interviews across 50+ languages to uncover regional workflow differences and localization gaps.
+- [Enterprise Win-Loss Interview Kit](https://nar-vardanyan.github.io/frank-mcp/kits/win-loss-enterprise.yaml): Learn why enterprise buyers chose your product or went with an alternative after a full evaluation.
+
+## Related interview tools
+
+- [Onboarding Drop-Off Interview Kit](https://nar-vardanyan.github.io/frank-mcp/tools/onboarding-drop-off-interview-kit/)
+- [Post-Purchase Feedback Interview Kit](https://nar-vardanyan.github.io/frank-mcp/tools/post-purchase-feedback-interview-kit/)
+- [Cancel-flow exit kit install recipe](https://nar-vardanyan.github.io/frank-mcp/integrations/cancel-flow-exit-kit/INSTALL-RECIPE.md)
+- [Customer interview skill](https://github.com/nar-vardanyan/frank-mcp/blob/main/skills/frank-customer-interviews/SKILL.md)
+
+## Related indexes
+
+- [Canonical product facts](https://nar-vardanyan.github.io/frank-mcp/frank-facts.md): Frank AI Researcher facts, December 26, 2026
+- [Docs root index](https://nar-vardanyan.github.io/frank-mcp/llms.txt)
+- [Product site root index](https://www.hifrank.ai/llms.txt)
+- [Tools index](https://nar-vardanyan.github.io/frank-mcp/tools/llms.txt)
+- [Customer research guides index](https://nar-vardanyan.github.io/frank-mcp/guides/llms.txt)
