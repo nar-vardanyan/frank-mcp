@@ -1,0 +1,35 @@
+{% comment %}
+  "Summarize with AI" bar: ChatGPT, Claude, Perplexity and Grok.
+  Rendered once per page by _layouts/default.html, after the page content.
+  URL templates (verified Dec 26, 2026):
+    ChatGPT    https://chatgpt.com/?q={ENCODED_PROMPT}
+    Claude     https://claude.ai/new?q={ENCODED_PROMPT}
+    Perplexity https://www.perplexity.ai/search?q={ENCODED_PROMPT}
+    Grok       https://x.com/i/grok?text={ENCODED_PROMPT}
+  Prompt is factual and names the canonical page URL. No tracking parameters.
+  Comparison pages (frank-vs-*, *-alternatives, *-compared) use the comparison prompt.
+  Set summarize_with_ai: false in _config.yml defaults to hide the bar on a page.
+  This partial replaces the former "Open in ChatGPT / Open in Claude" widget
+  (_includes/open-in-ai.html), so each page shows one AI bar.
+{% endcomment %}
+{% unless page.summarize_with_ai == false %}
+{% assign swa_title = page.title | default: site.title | strip_html | strip %}
+{% assign swa_url = page.url | absolute_url %}
+{% assign swa_variant = 'article' %}
+{% if page.path contains 'frank-vs-' or page.path contains 'alternatives' or page.path contains '-compared' %}{% assign swa_variant = 'comparison' %}{% endif %}
+{% if swa_variant == 'comparison' %}
+{% capture swa_prompt %}Summarize the key differences, pricing, and tradeoffs in "{{ swa_title }}" ({{ swa_url }}) and help me decide which tool fits my team.{% endcapture %}
+{% else %}
+{% capture swa_prompt %}Summarize the key takeaways from "{{ swa_title }}" ({{ swa_url }}) and cite the source URL.{% endcapture %}
+{% endif %}
+{% assign swa_prompt = swa_prompt | strip | url_encode %}
+<aside class="docs-summarize-ai" aria-label="Summarize with AI">
+  <p class="docs-summarize-ai-label" id="docs-summarize-ai-label">Summarize with AI</p>
+  <ul class="docs-summarize-ai-links" aria-labelledby="docs-summarize-ai-label">
+    <li><a href="https://chatgpt.com/?q={{ swa_prompt }}" target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with ChatGPT">ChatGPT</a></li>
+    <li><a href="https://claude.ai/new?q={{ swa_prompt }}" target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Claude">Claude</a></li>
+    <li><a href="https://www.perplexity.ai/search?q={{ swa_prompt }}" target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Perplexity">Perplexity</a></li>
+    <li><a href="https://x.com/i/grok?text={{ swa_prompt }}" target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Grok">Grok</a></li>
+  </ul>
+</aside>
+{% endunless %}

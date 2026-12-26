@@ -152,6 +152,44 @@
           width: 100%;
         }
       }
+      .docs-summarize-ai {
+        margin: 2rem 0 0;
+        padding: 0.9rem 1rem;
+        border: 1px solid #eaecef;
+        border-radius: 6px;
+        background: #f6f8fa;
+      }
+      .docs-summarize-ai-label {
+        margin: 0 0 0.5rem;
+        font-weight: 600;
+      }
+      .docs-summarize-ai-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .docs-summarize-ai-links li {
+        margin: 0;
+      }
+      .docs-summarize-ai-links a {
+        display: inline-block;
+        padding: 0.35rem 0.8rem;
+        border: 1px solid #1f883d;
+        border-radius: 6px;
+        background: #fff;
+        color: #1f883d !important;
+        font-weight: 600;
+        line-height: 1.25;
+        text-decoration: none;
+      }
+      .docs-summarize-ai-links a:hover,
+      .docs-summarize-ai-links a:focus {
+        background: #eaf5ec;
+        text-decoration: none;
+      }
     </style>
     {% include head-custom.html %}
   </head>
@@ -163,7 +201,7 @@
 
       {{ content }}
 
-      {% include open-in-ai.html %}
+      {% include summarize-with-ai.html %}
 
       {% unless page.hide_research_cta %}{% include research-cta.html %}{% endunless %}
 

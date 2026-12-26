@@ -142,7 +142,7 @@ Copy-paste ChatGPT prompts to plan a study, write the guide and invite, and anal
 
 ## Use cases
 
-Ten customer interview use cases, each with a step-by-step MCP task flow, a sample interview guide and an example agent prompt. Start with [Customer interview use cases](use-cases/). New to Frank? [First study quickstart](first-study-quickstart.md): connect, paste one prompt, review the draft.
+Ten customer interview use cases, each with a step-by-step MCP task flow, a sample interview guide and an example agent prompt. Start with [Customer interview use cases](use-cases/). New to Frank? [First study quickstart](first-study-quickstart.md): connect, paste one prompt, review the draft. Pick a use case with [5 one-prompt first-study starters](first-study-starters.md).
 
 - [Onboarding Friction Interviews: Find Where New Users Get Stuck](use-cases/onboarding-friction-interviews.md)
 - [Pricing Change Reaction Interviews: Hear How Customers Respond Before You Announce](use-cases/pricing-change-reaction-interviews.md)
@@ -191,6 +191,12 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 - [Interview guide](glossary/interview-guide.md): An interview guide is a planned list of topics or questions for a research interview, usually in a consistent order, with room to follow up.
 
 ## Comparison pages
+
+- [Frank AI Researcher: AI voice interview tools for your own customers](ai-voice-interview-tools-for-your-own-customers.md)
+- [Frank AI Researcher: cheapest way to run 10 customer interviews this week](low-cost-customer-interviews-pricing-compared.md)
+- [Frank AI Researcher: how SaaS founders interview churned users quickly](saas-churn-interview-tools-and-playbook.md)
+- [Frank AI Researcher: win/loss interview tools for a small B2B team](win-loss-interview-tools-for-small-b2b-teams.md)
+- [Frank AI Researcher: AI tool for a PM to run product discovery interviews](ai-product-discovery-interview-tools-for-pms.md)
 
 - [AI customer interview software: 12 tools compared (2026)](ai-customer-interview-software-compared.md): Interview mode, languages, public pricing, free plans and ChatGPT or MCP availability, each fact sourced to the vendor's own site.
 - [Usercall alternatives: 7 AI interview tools compared (2026)](usercall-alternatives.md)

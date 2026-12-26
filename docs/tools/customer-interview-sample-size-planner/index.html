@@ -165,6 +165,14 @@
   /* embed-section */ .embed-code { background:var(--soft); border:1px solid var(--line); border-radius:6px; padding:10px 12px; margin:6px 0 8px; overflow-x:auto; white-space:pre-wrap; word-break:break-all; font-size:13px; line-height:1.5; }
   .embed-copy { font-size:14px; padding:8px 14px; }
 </style>
+<style>
+  .docs-summarize-ai { margin: 2rem 0 0; padding: 0.9rem 1rem; border: 1px solid #eaecef; border-radius: 6px; background: #f6f8fa; }
+  .docs-summarize-ai-label { margin: 0 0 0.5rem; font-weight: 600; }
+  .docs-summarize-ai-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+  .docs-summarize-ai-links li { margin: 0; }
+  .docs-summarize-ai-links a { display: inline-block; padding: 0.35rem 0.8rem; border: 1px solid #1f883d; border-radius: 6px; background: #fff; color: #1f883d; font-weight: 600; line-height: 1.25; text-decoration: none; }
+  .docs-summarize-ai-links a:hover, .docs-summarize-ai-links a:focus { background: #eaf5ec; text-decoration: none; }
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -316,6 +324,16 @@
     </ul>
     </div>
   </main>
+  <!-- Summarize with AI: ChatGPT, Claude, Perplexity, Grok. Static standalone page, so links are pre-encoded. -->
+  <aside class="docs-summarize-ai" aria-label="Summarize with AI">
+    <p class="docs-summarize-ai-label" id="docs-summarize-ai-label">Summarize with AI</p>
+    <ul class="docs-summarize-ai-links" aria-labelledby="docs-summarize-ai-label">
+      <li><a href="https://chatgpt.com/?q=Summarize%20the%20key%20takeaways%20from%20%22How%20Many%20Customer%20Interviews%3F%20Sample%20Size%20Planner%20(Free%2C%20No%20Login)%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fcustomer-interview-sample-size-planner%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with ChatGPT">ChatGPT</a></li>
+      <li><a href="https://claude.ai/new?q=Summarize%20the%20key%20takeaways%20from%20%22How%20Many%20Customer%20Interviews%3F%20Sample%20Size%20Planner%20(Free%2C%20No%20Login)%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fcustomer-interview-sample-size-planner%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Claude">Claude</a></li>
+      <li><a href="https://www.perplexity.ai/search?q=Summarize%20the%20key%20takeaways%20from%20%22How%20Many%20Customer%20Interviews%3F%20Sample%20Size%20Planner%20(Free%2C%20No%20Login)%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fcustomer-interview-sample-size-planner%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Perplexity">Perplexity</a></li>
+      <li><a href="https://x.com/i/grok?text=Summarize%20the%20key%20takeaways%20from%20%22How%20Many%20Customer%20Interviews%3F%20Sample%20Size%20Planner%20(Free%2C%20No%20Login)%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fcustomer-interview-sample-size-planner%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Grok">Grok</a></li>
+    </ul>
+  </aside>
 
   <footer>
     Made by the team behind <a href="https://hifrank.ai/?utm_source=frank-mcp-docs&amp;utm_medium=tool&amp;utm_campaign=customer-interview-sample-size-planner">Frank AI Researcher</a>. The ranges summarise the linked studies; read them before you commit to a number. Nothing you enter on this page leaves your browser.

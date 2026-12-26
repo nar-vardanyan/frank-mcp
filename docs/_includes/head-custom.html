@@ -90,3 +90,38 @@
 {% if page.path contains 'glossary/' %}
 {% include glossary-structured-data.html %}
 {% endif %}
+{% comment %}
+  Markdown mirror discovery. GitHub Pages publishes each front-matter-free
+  docs/*.md source both as HTML and as the raw .md file (text/markdown).
+  Emit the alternate link only when the source is .md AND the raw .md copy
+  is actually published: pages with front matter (md_mirror: false in
+  _config.yml defaults) and standalone .html pages are skipped.
+{% endcomment %}
+{% assign md_ext = page.path | split: '.' | last %}
+{% if md_ext == 'md' and page.md_mirror != false %}
+<link rel="alternate" type="text/markdown" href="{{ page.path | absolute_url }}" />
+{% endif %}
+<link rel="alternate" type="text/plain" title="LLMs" href="{{ '/llms.txt' | absolute_url }}" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebAPI",
+  "@id": "https://api.hifrank.ai/mcp#webapi",
+  "name": "Frank AI Researcher Remote MCP Server",
+  "url": "https://api.hifrank.ai/mcp",
+  "documentation": "https://nar-vardanyan.github.io/frank-mcp/ai-instructions.md?via=j",
+  "termsOfService": "https://www.hifrank.ai/terms-of-service",
+  "provider": { "@id": "https://www.hifrank.ai/#organization" },
+  "description": "Remote Streamable HTTP MCP server for Frank AI Researcher (OAuth 2.0 PKCE S256 with Client ID Metadata Documents, 15 live tools) for voice customer interviews with optional participant video.",
+  "relatedLink": [
+    "https://nar-vardanyan.github.io/frank-mcp/.well-known/mcp/server-card.json?via=j",
+    "https://nar-vardanyan.github.io/frank-mcp/.well-known/api-catalog?via=j",
+    "https://nar-vardanyan.github.io/frank-mcp/.well-known/ard.json?via=j",
+    "https://nar-vardanyan.github.io/frank-mcp/.well-known/agent-skills/frank/skill.md?via=j",
+    "https://nar-vardanyan.github.io/frank-mcp/entity-map.md?via=j"
+  ]
+}
+</script>
+<link rel="api-catalog" type="application/linkset+json" href="{{ '/.well-known/api-catalog' | absolute_url }}" />
+<link rel="ard" type="application/json" href="{{ '/.well-known/ard.json' | absolute_url }}" />
+<link rel="ai-catalog" type="application/json" href="{{ '/.well-known/ai-catalog.json' | absolute_url }}" />

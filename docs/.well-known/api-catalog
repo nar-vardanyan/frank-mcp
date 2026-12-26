@@ -1,0 +1,41 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://nar-vardanyan.github.io/frank-mcp/.well-known/api-catalog",
+      "item": [
+        {
+          "href": "https://api.hifrank.ai/mcp"
+        }
+      ]
+    },
+    {
+      "anchor": "https://api.hifrank.ai/mcp",
+      "service-desc": [
+        {
+          "href": "https://api.hifrank.ai/.well-known/mcp/server-card.json",
+          "type": "application/mcp-server-card+json"
+        },
+        {
+          "href": "https://nar-vardanyan.github.io/frank-mcp/.well-known/mcp/server-card.json",
+          "type": "application/mcp-server-card+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://nar-vardanyan.github.io/frank-mcp/",
+          "type": "text/html"
+        },
+        {
+          "href": "https://nar-vardanyan.github.io/frank-mcp/ai-instructions.md",
+          "type": "text/markdown"
+        }
+      ],
+      "service-meta": [
+        {
+          "href": "https://api.hifrank.ai/.well-known/oauth-protected-resource/mcp",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}

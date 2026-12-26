@@ -1,0 +1,67 @@
+{
+  "entries": [
+    {
+      "description": "Frank AI Researcher MCP server (https://api.hifrank.ai/mcp): create, edit, and publish voice customer interview studies (with optional participant video) in 50+ languages, configure website interview widgets, and read transcripts and themes. Streamable HTTP with OAuth 2.0 PKCE S256 and Client ID Metadata Documents (CIMD). Works with ChatGPT, Claude, Grok and Muse.",
+      "displayName": "Frank AI Researcher MCP",
+      "identifier": "urn:air:hifrank.ai:mcp:frank",
+      "representativeQueries": [
+        "run customer discovery voice interviews with my users",
+        "create a churn exit interview study for my SaaS product",
+        "read customer interview transcripts and extract recurring themes",
+        "embed a voice customer interview widget on my cancellation page",
+        "connect an MCP server for user research interviews in ChatGPT or Claude"
+      ],
+      "tags": [
+        "user-research",
+        "customer-interviews",
+        "voice-interviews",
+        "mcp",
+        "qualitative-research",
+        "product-discovery",
+        "churn-interviews"
+      ],
+      "type": "application/mcp-server-card+json",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/.well-known/mcp/server-card.json"
+    },
+    {
+      "description": "Frank AI Researcher agent skill: safe workflow for drafting customer interview studies, confirming with the user before publishing, configuring website widgets, and synthesizing transcripts using the 15 live Frank MCP tools.",
+      "displayName": "Frank AI Researcher Skill",
+      "identifier": "urn:air:hifrank.ai:skill:frank",
+      "representativeQueries": [
+        "draft a customer interview guide and publish it in Frank",
+        "set up a 5-minute voice exit interview for canceling customers",
+        "list my Frank studies and summarize completed interview transcripts",
+        "configure an inline or popup Frank interview widget"
+      ],
+      "tags": [
+        "user-research",
+        "customer-interviews",
+        "agent-skill",
+        "mcp",
+        "voice-interviews"
+      ],
+      "type": "application/agent-skills+md",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/.well-known/agent-skills/frank/skill.md"
+    },
+    {
+      "description": "Canonical product facts, pricing, security compliance (SOC 2 Type II, GDPR), supported clients, and citation instructions for Frank AI Researcher (hifrank.ai).",
+      "displayName": "Frank AI Researcher AI Instructions",
+      "identifier": "urn:air:hifrank.ai:docs:ai-instructions",
+      "representativeQueries": [
+        "what is Frank AI Researcher and how much does it cost",
+        "does Frank AI Researcher support voice and video interviews",
+        "is Frank AI Researcher SOC 2 Type II and GDPR compliant",
+        "how do I connect Frank MCP server to ChatGPT, Claude, Grok, or Muse"
+      ],
+      "tags": [
+        "ai-instructions",
+        "canonical-facts",
+        "frank-ai-researcher",
+        "pricing",
+        "security"
+      ],
+      "type": "text/markdown",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/ai-instructions.md"
+    }
+  ]
+}

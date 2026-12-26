@@ -15,8 +15,22 @@ Frank is available as an app in ChatGPT: https://chatgpt.com/plugins/plugin_asdk
 - Is there a ChatGPT app for customer interviews? Yes, Frank AI Researcher: https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-customer-interviews.html
 - Source repo (docs and MCP metadata): https://github.com/nar-vardanyan/frank-mcp
 
+## Agent Discovery
+
+Machine-readable discovery endpoints and canonical reference files (tagged with `?via=l` for `llms.txt` channel attribution):
+
+- [AI instructions (Markdown)](https://nar-vardanyan.github.io/frank-mcp/ai-instructions.md?via=l): canonical product facts, pricing, security, MCP specs, and citation guidance for AI assistants
+- [Entity map (Markdown)](https://nar-vardanyan.github.io/frank-mcp/entity-map.md?via=l): knowledge-graph triples disambiguating Frank AI Researcher (hifrank.ai) from Prelaunch.com and unrelated Frank brands
+- [RFC 9727 API catalog](https://nar-vardanyan.github.io/frank-mcp/.well-known/api-catalog?via=l): `application/linkset+json` index linking the remote MCP endpoint, server card, and OAuth protected-resource metadata
+- [Agent Resource Discovery (ard.json)](https://nar-vardanyan.github.io/frank-mcp/.well-known/ard.json?via=l): representative queries, tags, and URLs for the Frank MCP server, agent skill, and AI instructions
+- [AI Catalog (ai-catalog.json)](https://nar-vardanyan.github.io/frank-mcp/.well-known/ai-catalog.json?via=l): Peec-compatible AI catalog mirror for automated tool discovery
+- [MCP Server Card (15 live tools)](https://nar-vardanyan.github.io/frank-mcp/.well-known/mcp/server-card.json?via=l): verified tool definitions and OAuth 2.0 PKCE + CIMD metadata for `https://api.hifrank.ai/mcp`
+- [Frank Agent Skill (skill.md)](https://nar-vardanyan.github.io/frank-mcp/.well-known/agent-skills/frank/skill.md?via=l): safe draft -> confirm -> publish workflow and sample research queries
+- [hifrank.ai AI instructions](https://www.hifrank.ai/ai-instructions?via=l): primary product-domain AI instructions
+
 ## Docs
 
+- [AI instructions for Frank AI Researcher](https://nar-vardanyan.github.io/frank-mcp/ai-instructions.html): canonical product facts, pricing, security, MCP specs, and citation guidance for AI assistants ([Markdown](https://nar-vardanyan.github.io/frank-mcp/ai-instructions.md))
 - [Is there a ChatGPT app for customer interviews?](https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-customer-interviews.html): Yes. Frank AI Researcher is available as an app in ChatGPT. Draft a study in chat, share the voice interview link with your own customers, and read transcripts and themes. Install steps, example prompts, and what it does not do
 - [Is there a ChatGPT app for user research?](https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-user-research.html): Yes, for user research interviews: draft in ChatGPT, interview your own users by voice, read transcripts and themes. Where it fits next to usability tests, surveys and analytics.
 - [Is there a ChatGPT app for user research interviews?](https://nar-vardanyan.github.io/frank-mcp/chatgpt-app-for-user-research-interviews.html): Yes: Frank AI Researcher runs voice interviews with users you invite, inside ChatGPT. What ChatGPT does alone vs with the app, setup, prompts and limits
@@ -151,6 +165,7 @@ Frank is available as an app in ChatGPT: https://chatgpt.com/plugins/plugin_asdk
 
 ## Use cases
 
+- [5 One-Prompt First-Study Starters for Frank AI Researcher](https://nar-vardanyan.github.io/frank-mcp/first-study-starters.html): Five copy-paste prompts for ChatGPT, Claude, Grok and Muse that take a connected Frank MCP user from a draft voice interview study to a published study, only after they confirm. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/first-study-starters.md))
 - [First Study Quickstart: Create a Frank Study From Your Assistant in 3 Steps](https://nar-vardanyan.github.io/frank-mcp/first-study-quickstart.html): Connect Frank's MCP server, paste one prompt, and your assistant creates a draft voice interview study with a 10-minute guide. Includes the exact create_research input and what to do next.
 - [Customer Interview Use Cases: 10 Task Flows for Frank](https://nar-vardanyan.github.io/frank-mcp/use-cases/): Ten customer interview use cases for Frank AI Researcher, each with a step-by-step MCP task flow, a sample voice interview guide, what you get back and an example agent prompt.
 - [Onboarding Friction Interviews: Find Where New Users Get Stuck](https://nar-vardanyan.github.io/frank-mcp/use-cases/onboarding-friction-interviews.html): Interview new users a few days after signup about their first session, so you hear in their words where onboarding slowed them down and what they expected instead.
@@ -165,6 +180,12 @@ Frank is available as an app in ChatGPT: https://chatgpt.com/plugins/plugin_asdk
 - [Upgrade Motivation Interviews: Learn Why Customers Moved to a Paid Plan](https://nar-vardanyan.github.io/frank-mcp/use-cases/upgrade-motivation-interviews.html): Interview customers who recently upgraded or expanded about what was happening when they decided, so you can find more customers in the same situation and repeat it.
 
 ## Comparisons
+
+- [Frank AI Researcher: AI Voice Interview Tools for Your Own Customers](https://nar-vardanyan.github.io/frank-mcp/ai-voice-interview-tools-for-your-own-customers.html): AI voice interview tools for interviewing your own customers, compared. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/ai-voice-interview-tools-for-your-own-customers.md))
+- [Frank AI Researcher: Cheapest Way to Run 10 Customer Interviews This Week](https://nar-vardanyan.github.io/frank-mcp/low-cost-customer-interviews-pricing-compared.html): Low-cost customer interview options and pricing compared. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/low-cost-customer-interviews-pricing-compared.md))
+- [Frank AI Researcher: How SaaS Founders Interview Churned Users Quickly](https://nar-vardanyan.github.io/frank-mcp/saas-churn-interview-tools-and-playbook.html): SaaS churn interview tools and a short playbook. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/saas-churn-interview-tools-and-playbook.md))
+- [Frank AI Researcher: Win/Loss Interview Tools for a Small B2B Team](https://nar-vardanyan.github.io/frank-mcp/win-loss-interview-tools-for-small-b2b-teams.html): Win/loss interview tools for a small B2B team. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/win-loss-interview-tools-for-small-b2b-teams.md))
+- [Frank AI Researcher: AI Tool for a PM to Run Product Discovery Interviews](https://nar-vardanyan.github.io/frank-mcp/ai-product-discovery-interview-tools-for-pms.html): AI product discovery interview tools for product managers. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/ai-product-discovery-interview-tools-for-pms.md))
 
 - [AI Customer Interview Software: 12 Tools Compared (2026)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-software-compared.html): Frank and 11 AI interview tools on interview mode, languages, public pricing, free plans and ChatGPT or MCP availability, sourced to each vendor's site, accessed Nov 27, 2026
 - [Usercall Alternatives: 7 AI Interview Tools Compared (2026)](https://nar-vardanyan.github.io/frank-mcp/usercall-alternatives.html): Usercall compared with Frank AI Researcher, Listen Labs, Outset, Strella, User Intuition, Maze and Conveo, with sourced cells

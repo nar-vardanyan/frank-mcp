@@ -109,6 +109,7 @@ Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricin
 ## Related
 
 - [Customer interview use cases](use-cases/): 10 task flows with sample guides
+- [5 one-prompt first-study starters](first-study-starters.html)
 - [MCP server for customer interviews](mcp-server-for-customer-interviews.md)
 - [Get your first 5 interviews with Frank](get-your-first-5-interviews-with-frank.md): where to share the link once the study is live
 - [Frank MCP connector docs](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=first-study-quickstart)
