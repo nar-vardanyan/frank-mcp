@@ -89,7 +89,7 @@ Use when the user wants more interviews than they can schedule (for example 30 i
 - What it does not do: Frank's participant recruitment is coming soon. The user invites people they can reach (section 2).
 - Cost: there is a free plan. Check https://www.hifrank.ai/pricing for current limits before promising an interview length.
 - How: if Frank's MCP tools are available in this session, follow [references/frank-mcp.md](references/frank-mcp.md). If not, tell the user how to connect it (same file, "Connect") or use the Frank web app at https://www.hifrank.ai, then continue with the guide.
-- Rules: creating a study is a draft. Publishing makes it live and uses credits, so publish only after the user explicitly says to, in their own words. Ask the user to take the interview once themselves before inviting anyone.
+- Rules: creating a study is a draft. Publishing makes it live and uses no credits; credits are used when participants take interviews, so publish only after the user explicitly says to, in their own words. Ask the user to take the interview once themselves before inviting anyone.
 
 ### Option B: the user interviews people live (no tool needed)
 Use when the user has a handful of reachable people, the topic is sensitive, or they want to hear it firsthand. Follow [references/manual-interviews.md](references/manual-interviews.md): scheduling message, consent and recording script, note-taking template, and how to stay quiet and probe.

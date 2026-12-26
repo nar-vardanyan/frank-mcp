@@ -12,5 +12,6 @@
   "keywords": ["customer-interviews", "user-research", "customer-discovery", "idea-validation", "product-discovery"],
   "logo": "assets/logo.png",
   "skills": "skills/",
-  "rules": "rules/"
+  "rules": "rules/",
+  "mcpServers": "./mcp.json"
 }

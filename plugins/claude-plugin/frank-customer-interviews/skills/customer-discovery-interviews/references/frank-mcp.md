@@ -14,7 +14,7 @@ Use only the tool names below. Do not invent tools or parameters. If a call is r
 | `get_research` | Read a study and its guide (with question ids) | `research:read` |
 | `edit_research` | Change length, language, welcome, closing, topics, questions, probes | `research:write` |
 | `link_product` | Attach a product to a study | `research:write` |
-| `publish_research` | Make the study live and get the interviewer link (uses credits) | `research:publish` |
+| `publish_research` | Make the study live and get the interviewer link (publishing uses no credits) | `research:publish` |
 | `list_researches` | List studies, newest first, with links once published | `research:read` |
 | `list_embeds` / `get_embed` / `configure_embed` | Website-widget formats, install snippet, settings | `research:read` / `embed:write` |
 | `list_interviews` / `get_interview` | Interview status, then one transcript at a time | `interviews:read` |
@@ -43,3 +43,7 @@ If the Frank tools are missing or `ping` fails:
 Docs: https://www.hifrank.ai/docs/frank-mcp-connector. Pricing: https://www.hifrank.ai/pricing.
 
 Today you bring your own customers or participants, and participant recruitment is coming soon. Frank runs voice interviews, with optional participant video.
+
+Authentication: OAuth 2.0 with PKCE S256 and CIMD only, by design. If dynamic client registration fails, use a compatible client or a client metadata document hosted by Frank.
+
+Muse: if asked for a client ID, use https://api.hifrank.ai/.well-known/mcp/clients/muse.json and leave the client secret empty.

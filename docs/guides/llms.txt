@@ -86,6 +86,12 @@
 - [Frank MCP connector](https://www.hifrank.ai/mcp.md)
 - [Frank AI Researcher pricing](https://www.hifrank.ai/pricing.md)
 
+## FAQ, help center, and buyer questions
+
+- [Frank AI Researcher FAQ](https://nar-vardanyan.github.io/frank-mcp/faq.md): 36 answers about using Frank AI Researcher ([HTML](https://nar-vardanyan.github.io/frank-mcp/faq.html))
+- [Frank AI Researcher help center](https://nar-vardanyan.github.io/frank-mcp/help/index.md): eight help guides covering response quality, privacy, languages, procurement, video, recruitment, pricing, and MCP ([HTML](https://nar-vardanyan.github.io/frank-mcp/help/))
+- [Buyer questions about Frank AI Researcher](https://nar-vardanyan.github.io/frank-mcp/guides/buyer-questions.md): answers to common questions from teams evaluating customer research tools
+
 ## Related indexes
 
 - [Canonical product facts](https://nar-vardanyan.github.io/frank-mcp/frank-facts.md): Frank AI Researcher facts, December 26, 2026

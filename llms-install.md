@@ -21,4 +21,6 @@ Cline config:
 }
 ```
 
-If sign-in fails with "does not support dynamic client registration", your client needs DCR, which Frank is adding. See https://www.hifrank.ai/docs/frank-mcp-connector.
+If sign-in fails with "does not support dynamic client registration", use a compatible client or a client metadata document hosted by Frank. Authentication: OAuth 2.0 with PKCE S256 and CIMD only, by design. See https://www.hifrank.ai/docs/frank-mcp-connector.
+
+Claude Code and Cursor setup: https://nar-vardanyan.github.io/frank-mcp/install-paths.md
