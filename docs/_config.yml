@@ -506,3 +506,73 @@ defaults:
       description: "A B2B security, privacy, consent, and no-model-training checklist for running GDPR and SOC 2 Type II compliant AI-moderated customer voice interviews with Frank AI Researcher."
       hide_signup_cta: true
       hide_research_cta: true
+  - scope:
+      path: frank-vs-usertesting.md
+    values:
+      seo_title: "Frank AI Researcher vs. UserTesting (2026 Comparison)"
+      description: "Compare Frank AI Researcher and UserTesting across published pricing, AI-moderated customer voice interviews vs. enterprise usability testing, compliance, and MCP workflows."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-respondent.md
+    values:
+      seo_title: "Frank AI Researcher vs. Respondent (2026 Comparison)"
+      description: "Compare Frank AI Researcher and Respondent across per-session B2B/B2C recruiting fees vs. self-serve AI-moderated customer voice interviews and MCP workflows."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-lyssna.md
+    values:
+      seo_title: "Frank AI Researcher vs. Lyssna (2026 Comparison)"
+      description: "Compare Frank AI Researcher and Lyssna across published pricing ($59/mo vs. $166/mo Growth), AI-moderated customer voice interviews vs. usability and card-sorting suites, and MCP support."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-optimal-workshop.md
+    values:
+      seo_title: "Frank AI Researcher vs. Optimal Workshop (2026 Comparison)"
+      description: "Compare Frank AI Researcher and Optimal Workshop (Optimal) across published pricing ($59/mo vs. $199/mo Starter), AI voice customer interviews vs. IA testing, and MCP workflows."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-dscout.md
+    values:
+      seo_title: "Frank AI Researcher vs. dscout (2026 Comparison)"
+      description: "Compare Frank AI Researcher and dscout across custom enterprise diary studies vs. self-serve AI-moderated customer voice interviews, published pricing, and MCP workflows."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-userzoom.md
+    values:
+      seo_title: "Frank AI Researcher vs. UserZoom (2026 Comparison)"
+      description: "Compare Frank AI Researcher and UserZoom (now integrated into UserTesting) across published self-serve pricing vs. enterprise contracts, AI customer voice interviews, and MCP workflows."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-lookback.md
+    values:
+      seo_title: "Frank AI Researcher vs. Lookback (2026 Comparison)"
+      description: "Compare Frank AI Researcher and Lookback across published pricing ($59/mo vs. $35/mo solo + ~$20/session usage credits), AI-moderated voice interviews vs. human-moderated live observation rooms, and MCP workflows."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-conveo.md
+    values:
+      seo_title: "Frank AI Researcher vs. Conveo (2026 Comparison)"
+      description: "Compare Frank AI Researcher and Conveo across self-serve pricing ($0 Free / $59/mo vs. demo-gated brand pricing), AI customer voice vs. panel video studies, and remote MCP servers."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: ai-customer-interviews-for-product-managers.md
+    values:
+      seo_title: "Frank AI Researcher: AI Customer Interviews for Product Managers (2026 Guide)"
+      description: "How product managers use Frank AI Researcher to run weekly continuous discovery, onboarding, pricing, and win-loss voice interviews across 50+ languages with MCP integration."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: ai-customer-interviews-for-startup-founders.md
+    values:
+      seo_title: "Frank AI Researcher: AI Customer Interviews for Startup Founders (2026 Guide)"
+      description: "How startup founders use Frank AI Researcher to validate product-market fit, pricing, and churn reasons with real customer voice interviews starting on a Free plan."
+      hide_signup_cta: true
+      hide_research_cta: true
