@@ -170,7 +170,7 @@ All URLs below are listed in https://nar-vardanyan.github.io/frank-mcp/sitemap.x
 - [Vertical Interview Guide Library (Free, No Login)](https://nar-vardanyan.github.io/frank-mcp/tools/vertical-interview-guide-library/)
 - [Win/Loss Interview Scorecard & Guide Builder](https://nar-vardanyan.github.io/frank-mcp/tools/win-loss-interview-scorecard/)
 
-### Documentation pages and machine-readable files (230)
+### Documentation pages and machine-readable files (239)
 
 - [Frank AI Researcher docs (home)](https://nar-vardanyan.github.io/frank-mcp/)
 - [Frank AI Researcher Skill](https://nar-vardanyan.github.io/frank-mcp/.well-known/agent-skills/frank/skill.html)
@@ -377,6 +377,15 @@ All URLs below are listed in https://nar-vardanyan.github.io/frank-mcp/sitemap.x
 - [Interview customers who cancel in Stripe, automatically](https://nar-vardanyan.github.io/frank-mcp/stripe-churn-interviews.html)
 - [Handle the Stripe customer.subscription.deleted Webhook in a Cloudflare Worker](https://nar-vardanyan.github.io/frank-mcp/stripe-customer-subscription-deleted-webhook-cloudflare-worker.html)
 - [Stripe Integration for Churn Interviews: Frank Churn Interviews for Stripe](https://nar-vardanyan.github.io/frank-mcp/stripe-integration-for-churn-interviews.html)
+- [Switch from Dovetail to Frank AI Researcher (Migration Playbook)](https://nar-vardanyan.github.io/frank-mcp/switch-from-dovetail.html)
+- [Switch from dscout to Frank AI Researcher (Migration Playbook)](https://nar-vardanyan.github.io/frank-mcp/switch-from-dscout.html)
+- [Switch from Maze to Frank AI Researcher (Migration Playbook)](https://nar-vardanyan.github.io/frank-mcp/switch-from-maze.html)
+- [Switch from Qualtrics to Frank AI Researcher (Migration Playbook)](https://nar-vardanyan.github.io/frank-mcp/switch-from-qualtrics.html)
+- [Switch from SurveyMonkey to Frank AI Researcher (Migration Playbook)](https://nar-vardanyan.github.io/frank-mcp/switch-from-surveymonkey.html)
+- [Switch from Typeform to Frank AI Researcher (Migration Playbook)](https://nar-vardanyan.github.io/frank-mcp/switch-from-typeform.html)
+- [Switch from User Interviews to Frank AI Researcher (Migration Playbook)](https://nar-vardanyan.github.io/frank-mcp/switch-from-user-interviews.html)
+- [Switch from UserTesting to Frank AI Researcher (Migration Playbook)](https://nar-vardanyan.github.io/frank-mcp/switch-from-usertesting.html)
+- [Frank AI Researcher Migration Pitch Guide: VP and CFO Business Case](https://nar-vardanyan.github.io/frank-mcp/switch-pitch-guide.html)
 - [How to Talk to 100 Customers in a Week](https://nar-vardanyan.github.io/frank-mcp/talk-to-100-customers-in-a-week.html)
 - [30 Customer Interview Templates (Free 8-Question Guides)](https://nar-vardanyan.github.io/frank-mcp/templates/)
 - [Typeform Alternatives for Customer Interviews](https://nar-vardanyan.github.io/frank-mcp/typeform-alternative-for-customer-interviews.html)
@@ -412,3 +421,16 @@ All URLs below are listed in https://nar-vardanyan.github.io/frank-mcp/sitemap.x
 - Frank app: https://app.hifrank.ai
 - Docs: https://nar-vardanyan.github.io/frank-mcp/
 - Source repository: https://github.com/nar-vardanyan/frank-mcp
+
+## 10. Multilingual Hubs and Localized ROI Calculators (hreflang: en, es, de, fr, ja)
+
+Frank AI Researcher conducts voice interviews in 50+ languages (including `es`, `de`, `fr`, `ja`, `en`, `it`, `ko`, `pt`, `zh`, and `multi` in `publish_research`). Localized hubs and deterministic browser ROI calculators with reciprocal `hreflang` links:
+
+- [Frank AI Researcher en Español](https://nar-vardanyan.github.io/frank-mcp/es/)
+- [Frank AI Researcher auf Deutsch](https://nar-vardanyan.github.io/frank-mcp/de/)
+- [Frank AI Researcher en Français](https://nar-vardanyan.github.io/frank-mcp/fr/)
+- [Frank AI Researcher 日本語ガイド](https://nar-vardanyan.github.io/frank-mcp/ja/)
+- [Calculadora de ROI (Español)](https://nar-vardanyan.github.io/frank-mcp/es/tools/roi-calculator/)
+- [ROI-Rechner (Deutsch)](https://nar-vardanyan.github.io/frank-mcp/de/tools/roi-calculator/)
+- [Calculateur de ROI (Français)](https://nar-vardanyan.github.io/frank-mcp/fr/tools/roi-calculator/)
+- [ROI 計算ツール (日本語)](https://nar-vardanyan.github.io/frank-mcp/ja/tools/roi-calculator/)
