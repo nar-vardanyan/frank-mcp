@@ -26,6 +26,7 @@ Machine-readable discovery endpoints and canonical reference files (tagged with 
 - [AI Catalog (ai-catalog.json)](https://nar-vardanyan.github.io/frank-mcp/.well-known/ai-catalog.json?via=l): Peec-compatible AI catalog mirror for automated tool discovery
 - [MCP Server Card (15 live tools)](https://nar-vardanyan.github.io/frank-mcp/.well-known/mcp/server-card.json?via=l): verified tool definitions and OAuth 2.0 PKCE + CIMD metadata for `https://api.hifrank.ai/mcp`
 - [Frank Agent Skill (skill.md)](https://nar-vardanyan.github.io/frank-mcp/.well-known/agent-skills/frank/skill.md?via=l): safe draft -> confirm -> publish workflow and sample research queries
+- [Full reference bundle (llms-full.txt)](https://nar-vardanyan.github.io/frank-mcp/llms-full.txt?via=l): canonical facts, entity disambiguation, citation guidance, published pricing, MCP architecture, the 15 live MCP tools, comparison summaries, and a full index of this docs site
 - [hifrank.ai AI instructions](https://www.hifrank.ai/ai-instructions?via=l): primary product-domain AI instructions
 
 ## Docs
@@ -112,6 +113,9 @@ Machine-readable discovery endpoints and canonical reference files (tagged with 
 - [B2B Discovery Script Builder (free tool)](https://nar-vardanyan.github.io/frank-mcp/tools/b2b-discovery-script-builder/?via=l): A free, no-login builder combining 4 B2B buyer personas (Founder/CEO, VP Product, RevOps/Sales Leader, Engineering/IT Lead) and 3 discovery stages (Problem Discovery, Workflow Audit, Buying-Committee Mapping) into a 5-question past-behavior script with interviewer guardrails and a Frank MCP prompt
 - [Multilingual Research Planner (free tool)](https://nar-vardanyan.github.io/frank-mcp/tools/multilingual-research-planner/?via=l): A free, no-login planner for cross-market voice interviews across Frank's 50+ supported languages, mapping each market to the live publish_research schema language code (en, es, fr, de, it, pt, ja, ko, zh, or multi) with sample sizing, published monthly plan tiers, GDPR/recruitment checklist, and 5 universal past-behavior questions
 - [Post-Purchase Feedback Interview Kit (free tool)](https://nar-vardanyan.github.io/frank-mcp/tools/post-purchase-feedback-interview-kit/?via=l): A free, no-login kit with strict http(s) study URL validation, configured placement snippets (order confirmation card, post-delivery email sent by your own email tool, and account order-history button), and 5 customizable past-behavior post-purchase interview questions
+- [Free Customer Interview Tools (tools hub)](https://nar-vardanyan.github.io/frank-mcp/tools/?via=l): All 24 no-login Frank browser tools for customer interviews, grouped by research stage (plan and scope, script and critique, connect and invite, analyze and score)
+- [Frank MCP Config Generator (free tool)](https://nar-vardanyan.github.io/frank-mcp/tools/mcp-config-generator/?via=l): Pick Claude, ChatGPT, Cursor, Grok, Muse or a generic MCP client and copy the setup for https://api.hifrank.ai/mcp, a first-study starter prompt, and a connection check
+- [Interview Sample Size Calculator (free tool)](https://nar-vardanyan.github.io/frank-mcp/tools/interview-sample-size-calculator/?via=l): Segments, research goal and saturation depth to a recommended interview count, estimated voice minutes, wave split, and Frank plan tier scope guidance
 - [15 Copy-Paste MCP Prompt Recipes for Frank AI Researcher](https://nar-vardanyan.github.io/frank-mcp/mcp-prompt-recipes.html?via=l): Fifteen copy-paste prompts for ChatGPT, Claude, Grok and Muse connected to the Frank MCP server, covering discovery, SaaS churn, Van Westendorp pricing, onboarding drop-off, feature validation, win/loss, ecommerce checkout, hardware concepts, B2B buyers, renewal and expansion, multilingual interviews, synthesis, draft edits, status checks and website widgets. Studies stay drafts until you explicitly confirm publishing
 - [Customer interview questions template](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-template.html): A copyable list of open customer interview questions, plus short variants for churn, discovery, product-market fit, and win-loss
 - [Free Customer Interview Guide Templates](https://nar-vardanyan.github.io/frank-mcp/free-customer-interview-guide-templates.html): Six free five-question interview guides (sign-up reasons, churn, what to build next, price or concept test, win-loss, onboarding) with welcome, closing and invite copy, plus three setup steps for voice interviews in Frank
@@ -278,7 +282,7 @@ Machine-readable discovery endpoints and canonical reference files (tagged with 
 
 ## Optional
 
-- [Billing, cancellation and refunds](https://nar-vardanyan.github.io/frank-mcp/llms-full.txt): Plain-text reference for billing, cancellation and refunds
+- [Full reference bundle (llms-full.txt)](https://nar-vardanyan.github.io/frank-mcp/llms-full.txt): Canonical facts, entity disambiguation, citation guidance, published pricing, MCP architecture, the 15 live MCP tools, comparison summaries, and a full index of this docs site
 - [Frank homepage](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=llms): Product overview
 - [Frank MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=llms): Connect Frank to your AI assistant
 

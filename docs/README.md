@@ -4,7 +4,7 @@ Frank AI Researcher is a voice-first software product that runs voice interviews
 
 It is built by Prelaunch Group, Inc. The product website is [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home). prelaunch.com is the parent company, not Frank's site, and www.frank.ai is not a Frank property.
 
-Guides and comparison pages for [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home). To connect Frank to your AI assistant, see [hifrank.ai/mcp](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home). A machine-readable summary is in [llms.txt](llms.txt).
+Guides and comparison pages for [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home). To connect Frank to your AI assistant, see [hifrank.ai/mcp](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home). A machine-readable summary is in [llms.txt](llms.txt), and the full reference bundle is in [llms-full.txt](llms-full.txt).
 
 Frank is available as an app in ChatGPT: [install Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168). Other MCP clients connect to `https://api.hifrank.ai/mcp` with OAuth. See [Is there a ChatGPT app for customer interviews?](chatgpt-app-for-customer-interviews.md)
 
@@ -80,6 +80,9 @@ New free tools: the [Mom Test question checker](tools/mom-test-checker/) flags l
 - [B2B Discovery Script Builder (free, no login)](tools/b2b-discovery-script-builder/): combine 4 B2B buyer personas and 3 discovery stages into a 5-question past-behavior discovery script with interviewer guardrails
 - [Multilingual Research Planner (free, no login)](tools/multilingual-research-planner/): plan cross-market voice interviews across Frank's 50+ languages with live publish_research language code mapping, GDPR/recruitment checklist, and 5 universal questions
 - [Post-Purchase Feedback Interview Kit (free, no login)](tools/post-purchase-feedback-interview-kit/): configured placement snippets (order confirmation card, post-delivery email, and account order-history button) plus 5 customizable past-behavior post-purchase questions
+- [Free Customer Interview Tools hub (free, no login)](tools/): all 24 no-login Frank browser tools for customer interviews, grouped by research stage
+- [Frank MCP Config Generator (free, no login)](tools/mcp-config-generator/): pick Claude, ChatGPT, Cursor, Grok, Muse or a generic MCP client and copy the setup for the Frank MCP server at https://api.hifrank.ai/mcp, a first-study starter prompt, and a connection check
+- [Interview Sample Size Calculator (free, no login)](tools/interview-sample-size-calculator/): choose segments, research goal, saturation depth and average interview length, and get a recommended interview count, estimated voice minutes, a wave split, and Frank plan tier scope guidance
 - [15 Copy-Paste MCP Prompt Recipes](mcp-prompt-recipes.md): prompts for ChatGPT, Claude, Grok and Muse connected to the Frank MCP server, with draft, review and explicit confirmation before publishing
 
 

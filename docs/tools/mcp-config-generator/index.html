@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frank MCP Config Generator | Frank AI Researcher</title>
+<meta name="description" content="Free generator for Frank AI Researcher MCP client setup: pick Claude, ChatGPT, Cursor, Grok, Muse or a generic MCP client and copy the config, a first-study starter prompt, and a connection check for https://api.hifrank.ai/mcp.">
+<link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/tools/mcp-config-generator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Frank AI Researcher docs">
+<meta property="og:title" content="Frank MCP Config Generator">
+<meta property="og:description" content="Free generator for Frank AI Researcher MCP client setup: pick Claude, ChatGPT, Cursor, Grok, Muse or a generic MCP client and copy the config, a first-study starter prompt, and a connection check for https://api.hifrank.ai/mcp.">
+<meta property="og:url" content="https://nar-vardanyan.github.io/frank-mcp/tools/mcp-config-generator/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "WebApplication",
+        "SoftwareApplication"
+      ],
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/mcp-config-generator/#app",
+      "name": "Frank MCP Config Generator",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/tools/mcp-config-generator/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires JavaScript.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Free generator for Frank AI Researcher MCP client setup: pick Claude, ChatGPT, Cursor, Grok, Muse or a generic MCP client and copy the config, a first-study starter prompt, and a connection check for https://api.hifrank.ai/mcp.",
+      "featureList": [
+        "Client selector for Claude (web, desktop and Claude Code), ChatGPT, Cursor, Grok, Muse, and a generic MCP client",
+        "Copyable setup steps, JSON config, or CLI command pointing to https://api.hifrank.ai/mcp",
+        "OAuth 2.0 with PKCE S256 and Client ID Metadata Document (CIMD) notes per client",
+        "Selectable first-study starter prompt that drafts a study and waits for confirmation before publishing",
+        "Connection check using the live ping and list_researches tools"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.hifrank.ai/#organization",
+        "name": "Frank",
+        "url": "https://www.hifrank.ai"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/mcp-config-generator/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Frank AI Researcher docs",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free tools",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Frank MCP Config Generator",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/mcp-config-generator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/mcp-config-generator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the Frank MCP server URL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The live remote MCP server for Frank AI Researcher is https://api.hifrank.ai/mcp. It uses Streamable HTTP and signs users in with OAuth 2.0 and PKCE (S256). There is no API key to paste."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the frank-mcp repository an MCP server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The frank-mcp repository (https://github.com/nar-vardanyan/frank-mcp) is a setup guide, docs site and CLI. The live remote MCP server is https://api.hifrank.ai/mcp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Frank identify MCP clients?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frank uses Client ID Metadata Documents (CIMD) only, by design, since August 21, 2026. Clients that support CIMD identify themselves with an HTTPS metadata URL. Frank also hosts static client metadata documents for clients that do not send their own, such as Muse (https://api.hifrank.ai/.well-known/mcp/clients/muse.json)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Frank MCP tools does the starter prompt use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The starter prompts reference only live tools from the Frank server card: ping, list_products, create_product, create_research, get_research, publish_research, list_researches, list_interviews and get_interview. Studies are created as drafts, and publish_research runs only after you confirm."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is this free generator different from Frank AI Researcher?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This generator only writes setup text in your browser. Frank AI Researcher is the product that runs the voice interviews, with optional participant video, once your AI client is connected to https://api.hifrank.ai/mcp. Open the Frank app at https://app.hifrank.ai or read the MCP guide at https://www.hifrank.ai/mcp."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+
+  :root {
+    --bg: #f6f7f4;
+    --card: #ffffff;
+    --ink: #14201a;
+    --muted: #5b6760;
+    --line: #e1e5df;
+    --brand: #1f7a4d;
+    --brand-dark: #155c38;
+    --high-bg: #fdecea; --high-ink: #a3261a;
+    --med-bg: #fff4dc; --med-ink: #8a5a00;
+    --good-bg: #e4f5ea; --good-ink: #1b6b3f;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.55; }
+  a { color: var(--brand-dark); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 48px; }
+  header.hero { margin-bottom: 22px; }
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--brand-dark); background: var(--good-bg); border-radius: 999px; padding: 4px 10px; }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 12px 0 8px; }
+  h2 { font-size: 22px; margin: 0 0 10px; }
+  h3 { font-size: 17px; margin: 16px 0 6px; }
+  .lede { color: var(--muted); font-size: 17px; margin: 0; max-width: 680px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin-bottom: 18px; box-shadow: 0 1px 2px rgba(20, 32, 26, .04); }
+  label.lbl { display: block; font-weight: 600; margin-bottom: 6px; }
+  textarea { width: 100%; min-height: 150px; resize: vertical; font: inherit; padding: 12px 14px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); }
+  input[type=text], input[type=number], input[type=url], select { font: inherit; padding: 9px 11px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); width: 100%; }
+  input[type=range] { width: 100%; accent-color: var(--brand); }
+  textarea:focus, input:focus, select:focus, button:focus-visible { outline: 3px solid rgba(31, 122, 77, .35); outline-offset: 1px; }
+  .hint { color: var(--muted); font-size: 14px; margin: 6px 0 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .field { margin-bottom: 14px; }
+  .inline { display: flex; gap: 10px; align-items: center; }
+  .inline input[type=number] { max-width: 120px; }
+  button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid transparent; padding: 10px 16px; font-weight: 600; }
+  .btn-chip { background: #eef3ee; border-color: #d5dfd4; color: var(--ink); padding: 7px 12px; font-weight: 500; }
+  .btn-chip:hover { background: #e3ece2; }
+  .btn-chip[aria-pressed=true], .btn-chip[aria-selected=true] { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .btn-primary { background: var(--brand); color: #fff; font-size: 16px; padding: 11px 20px; }
+  .btn-primary:hover { background: var(--brand-dark); }
+  .btn-secondary { background: #fff; border-color: #c9d1c8; color: var(--ink); }
+  .btn-secondary:hover { background: #f1f4f0; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+  .status { min-height: 22px; font-size: 14px; color: var(--brand-dark); margin: 8px 0 0; }
+  .status.err { color: var(--high-ink); }
+  .results-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+  .metric { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: #fcfdfb; }
+  .metric .k { font-size: 13px; color: var(--muted); margin: 0; }
+  .metric .v { font-size: 24px; font-weight: 700; margin: 2px 0 0; }
+  .metric.frank { border-color: #9fd3b3; background: #f3faf5; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 13px; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .bars { margin-top: 14px; }
+  .bar-row { display: grid; grid-template-columns: 150px 1fr 110px; gap: 10px; align-items: center; margin: 8px 0; }
+  .bar-track { background: #eef1ec; border-radius: 8px; height: 26px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 8px; background: #8a9690; width: 0; transition: width .2s; }
+  .bar-fill.frank { background: var(--brand); }
+  .bar-val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  ol.guide { padding-left: 22px; }
+  ol.guide li { margin: 6px 0; }
+  .tpl { border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-top: 14px; }
+  .tpl-head { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: baseline; }
+  .tpl h3 { margin: 0; font-size: 19px; }
+  .pill { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 13px; font-weight: 600; background: var(--good-bg); color: var(--good-ink); }
+  pre.snippet { white-space: pre-wrap; word-break: break-word; background: #f3f5f2; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 13.5px; overflow-x: auto; }
+  code { background: #f1f3f0; border-radius: 4px; padding: 1px 5px; font-size: .92em; }
+  pre code { background: none; padding: 0; }
+  details { margin-top: 8px; }
+  summary { cursor: pointer; font-weight: 600; }
+  .note { background: #fff9ec; border-left: 4px solid #e0b04a; padding: 10px 12px; border-radius: 8px; margin: 12px 0 0; font-size: 15px; }
+  footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 18px; margin-top: 26px; }
+  footer p { margin: 6px 0; }
+  .hidden { display: none !important; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .metric.warn { border-color: #f0d08a; background: #fffaf0; }
+  .metric.high { border-color: #f1b7b0; background: #fdf4f3; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
+  .badge-good { background: var(--good-bg); color: var(--good-ink); }
+  .badge-med { background: var(--med-bg); color: var(--med-ink); }
+  .badge-high { background: var(--high-bg); color: var(--high-ink); }
+  pre.code { background: #14201a; color: #eef4ef; padding: 14px; border-radius: 10px; overflow-x: auto; font-size: 13px; line-height: 1.45; margin: 8px 0 0; white-space: pre-wrap; word-break: break-word; }
+  .q-list { margin: 8px 0 0; padding-left: 20px; }
+  .q-list li { margin: 8px 0; }
+  .dim-row { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; background: #fcfdfb; }
+  .dim-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .dim-score { font-weight: 700; color: var(--brand-dark); font-size: 15px; }
+  .dim-rubric { font-size: 13px; color: var(--muted); margin: 4px 0 8px; }
+  .gap-item { border-left: 4px solid var(--high-ink); background: #fdf8f7; padding: 10px 12px; border-radius: 8px; margin-bottom: 8px; }
+  .gap-item.med { border-left-color: var(--med-ink); background: #fffbf2; }
+  .note-box { background: #f3faf5; border: 1px solid #b9dfc6; border-radius: 10px; padding: 12px 14px; font-size: 14px; margin: 12px 0; }
+  table.plan-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14px; }
+  table.plan-table th, table.plan-table td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+  table.plan-table th { color: var(--muted); font-weight: 600; font-size: 13px; }
+  @media (max-width: 640px) {
+    .grid2 { grid-template-columns: 1fr; }
+    .bar-row { grid-template-columns: 1fr; gap: 4px; }
+    .bar-val { text-align: left; }
+  }
+  @media (max-width: 560px) {
+    .card { padding: 16px; }
+    .actions button { width: 100%; }
+  }
+  .tool-card { display: block; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; background: #fcfdfb; text-decoration: none; color: var(--ink); height: 100%; }
+  .tool-card:hover, .tool-card:focus { border-color: #9fd3b3; background: #f3faf5; }
+  .tool-card h3 { margin: 0 0 4px; font-size: 16px; color: var(--brand-dark); }
+  .tool-card p { margin: 0; font-size: 14px; color: var(--muted); }
+  .tool-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+  .cta-card { border: 1px solid #9fd3b3; background: #f3faf5; border-radius: 12px; padding: 16px; margin-top: 16px; }
+  .cta-card h3 { margin: 0 0 6px; }
+  .cta-card p { margin: 0 0 8px; }
+  .cta-links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .cta-links a { display: inline-block; padding: 9px 14px; border-radius: 10px; font-weight: 600; text-decoration: none; border: 1px solid var(--brand); }
+  .cta-links a.cta-primary { background: var(--brand); color: #fff; }
+  .cta-links a.cta-secondary { background: #fff; color: var(--brand-dark); }
+  .jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; padding: 0; list-style: none; }
+  .jump a { display: inline-block; padding: 6px 12px; border: 1px solid #d5dfd4; border-radius: 999px; background: #eef3ee; text-decoration: none; color: var(--ink); font-size: 14px; }
+  @media (max-width: 560px) { .cta-links a { width: 100%; text-align: center; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Free tool · No login · Runs in your browser</span>
+    <h1>Frank MCP Config Generator</h1>
+    <p class="lede">Pick your AI client and get the setup steps, JSON config or CLI command for the Frank AI Researcher MCP server at <code>https://api.hifrank.ai/mcp</code>, plus a first-study starter prompt and a connection check.</p>
+  </header>
+  <main>
+    <section class="card" aria-labelledby="cfg-setup-h">
+      <h2 id="cfg-setup-h">1. Choose your client and first study</h2>
+      <div class="field">
+        <span class="lbl" id="client-lbl">AI client</span>
+        <div class="tabs" id="client-tabs" role="group" aria-labelledby="client-lbl"></div>
+      </div>
+      <div class="field" id="claude-variant-field">
+        <label class="lbl" for="claude-variant">Claude surface</label>
+        <select id="claude-variant">
+          <option value="app">Claude web or desktop (custom connector)</option>
+          <option value="code">Claude Code (CLI)</option>
+        </select>
+      </div>
+      <div class="grid2">
+        <div class="field">
+          <label class="lbl" for="study-goal">First study</label>
+          <select id="study-goal">
+            <option value="discovery">Customer discovery</option>
+            <option value="churn">Churn and cancellation</option>
+            <option value="winloss">Win/loss on recent deals</option>
+            <option value="onboarding">Onboarding drop-off</option>
+            <option value="pricing">Pricing perception</option>
+            <option value="review">Review completed interviews</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="lbl" for="product-input">Product or topic</label>
+          <input id="product-input" type="text" value="our project management app" maxlength="90">
+        </div>
+      </div>
+      <p class="hint">The live remote MCP server is <code>https://api.hifrank.ai/mcp</code> (Streamable HTTP, OAuth 2.0 with PKCE S256, Client ID Metadata Documents only, by design). The frank-mcp repository is a setup guide, docs site and CLI, not an MCP server itself.</p>
+    </section>
+
+    <section class="card" aria-labelledby="cfg-out-h">
+      <h2 id="cfg-out-h">2. Setup for <span id="out-client-name">Claude (Web / Desktop / Claude Code)</span></h2>
+      <h3 id="snippet-label">Setup steps</h3>
+      <pre class="snippet" id="out-snippet" aria-live="polite"></pre>
+      <div class="actions">
+        <button type="button" class="btn-primary" id="copy-config-btn">Copy Config Snippet</button>
+      </div>
+      <div class="status" id="config-status" role="status" aria-live="polite"></div>
+
+      <h3>OAuth and CIMD notes</h3>
+      <ul class="q-list" id="out-notes"></ul>
+
+      <h3>Connection check</h3>
+      <pre class="snippet" id="out-verify"></pre>
+      <div class="actions">
+        <button type="button" class="btn-secondary" id="copy-verify-btn">Copy Verification Command</button>
+      </div>
+      <div class="status" id="verify-status" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="card" aria-labelledby="cfg-prompt-h">
+      <h2 id="cfg-prompt-h">3. First-study starter prompt</h2>
+      <pre class="snippet" id="out-prompt" aria-live="polite"></pre>
+      <div class="actions">
+        <button type="button" class="btn-primary" id="copy-prompt-btn">Copy Starter Prompt</button>
+        <button type="button" class="btn-secondary" id="reset-btn">Reset Defaults</button>
+      </div>
+      <div class="status" id="prompt-status" role="status" aria-live="polite"></div>
+      <div class="cta-card" id="frank-cta">
+        <h3>Ready to run the interviews?</h3>
+        <p>Once your client is connected, Frank AI Researcher drafts the study, and after you publish it Frank runs voice interviews, with optional participant video, with the customers you invite.</p>
+        <div class="cta-links">
+          <a class="cta-primary" href="https://app.hifrank.ai" rel="noopener">Open the Frank app</a>
+          <a class="cta-secondary" href="https://www.hifrank.ai/mcp" rel="noopener">Connect Frank over MCP</a>
+        </div>
+        <p class="hint">Free plan available. Plans: Free $0/mo, Starter $59/mo, Growth $199/mo, Business $375/mo. See <a href="https://hifrank.ai/pricing" rel="noopener">pricing</a> for current plan allowances.</p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="cfg-faq-h">
+      <h2 id="cfg-faq-h">Frequently asked questions</h2>
+      <details open><summary>What is the Frank MCP server URL?</summary><p>The live remote MCP server for Frank AI Researcher is <code>https://api.hifrank.ai/mcp</code>. It uses Streamable HTTP and signs users in with OAuth 2.0 and PKCE (S256). There is no API key to paste.</p></details>
+      <details><summary>Is the frank-mcp repository an MCP server?</summary><p>No. The <a href="https://github.com/nar-vardanyan/frank-mcp" rel="noopener">frank-mcp repository</a> is a setup guide, docs site and CLI. The live remote MCP server is <code>https://api.hifrank.ai/mcp</code>.</p></details>
+      <details><summary>How does Frank identify MCP clients?</summary><p>Frank uses Client ID Metadata Documents (CIMD) only, by design, since August 21, 2026. Clients that support CIMD identify themselves with an HTTPS metadata URL. Frank also hosts static client metadata documents for clients that do not send their own, such as Muse (<code>https://api.hifrank.ai/.well-known/mcp/clients/muse.json</code>).</p></details>
+      <details><summary>Which Frank MCP tools does the starter prompt use?</summary><p>The starter prompts reference only live tools from the Frank server card: <code>ping</code>, <code>list_products</code>, <code>create_product</code>, <code>create_research</code>, <code>get_research</code>, <code>publish_research</code>, <code>list_researches</code>, <code>list_interviews</code> and <code>get_interview</code>. Studies are created as drafts, and <code>publish_research</code> runs only after you confirm.</p></details>
+      <details><summary>How do I check the connection?</summary><p>Ask your client to run the Frank <code>ping</code> tool, then ask it to list your Frank studies, which calls <code>list_researches</code>. Tool definitions are published in the <a href="../../.well-known/mcp/server-card.json">server card</a>.</p></details>
+      <details><summary>How is this free generator different from Frank AI Researcher?</summary><p>This generator only writes setup text in your browser. Frank AI Researcher is the product that runs the voice interviews, with optional participant video, once your AI client is connected. Open <a href="https://app.hifrank.ai" rel="noopener">the Frank app</a> or read the <a href="https://www.hifrank.ai/mcp" rel="noopener">MCP guide</a>.</p></details>
+    </section>
+  </main>
+  <!-- Summarize with AI: ChatGPT, Claude, Perplexity, Grok. Static standalone page, so links are pre-encoded. -->
+  <aside class="docs-summarize-ai" aria-label="Summarize with AI">
+    <p class="docs-summarize-ai-label" id="docs-summarize-ai-label">Summarize with AI</p>
+    <ul class="docs-summarize-ai-links" aria-labelledby="docs-summarize-ai-label">
+      <li><a href="https://chatgpt.com/?q=Summarize%20the%20key%20takeaways%20from%20%22Frank%20MCP%20Config%20Generator%22%20%28https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fmcp-config-generator%2F%29%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with ChatGPT">ChatGPT</a></li>
+      <li><a href="https://claude.ai/new?q=Summarize%20the%20key%20takeaways%20from%20%22Frank%20MCP%20Config%20Generator%22%20%28https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fmcp-config-generator%2F%29%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Claude">Claude</a></li>
+      <li><a href="https://www.perplexity.ai/search?q=Summarize%20the%20key%20takeaways%20from%20%22Frank%20MCP%20Config%20Generator%22%20%28https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fmcp-config-generator%2F%29%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Perplexity">Perplexity</a></li>
+      <li><a href="https://x.com/i/grok?text=Summarize%20the%20key%20takeaways%20from%20%22Frank%20MCP%20Config%20Generator%22%20%28https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fmcp-config-generator%2F%29%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Grok">Grok</a></li>
+    </ul>
+  </aside>
+  <footer>
+    <p><b>Turn the setup into real interviews.</b> <a href="https://hifrank.ai" rel="noopener">Frank, the AI researcher by Prelaunch</a> runs voice interviews, with optional participant video, in 50+ languages, with no interview length limit. Free plan available. SOC 2 Type II and GDPR. Works with ChatGPT, Claude, Grok and Muse.</p>
+    <p>Participant recruitment is coming soon (today you bring your own customers or participants). The live remote MCP server is <code>https://api.hifrank.ai/mcp</code>. The frank-mcp repository is a setup guide, docs site and CLI, not an MCP server itself.</p>
+    <p>Related: <a href="../">All free Frank tools</a>, <a href="../interview-sample-size-calculator/">Interview Sample Size Calculator</a>, <a href="../../mcp-prompt-recipes.html">15 MCP Prompt Recipes</a>, and <a href="../../connect-your-first-mcp-server.html">Connect your first MCP server</a>.</p>
+  </footer>
+</div>
+
+<script>
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyText(text, label, statusEl) {
+    function done(ok) {
+      statusEl.className = ok ? "status" : "status err";
+      statusEl.textContent = ok ? label + " copied to your clipboard." : "Copy failed. Select the text and copy it by hand.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallbackCopy(text)); });
+    } else {
+      done(fallbackCopy(text));
+    }
+  }
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
+  var CLIENTS = [
+    { id: "claude", label: "Claude (Web / Desktop / Claude Code)" },
+    { id: "chatgpt", label: "ChatGPT" },
+    { id: "cursor", label: "Cursor" },
+    { id: "grok", label: "Grok" },
+    { id: "muse", label: "Muse" },
+    { id: "generic", label: "Generic / Other MCP Client (JSON)" }
+  ];
+  var selectedClient = "claude";
+  var ENDPOINT = "https://api.hifrank.ai/mcp";
+
+  var COMMON_NOTES = [
+    "Transport: Streamable HTTP at " + ENDPOINT + ".",
+    "Authentication: OAuth 2.0 Authorization Code with PKCE (S256). Sign in to Frank in the browser and approve only the scopes you need. There is no API key.",
+    "Client identity: CIMD only, by design, since August 21, 2026. The authorization server metadata advertises client_id_metadata_document_supported: true.",
+    "Discovery: server card at https://api.hifrank.ai/.well-known/mcp/server-card.json (mirror: https://nar-vardanyan.github.io/frank-mcp/.well-known/mcp/server-card.json), protected resource metadata at https://api.hifrank.ai/.well-known/oauth-protected-resource/mcp, authorization server metadata at https://api.hifrank.ai/.well-known/oauth-authorization-server."
+  ];
+
+  function clientConfig() {
+    var variant = document.getElementById("claude-variant").value;
+    switch (selectedClient) {
+      case "claude":
+        if (variant === "code") return {
+          label: "CLI command",
+          snippet: "claude mcp add --transport http frank " + ENDPOINT + "\n\n# Then authenticate when Claude Code asks, and check the saved server:\nclaude mcp list",
+          notes: ["Claude Code supports servers that use CIMD and discovers that automatically.", "When Claude Code asks you to authenticate, open the URL it prints, sign in to Frank, approve access, and return to the terminal.", "claude mcp list should show frank with the URL " + ENDPOINT + "."]
+        };
+        return {
+          label: "Setup steps",
+          snippet: "1. In Claude, open Settings, then Connectors.\n2. Add a custom connector named Frank AI Researcher.\n3. Set the server URL to " + ENDPOINT + "\n4. Continue, sign in to Frank in the browser, and approve access.\n5. Enable the connector in a chat.",
+          notes: ["Claude web and desktop use CIMD when the server advertises CIMD and public-client authentication. Frank publishes both.", "Anthropic notes that custom connectors can reach services Anthropic has not verified, so connect only servers you trust."]
+        };
+      case "chatgpt":
+        return {
+          label: "Setup steps",
+          snippet: "1. Open the Frank AI Researcher listing in ChatGPT and add Frank:\n   https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168\n   If the listing is not available in your workspace, add a custom MCP server with the URL " + ENDPOINT + " and OAuth.\n2. Sign in to Frank in your browser and approve access.\n3. In a chat, select Frank, then run the connection check below.",
+          notes: ["ChatGPT supports CIMD and sends a metadata document URL as the client_id when the server advertises CIMD.", "If the listing is missing, check the account, the workspace policy, app availability and the client version. A workspace admin may need to allow it."]
+        };
+      case "cursor":
+        return {
+          label: "JSON config (mcp.json)",
+          snippet: JSON.stringify({ mcpServers: { frank: { url: ENDPOINT } } }, null, 2) + "\n\n# Save as .cursor/mcp.json in your project, or ~/.cursor/mcp.json for all projects.\n# Then open Cursor Settings, find MCP, and sign in to frank.",
+          notes: ["Cursor reads remote MCP servers from mcp.json using the url field. Cursor starts the OAuth sign-in when you connect.", "If frank shows as needing login, choose the login or connect action next to it and finish the Frank sign-in in the browser."]
+        };
+      case "grok":
+        return {
+          label: "Setup steps",
+          snippet: "1. In Grok Bot, open Connect apps.\n2. Choose Add a custom connector and set the type to Remote HTTPS.\n3. Enter the name Frank AI Researcher and the server URL " + ENDPOINT + "\n4. Leave the optional OAuth Client ID and HTTP headers empty.\n5. Save, then sign in to Frank in the browser and approve access.\n6. In a chat, type @ to attach Frank.\n\nOr ask in a chat: Add the MCP server at " + ENDPOINT + ".",
+          notes: ["Grok Bot lists Streamable HTTP, OAuth with PKCE, and Client ID Metadata Documents as supported.", "Added means installed, not signed in. Confirm Frank AI Researcher does not show Needs auth."]
+        };
+      case "muse":
+        return {
+          label: "Setup prompt and steps",
+          snippet: "Create a custom connector named Frank AI Researcher using " + ENDPOINT + ".\n\n1. Ask Muse the line above and follow its prompts.\n2. Choose OAuth if Muse asks for an authentication type.\n3. If Muse asks for a client ID, paste:\n   https://api.hifrank.ai/.well-known/mcp/clients/muse.json\n   and leave the client secret empty.\n4. Sign in to Frank and approve access.",
+          notes: ["Muse uses the Frank-hosted client metadata document https://api.hifrank.ai/.well-known/mcp/clients/muse.json. It lists Muse callback addresses and sets no client secret.", "To review or remove connectors later, go to Settings, then Connectors."]
+        };
+      default:
+        return {
+          label: "JSON config",
+          snippet: JSON.stringify({ mcpServers: { frank: { type: "http", url: ENDPOINT, auth: "oauth" } } }, null, 2) + "\n\n# Server URL: " + ENDPOINT + "\n# Transport: Streamable HTTP\n# Authentication: OAuth 2.0 with PKCE (S256), CIMD client identity\n# No API key or client secret is needed.",
+          notes: ["Use this JSON for any MCP client that accepts a remote Streamable HTTP server with OAuth. Field names vary by client; the server URL is the value that matters.", "The client must support CIMD, or let you enter a Frank-hosted client metadata document URL as the client ID. A client that can do neither cannot obtain a client ID from this server today.", "Frank hosts static client metadata documents for some non-CIMD clients, such as Muse and Microsoft 365 Copilot."]
+        };
+    }
+  }
+
+  var GOALS = {
+    discovery: { name: "customer discovery", type: "discovery", qs: ["Tell me about the last time you dealt with this problem. What happened?", "What did you try to solve it, and how did that go?", "What was the hardest part of that experience?"] },
+    churn: { name: "churn and cancellation", type: "retention_growth", qs: ["What was going on when you decided to cancel?", "What did you try before you cancelled?", "What would have made you stay?"] },
+    winloss: { name: "win/loss", type: "discovery", qs: ["Walk me through how you decided on a solution.", "Which alternatives did you consider, and how did you compare them?", "What was the deciding factor in the final decision?"] },
+    onboarding: { name: "onboarding drop-off", type: "product_experience", qs: ["Tell me about the first time you used the product. What happened?", "Where did you get stuck or stop?", "What did you expect to happen at that point?"] },
+    pricing: { name: "pricing perception", type: "retention_growth", qs: ["How did you decide whether the price was worth it?", "What else did you compare it with?", "Tell me about a time price affected a purchase decision."] }
+  };
+
+  function productName() {
+    var v = document.getElementById("product-input").value.trim();
+    return v || "our product";
+  }
+
+  function buildPrompt() {
+    var goal = document.getElementById("study-goal").value;
+    var p = productName();
+    if (goal === "review") {
+      return [
+        "Use the Frank AI Researcher MCP server (" + ENDPOINT + ") to review completed voice interviews about \"" + p + "\".",
+        "",
+        "Step 1: Call ping to confirm the connection.",
+        "Step 2: Call list_researches and find the study about \"" + p + "\".",
+        "Step 3: Call list_interviews for that study and list completed interviews.",
+        "Step 4: Call get_interview for each completed interview and read the transcripts.",
+        "Step 5: Summarize recurring themes with short quotes, citing the interview ID for each quote. Only use what participants actually said."
+      ].join("\n");
+    }
+    var g = GOALS[goal];
+    return [
+      "Use the Frank AI Researcher MCP server (" + ENDPOINT + ") to draft a " + g.name + " study about \"" + p + "\".",
+      "",
+      "Step 1: Call ping to confirm the connection, then call list_products. Reuse an existing product for \"" + p + "\" or call create_product.",
+      "Step 2: Call create_research to create a DRAFT study (researchType: \"" + g.type + "\", botTypes: [\"audio\"]) with these open questions about past behavior:",
+      g.qs.map(function (q, i) { return (i + 1) + ". " + q; }).join("\n"),
+      "Step 3: Call get_research and show me the draft (name, goals, questions, research ID).",
+      "Step 4: Stop and wait. Do NOT call publish_research until I explicitly confirm. After I confirm, publish_research returns the interviewer link that I share with my own customers or participants."
+    ].join("\n");
+  }
+
+  function verifyText() {
+    return "Run the Frank ping tool.\n\nThen ask: List my Frank studies.\n\nA working connection returns a small ping result with ok set to true (ping returns no account data), and list_researches returns the studies in the signed-in account, or an empty list if the account has none.";
+  }
+
+  function renderTabs() {
+    var el = document.getElementById("client-tabs");
+    el.innerHTML = CLIENTS.map(function (c) {
+      return '<button type="button" class="btn-chip" data-client="' + c.id + '" aria-pressed="' + (c.id === selectedClient ? "true" : "false") + '">' + esc(c.label) + '</button>';
+    }).join("");
+    el.querySelectorAll("button[data-client]").forEach(function (b) {
+      b.addEventListener("click", function () { selectedClient = b.getAttribute("data-client"); renderTabs(); render(); });
+    });
+  }
+
+  function render() {
+    var c = CLIENTS.filter(function (x) { return x.id === selectedClient; })[0];
+    var cfg = clientConfig();
+    document.getElementById("claude-variant-field").className = selectedClient === "claude" ? "field" : "field hidden";
+    document.getElementById("out-client-name").textContent = c.label;
+    document.getElementById("snippet-label").textContent = cfg.label;
+    document.getElementById("out-snippet").textContent = cfg.snippet;
+    document.getElementById("out-notes").innerHTML = cfg.notes.concat(COMMON_NOTES).map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("");
+    document.getElementById("out-verify").textContent = verifyText();
+    document.getElementById("out-prompt").textContent = buildPrompt();
+  }
+
+  ["claude-variant", "study-goal"].forEach(function (id) { document.getElementById(id).addEventListener("change", render); });
+  document.getElementById("product-input").addEventListener("input", render);
+  document.getElementById("copy-config-btn").addEventListener("click", function () {
+    copyText(document.getElementById("out-snippet").textContent, "Config snippet", document.getElementById("config-status"));
+  });
+  document.getElementById("copy-verify-btn").addEventListener("click", function () {
+    copyText(verifyText(), "Verification command", document.getElementById("verify-status"));
+  });
+  document.getElementById("copy-prompt-btn").addEventListener("click", function () {
+    copyText(buildPrompt(), "Starter prompt", document.getElementById("prompt-status"));
+  });
+  document.getElementById("reset-btn").addEventListener("click", function () {
+    selectedClient = "claude";
+    document.getElementById("claude-variant").value = "app";
+    document.getElementById("study-goal").value = "discovery";
+    document.getElementById("product-input").value = "our project management app";
+    renderTabs(); render();
+    document.getElementById("prompt-status").className = "status";
+    document.getElementById("prompt-status").textContent = "Defaults restored.";
+  });
+
+  renderTabs();
+  render();
+</script>
+</body>
+</html>

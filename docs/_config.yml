@@ -16,6 +16,7 @@ feed:
 include:
   - llms.txt
   - llms-full.txt
+  - sitemap.xml
   - .well-known
 
 # Page-specific descriptions. Kept out of the markdown files so those
