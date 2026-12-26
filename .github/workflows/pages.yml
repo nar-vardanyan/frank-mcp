@@ -1,0 +1,47 @@
+name: Deploy GitHub Pages
+
+# Branch builds convert skill.md (YAML front matter) to skill.html and do not
+# publish the raw Markdown. This workflow builds the same /docs site, then
+# copies the raw agent skill so /.well-known/agent-skills/frank/skill.md is served.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./docs
+          destination: ./_site
+      - name: Publish raw agent skill markdown
+        run: |
+          mkdir -p ./_site/.well-known/agent-skills/frank
+          cp docs/.well-known/agent-skills/frank/skill.md ./_site/.well-known/agent-skills/frank/skill.md
+          test -s ./_site/.well-known/agent-skills/frank/skill.md
+          head -n 1 ./_site/.well-known/agent-skills/frank/skill.md
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./_site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
