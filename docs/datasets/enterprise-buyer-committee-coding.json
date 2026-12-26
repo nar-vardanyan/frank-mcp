@@ -1,0 +1,151 @@
+{
+  "dataset_name": "Enterprise Buyer Committee Interview: illustrative qualitative coding matrix",
+  "description": "Illustrative synthetic sample coding matrix for the enterprise buyer committee interview transcript. Not derived from real customer recordings.",
+  "is_synthetic": true,
+  "synthetic_illustrative_sample": true,
+  "data_status": "illustrative_sample",
+  "label": "Illustrative synthetic sample coding data: not derived from real customer recordings.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": "Frank AI Researcher",
+  "date_staged": "2026-12-26",
+  "record_count": 8,
+  "fields": [
+    "record_id",
+    "transcript_slug",
+    "transcript_title",
+    "turn_id",
+    "speaker",
+    "theme",
+    "code",
+    "sentiment",
+    "evidence_excerpt",
+    "is_synthetic",
+    "data_status",
+    "synthetic_illustrative_sample"
+  ],
+  "distribution": [
+    {
+      "encoding_format": "text/csv",
+      "content_url": "https://nar-vardanyan.github.io/frank-mcp/datasets/enterprise-buyer-committee-coding.csv"
+    },
+    {
+      "encoding_format": "application/json",
+      "content_url": "https://nar-vardanyan.github.io/frank-mcp/datasets/enterprise-buyer-committee-coding.json"
+    }
+  ],
+  "url": "https://nar-vardanyan.github.io/frank-mcp/transcripts/enterprise-buyer-committee/",
+  "records": [
+    {
+      "record_id": "enterprise-buyer-committee-01",
+      "transcript_slug": "enterprise-buyer-committee",
+      "transcript_title": "Enterprise Buyer Committee Interview",
+      "turn_id": "T02",
+      "speaker": "Participant E",
+      "theme": "Committee roles",
+      "code": "procurement_research_security_finance_involved",
+      "sentiment": "neutral",
+      "evidence_excerpt": "I coordinate procurement. The research lead wants speed, security wants a review, and finance wants a clear owner for the renewal.",
+      "is_synthetic": true,
+      "data_status": "illustrative_sample",
+      "synthetic_illustrative_sample": true
+    },
+    {
+      "record_id": "enterprise-buyer-committee-02",
+      "transcript_slug": "enterprise-buyer-committee",
+      "transcript_title": "Enterprise Buyer Committee Interview",
+      "turn_id": "T04",
+      "speaker": "Participant E",
+      "theme": "Evaluation timeline",
+      "code": "evaluation_stalled_three_weeks",
+      "sentiment": "negative",
+      "evidence_excerpt": "The research lead sent a short note asking for a pilot. Security asked for the data handling summary. Finance asked whether it replaced an existing contract or added one. Then it sat for three weeks.",
+      "is_synthetic": true,
+      "data_status": "illustrative_sample",
+      "synthetic_illustrative_sample": true
+    },
+    {
+      "record_id": "enterprise-buyer-committee-03",
+      "transcript_slug": "enterprise-buyer-committee",
+      "transcript_title": "Enterprise Buyer Committee Interview",
+      "turn_id": "T06",
+      "speaker": "Participant E",
+      "theme": "Ownership gap",
+      "code": "security_questionnaire_unowned",
+      "sentiment": "negative",
+      "evidence_excerpt": "Nobody owned the security questionnaire. The research lead thought procurement would send it. I thought security would. It stayed in a shared folder.",
+      "is_synthetic": true,
+      "data_status": "illustrative_sample",
+      "synthetic_illustrative_sample": true
+    },
+    {
+      "record_id": "enterprise-buyer-committee-04",
+      "transcript_slug": "enterprise-buyer-committee",
+      "transcript_title": "Enterprise Buyer Committee Interview",
+      "turn_id": "T08",
+      "speaker": "Participant E",
+      "theme": "Security review",
+      "code": "recording_storage_and_deletion_question",
+      "sentiment": "neutral",
+      "evidence_excerpt": "Security asked where recordings are stored and who can delete them. We did not have that answer in the first packet, so the review restarted when the vendor replied.",
+      "is_synthetic": true,
+      "data_status": "illustrative_sample",
+      "synthetic_illustrative_sample": true
+    },
+    {
+      "record_id": "enterprise-buyer-committee-05",
+      "transcript_slug": "enterprise-buyer-committee",
+      "transcript_title": "Enterprise Buyer Committee Interview",
+      "turn_id": "T08",
+      "speaker": "Participant E",
+      "theme": "Security review",
+      "code": "review_restarted_after_vendor_reply",
+      "sentiment": "negative",
+      "evidence_excerpt": "Security asked where recordings are stored and who can delete them. We did not have that answer in the first packet, so the review restarted when the vendor replied.",
+      "is_synthetic": true,
+      "data_status": "illustrative_sample",
+      "synthetic_illustrative_sample": true
+    },
+    {
+      "record_id": "enterprise-buyer-committee-06",
+      "transcript_slug": "enterprise-buyer-committee",
+      "transcript_title": "Enterprise Buyer Committee Interview",
+      "turn_id": "T10",
+      "speaker": "Participant E",
+      "theme": "Defensibility",
+      "code": "committee_needs_defensible_purchase",
+      "sentiment": "neutral",
+      "evidence_excerpt": "It signals whether we can defend the purchase later. If a recording of an employee or a customer is involved, the committee will not approve on enthusiasm alone.",
+      "is_synthetic": true,
+      "data_status": "illustrative_sample",
+      "synthetic_illustrative_sample": true
+    },
+    {
+      "record_id": "enterprise-buyer-committee-07",
+      "transcript_slug": "enterprise-buyer-committee",
+      "transcript_title": "Enterprise Buyer Committee Interview",
+      "turn_id": "T12",
+      "speaker": "Participant E",
+      "theme": "Pricing structure",
+      "code": "fixed_annual_price_easier_to_approve",
+      "sentiment": "positive",
+      "evidence_excerpt": "A fixed annual price with a named owner is easier. A price that grows with every extra interview makes finance hesitate, because nobody can forecast the renewal.",
+      "is_synthetic": true,
+      "data_status": "illustrative_sample",
+      "synthetic_illustrative_sample": true
+    },
+    {
+      "record_id": "enterprise-buyer-committee-08",
+      "transcript_slug": "enterprise-buyer-committee",
+      "transcript_title": "Enterprise Buyer Committee Interview",
+      "turn_id": "T12",
+      "speaker": "Participant E",
+      "theme": "Pricing structure",
+      "code": "usage_based_price_hard_to_forecast",
+      "sentiment": "negative",
+      "evidence_excerpt": "A fixed annual price with a named owner is easier. A price that grows with every extra interview makes finance hesitate, because nobody can forecast the renewal.",
+      "is_synthetic": true,
+      "data_status": "illustrative_sample",
+      "synthetic_illustrative_sample": true
+    }
+  ]
+}

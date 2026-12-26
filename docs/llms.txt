@@ -350,3 +350,14 @@ Localized documentation hubs and browser-based ROI calculators for top non-Engli
 - [AI Customer Interviews for Marketplaces with Frank AI Researcher (2026 Playbook)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-marketplaces.html?via=l): Playbook for running AI customer interviews for marketplace teams. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-marketplaces.md))
 - [AI Customer Interviews for EdTech with Frank AI Researcher (2026 Playbook)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-edtech.html?via=l): Playbook for running AI customer interviews for EdTech teams. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-edtech.md))
 - [AI Customer Interviews for Healthtech with Frank AI Researcher (2026 Playbook)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-healthtech.html?via=l): Playbook for running AI customer interviews for healthtech teams. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-healthtech.md))
+
+## Wave E: Sample Interview Transcripts and Qualitative Coding Datasets
+
+- [Sample AI-Led Voice Interview Transcripts](https://nar-vardanyan.github.io/frank-mcp/transcripts/?via=l): Hub of illustrative sample AI-led voice interview transcripts.
+- [B2B SaaS Churn Exit Interview: Illustrative Sample Transcript](https://nar-vardanyan.github.io/frank-mcp/transcripts/b2b-saas-churn-exit/?via=l): Illustrative sample transcript of a B2B SaaS churn exit interview.
+- [Pricing Willingness-to-Pay Interview: Illustrative Sample Transcript](https://nar-vardanyan.github.io/frank-mcp/transcripts/pricing-willingness-to-pay/?via=l): Illustrative sample transcript of a pricing willingness-to-pay interview.
+- [Consumer Hardware Concept Test Interview: Illustrative Sample Transcript](https://nar-vardanyan.github.io/frank-mcp/transcripts/consumer-hardware-concept-test/?via=l): Illustrative sample transcript of a consumer hardware concept test interview.
+- [Fintech Onboarding Friction Interview: Illustrative Sample Transcript](https://nar-vardanyan.github.io/frank-mcp/transcripts/fintech-onboarding-friction/?via=l): Illustrative sample transcript of a fintech onboarding friction interview.
+- [Enterprise Buyer Committee Interview: Illustrative Sample Transcript](https://nar-vardanyan.github.io/frank-mcp/transcripts/enterprise-buyer-committee/?via=l): Illustrative sample transcript of an enterprise buyer committee interview.
+- [Marketplace Supply-Side Discovery Interview: Illustrative Sample Transcript](https://nar-vardanyan.github.io/frank-mcp/transcripts/marketplace-supply-side-discovery/?via=l): Illustrative sample transcript of a marketplace supply-side discovery interview.
+- [Downloadable Qualitative Coding Datasets](https://nar-vardanyan.github.io/frank-mcp/datasets/?via=l): Downloadable illustrative qualitative coding datasets in CSV and JSON.

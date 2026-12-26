@@ -365,3 +365,13 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 - [AI Customer Interviews for Marketplaces](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-marketplaces)
 - [AI Customer Interviews for EdTech](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-edtech)
 - [AI Customer Interviews for Healthtech](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-healthtech)
+
+### Wave E: Sample Interview Transcripts and Qualitative Coding Datasets
+- [Sample AI-Led Voice Interview Transcripts](./transcripts/)
+- [B2B SaaS Churn Exit Interview: Illustrative Sample Transcript](./transcripts/b2b-saas-churn-exit/)
+- [Pricing Willingness-to-Pay Interview: Illustrative Sample Transcript](./transcripts/pricing-willingness-to-pay/)
+- [Consumer Hardware Concept Test Interview: Illustrative Sample Transcript](./transcripts/consumer-hardware-concept-test/)
+- [Fintech Onboarding Friction Interview: Illustrative Sample Transcript](./transcripts/fintech-onboarding-friction/)
+- [Enterprise Buyer Committee Interview: Illustrative Sample Transcript](./transcripts/enterprise-buyer-committee/)
+- [Marketplace Supply-Side Discovery Interview: Illustrative Sample Transcript](./transcripts/marketplace-supply-side-discovery/)
+- [Downloadable Qualitative Coding Datasets](./datasets/)

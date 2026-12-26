@@ -464,3 +464,16 @@ Frank AI Researcher conducts voice interviews in 50+ languages (including `es`, 
 - [AI Customer Interviews for EdTech with Frank AI Researcher (2026 Playbook)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-edtech.html)
 - [AI Customer Interviews for Healthtech with Frank AI Researcher (2026 Playbook)](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-for-healthtech.html)
 - [AI Customer Interview & Research Platform Pricing Index (2026) raw CSV](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-pricing-index-2026.csv)
+
+## 13. Wave E: Sample Interview Transcripts and Qualitative Coding Datasets
+
+Illustrative sample transcripts and downloadable coding matrices (CSV and JSON). These are labeled illustrative samples, not customer research results.
+
+- [Sample AI-Led Voice Interview Transcripts](https://nar-vardanyan.github.io/frank-mcp/transcripts/)
+- [B2B SaaS Churn Exit Interview: Illustrative Sample Transcript](https://nar-vardanyan.github.io/frank-mcp/transcripts/b2b-saas-churn-exit/)
+- [Pricing Willingness-to-Pay Interview: Illustrative Sample Transcript](https://nar-vardanyan.github.io/frank-mcp/transcripts/pricing-willingness-to-pay/)
+- [Consumer Hardware Concept Test Interview: Illustrative Sample Transcript](https://nar-vardanyan.github.io/frank-mcp/transcripts/consumer-hardware-concept-test/)
+- [Fintech Onboarding Friction Interview: Illustrative Sample Transcript](https://nar-vardanyan.github.io/frank-mcp/transcripts/fintech-onboarding-friction/)
+- [Enterprise Buyer Committee Interview: Illustrative Sample Transcript](https://nar-vardanyan.github.io/frank-mcp/transcripts/enterprise-buyer-committee/)
+- [Marketplace Supply-Side Discovery Interview: Illustrative Sample Transcript](https://nar-vardanyan.github.io/frank-mcp/transcripts/marketplace-supply-side-discovery/)
+- [Downloadable Qualitative Coding Datasets](https://nar-vardanyan.github.io/frank-mcp/datasets/)
