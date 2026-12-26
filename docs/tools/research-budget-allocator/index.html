@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quarterly Customer Research Budget Allocator | Frank AI Researcher</title>
+<meta name="description" content="Split your quarterly customer research budget across AI voice interviews, quantitative surveys, and researcher-led interviews with editable unit-cost assumptions and published Frank monthly plan tier guidance.">
+<link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/tools/research-budget-allocator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Frank AI Researcher docs">
+<meta property="og:title" content="Quarterly Customer Research Budget Allocator">
+<meta property="og:description" content="Split your quarterly customer research budget across AI voice interviews, quantitative surveys, and researcher-led interviews with editable unit-cost assumptions and published Frank monthly plan tier guidance.">
+<meta property="og:url" content="https://nar-vardanyan.github.io/frank-mcp/tools/research-budget-allocator/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "WebApplication",
+        "SoftwareApplication"
+      ],
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/research-budget-allocator/#app",
+      "name": "Quarterly Customer Research Budget Allocator",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/tools/research-budget-allocator/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires JavaScript.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Split your quarterly customer research budget across AI voice interviews, quantitative surveys, and researcher-led interviews with editable unit-cost assumptions and published Frank monthly plan tier guidance.",
+      "featureList": [
+        "Interactive quarterly budget input with 4 research mix presets (Discovery Heavy, Balanced Continuous, Launch Validation, Enterprise Deep-Dive)",
+        "Custom allocation sliders for AI voice interviews, quantitative surveys, and researcher-led interviews",
+        "Editable unit-cost assumptions for each research channel",
+        "Published Frank monthly plan tier guidance ($0, $59, $199, $375) linking to hifrank.ai/pricing",
+        "Copyable quarterly budget plan and Frank MCP kickoff prompt"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.hifrank.ai/#organization",
+        "name": "Frank, the AI researcher by Prelaunch",
+        "url": "https://www.hifrank.ai"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/research-budget-allocator/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Frank AI Researcher docs",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free tools",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Quarterly Customer Research Budget Allocator",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/research-budget-allocator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/research-budget-allocator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How should a product team balance AI voice interviews, surveys, and researcher-led interviews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use AI voice interviews to capture rich qualitative stories across broader customer segments without calendar bottlenecks, quantitative surveys to size how common an issue is, and researcher-led interviews for complex enterprise discovery or live screen-sharing walkthroughs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the unit cost defaults fixed industry benchmarks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Every team has different incentive, tool, and internal hourly costs. All three channel cost assumptions are editable so you can model your actual quarterly spend."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Frank AI Researcher plans are shown in the budget guidance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The allocator references Frank's published monthly plans: Free ($0/mo), Starter ($59/mo), Growth ($199/mo), and Business ($375/mo). Visit https://hifrank.ai/pricing to confirm current plan allowances before subscribing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we manage quarterly studies directly from our AI coding or chat client?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Frank provides a remote MCP server at https://api.hifrank.ai/mcp (OAuth 2.0 + PKCE S256 + CIMD). Works with ChatGPT, Claude, Grok and Muse."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #f6f7f4;
+    --card: #ffffff;
+    --ink: #14201a;
+    --muted: #5b6760;
+    --line: #e1e5df;
+    --brand: #1f7a4d;
+    --brand-dark: #155c38;
+    --high-bg: #fdecea; --high-ink: #a3261a;
+    --med-bg: #fff4dc; --med-ink: #8a5a00;
+    --good-bg: #e4f5ea; --good-ink: #1b6b3f;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.55; }
+  a { color: var(--brand-dark); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 48px; }
+  header.hero { margin-bottom: 22px; }
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--brand-dark); background: var(--good-bg); border-radius: 999px; padding: 4px 10px; }
+  h1 { font-size: clamp(26px, 5vw, 38px); line-height: 1.15; margin: 12px 0 8px; }
+  h2 { font-size: 21px; margin: 0 0 10px; }
+  h3 { font-size: 17px; margin: 16px 0 6px; }
+  .lede { color: var(--muted); font-size: 16.5px; margin: 0; max-width: 700px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin-bottom: 18px; box-shadow: 0 1px 2px rgba(20, 32, 26, .04); }
+  label.lbl { display: block; font-weight: 600; margin-bottom: 6px; font-size: 14.5px; }
+  textarea { width: 100%; min-height: 150px; resize: vertical; font: inherit; padding: 12px 14px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); }
+  input[type=text], input[type=number], input[type=url], select { font: inherit; padding: 9px 11px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); width: 100%; }
+  input[type=range] { width: 100%; accent-color: var(--brand); }
+  textarea:focus, input:focus, select:focus, button:focus-visible { outline: 3px solid rgba(31, 122, 77, .35); outline-offset: 1px; }
+  .hint { color: var(--muted); font-size: 13.5px; margin: 6px 0 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .field { margin-bottom: 14px; }
+  .inline { display: flex; gap: 10px; align-items: center; }
+  button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid transparent; padding: 10px 15px; font-weight: 600; }
+  .btn-chip { background: #eef3ee; border-color: #d5dfd4; color: var(--ink); padding: 7px 12px; font-weight: 500; font-size: 14px; }
+  .btn-chip:hover { background: #e3ece2; }
+  .btn-chip[aria-pressed=true], .btn-chip[aria-selected=true] { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .btn-primary { background: var(--brand); color: #fff; font-size: 15px; padding: 10px 18px; }
+  .btn-primary:hover { background: var(--brand-dark); }
+  .btn-secondary { background: #fff; border-color: #c9d1c8; color: var(--ink); font-size: 14.5px; }
+  .btn-secondary:hover { background: #f1f4f0; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }
+  .status { min-height: 22px; font-size: 14px; color: var(--brand-dark); margin: 8px 0 0; }
+  .status.err { color: var(--high-ink); }
+  .results-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin-bottom: 14px; }
+  .metric { background: #f8faf8; border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+  .metric-label { font-size: 12.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+  .metric-val { font-size: 24px; font-weight: 700; color: var(--ink); margin-top: 4px; word-break: break-word; }
+  .metric-sub { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 3px 9px; }
+  .badge-good { background: var(--good-bg); color: var(--good-ink); }
+  .badge-med { background: var(--med-bg); color: var(--med-ink); }
+  .badge-high { background: var(--high-bg); color: var(--high-ink); }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table.plan-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+  table.plan-table th, table.plan-table td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.plan-table th { font-weight: 600; color: var(--muted); background: #f8faf8; }
+  table.plan-table td.num, table.plan-table th.num { text-align: right; white-space: nowrap; }
+  .check-list { list-style: none; padding: 0; margin: 10px 0; }
+  .check-list li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 8px; background: #fcfdfb; }
+  .check-list input[type=checkbox] { margin-top: 3px; width: 16px; height: 16px; flex: 0 0 auto; accent-color: var(--brand); }
+  pre.out-box { background: #14201a; color: #eef3ee; padding: 14px; border-radius: 10px; overflow-x: auto; font-size: 13px; line-height: 1.5; white-space: pre-wrap; word-break: break-word; margin: 10px 0; }
+  .cta-card { background: #eef6f0; border: 1px solid #c6e2cf; border-radius: 12px; padding: 18px; margin-top: 18px; }
+  .cta-card h3 { margin: 0 0 6px; color: var(--brand-dark); }
+  .cta-card p { margin: 0 0 12px; font-size: 14.5px; }
+  .cta-links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .cta-primary { display: inline-block; background: var(--brand); color: #fff; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 10px; }
+  .cta-primary:hover { background: var(--brand-dark); }
+  .cta-secondary { display: inline-block; background: #fff; color: var(--brand-dark); border: 1px solid #9ec9ae; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 10px; }
+  .cta-secondary:hover { background: #f3faf5; }
+  details { border-top: 1px solid var(--line); padding: 12px 0; }
+  details:first-of-type { border-top: 0; }
+  summary { font-weight: 600; cursor: pointer; }
+  .docs-summarize-ai { margin: 26px 0 18px; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .docs-summarize-ai-label { margin: 0; font-size: 13.5px; font-weight: 600; color: var(--muted); }
+  .docs-summarize-ai-links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .docs-summarize-ai-links a { display: inline-block; padding: 5px 11px; border-radius: 999px; border: 1px solid #cfd8d1; background: #f8faf8; color: var(--ink); text-decoration: none; font-size: 13.5px; font-weight: 500; }
+  .docs-summarize-ai-links a:hover { background: #e8f1eb; border-color: var(--brand); }
+  footer { margin-top: 16px; font-size: 14px; color: var(--muted); }
+  .bar-track { height: 10px; background: #e7ede8; border-radius: 999px; overflow: hidden; margin-top: 6px; }
+  .bar-fill { height: 100%; background: var(--brand); border-radius: 999px; }
+  .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 12px; }
+  .quote-card { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; background: #fcfdfb; }
+  .quote-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+  .quote-text { margin: 0; font-size: 14.5px; color: var(--ink); }
+  @media (max-width: 680px) {
+    .grid2, .grid3 { grid-template-columns: 1fr; }
+    .wrap { padding: 18px 14px 36px; }
+    .card { padding: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Free tool · Plan &amp; Scope</span>
+    <h1>Quarterly Customer Research Budget Allocator</h1>
+    <p class="lede">Split your quarterly customer research budget across AI voice interviews, quantitative surveys, and researcher-led interviews with editable unit-cost assumptions and published Frank monthly plan tier guidance.</p>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="rba-in-h">
+      <h2 id="rba-in-h">1. Set your quarterly budget and research mix</h2>
+      <div class="tabs" role="tablist" aria-label="Research mix presets">
+        <button type="button" class="btn-chip" data-preset="discovery" aria-selected="true">Discovery Heavy</button>
+        <button type="button" class="btn-chip" data-preset="balanced" aria-selected="false">Balanced Continuous</button>
+        <button type="button" class="btn-chip" data-preset="launch" aria-selected="false">Launch Validation</button>
+        <button type="button" class="btn-chip" data-preset="enterprise" aria-selected="false">Enterprise Deep-Dive</button>
+      </div>
+
+      <div class="grid2">
+        <div class="field">
+          <label class="lbl" for="q-budget">Total quarterly research budget ($ USD)</label>
+          <input type="number" id="q-budget" min="300" max="500000" step="100" value="6000">
+        </div>
+        <div class="field">
+          <label class="lbl" for="q-frank-tier">Published Frank AI Researcher monthly tier</label>
+          <select id="q-frank-tier">
+            <option value="0">Free ($0/mo · $0/quarter)</option>
+            <option value="59">Starter ($59/mo · $177/quarter)</option>
+            <option value="199" selected>Growth ($199/mo · $597/quarter)</option>
+            <option value="375">Business ($375/mo · $1,125/quarter)</option>
+          </select>
+        </div>
+      </div>
+
+      <h3>Channel weights (auto-normalized to 100%)</h3>
+      <div class="grid3">
+        <div class="field">
+          <label class="lbl" for="w-ai">AI voice interviews weight: <span id="lbl-w-ai">50</span></label>
+          <input type="range" id="w-ai" min="0" max="100" value="50">
+        </div>
+        <div class="field">
+          <label class="lbl" for="w-survey">Quant surveys weight: <span id="lbl-w-survey">20</span></label>
+          <input type="range" id="w-survey" min="0" max="100" value="20">
+        </div>
+        <div class="field">
+          <label class="lbl" for="w-human">Researcher-led interviews weight: <span id="lbl-w-human">30</span></label>
+          <input type="range" id="w-human" min="0" max="100" value="30">
+        </div>
+      </div>
+
+      <h3>Editable unit cost assumptions ($ USD per completed response or session)</h3>
+      <div class="grid3">
+        <div class="field">
+          <label class="lbl" for="c-ai">AI voice interview incentive / ops ($)</label>
+          <input type="number" id="c-ai" min="0" max="500" value="15">
+        </div>
+        <div class="field">
+          <label class="lbl" for="c-survey">Quant survey per response ($)</label>
+          <input type="number" id="c-survey" min="1" max="200" value="4">
+        </div>
+        <div class="field">
+          <label class="lbl" for="c-human">Researcher-led interview (incentive + recruiting, $)</label>
+          <input type="number" id="c-human" min="10" max="1500" value="150">
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="rba-out-h">
+      <h2 id="rba-out-h">2. Quarterly allocation &amp; study capacity</h2>
+      <div class="results-grid">
+        <div class="metric">
+          <div class="metric-label">AI voice interviews</div>
+          <div class="metric-val" id="out-ai-usd">$3,000</div>
+          <div class="metric-sub" id="out-ai-cap">Includes Frank tier + incentives</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Quant surveys</div>
+          <div class="metric-val" id="out-surv-usd">$1,200</div>
+          <div class="metric-sub" id="out-surv-cap">300 survey responses</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Researcher-led interviews</div>
+          <div class="metric-val" id="out-hum-usd">$1,800</div>
+          <div class="metric-sub" id="out-hum-cap">12 live sessions</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Frank quarterly license</div>
+          <div class="metric-val" id="out-frank-q">$597</div>
+          <div class="metric-sub" id="out-frank-share">10% of total quarterly budget</div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="plan-table" aria-label="Quarterly research budget breakdown">
+          <thead>
+            <tr><th>Channel</th><th class="num">Budget share</th><th class="num">Quarterly $</th><th class="num">Est. capacity</th><th>Best used for</th></tr>
+          </thead>
+          <tbody id="rba-tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="btn-primary" id="btn-copy-plan">Copy quarterly budget plan</button>
+        <button type="button" class="btn-secondary" id="btn-copy-mcp">Copy Frank MCP kickoff prompt</button>
+      </div>
+      <div class="status" id="rba-status" role="status" aria-live="polite"></div>
+
+      <div class="cta-card">
+        <h3>Launch your quarterly AI voice interview track in Frank</h3>
+        <p>Frank, the AI researcher by Prelaunch, runs voice interviews, with optional participant video, in 50+ languages with no interview length limit. Check current plan allowances at <a href="https://hifrank.ai/pricing" rel="noopener">hifrank.ai/pricing</a>.</p>
+        <div class="cta-links">
+          <a class="cta-primary" href="https://app.hifrank.ai" rel="noopener">Open the Frank app</a>
+          <a class="cta-secondary" href="https://www.hifrank.ai/mcp" rel="noopener">Connect Frank over MCP</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="faq-h">
+      <h2 id="faq-h">Frequently asked questions</h2>
+      <details open><summary>How should a product team balance AI voice interviews, surveys, and researcher-led interviews?</summary><p>Use AI voice interviews to capture rich qualitative stories across broader customer segments without calendar bottlenecks, quantitative surveys to size how common an issue is, and researcher-led interviews for complex enterprise discovery or live screen-sharing walkthroughs.</p></details>
+      <details><summary>Are the unit cost defaults fixed industry benchmarks?</summary><p>No. Every team has different incentive, tool, and internal hourly costs. All three channel cost assumptions are editable so you can model your actual quarterly spend.</p></details>
+      <details><summary>Which Frank AI Researcher plans are shown in the budget guidance?</summary><p>The allocator references Frank's published monthly plans: Free ($0/mo), Starter ($59/mo), Growth ($199/mo), and Business ($375/mo). Visit https://hifrank.ai/pricing to confirm current plan allowances before subscribing.</p></details>
+      <details><summary>Can we manage quarterly studies directly from our AI coding or chat client?</summary><p>Yes. Frank provides a remote MCP server at https://api.hifrank.ai/mcp (OAuth 2.0 + PKCE S256 + CIMD). Works with ChatGPT, Claude, Grok and Muse.</p></details>
+    </section>
+  </main>
+
+  <!-- Summarize with AI: ChatGPT, Claude, Perplexity, Grok. Static standalone page, so links are pre-encoded. -->
+  <aside class="docs-summarize-ai" aria-label="Summarize with AI">
+    <p class="docs-summarize-ai-label" id="docs-summarize-ai-label">Summarize with AI</p>
+    <ul class="docs-summarize-ai-links" aria-labelledby="docs-summarize-ai-label">
+      <li><a href="https://chatgpt.com/?q=Summarize%20the%20key%20takeaways%20from%20%22Quarterly%20Customer%20Research%20Budget%20Allocator%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fresearch-budget-allocator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with ChatGPT">ChatGPT</a></li>
+      <li><a href="https://claude.ai/new?q=Summarize%20the%20key%20takeaways%20from%20%22Quarterly%20Customer%20Research%20Budget%20Allocator%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fresearch-budget-allocator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Claude">Claude</a></li>
+      <li><a href="https://www.perplexity.ai/search?q=Summarize%20the%20key%20takeaways%20from%20%22Quarterly%20Customer%20Research%20Budget%20Allocator%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fresearch-budget-allocator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Perplexity">Perplexity</a></li>
+      <li><a href="https://x.com/i/grok?text=Summarize%20the%20key%20takeaways%20from%20%22Quarterly%20Customer%20Research%20Budget%20Allocator%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fresearch-budget-allocator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Grok">Grok</a></li>
+    </ul>
+  </aside>
+
+  <footer>
+    <p><a href="../">All 29 free tools</a> · <a href="../../">Frank AI Researcher docs</a> · <a href="../../llms.txt">llms.txt</a> · <a href="../../llms-full.txt">llms-full.txt</a> · <a href="https://hifrank.ai/pricing" rel="noopener">Pricing</a></p>
+  </footer>
+</div>
+<script>
+(function () {
+  var PRESETS = {
+    discovery: { ai: 50, survey: 20, human: 30 },
+    balanced: { ai: 45, survey: 30, human: 25 },
+    launch: { ai: 40, survey: 40, human: 20 },
+    enterprise: { ai: 35, survey: 15, human: 50 }
+  };
+
+  var elBudget = document.getElementById("q-budget");
+  var elTier = document.getElementById("q-frank-tier");
+  var elWAi = document.getElementById("w-ai");
+  var elWSurv = document.getElementById("w-survey");
+  var elWHum = document.getElementById("w-human");
+  var elCAi = document.getElementById("c-ai");
+  var elCSurv = document.getElementById("c-survey");
+  var elCHum = document.getElementById("c-human");
+  var elStatus = document.getElementById("rba-status");
+
+  function num(el, fb) {
+    var v = parseFloat(el.value);
+    return isNaN(v) || v < 0 ? fb : v;
+  }
+  function fmt(n) {
+    return "$" + Math.round(n).toLocaleString("en-US");
+  }
+
+  function applyPreset(key) {
+    var p = PRESETS[key];
+    document.querySelectorAll("[data-preset]").forEach(function (btn) {
+      btn.setAttribute("aria-selected", btn.getAttribute("data-preset") === key ? "true" : "false");
+    });
+    elWAi.value = String(p.ai);
+    elWSurv.value = String(p.survey);
+    elWHum.value = String(p.human);
+    render();
+  }
+
+  function render() {
+    var budget = Math.max(300, num(elBudget, 6000));
+    var tierMo = num(elTier, 199);
+    var frankQ = tierMo * 3;
+
+    var wAi = num(elWAi, 50);
+    var wSurv = num(elWSurv, 20);
+    var wHum = num(elWHum, 30);
+    var sumW = wAi + wSurv + wHum;
+    if (sumW <= 0) { wAi = 50; wSurv = 20; wHum = 30; sumW = 100; }
+
+    var pAi = wAi / sumW;
+    var pSurv = wSurv / sumW;
+    var pHum = wHum / sumW;
+
+    document.getElementById("lbl-w-ai").textContent = Math.round(pAi * 100) + "%";
+    document.getElementById("lbl-w-survey").textContent = Math.round(pSurv * 100) + "%";
+    document.getElementById("lbl-w-human").textContent = Math.round(pHum * 100) + "%";
+
+    var aiUsd = budget * pAi;
+    var survUsd = budget * pSurv;
+    var humUsd = budget * pHum;
+
+    var cAi = num(elCAi, 15);
+    var cSurv = Math.max(1, num(elCSurv, 4));
+    var cHum = Math.max(10, num(elCHum, 150));
+
+    var aiRemaining = Math.max(0, aiUsd - frankQ);
+    var aiCapText = cAi > 0
+      ? "~" + Math.floor(aiRemaining / cAi) + " incentivized interviews (after " + fmt(frankQ) + " Frank tier)"
+      : "No per-interview incentive modeled (check hifrank.ai/pricing)";
+    var survCap = Math.floor(survUsd / cSurv);
+    var humCap = Math.floor(humUsd / cHum);
+
+    document.getElementById("out-ai-usd").textContent = fmt(aiUsd);
+    document.getElementById("out-ai-cap").textContent = aiCapText;
+    document.getElementById("out-surv-usd").textContent = fmt(survUsd);
+    document.getElementById("out-surv-cap").textContent = survCap.toLocaleString("en-US") + " survey responses";
+    document.getElementById("out-hum-usd").textContent = fmt(humUsd);
+    document.getElementById("out-hum-cap").textContent = humCap.toLocaleString("en-US") + " live sessions";
+    document.getElementById("out-frank-q").textContent = fmt(frankQ);
+    document.getElementById("out-frank-share").textContent = ((frankQ / budget) * 100).toFixed(1) + "% of quarterly budget";
+
+    var rows = [
+      ["AI voice interviews (Frank)", Math.round(pAi * 100) + "%", fmt(aiUsd), aiCapText, "Continuous discovery, churn exit interviews, pricing & win-loss stories across 50+ languages"],
+      ["Quantitative surveys", Math.round(pSurv * 100) + "%", fmt(survUsd), survCap.toLocaleString("en-US") + " responses", "Sizing theme prevalence and tracking structured metrics"],
+      ["Researcher-led interviews", Math.round(pHum * 100) + "%", fmt(humUsd), humCap.toLocaleString("en-US") + " live calls", "Complex enterprise workflow walkthroughs and live prototype sessions"]
+    ];
+    var tbody = document.getElementById("rba-tbody");
+    tbody.innerHTML = "";
+    rows.forEach(function (r) {
+      var tr = document.createElement("tr");
+      tr.innerHTML = "<td><strong>" + r[0] + "</strong></td><td class='num'>" + r[1] + "</td><td class='num'>" + r[2] + "</td><td class='num'>" + r[3] + "</td><td>" + r[4] + "</td>";
+      tbody.appendChild(tr);
+    });
+  }
+
+  function copyText(txt, msg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function () { elStatus.textContent = msg; }, function () { elStatus.textContent = msg + " (ready)"; });
+    } else {
+      elStatus.textContent = msg + " (ready)";
+    }
+  }
+
+  document.querySelectorAll("[data-preset]").forEach(function (btn) {
+    btn.addEventListener("click", function () { applyPreset(btn.getAttribute("data-preset")); });
+  });
+  [elBudget, elTier, elWAi, elWSurv, elWHum, elCAi, elCSurv, elCHum].forEach(function (el) {
+    el.addEventListener("input", render);
+    el.addEventListener("change", render);
+  });
+
+  document.getElementById("btn-copy-plan").addEventListener("click", function () {
+    var txt = [
+      "Quarterly Customer Research Budget Plan",
+      "Total quarterly budget: $" + elBudget.value,
+      "AI voice interviews (Frank): " + document.getElementById("out-ai-usd").textContent + " (" + document.getElementById("lbl-w-ai").textContent + ")",
+      "Quantitative surveys: " + document.getElementById("out-surv-usd").textContent + " (" + document.getElementById("lbl-w-survey").textContent + ")",
+      "Researcher-led interviews: " + document.getElementById("out-hum-usd").textContent + " (" + document.getElementById("lbl-w-human").textContent + ")",
+      "Selected Frank quarterly license: " + document.getElementById("out-frank-q").textContent + " (published plans: $0 / $59 / $199 / $375 mo at https://hifrank.ai/pricing)"
+    ].join("\n");
+    copyText(txt, "Copied quarterly budget plan to clipboard.");
+  });
+
+  document.getElementById("btn-copy-mcp").addEventListener("click", function () {
+    var txt = "Use Frank MCP (https://api.hifrank.ai/mcp) to run list_researches, then call create_research to draft our first Q1 continuous discovery voice interview study. Keep it in draft status so I can review goals and topics before calling publish_research.";
+    copyText(txt, "Copied Frank MCP kickoff prompt to clipboard.");
+  });
+
+  applyPreset("discovery");
+})();
+</script>
+</body>
+</html>

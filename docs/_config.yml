@@ -577,3 +577,24 @@ defaults:
       description: "How startup founders use Frank AI Researcher to validate product-market fit, pricing, and churn reasons with real customer voice interviews starting on a Free plan."
       hide_signup_cta: true
       hide_research_cta: true
+  - scope:
+      path: add-frank-mcp-to-cursor.md
+    values:
+      seo_title: "Add Frank MCP to Cursor (Remote Streamable HTTP + OAuth Guide)"
+      description: "Connect Frank AI Researcher (https://api.hifrank.ai/mcp) in Cursor via .cursor/mcp.json with OAuth 2.0 + PKCE S256 and pull customer interview transcripts into IDE context."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: add-frank-mcp-to-claude-code.md
+    values:
+      seo_title: "Add Frank MCP to Claude Code (CLI Remote HTTP + OAuth Guide)"
+      description: "Register Frank AI Researcher (https://api.hifrank.ai/mcp) in Claude Code with claude mcp add --transport http, complete OAuth 2.0 + PKCE S256 sign-in, and run draft-first voice studies."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: add-frank-mcp-to-vscode-copilot.md
+    values:
+      seo_title: "Add Frank MCP to VS Code (Copilot Agent Mode Setup Guide)"
+      description: "Configure .vscode/mcp.json to connect Frank AI Researcher (https://api.hifrank.ai/mcp) in VS Code over remote Streamable HTTP with OAuth 2.0 + PKCE S256."
+      hide_signup_cta: true
+      hide_research_cta: true

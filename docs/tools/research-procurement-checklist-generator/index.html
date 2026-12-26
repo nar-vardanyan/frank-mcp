@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Customer Research Procurement &amp; Security Checklist Generator | Frank AI Researcher</title>
+<meta name="description" content="Generate a tailored SOC 2 Type II, GDPR, OAuth MCP, and vendor procurement checklist for VP Product, Legal, and InfoSec teams evaluating Frank, the AI researcher by Prelaunch.">
+<link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/tools/research-procurement-checklist-generator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Frank AI Researcher docs">
+<meta property="og:title" content="AI Customer Research Procurement &amp; Security Checklist Generator">
+<meta property="og:description" content="Generate a tailored SOC 2 Type II, GDPR, OAuth MCP, and vendor procurement checklist for VP Product, Legal, and InfoSec teams evaluating Frank, the AI researcher by Prelaunch.">
+<meta property="og:url" content="https://nar-vardanyan.github.io/frank-mcp/tools/research-procurement-checklist-generator/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "WebApplication",
+        "SoftwareApplication"
+      ],
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/research-procurement-checklist-generator/#app",
+      "name": "AI Customer Research Procurement & Security Checklist Generator",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/tools/research-procurement-checklist-generator/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires JavaScript.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Generate a tailored SOC 2 Type II, GDPR, OAuth MCP, and vendor procurement checklist for VP Product, Legal, and InfoSec teams evaluating Frank, the AI researcher by Prelaunch.",
+      "featureList": [
+        "Interactive scoping across company size, GDPR regional scope, OAuth MCP client review, optional participant video, and participant sourcing",
+        "Maps directly to Frank AI Researcher verified posture: SOC 2 Type II, GDPR, OAuth 2.0 + PKCE S256, CIMD-only remote MCP at https://api.hifrank.ai/mcp",
+        "Interactive checkboxes with live readiness progress counter",
+        "One-click Copy Markdown Checklist, Copy InfoSec Review Summary, and Copy Frank MCP Pilot Prompt"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.hifrank.ai/#organization",
+        "name": "Frank, the AI researcher by Prelaunch",
+        "url": "https://www.hifrank.ai"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/research-procurement-checklist-generator/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Frank AI Researcher docs",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free tools",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI Customer Research Procurement & Security Checklist Generator",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/research-procurement-checklist-generator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/research-procurement-checklist-generator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What security and privacy standards does Frank AI Researcher maintain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frank AI Researcher maintains SOC 2 Type II and GDPR compliance. You can review the privacy policy at https://hifrank.ai/privacy-policy and security details at https://www.hifrank.ai/features/transparency-security."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does authentication work for the Frank remote MCP server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The live Frank remote MCP server at https://api.hifrank.ai/mcp uses Streamable HTTP with OAuth 2.0, PKCE S256, and CIMD (Client ID Metadata Document) authentication. It does not accept static API keys on /mcp, and every write or publish action runs under the signed-in user's OAuth scopes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is participant video required in Frank interviews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Frank runs voice interviews, with optional participant video. Teams with strict recording policies can keep studies voice-only and configure participant consent text before publishing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this checklist replace formal legal or InfoSec sign-off?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It organizes the exact technical and compliance items your InfoSec, Legal, and Procurement reviewers usually request so you can assemble a complete review packet before starting a pilot."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #f6f7f4;
+    --card: #ffffff;
+    --ink: #14201a;
+    --muted: #5b6760;
+    --line: #e1e5df;
+    --brand: #1f7a4d;
+    --brand-dark: #155c38;
+    --high-bg: #fdecea; --high-ink: #a3261a;
+    --med-bg: #fff4dc; --med-ink: #8a5a00;
+    --good-bg: #e4f5ea; --good-ink: #1b6b3f;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.55; }
+  a { color: var(--brand-dark); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 48px; }
+  header.hero { margin-bottom: 22px; }
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--brand-dark); background: var(--good-bg); border-radius: 999px; padding: 4px 10px; }
+  h1 { font-size: clamp(26px, 5vw, 38px); line-height: 1.15; margin: 12px 0 8px; }
+  h2 { font-size: 21px; margin: 0 0 10px; }
+  h3 { font-size: 17px; margin: 16px 0 6px; }
+  .lede { color: var(--muted); font-size: 16.5px; margin: 0; max-width: 700px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin-bottom: 18px; box-shadow: 0 1px 2px rgba(20, 32, 26, .04); }
+  label.lbl { display: block; font-weight: 600; margin-bottom: 6px; font-size: 14.5px; }
+  textarea { width: 100%; min-height: 150px; resize: vertical; font: inherit; padding: 12px 14px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); }
+  input[type=text], input[type=number], input[type=url], select { font: inherit; padding: 9px 11px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); width: 100%; }
+  input[type=range] { width: 100%; accent-color: var(--brand); }
+  textarea:focus, input:focus, select:focus, button:focus-visible { outline: 2px solid rgba(31, 122, 77, .45); outline-offset: 0; }
+  .hint { color: var(--muted); font-size: 13.5px; margin: 6px 0 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .field { margin-bottom: 14px; min-width: 0; }
+  .grid2 > *, .grid3 > * { min-width: 0; }
+  select { max-width: 100%; text-overflow: ellipsis; }
+  .inline { display: flex; gap: 10px; align-items: center; }
+  button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid transparent; padding: 10px 15px; font-weight: 600; }
+  .btn-chip { background: #eef3ee; border-color: #d5dfd4; color: var(--ink); padding: 7px 12px; font-weight: 500; font-size: 14px; }
+  .btn-chip:hover { background: #e3ece2; }
+  .btn-chip[aria-pressed=true], .btn-chip[aria-selected=true] { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .btn-primary { background: var(--brand); color: #fff; font-size: 15px; padding: 10px 18px; }
+  .btn-primary:hover { background: var(--brand-dark); }
+  .btn-secondary { background: #fff; border-color: #c9d1c8; color: var(--ink); font-size: 14.5px; }
+  .btn-secondary:hover { background: #f1f4f0; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }
+  .status { min-height: 22px; font-size: 14px; color: var(--brand-dark); margin: 8px 0 0; }
+  .status.err { color: var(--high-ink); }
+  .results-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin-bottom: 14px; }
+  .metric { background: #f8faf8; border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+  .metric-label { font-size: 12.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+  .metric-val { font-size: 24px; font-weight: 700; color: var(--ink); margin-top: 4px; word-break: break-word; }
+  .metric-sub { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 3px 9px; }
+  .badge-good { background: var(--good-bg); color: var(--good-ink); }
+  .badge-med { background: var(--med-bg); color: var(--med-ink); }
+  .badge-high { background: var(--high-bg); color: var(--high-ink); }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table.plan-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+  table.plan-table th, table.plan-table td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.plan-table th { font-weight: 600; color: var(--muted); background: #f8faf8; }
+  table.plan-table td.num, table.plan-table th.num { text-align: right; white-space: nowrap; }
+  .check-list { list-style: none; padding: 0; margin: 10px 0; }
+  .check-list li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 8px; background: #fcfdfb; }
+  .check-list li > div { min-width: 0; overflow-wrap: anywhere; }
+  .check-list input[type=checkbox] { margin-top: 3px; width: 16px; height: 16px; flex: 0 0 auto; accent-color: var(--brand); }
+  pre.out-box { background: #14201a; color: #eef3ee; padding: 14px; border-radius: 10px; overflow-x: auto; font-size: 13px; line-height: 1.5; white-space: pre-wrap; word-break: break-word; margin: 10px 0; }
+  .cta-card { background: #eef6f0; border: 1px solid #c6e2cf; border-radius: 12px; padding: 18px; margin-top: 18px; }
+  .cta-card h3 { margin: 0 0 6px; color: var(--brand-dark); }
+  .cta-card p { margin: 0 0 12px; font-size: 14.5px; }
+  .cta-links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .cta-primary { display: inline-block; background: var(--brand); color: #fff; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 10px; }
+  .cta-primary:hover { background: var(--brand-dark); }
+  .cta-secondary { display: inline-block; background: #fff; color: var(--brand-dark); border: 1px solid #9ec9ae; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 10px; }
+  .cta-secondary:hover { background: #f3faf5; }
+  details { border-top: 1px solid var(--line); padding: 12px 0; }
+  details p, .card p { overflow-wrap: anywhere; }
+  details:first-of-type { border-top: 0; }
+  summary { font-weight: 600; cursor: pointer; }
+  .docs-summarize-ai { margin: 26px 0 18px; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .docs-summarize-ai-label { margin: 0; font-size: 13.5px; font-weight: 600; color: var(--muted); }
+  .docs-summarize-ai-links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .docs-summarize-ai-links a { display: inline-block; padding: 5px 11px; border-radius: 999px; border: 1px solid #cfd8d1; background: #f8faf8; color: var(--ink); text-decoration: none; font-size: 13.5px; font-weight: 500; }
+  .docs-summarize-ai-links a:hover { background: #e8f1eb; border-color: var(--brand); }
+  footer { margin-top: 16px; font-size: 14px; color: var(--muted); }
+  .bar-track { height: 10px; background: #e7ede8; border-radius: 999px; overflow: hidden; margin-top: 6px; }
+  .bar-fill { height: 100%; background: var(--brand); border-radius: 999px; }
+  .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 12px; }
+  .quote-card { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; background: #fcfdfb; }
+  .quote-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+  .quote-text { margin: 0; font-size: 14.5px; color: var(--ink); }
+  @media (max-width: 680px) {
+    .grid2, .grid3, .results-grid { grid-template-columns: 1fr; }
+    .wrap { padding: 18px 14px 36px; }
+    .card { padding: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Free tool · Plan &amp; Scope</span>
+    <h1>AI Customer Research Procurement &amp; Security Checklist Generator</h1>
+    <p class="lede">Generate a tailored SOC 2 Type II, GDPR, OAuth MCP, and vendor procurement checklist for VP Product, Legal, and InfoSec teams evaluating Frank, the AI researcher by Prelaunch.</p>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="rpc-in-h">
+      <h2 id="rpc-in-h">1. Configure your procurement review scope</h2>
+      <div class="grid2">
+        <div class="field">
+          <label class="lbl" for="org-size">Company size / review tier</label>
+          <select id="org-size">
+            <option value="startup">Seed to Series A (lightweight founder/CTO review)</option>
+            <option value="midmarket" selected>Mid-Market B2B (InfoSec + Legal review)</option>
+            <option value="enterprise">Enterprise (full Procurement + DPO + Architecture review)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="lbl" for="region-scope">Participant geography &amp; privacy regime</label>
+          <select id="region-scope">
+            <option value="us">US-only participants</option>
+            <option value="eu" selected>EU / UK / EEA participants (GDPR scope)</option>
+            <option value="global">Global multi-region (50+ languages + GDPR)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="lbl" for="video-opt">Participant video setting</label>
+          <select id="video-opt">
+            <option value="voice-only" selected>Voice-only interviews (no video capture)</option>
+            <option value="optional-video">Voice interviews with optional participant video</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="lbl" for="mcp-scope">AI client / MCP access scope</label>
+          <select id="mcp-scope">
+            <option value="web-only">Frank web app only (https://app.hifrank.ai)</option>
+            <option value="mcp-team" selected>Frank web app + Remote MCP (ChatGPT, Claude, Grok, Muse)</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="rpc-out-h">
+      <h2 id="rpc-out-h">2. Tailored vendor procurement &amp; InfoSec checklist</h2>
+      <div class="results-grid">
+        <div class="metric">
+          <div class="metric-label">Checklist items</div>
+          <div class="metric-val" id="rpc-count">0</div>
+          <div class="metric-sub" id="rpc-done-sub">0 completed</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Compliance baseline</div>
+          <div class="metric-val">SOC 2 + GDPR</div>
+          <div class="metric-sub">Verified Frank posture</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">MCP auth standard</div>
+          <div class="metric-val">OAuth + PKCE</div>
+          <div class="metric-sub">S256 + CIMD on /mcp</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Commercial start</div>
+          <div class="metric-val">$0 Free plan</div>
+          <div class="metric-sub">Paid: $59 / $199 / $375 mo</div>
+        </div>
+      </div>
+
+      <div class="bar-track" aria-hidden="true"><div class="bar-fill" id="rpc-bar" style="width:0%"></div></div>
+      <ul class="check-list" id="rpc-list"></ul>
+
+      <h3>Executive InfoSec &amp; Procurement Brief</h3>
+      <pre class="out-box" id="rpc-brief"></pre>
+
+      <div class="actions">
+        <button type="button" class="btn-primary" id="btn-copy-check">Copy Markdown checklist</button>
+        <button type="button" class="btn-secondary" id="btn-copy-brief">Copy InfoSec brief</button>
+        <button type="button" class="btn-secondary" id="btn-copy-mcp">Copy Frank MCP sandbox prompt</button>
+      </div>
+      <div class="status" id="rpc-status" role="status" aria-live="polite"></div>
+
+      <div class="cta-card">
+        <h3>Start a low-risk pilot with Frank AI Researcher</h3>
+        <p>Evaluate Frank, the AI researcher by Prelaunch, on the Free plan before committing to Starter ($59/mo), Growth ($199/mo), or Business ($375/mo). Review <a href="https://hifrank.ai/privacy-policy" rel="noopener">privacy policy</a> and <a href="https://www.hifrank.ai/features/transparency-security" rel="noopener">transparency &amp; security</a>.</p>
+        <div class="cta-links">
+          <a class="cta-primary" href="https://app.hifrank.ai" rel="noopener">Open the Frank app</a>
+          <a class="cta-secondary" href="https://www.hifrank.ai/mcp" rel="noopener">Connect Frank over MCP</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="faq-h">
+      <h2 id="faq-h">Frequently asked questions</h2>
+      <details open><summary>What security and privacy standards does Frank AI Researcher maintain?</summary><p>Frank AI Researcher maintains SOC 2 Type II and GDPR compliance. You can review the privacy policy at https://hifrank.ai/privacy-policy and security details at https://www.hifrank.ai/features/transparency-security.</p></details>
+      <details><summary>How does authentication work for the Frank remote MCP server?</summary><p>The live Frank remote MCP server at https://api.hifrank.ai/mcp uses Streamable HTTP with OAuth 2.0, PKCE S256, and CIMD (Client ID Metadata Document) authentication. It does not accept static API keys on /mcp, and every write or publish action runs under the signed-in user's OAuth scopes.</p></details>
+      <details><summary>Is participant video required in Frank interviews?</summary><p>No. Frank runs voice interviews, with optional participant video. Teams with strict recording policies can keep studies voice-only and configure participant consent text before publishing.</p></details>
+      <details><summary>Does this checklist replace formal legal or InfoSec sign-off?</summary><p>No. It organizes the exact technical and compliance items your InfoSec, Legal, and Procurement reviewers usually request so you can assemble a complete review packet before starting a pilot.</p></details>
+    </section>
+  </main>
+
+  <!-- Summarize with AI: ChatGPT, Claude, Perplexity, Grok. Static standalone page, so links are pre-encoded. -->
+  <aside class="docs-summarize-ai" aria-label="Summarize with AI">
+    <p class="docs-summarize-ai-label" id="docs-summarize-ai-label">Summarize with AI</p>
+    <ul class="docs-summarize-ai-links" aria-labelledby="docs-summarize-ai-label">
+      <li><a href="https://chatgpt.com/?q=Summarize%20the%20key%20takeaways%20from%20%22AI%20Customer%20Research%20Procurement%20%26%20Security%20Checklist%20Generator%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fresearch-procurement-checklist-generator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with ChatGPT">ChatGPT</a></li>
+      <li><a href="https://claude.ai/new?q=Summarize%20the%20key%20takeaways%20from%20%22AI%20Customer%20Research%20Procurement%20%26%20Security%20Checklist%20Generator%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fresearch-procurement-checklist-generator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Claude">Claude</a></li>
+      <li><a href="https://www.perplexity.ai/search?q=Summarize%20the%20key%20takeaways%20from%20%22AI%20Customer%20Research%20Procurement%20%26%20Security%20Checklist%20Generator%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fresearch-procurement-checklist-generator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Perplexity">Perplexity</a></li>
+      <li><a href="https://x.com/i/grok?text=Summarize%20the%20key%20takeaways%20from%20%22AI%20Customer%20Research%20Procurement%20%26%20Security%20Checklist%20Generator%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fresearch-procurement-checklist-generator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Grok">Grok</a></li>
+    </ul>
+  </aside>
+
+  <footer>
+    <p><a href="../">All 29 free tools</a> · <a href="../../">Frank AI Researcher docs</a> · <a href="../../llms.txt">llms.txt</a> · <a href="../../llms-full.txt">llms-full.txt</a> · <a href="https://hifrank.ai/pricing" rel="noopener">Pricing</a></p>
+  </footer>
+</div>
+<script>
+(function () {
+  var elSize = document.getElementById("org-size");
+  var elRegion = document.getElementById("region-scope");
+  var elVideo = document.getElementById("video-opt");
+  var elMcp = document.getElementById("mcp-scope");
+  var elList = document.getElementById("rpc-list");
+  var elBrief = document.getElementById("rpc-brief");
+  var elStatus = document.getElementById("rpc-status");
+  var checkedMap = {};
+
+  function buildItems() {
+    var size = elSize.value;
+    var region = elRegion.value;
+    var video = elVideo.value;
+    var mcp = elMcp.value;
+    var items = [
+      { id: "soc2", owner: "InfoSec", title: "Verify SOC 2 Type II attestation and security overview", detail: "Review Frank's SOC 2 Type II posture and transparency documentation at https://www.hifrank.ai/features/transparency-security." },
+      { id: "privacy", owner: "Legal", title: "Review privacy policy and data handling terms", detail: "Check https://hifrank.ai/privacy-policy for transcript storage, retention, and deletion workflows." },
+      { id: "byo", owner: "Research Ops", title: "Confirm participant sourcing policy (BYO customers today)", detail: "Today you invite your own customers via link or configured website widget; managed participant recruitment in Frank is coming soon." },
+      { id: "consent", owner: "Legal", title: "Approve participant consent notice before publishing", detail: "Set clear recording disclosure in study welcome text or widget consent settings (configure_embed) prior to inviting customers." },
+      { id: "pricing", owner: "Procurement", title: "Select commercial starting tier from published pricing", detail: "Start on Free ($0/mo) for internal testing, then evaluate Starter ($59/mo), Growth ($199/mo), or Business ($375/mo) at https://hifrank.ai/pricing." }
+    ];
+
+    if (region === "eu" || region === "global") {
+      items.push({ id: "gdpr", owner: "Legal / DPO", title: "Verify GDPR compliance and regional notice text", detail: "Confirm GDPR alignment for EU/UK participants and provide localized participant notices across the 50+ supported languages." });
+    }
+    if (video === "optional-video") {
+      items.push({ id: "video", owner: "InfoSec / Legal", title: "Document optional participant video disclosure", detail: "Frank runs voice interviews with optional participant video. Confirm your internal policy allows optional video or keep studies voice-only." });
+    } else {
+      items.push({ id: "voiceonly", owner: "Research Ops", title: "Enforce voice-only study configuration", detail: "Keep participant video disabled in study setup to minimize biometric or visual PII collection." });
+    }
+    if (mcp === "mcp-team") {
+      items.push({ id: "mcp-oauth", owner: "InfoSec", title: "Approve OAuth 2.0 + PKCE S256 + CIMD remote MCP endpoint", detail: "Allowlist https://api.hifrank.ai/mcp (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD-only). No static API keys are used on /mcp." });
+      items.push({ id: "mcp-scopes", owner: "InfoSec", title: "Review least-privilege MCP tool workflow (draft before publish)", detail: "Require team members to draft with create_research and review guides with get_research before calling publish_research." });
+    }
+    if (size === "midmarket" || size === "enterprise") {
+      items.push({ id: "pilot-gate", owner: "VP Product", title: "Define 10-interview pilot exit criteria", detail: "Run an internal or opted-in customer pilot study and verify transcript quality before broader team rollout." });
+    }
+    if (size === "enterprise") {
+      items.push({ id: "subproc", owner: "Procurement", title: "Complete vendor onboarding and invoice billing setup", detail: "Confirm entity details (Prelaunch Group, Inc.), subprocessor review, and annual procurement terms if scaling to Business ($375/mo) or multi-team usage." });
+    }
+    return items;
+  }
+
+  function updateProgress(items) {
+    var done = items.filter(function (it) { return !!checkedMap[it.id]; }).length;
+    document.getElementById("rpc-count").textContent = String(items.length);
+    document.getElementById("rpc-done-sub").textContent = done + " of " + items.length + " completed";
+    var pct = items.length ? Math.round((done / items.length) * 100) : 0;
+    document.getElementById("rpc-bar").style.width = pct + "%";
+  }
+
+  function render() {
+    var items = buildItems();
+    elList.innerHTML = "";
+    items.forEach(function (it) {
+      var li = document.createElement("li");
+      var cb = document.createElement("input");
+      cb.type = "checkbox";
+      cb.id = "chk-" + it.id;
+      cb.checked = !!checkedMap[it.id];
+      cb.addEventListener("change", function () {
+        checkedMap[it.id] = cb.checked;
+        updateProgress(items);
+      });
+      var box = document.createElement("div");
+      var title = document.createElement("div");
+      title.innerHTML = "<strong>" + it.title + "</strong> <span class='badge badge-good'>" + it.owner + "</span>";
+      var desc = document.createElement("div");
+      desc.className = "hint";
+      desc.style.marginTop = "3px";
+      desc.textContent = it.detail;
+      box.appendChild(title);
+      box.appendChild(desc);
+      li.appendChild(cb);
+      li.appendChild(box);
+      elList.appendChild(li);
+    });
+    updateProgress(items);
+
+    var briefLines = [
+      "VENDOR SECURITY & PROCUREMENT BRIEF: Frank, the AI researcher by Prelaunch (https://hifrank.ai)",
+      "Scope: " + elSize.options[elSize.selectedIndex].text + " | Region: " + elRegion.options[elRegion.selectedIndex].text,
+      "Interview format: Voice interviews, with optional participant video; no interview length limit; 50+ languages.",
+      "Compliance posture: SOC 2 Type II and GDPR compliant. Privacy policy: https://hifrank.ai/privacy-policy",
+      "Participant sourcing: Bring your own customers today (managed participant recruitment is coming soon).",
+      "Remote MCP server: https://api.hifrank.ai/mcp (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD-only; works with ChatGPT, Claude, Grok and Muse).",
+      "Published pricing: Free ($0/mo), Starter ($59/mo), Growth ($199/mo), Business ($375/mo) at https://hifrank.ai/pricing.",
+      "Total procurement action items: " + items.length
+    ];
+    elBrief.textContent = briefLines.join("\n");
+  }
+
+  function copyText(txt, msg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function () { elStatus.textContent = msg; }, function () { elStatus.textContent = msg + " (ready)"; });
+    } else {
+      elStatus.textContent = msg + " (ready)";
+    }
+  }
+
+  [elSize, elRegion, elVideo, elMcp].forEach(function (el) { el.addEventListener("change", render); });
+
+  document.getElementById("btn-copy-check").addEventListener("click", function () {
+    var items = buildItems();
+    var md = "# Frank AI Researcher Procurement & Security Checklist\n\n" + items.map(function (it) {
+      return "- [" + (checkedMap[it.id] ? "x" : " ") + "] **" + it.title + "** (" + it.owner + "): " + it.detail;
+    }).join("\n");
+    copyText(md, "Copied Markdown checklist to clipboard.");
+  });
+
+  document.getElementById("btn-copy-brief").addEventListener("click", function () {
+    copyText(elBrief.textContent, "Copied InfoSec review brief to clipboard.");
+  });
+
+  document.getElementById("btn-copy-mcp").addEventListener("click", function () {
+    var txt = "Connect to Frank MCP at https://api.hifrank.ai/mcp, run ping to verify OAuth 2.0 + PKCE S256 authentication, and call list_researches to confirm read-only access works before drafting any study with create_research.";
+    copyText(txt, "Copied Frank MCP sandbox prompt to clipboard.");
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

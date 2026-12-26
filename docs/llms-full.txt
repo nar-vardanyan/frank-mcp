@@ -434,3 +434,14 @@ Frank AI Researcher conducts voice interviews in 50+ languages (including `es`, 
 - [ROI-Rechner (Deutsch)](https://nar-vardanyan.github.io/frank-mcp/de/tools/roi-calculator/)
 - [Calculateur de ROI (Français)](https://nar-vardanyan.github.io/frank-mcp/fr/tools/roi-calculator/)
 - [ROI 計算ツール (日本語)](https://nar-vardanyan.github.io/frank-mcp/ja/tools/roi-calculator/)
+
+## 11. Developer MCP Setup Guides and Planning/Analysis Tools
+
+- [Add Frank MCP to Cursor](https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-cursor.html)
+- [Add Frank MCP to Claude Code](https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-claude-code.html)
+- [Add Frank MCP to VS Code (Copilot Agent Mode)](https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-vscode-copilot.html)
+- [Customer Research Platform Cost Comparison Calculator](https://nar-vardanyan.github.io/frank-mcp/tools/competitor-cost-comparison-calculator/)
+- [AI Customer Research Procurement & Security Checklist Generator](https://nar-vardanyan.github.io/frank-mcp/tools/research-procurement-checklist-generator/)
+- [SaaS Churn Revenue-at-Risk & Exit-Interview ROI Calculator](https://nar-vardanyan.github.io/frank-mcp/tools/churn-revenue-at-risk-calculator/)
+- [Quarterly Customer Research Budget Allocator](https://nar-vardanyan.github.io/frank-mcp/tools/research-budget-allocator/)
+- [Browser-Local Interview Transcript Theme & Quote Extractor](https://nar-vardanyan.github.io/frank-mcp/tools/transcript-theme-tagger/)

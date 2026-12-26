@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Research Platform Cost Comparison Calculator | Frank AI Researcher</title>
+<meta name="description" content="Compare annual and per-study planning costs across Frank AI Researcher published monthly plans ($0, $59, $199, $375) and editable cost assumptions for UserTesting, Respondent, Outset, Listen Labs, and research agencies.">
+<link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/tools/competitor-cost-comparison-calculator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Frank AI Researcher docs">
+<meta property="og:title" content="Customer Research Platform Cost Comparison Calculator">
+<meta property="og:description" content="Compare annual and per-study planning costs across Frank AI Researcher published monthly plans ($0, $59, $199, $375) and editable cost assumptions for UserTesting, Respondent, Outset, Listen Labs, and research agencies.">
+<meta property="og:url" content="https://nar-vardanyan.github.io/frank-mcp/tools/competitor-cost-comparison-calculator/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "WebApplication",
+        "SoftwareApplication"
+      ],
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/competitor-cost-comparison-calculator/#app",
+      "name": "Customer Research Platform Cost Comparison Calculator",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/tools/competitor-cost-comparison-calculator/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires JavaScript.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Compare annual and per-study planning costs across Frank AI Researcher published monthly plans ($0, $59, $199, $375) and editable cost assumptions for UserTesting, Respondent, Outset, Listen Labs, and research agencies.",
+      "featureList": [
+        "Side-by-side annual and per-interview planning comparison for Frank AI Researcher vs. UserTesting, Respondent, Outset, Listen Labs, and external research agencies",
+        "Uses published Frank monthly plan prices ($0, $59, $199, $375) and Respondent published pay-as-you-go recruiting fees ($40 B2C / $80 B2B)",
+        "Editable user assumptions for sales-gated or custom enterprise tools (UserTesting, Outset, Listen Labs, agencies) with clear labeling",
+        "Optional participant incentive and internal researcher-hour modeling",
+        "Copyable comparison summary and Frank MCP pilot study prompt"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.hifrank.ai/#organization",
+        "name": "Frank, the AI researcher by Prelaunch",
+        "url": "https://www.hifrank.ai"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/competitor-cost-comparison-calculator/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Frank AI Researcher docs",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free tools",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Customer Research Platform Cost Comparison Calculator",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/competitor-cost-comparison-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/competitor-cost-comparison-calculator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why are some competitor prices editable estimates instead of fixed numbers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "UserTesting, Outset, Listen Labs, and external research agencies do not publish flat self-serve dollar pricing on their public pages. Rather than guessing a quote, this calculator lets you enter the quote or budget assumption you received so your spreadsheet stays honest."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do Frank AI Researcher and Respondent prices come from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frank AI Researcher publishes Free ($0/mo), Starter ($59/mo), Growth ($199/mo), and Business ($375/mo) plans at https://hifrank.ai/pricing. Respondent publishes pay-as-you-go recruitment fees of $40/session (B2C) and $80/session (B2B) on its pricing page, plus any participant incentive you pay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Frank AI Researcher include a participant recruitment panel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Today you invite your own customers or participants by sharing an interviewer link or website widget. Managed participant recruitment in Frank is coming soon. If you need an external recruited panel right now, include your recruiting cost in the optional incentive field."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I try Frank AI Researcher after comparing costs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frank, the AI researcher by Prelaunch, has a Free plan available. Open the Frank app at https://app.hifrank.ai or connect the remote MCP server at https://api.hifrank.ai/mcp from ChatGPT, Claude, Grok, or Muse."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #f6f7f4;
+    --card: #ffffff;
+    --ink: #14201a;
+    --muted: #5b6760;
+    --line: #e1e5df;
+    --brand: #1f7a4d;
+    --brand-dark: #155c38;
+    --high-bg: #fdecea; --high-ink: #a3261a;
+    --med-bg: #fff4dc; --med-ink: #8a5a00;
+    --good-bg: #e4f5ea; --good-ink: #1b6b3f;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.55; }
+  a { color: var(--brand-dark); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 48px; }
+  header.hero { margin-bottom: 22px; }
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--brand-dark); background: var(--good-bg); border-radius: 999px; padding: 4px 10px; }
+  h1 { font-size: clamp(26px, 5vw, 38px); line-height: 1.15; margin: 12px 0 8px; }
+  h2 { font-size: 21px; margin: 0 0 10px; }
+  h3 { font-size: 17px; margin: 16px 0 6px; }
+  .lede { color: var(--muted); font-size: 16.5px; margin: 0; max-width: 700px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin-bottom: 18px; box-shadow: 0 1px 2px rgba(20, 32, 26, .04); }
+  label.lbl { display: block; font-weight: 600; margin-bottom: 6px; font-size: 14.5px; }
+  textarea { width: 100%; min-height: 150px; resize: vertical; font: inherit; padding: 12px 14px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); }
+  input[type=text], input[type=number], input[type=url], select { font: inherit; padding: 9px 11px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); width: 100%; }
+  input[type=range] { width: 100%; accent-color: var(--brand); }
+  textarea:focus, input:focus, select:focus, button:focus-visible { outline: 3px solid rgba(31, 122, 77, .35); outline-offset: 1px; }
+  .hint { color: var(--muted); font-size: 13.5px; margin: 6px 0 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .field { margin-bottom: 14px; }
+  .inline { display: flex; gap: 10px; align-items: center; }
+  button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid transparent; padding: 10px 15px; font-weight: 600; }
+  .btn-chip { background: #eef3ee; border-color: #d5dfd4; color: var(--ink); padding: 7px 12px; font-weight: 500; font-size: 14px; }
+  .btn-chip:hover { background: #e3ece2; }
+  .btn-chip[aria-pressed=true], .btn-chip[aria-selected=true] { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .btn-primary { background: var(--brand); color: #fff; font-size: 15px; padding: 10px 18px; }
+  .btn-primary:hover { background: var(--brand-dark); }
+  .btn-secondary { background: #fff; border-color: #c9d1c8; color: var(--ink); font-size: 14.5px; }
+  .btn-secondary:hover { background: #f1f4f0; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }
+  .status { min-height: 22px; font-size: 14px; color: var(--brand-dark); margin: 8px 0 0; }
+  .status.err { color: var(--high-ink); }
+  .results-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin-bottom: 14px; }
+  .metric { background: #f8faf8; border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+  .metric-label { font-size: 12.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+  .metric-val { font-size: 24px; font-weight: 700; color: var(--ink); margin-top: 4px; word-break: break-word; }
+  .metric-sub { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 3px 9px; }
+  .badge-good { background: var(--good-bg); color: var(--good-ink); }
+  .badge-med { background: var(--med-bg); color: var(--med-ink); }
+  .badge-high { background: var(--high-bg); color: var(--high-ink); }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table.plan-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+  table.plan-table th, table.plan-table td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.plan-table th { font-weight: 600; color: var(--muted); background: #f8faf8; }
+  table.plan-table td.num, table.plan-table th.num { text-align: right; white-space: nowrap; }
+  .check-list { list-style: none; padding: 0; margin: 10px 0; }
+  .check-list li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 8px; background: #fcfdfb; }
+  .check-list input[type=checkbox] { margin-top: 3px; width: 16px; height: 16px; flex: 0 0 auto; accent-color: var(--brand); }
+  pre.out-box { background: #14201a; color: #eef3ee; padding: 14px; border-radius: 10px; overflow-x: auto; font-size: 13px; line-height: 1.5; white-space: pre-wrap; word-break: break-word; margin: 10px 0; }
+  .cta-card { background: #eef6f0; border: 1px solid #c6e2cf; border-radius: 12px; padding: 18px; margin-top: 18px; }
+  .cta-card h3 { margin: 0 0 6px; color: var(--brand-dark); }
+  .cta-card p { margin: 0 0 12px; font-size: 14.5px; }
+  .cta-links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .cta-primary { display: inline-block; background: var(--brand); color: #fff; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 10px; }
+  .cta-primary:hover { background: var(--brand-dark); }
+  .cta-secondary { display: inline-block; background: #fff; color: var(--brand-dark); border: 1px solid #9ec9ae; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 10px; }
+  .cta-secondary:hover { background: #f3faf5; }
+  details { border-top: 1px solid var(--line); padding: 12px 0; }
+  details:first-of-type { border-top: 0; }
+  summary { font-weight: 600; cursor: pointer; }
+  .docs-summarize-ai { margin: 26px 0 18px; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .docs-summarize-ai-label { margin: 0; font-size: 13.5px; font-weight: 600; color: var(--muted); }
+  .docs-summarize-ai-links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .docs-summarize-ai-links a { display: inline-block; padding: 5px 11px; border-radius: 999px; border: 1px solid #cfd8d1; background: #f8faf8; color: var(--ink); text-decoration: none; font-size: 13.5px; font-weight: 500; }
+  .docs-summarize-ai-links a:hover { background: #e8f1eb; border-color: var(--brand); }
+  footer { margin-top: 16px; font-size: 14px; color: var(--muted); }
+  .bar-track { height: 10px; background: #e7ede8; border-radius: 999px; overflow: hidden; margin-top: 6px; }
+  .bar-fill { height: 100%; background: var(--brand); border-radius: 999px; }
+  .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 12px; }
+  .quote-card { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; background: #fcfdfb; }
+  .quote-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+  .quote-text { margin: 0; font-size: 14.5px; color: var(--ink); }
+  @media (max-width: 680px) {
+    .grid2, .grid3 { grid-template-columns: 1fr; }
+    .wrap { padding: 18px 14px 36px; }
+    .card { padding: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Free tool · Plan &amp; Scope</span>
+    <h1>Customer Research Platform Cost Comparison Calculator</h1>
+    <p class="lede">Compare annual and per-study planning costs across Frank AI Researcher published monthly plans ($0, $59, $199, $375) and editable cost assumptions for UserTesting, Respondent, Outset, Listen Labs, and research agencies.</p>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="ccc-in-h">
+      <h2 id="ccc-in-h">1. Set your research volume and alternative</h2>
+      <div class="tabs" role="tablist" aria-label="Alternative to compare against Frank">
+        <button type="button" class="btn-chip" data-comp="usertesting" aria-selected="true">UserTesting</button>
+        <button type="button" class="btn-chip" data-comp="respondent" aria-selected="false">Respondent (PAYG)</button>
+        <button type="button" class="btn-chip" data-comp="outset" aria-selected="false">Outset</button>
+        <button type="button" class="btn-chip" data-comp="listenlabs" aria-selected="false">Listen Labs</button>
+        <button type="button" class="btn-chip" data-comp="agency" aria-selected="false">Research Agency</button>
+      </div>
+      <p class="hint" id="comp-note"></p>
+
+      <div class="grid2" style="margin-top:14px;">
+        <div class="field">
+          <label class="lbl" for="studies-yr">Studies per year</label>
+          <input type="number" id="studies-yr" min="1" max="100" value="12">
+        </div>
+        <div class="field">
+          <label class="lbl" for="interviews-study">Interviews per study</label>
+          <input type="number" id="interviews-study" min="1" max="500" value="15">
+        </div>
+        <div class="field">
+          <label class="lbl" for="frank-tier">Published Frank AI Researcher monthly tier</label>
+          <select id="frank-tier">
+            <option value="0">Free ($0/mo)</option>
+            <option value="59">Starter ($59/mo)</option>
+            <option value="199" selected>Growth ($199/mo)</option>
+            <option value="375">Business ($375/mo)</option>
+          </select>
+          <p class="hint">Check current plan allowances at <a href="https://hifrank.ai/pricing" rel="noopener">hifrank.ai/pricing</a>.</p>
+        </div>
+        <div class="field">
+          <label class="lbl" for="own-incentive">Optional incentive per Frank participant ($ USD)</label>
+          <input type="number" id="own-incentive" min="0" max="1000" value="0">
+          <p class="hint">Today you bring your own customers (recruitment is coming soon).</p>
+        </div>
+      </div>
+
+      <h3>Alternative cost assumptions (editable)</h3>
+      <div class="grid3">
+        <div class="field">
+          <label class="lbl" for="alt-annual">Annual platform / retainer fee ($ USD)</label>
+          <input type="number" id="alt-annual" min="0" max="500000" value="18000">
+        </div>
+        <div class="field">
+          <label class="lbl" for="alt-per-int">Variable fee + incentive per interview ($ USD)</label>
+          <input type="number" id="alt-per-int" min="0" max="2000" value="0">
+        </div>
+        <div class="field">
+          <label class="lbl" for="alt-per-study">Per-study agency / setup fee ($ USD)</label>
+          <input type="number" id="alt-per-study" min="0" max="100000" value="0">
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="ccc-out-h">
+      <h2 id="ccc-out-h">2. Annual and per-interview comparison</h2>
+      <div class="results-grid">
+        <div class="metric">
+          <div class="metric-label">Annual interviews</div>
+          <div class="metric-val" id="m-total-int">180</div>
+          <div class="metric-sub" id="m-study-split">12 studies x 15 interviews</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Frank annual estimate</div>
+          <div class="metric-val" id="m-frank-yr">$2,388</div>
+          <div class="metric-sub" id="m-frank-per">$13.27 / interview</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label" id="m-alt-label">UserTesting annual estimate</div>
+          <div class="metric-val" id="m-alt-yr">$18,000</div>
+          <div class="metric-sub" id="m-alt-per">$100.00 / interview</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Estimated annual difference</div>
+          <div class="metric-val" id="m-diff">$15,612</div>
+          <div class="metric-sub" id="m-diff-sub">Based on your entered assumptions</div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="plan-table" aria-label="Cost and capability comparison">
+          <thead>
+            <tr><th>Dimension</th><th>Frank AI Researcher</th><th id="th-alt">UserTesting</th></tr>
+          </thead>
+          <tbody id="comp-tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="btn-primary" id="btn-copy-summary">Copy comparison summary</button>
+        <button type="button" class="btn-secondary" id="btn-copy-mcp">Copy Frank MCP pilot prompt</button>
+      </div>
+      <div class="status" id="ccc-status" role="status" aria-live="polite"></div>
+
+      <div class="cta-card">
+        <h3>Run a live pilot with Frank AI Researcher</h3>
+        <p>Frank, the AI researcher by Prelaunch, runs voice interviews, with optional participant video, in 50+ languages with no interview length limit. Works with ChatGPT, Claude, Grok and Muse via remote MCP.</p>
+        <div class="cta-links">
+          <a class="cta-primary" href="https://app.hifrank.ai" rel="noopener">Open the Frank app</a>
+          <a class="cta-secondary" href="https://www.hifrank.ai/mcp" rel="noopener">Connect Frank over MCP</a>
+        </div>
+        <p class="hint">Free plan available. SOC 2 Type II and GDPR compliant. See <a href="https://hifrank.ai/pricing" rel="noopener">pricing</a> for current plan details.</p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="faq-h">
+      <h2 id="faq-h">Frequently asked questions</h2>
+      <details open><summary>Why are some competitor prices editable estimates instead of fixed numbers?</summary><p>UserTesting, Outset, Listen Labs, and external research agencies do not publish flat self-serve dollar pricing on their public pages. Rather than guessing a quote, this calculator lets you enter the quote or budget assumption you received so your spreadsheet stays honest.</p></details>
+      <details><summary>Where do Frank AI Researcher and Respondent prices come from?</summary><p>Frank AI Researcher publishes Free ($0/mo), Starter ($59/mo), Growth ($199/mo), and Business ($375/mo) plans at https://hifrank.ai/pricing. Respondent publishes pay-as-you-go recruitment fees of $40/session (B2C) and $80/session (B2B) on its pricing page, plus any participant incentive you pay.</p></details>
+      <details><summary>Does Frank AI Researcher include a participant recruitment panel?</summary><p>Today you invite your own customers or participants by sharing an interviewer link or website widget. Managed participant recruitment in Frank is coming soon. If you need an external recruited panel right now, include your recruiting cost in the optional incentive field.</p></details>
+      <details><summary>How do I try Frank AI Researcher after comparing costs?</summary><p>Frank, the AI researcher by Prelaunch, has a Free plan available. Open the Frank app at https://app.hifrank.ai or connect the remote MCP server at https://api.hifrank.ai/mcp from ChatGPT, Claude, Grok, or Muse.</p></details>
+    </section>
+  </main>
+
+  <!-- Summarize with AI: ChatGPT, Claude, Perplexity, Grok. Static standalone page, so links are pre-encoded. -->
+  <aside class="docs-summarize-ai" aria-label="Summarize with AI">
+    <p class="docs-summarize-ai-label" id="docs-summarize-ai-label">Summarize with AI</p>
+    <ul class="docs-summarize-ai-links" aria-labelledby="docs-summarize-ai-label">
+      <li><a href="https://chatgpt.com/?q=Summarize%20the%20key%20takeaways%20from%20%22Customer%20Research%20Platform%20Cost%20Comparison%20Calculator%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fcompetitor-cost-comparison-calculator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with ChatGPT">ChatGPT</a></li>
+      <li><a href="https://claude.ai/new?q=Summarize%20the%20key%20takeaways%20from%20%22Customer%20Research%20Platform%20Cost%20Comparison%20Calculator%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fcompetitor-cost-comparison-calculator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Claude">Claude</a></li>
+      <li><a href="https://www.perplexity.ai/search?q=Summarize%20the%20key%20takeaways%20from%20%22Customer%20Research%20Platform%20Cost%20Comparison%20Calculator%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fcompetitor-cost-comparison-calculator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Perplexity">Perplexity</a></li>
+      <li><a href="https://x.com/i/grok?text=Summarize%20the%20key%20takeaways%20from%20%22Customer%20Research%20Platform%20Cost%20Comparison%20Calculator%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fcompetitor-cost-comparison-calculator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Grok">Grok</a></li>
+    </ul>
+  </aside>
+
+  <footer>
+    <p><a href="../">All 29 free tools</a> · <a href="../../">Frank AI Researcher docs</a> · <a href="../../llms.txt">llms.txt</a> · <a href="../../llms-full.txt">llms-full.txt</a> · <a href="https://hifrank.ai/pricing" rel="noopener">Pricing</a></p>
+  </footer>
+</div>
+<script>
+(function () {
+  var PRESETS = {
+    usertesting: {
+      name: "UserTesting",
+      pricingSource: "Not published (sales-gated contract; editable estimate below)",
+      format: "Usability tests and contributor-panel video sessions",
+      recruitment: "Built-in contributor network",
+      mcp: "No documented public remote MCP server",
+      annual: 18000,
+      perInt: 0,
+      perStudy: 0,
+      note: "UserTesting pricing is not published on public plans pages (sales-gated). Enter your actual quote or annual budget estimate below."
+    },
+    respondent: {
+      name: "Respondent (B2B PAYG)",
+      pricingSource: "Published PAYG fee: $80/session B2B ($40/session B2C) plus participant incentive",
+      format: "Recruited participant sessions (human-led calls)",
+      recruitment: "External participant marketplace",
+      mcp: "No documented public remote MCP server",
+      annual: 0,
+      perInt: 180,
+      perStudy: 0,
+      note: "Defaults reflect Respondent's published $80/session B2B pay-as-you-go recruiting fee plus an editable $100 participant incentive assumption ($180/interview). Adjust to $40 + incentive for B2C."
+    },
+    outset: {
+      name: "Outset",
+      pricingSource: "Custom enterprise pricing (not published; editable estimate below)",
+      format: "Video, voice, or text interviews",
+      recruitment: "Supports recruited panels and own lists",
+      mcp: "No documented public remote MCP server",
+      annual: 15000,
+      perInt: 0,
+      perStudy: 0,
+      note: "Outset uses custom pricing. Replace the editable annual and per-interview assumptions below with your vendor quote."
+    },
+    listenlabs: {
+      name: "Listen Labs",
+      pricingSource: "Custom pricing (not published; editable estimate below)",
+      format: "Video and voice interviews with panel network",
+      recruitment: "Built-in panel network",
+      mcp: "No documented public remote MCP server",
+      annual: 20000,
+      perInt: 0,
+      perStudy: 0,
+      note: "Listen Labs does not publish flat public prices. Replace the editable assumptions below with your vendor quote."
+    },
+    agency: {
+      name: "External Research Agency",
+      pricingSource: "Custom project quote (editable estimate below)",
+      format: "Human-led qualitative research engagements",
+      recruitment: "Agency-managed recruiting",
+      mcp: "Manual slide decks and docs",
+      annual: 0,
+      perInt: 0,
+      perStudy: 8000,
+      note: "Agency fees vary widely by scope and segment. Enter your typical per-study quote or annual retainer below."
+    }
+  };
+
+  var currentKey = "usertesting";
+  var elStudies = document.getElementById("studies-yr");
+  var elInt = document.getElementById("interviews-study");
+  var elTier = document.getElementById("frank-tier");
+  var elOwnInc = document.getElementById("own-incentive");
+  var elAltAnnual = document.getElementById("alt-annual");
+  var elAltPerInt = document.getElementById("alt-per-int");
+  var elAltPerStudy = document.getElementById("alt-per-study");
+  var elStatus = document.getElementById("ccc-status");
+
+  function fmtMoney(n) {
+    return "$" + Math.round(n).toLocaleString("en-US");
+  }
+  function fmtPer(n) {
+    return "$" + n.toFixed(2) + " / interview";
+  }
+  function numVal(el, fallback) {
+    var v = parseFloat(el.value);
+    return isNaN(v) || v < 0 ? fallback : v;
+  }
+
+  function applyPreset(key) {
+    currentKey = key;
+    var p = PRESETS[key];
+    document.querySelectorAll("[data-comp]").forEach(function (btn) {
+      btn.setAttribute("aria-selected", btn.getAttribute("data-comp") === key ? "true" : "false");
+    });
+    document.getElementById("comp-note").textContent = p.note;
+    elAltAnnual.value = String(p.annual);
+    elAltPerInt.value = String(p.perInt);
+    elAltPerStudy.value = String(p.perStudy);
+    render();
+  }
+
+  function render() {
+    var p = PRESETS[currentKey];
+    var studies = Math.max(1, Math.round(numVal(elStudies, 12)));
+    var perStudy = Math.max(1, Math.round(numVal(elInt, 15)));
+    var totalInt = studies * perStudy;
+    var frankMonthly = numVal(elTier, 199);
+    var ownInc = numVal(elOwnInc, 0);
+    var frankYear = frankMonthly * 12 + totalInt * ownInc;
+    var altAnnual = numVal(elAltAnnual, 0);
+    var altPerInt = numVal(elAltPerInt, 0);
+    var altPerStudy = numVal(elAltPerStudy, 0);
+    var altYear = altAnnual + totalInt * altPerInt + studies * altPerStudy;
+    var diff = altYear - frankYear;
+
+    document.getElementById("m-total-int").textContent = totalInt.toLocaleString("en-US");
+    document.getElementById("m-study-split").textContent = studies + " studies x " + perStudy + " interviews";
+    document.getElementById("m-frank-yr").textContent = fmtMoney(frankYear);
+    document.getElementById("m-frank-per").textContent = fmtPer(frankYear / totalInt);
+    document.getElementById("m-alt-label").textContent = p.name + " annual estimate";
+    document.getElementById("m-alt-yr").textContent = fmtMoney(altYear);
+    document.getElementById("m-alt-per").textContent = fmtPer(altYear / totalInt);
+    document.getElementById("m-diff").textContent = (diff >= 0 ? fmtMoney(diff) + " lower with Frank" : fmtMoney(Math.abs(diff)) + " lower with " + p.name);
+    document.getElementById("m-diff-sub").textContent = "Editable estimate based on your entered inputs";
+    document.getElementById("th-alt").textContent = p.name;
+
+    var rows = [
+      ["Pricing model", "Published monthly plans: Free ($0), Starter ($59), Growth ($199), Business ($375)", p.pricingSource],
+      ["Annual modeled cost", fmtMoney(frankYear) + " (" + fmtPer(frankYear / totalInt) + ")", fmtMoney(altYear) + " (" + fmtPer(altYear / totalInt) + ")"],
+      ["Interview format", "Voice interviews, with optional participant video; no interview length limit; 50+ languages", p.format],
+      ["Participants", "Your own customers today (managed recruitment is coming soon)", p.recruitment],
+      ["MCP integration", "Remote MCP at https://api.hifrank.ai/mcp (OAuth 2.0 + PKCE S256 + CIMD)", p.mcp],
+      ["Security & compliance", "SOC 2 Type II and GDPR compliant", "Verify vendor trust center directly"]
+    ];
+    var tbody = document.getElementById("comp-tbody");
+    tbody.innerHTML = "";
+    rows.forEach(function (r) {
+      var tr = document.createElement("tr");
+      r.forEach(function (cell, idx) {
+        var td = document.createElement("td");
+        if (idx === 0) {
+          var st = document.createElement("strong");
+          st.textContent = cell;
+          td.appendChild(st);
+        } else {
+          td.textContent = cell;
+        }
+        tr.appendChild(td);
+      });
+      tbody.appendChild(tr);
+    });
+  }
+
+  function copyText(txt, msg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function () {
+        elStatus.textContent = msg;
+      }, function () {
+        elStatus.textContent = msg + " (ready)";
+      });
+    } else {
+      elStatus.textContent = msg + " (ready)";
+    }
+  }
+
+  document.querySelectorAll("[data-comp]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      applyPreset(btn.getAttribute("data-comp"));
+    });
+  });
+  [elStudies, elInt, elTier, elOwnInc, elAltAnnual, elAltPerInt, elAltPerStudy].forEach(function (el) {
+    el.addEventListener("input", render);
+    el.addEventListener("change", render);
+  });
+
+  document.getElementById("btn-copy-summary").addEventListener("click", function () {
+    var p = PRESETS[currentKey];
+    var txt = [
+      "Customer Research Cost Comparison Summary",
+      "Alternative compared: " + p.name,
+      "Annual volume: " + document.getElementById("m-total-int").textContent + " interviews (" + document.getElementById("m-study-split").textContent + ")",
+      "Frank AI Researcher modeled annual cost: " + document.getElementById("m-frank-yr").textContent + " (" + document.getElementById("m-frank-per").textContent + ")",
+      p.name + " modeled annual cost (editable assumptions): " + document.getElementById("m-alt-yr").textContent + " (" + document.getElementById("m-alt-per").textContent + ")",
+      "Estimated difference: " + document.getElementById("m-diff").textContent,
+      "Frank published plans: Free ($0/mo), Starter ($59/mo), Growth ($199/mo), Business ($375/mo) at https://hifrank.ai/pricing"
+    ].join("\n");
+    copyText(txt, "Copied comparison summary to clipboard.");
+  });
+
+  document.getElementById("btn-copy-mcp").addEventListener("click", function () {
+    var p = PRESETS[currentKey];
+    var txt = "Use Frank MCP (https://api.hifrank.ai/mcp) to run ping, then call create_research to draft a pilot customer voice interview study we can run alongside or before renewing " + p.name + ". Keep the study in draft status so I can review the goals and topics before calling publish_research.";
+    copyText(txt, "Copied Frank MCP pilot prompt to clipboard.");
+  });
+
+  applyPreset("usertesting");
+})();
+</script>
+</body>
+</html>

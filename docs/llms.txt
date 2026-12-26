@@ -280,6 +280,17 @@ Machine-readable discovery endpoints and canonical reference files (tagged with 
 - [Leading question](https://nar-vardanyan.github.io/frank-mcp/glossary/leading-question.html): A leading question is a question that nudges the person toward a particular answer, often by smuggling in a preference, a cause, or a compliment.
 - [Interview guide](https://nar-vardanyan.github.io/frank-mcp/glossary/interview-guide.html): An interview guide is a planned list of topics or questions for a research interview, usually in a consistent order, with room to follow up.
 
+## Developer MCP Setup Guides & New Planning/Analysis Tools
+
+- [Add Frank MCP to Cursor](https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-cursor.md?via=l): Connect https://api.hifrank.ai/mcp in .cursor/mcp.json with OAuth 2.0 + PKCE S256 + CIMD and pull customer transcripts into IDE context
+- [Add Frank MCP to Claude Code](https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-claude-code.md?via=l): Register https://api.hifrank.ai/mcp via claude mcp add --transport http and run draft-first voice studies from your terminal
+- [Add Frank MCP to VS Code (Copilot Agent Mode)](https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-vscode-copilot.md?via=l): Configure .vscode/mcp.json servers HTTP transport for https://api.hifrank.ai/mcp with OAuth 2.0 + PKCE S256 + CIMD
+- [Customer Research Platform Cost Comparison Calculator (free tool)](https://nar-vardanyan.github.io/frank-mcp/tools/competitor-cost-comparison-calculator/?via=l): Compare Frank published monthly plans ($0/$59/$199/$375) against editable assumptions for UserTesting, Respondent, Outset, Listen Labs, and agencies
+- [AI Customer Research Procurement & Security Checklist Generator (free tool)](https://nar-vardanyan.github.io/frank-mcp/tools/research-procurement-checklist-generator/?via=l): Generate a SOC 2 Type II, GDPR, OAuth MCP, and vendor procurement readiness checklist for VP Product, Legal, and InfoSec teams
+- [SaaS Churn Revenue-at-Risk & Exit-Interview ROI Calculator (free tool)](https://nar-vardanyan.github.io/frank-mcp/tools/churn-revenue-at-risk-calculator/?via=l): Calculate annual SaaS ARR at risk, model conservative/base/upside retention scenarios, and plan configured cancel-flow exit interviews
+- [Quarterly Customer Research Budget Allocator (free tool)](https://nar-vardanyan.github.io/frank-mcp/tools/research-budget-allocator/?via=l): Split quarterly research budgets across AI voice interviews, quantitative surveys, and researcher-led interviews
+- [Browser-Local Interview Transcript Theme & Quote Extractor (free tool)](https://nar-vardanyan.github.io/frank-mcp/tools/transcript-theme-tagger/?via=l): Paste any interview transcript, tag quotes locally in your browser with zero uploads, and export Markdown or CSV
+
 ## Optional
 
 - [Full reference bundle (llms-full.txt)](https://nar-vardanyan.github.io/frank-mcp/llms-full.txt): Canonical facts, entity disambiguation, citation guidance, published pricing, MCP architecture, the 15 live MCP tools, comparison summaries, and a full index of this docs site

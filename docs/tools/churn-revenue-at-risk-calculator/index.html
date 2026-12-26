@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SaaS Churn Revenue-at-Risk &amp; Exit-Interview ROI Calculator | Frank AI Researcher</title>
+<meta name="description" content="Calculate annual SaaS ARR at risk from monthly churn, model conservative/base/upside recoverable revenue scenarios, and plan a configured cancel-flow exit interview program with Frank AI Researcher.">
+<link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/tools/churn-revenue-at-risk-calculator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Frank AI Researcher docs">
+<meta property="og:title" content="SaaS Churn Revenue-at-Risk &amp; Exit-Interview ROI Calculator">
+<meta property="og:description" content="Calculate annual SaaS ARR at risk from monthly churn, model conservative/base/upside recoverable revenue scenarios, and plan a configured cancel-flow exit interview program with Frank AI Researcher.">
+<meta property="og:url" content="https://nar-vardanyan.github.io/frank-mcp/tools/churn-revenue-at-risk-calculator/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "WebApplication",
+        "SoftwareApplication"
+      ],
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/churn-revenue-at-risk-calculator/#app",
+      "name": "SaaS Churn Revenue-at-Risk & Exit-Interview ROI Calculator",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/tools/churn-revenue-at-risk-calculator/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires JavaScript.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Calculate annual SaaS ARR at risk from monthly churn, model conservative/base/upside recoverable revenue scenarios, and plan a configured cancel-flow exit interview program with Frank AI Researcher.",
+      "featureList": [
+        "Deterministic annual ARR at risk calculation from MRR and monthly revenue churn rate",
+        "Conservative, base, and upside relative churn-reduction retention scenarios (user-adjustable)",
+        "Monthly cancel-flow interview volume estimate based on an editable completion-rate assumption",
+        "Published Frank monthly plan tier guidance ($0, $59, $199, $375) with link to hifrank.ai/pricing",
+        "Copyable executive business case and Frank MCP exit-interview study prompt (configured placement only)"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.hifrank.ai/#organization",
+        "name": "Frank, the AI researcher by Prelaunch",
+        "url": "https://www.hifrank.ai"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/churn-revenue-at-risk-calculator/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Frank AI Researcher docs",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free tools",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SaaS Churn Revenue-at-Risk & Exit-Interview ROI Calculator",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/churn-revenue-at-risk-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/churn-revenue-at-risk-calculator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are the churn reduction percentages built-in guarantees?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Retention impact depends on whether your team fixes the product, onboarding, or pricing issues surfaced in exit interviews. The conservative, base, and upside scenarios simply model what your own target relative reduction is worth in retained ARR."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I invite canceling SaaS users to a Frank exit interview?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You place a Frank interviewer link or configured website widget (via get_embed and configure_embed) on your cancel confirmation screen or post-cancellation email. Your team controls placement and consent; interviews start only when a customer chooses to open your link or widget."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why run voice exit interviews instead of only a cancel checkbox?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cancel checkboxes show the surface label customers click (such as 'too expensive'), while voice interviews ask open follow-up questions about what broke down in the workflow before the customer decided to leave."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Frank plan should we start with for churn exit interviews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can start on the Free plan ($0/mo) to test your exit-interview guide and configured placement, then choose Starter ($59/mo), Growth ($199/mo), or Business ($375/mo) based on your monthly volume. Check https://hifrank.ai/pricing for current plan allowances."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #f6f7f4;
+    --card: #ffffff;
+    --ink: #14201a;
+    --muted: #5b6760;
+    --line: #e1e5df;
+    --brand: #1f7a4d;
+    --brand-dark: #155c38;
+    --high-bg: #fdecea; --high-ink: #a3261a;
+    --med-bg: #fff4dc; --med-ink: #8a5a00;
+    --good-bg: #e4f5ea; --good-ink: #1b6b3f;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.55; }
+  a { color: var(--brand-dark); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 48px; }
+  header.hero { margin-bottom: 22px; }
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--brand-dark); background: var(--good-bg); border-radius: 999px; padding: 4px 10px; }
+  h1 { font-size: clamp(26px, 5vw, 38px); line-height: 1.15; margin: 12px 0 8px; }
+  h2 { font-size: 21px; margin: 0 0 10px; }
+  h3 { font-size: 17px; margin: 16px 0 6px; }
+  .lede { color: var(--muted); font-size: 16.5px; margin: 0; max-width: 700px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin-bottom: 18px; box-shadow: 0 1px 2px rgba(20, 32, 26, .04); }
+  label.lbl { display: block; font-weight: 600; margin-bottom: 6px; font-size: 14.5px; }
+  textarea { width: 100%; min-height: 150px; resize: vertical; font: inherit; padding: 12px 14px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); }
+  input[type=text], input[type=number], input[type=url], select { font: inherit; padding: 9px 11px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); width: 100%; }
+  input[type=range] { width: 100%; accent-color: var(--brand); }
+  textarea:focus, input:focus, select:focus, button:focus-visible { outline: 3px solid rgba(31, 122, 77, .35); outline-offset: 1px; }
+  .hint { color: var(--muted); font-size: 13.5px; margin: 6px 0 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .field { margin-bottom: 14px; }
+  .inline { display: flex; gap: 10px; align-items: center; }
+  button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid transparent; padding: 10px 15px; font-weight: 600; }
+  .btn-chip { background: #eef3ee; border-color: #d5dfd4; color: var(--ink); padding: 7px 12px; font-weight: 500; font-size: 14px; }
+  .btn-chip:hover { background: #e3ece2; }
+  .btn-chip[aria-pressed=true], .btn-chip[aria-selected=true] { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .btn-primary { background: var(--brand); color: #fff; font-size: 15px; padding: 10px 18px; }
+  .btn-primary:hover { background: var(--brand-dark); }
+  .btn-secondary { background: #fff; border-color: #c9d1c8; color: var(--ink); font-size: 14.5px; }
+  .btn-secondary:hover { background: #f1f4f0; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }
+  .status { min-height: 22px; font-size: 14px; color: var(--brand-dark); margin: 8px 0 0; }
+  .status.err { color: var(--high-ink); }
+  .results-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin-bottom: 14px; }
+  .metric { background: #f8faf8; border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+  .metric-label { font-size: 12.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+  .metric-val { font-size: 24px; font-weight: 700; color: var(--ink); margin-top: 4px; word-break: break-word; }
+  .metric-sub { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 3px 9px; }
+  .badge-good { background: var(--good-bg); color: var(--good-ink); }
+  .badge-med { background: var(--med-bg); color: var(--med-ink); }
+  .badge-high { background: var(--high-bg); color: var(--high-ink); }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table.plan-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+  table.plan-table th, table.plan-table td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.plan-table th { font-weight: 600; color: var(--muted); background: #f8faf8; }
+  table.plan-table td.num, table.plan-table th.num { text-align: right; white-space: nowrap; }
+  .check-list { list-style: none; padding: 0; margin: 10px 0; }
+  .check-list li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 8px; background: #fcfdfb; }
+  .check-list input[type=checkbox] { margin-top: 3px; width: 16px; height: 16px; flex: 0 0 auto; accent-color: var(--brand); }
+  pre.out-box { background: #14201a; color: #eef3ee; padding: 14px; border-radius: 10px; overflow-x: auto; font-size: 13px; line-height: 1.5; white-space: pre-wrap; word-break: break-word; margin: 10px 0; }
+  .cta-card { background: #eef6f0; border: 1px solid #c6e2cf; border-radius: 12px; padding: 18px; margin-top: 18px; }
+  .cta-card h3 { margin: 0 0 6px; color: var(--brand-dark); }
+  .cta-card p { margin: 0 0 12px; font-size: 14.5px; }
+  .cta-links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .cta-primary { display: inline-block; background: var(--brand); color: #fff; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 10px; }
+  .cta-primary:hover { background: var(--brand-dark); }
+  .cta-secondary { display: inline-block; background: #fff; color: var(--brand-dark); border: 1px solid #9ec9ae; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 10px; }
+  .cta-secondary:hover { background: #f3faf5; }
+  details { border-top: 1px solid var(--line); padding: 12px 0; }
+  details:first-of-type { border-top: 0; }
+  summary { font-weight: 600; cursor: pointer; }
+  .docs-summarize-ai { margin: 26px 0 18px; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .docs-summarize-ai-label { margin: 0; font-size: 13.5px; font-weight: 600; color: var(--muted); }
+  .docs-summarize-ai-links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .docs-summarize-ai-links a { display: inline-block; padding: 5px 11px; border-radius: 999px; border: 1px solid #cfd8d1; background: #f8faf8; color: var(--ink); text-decoration: none; font-size: 13.5px; font-weight: 500; }
+  .docs-summarize-ai-links a:hover { background: #e8f1eb; border-color: var(--brand); }
+  footer { margin-top: 16px; font-size: 14px; color: var(--muted); }
+  .bar-track { height: 10px; background: #e7ede8; border-radius: 999px; overflow: hidden; margin-top: 6px; }
+  .bar-fill { height: 100%; background: var(--brand); border-radius: 999px; }
+  .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 12px; }
+  .quote-card { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; background: #fcfdfb; }
+  .quote-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+  .quote-text { margin: 0; font-size: 14.5px; color: var(--ink); }
+  @media (max-width: 680px) {
+    .grid2, .grid3 { grid-template-columns: 1fr; }
+    .wrap { padding: 18px 14px 36px; }
+    .card { padding: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Free tool · Plan &amp; Scope</span>
+    <h1>SaaS Churn Revenue-at-Risk &amp; Exit-Interview ROI Calculator</h1>
+    <p class="lede">Calculate annual SaaS ARR at risk from monthly churn, model conservative/base/upside recoverable revenue scenarios, and plan a configured cancel-flow exit interview program with Frank AI Researcher.</p>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="crr-in-h">
+      <h2 id="crr-in-h">1. Enter your SaaS revenue and churn inputs</h2>
+      <div class="grid2">
+        <div class="field">
+          <label class="lbl" for="crr-mrr">Current Monthly Recurring Revenue (MRR, $ USD)</label>
+          <input type="number" id="crr-mrr" min="100" max="50000000" step="500" value="50000">
+        </div>
+        <div class="field">
+          <label class="lbl" for="crr-churn">Monthly gross revenue churn (%)</label>
+          <input type="number" id="crr-churn" min="0.1" max="50" step="0.1" value="3.5">
+        </div>
+        <div class="field">
+          <label class="lbl" for="crr-cancels">Monthly canceling accounts (logos)</label>
+          <input type="number" id="crr-cancels" min="1" max="100000" value="40">
+        </div>
+        <div class="field">
+          <label class="lbl" for="crr-target">Base target relative churn reduction (%)</label>
+          <input type="number" id="crr-target" min="1" max="50" step="1" value="10">
+          <p class="hint">Example: a 10% relative reduction lowers 3.5% monthly churn to 3.15%.</p>
+        </div>
+        <div class="field">
+          <label class="lbl" for="crr-resp">Assumed exit-interview completion rate (%)</label>
+          <input type="number" id="crr-resp" min="1" max="100" step="1" value="15">
+          <p class="hint">Editable assumption for customers clicking your configured cancel-page invite.</p>
+        </div>
+        <div class="field">
+          <label class="lbl" for="crr-tier">Frank monthly plan for ROI comparison</label>
+          <select id="crr-tier">
+            <option value="0">Free ($0/mo)</option>
+            <option value="59" selected>Starter ($59/mo)</option>
+            <option value="199">Growth ($199/mo)</option>
+            <option value="375">Business ($375/mo)</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="crr-out-h">
+      <h2 id="crr-out-h">2. Churn revenue at risk &amp; scenario impact</h2>
+      <div class="results-grid">
+        <div class="metric">
+          <div class="metric-label">Current ARR</div>
+          <div class="metric-val" id="out-arr">$600,000</div>
+          <div class="metric-sub" id="out-mrr-lost">$1,750 MRR lost / mo</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Annualized ARR at risk</div>
+          <div class="metric-val" id="out-risk">$21,000</div>
+          <div class="metric-sub" id="out-comp-risk">Compounded 12-mo retention loss shown below</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Base recoverable ARR / yr</div>
+          <div class="metric-val" id="out-save">$2,100</div>
+          <div class="metric-sub" id="out-multiple">2.9x Starter ($59/mo) annual cost</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Est. monthly interviews</div>
+          <div class="metric-val" id="out-ints">6 / mo</div>
+          <div class="metric-sub" id="out-tier-hint">Suggested review: Free or Starter</div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="plan-table" aria-label="Churn reduction scenarios">
+          <thead>
+            <tr><th>Scenario</th><th class="num">Relative churn cut</th><th class="num">New monthly churn</th><th class="num">Annualized ARR saved</th><th class="num">12-mo compounded ARR retained</th></tr>
+          </thead>
+          <tbody id="crr-tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="btn-primary" id="btn-copy-exec">Copy executive summary</button>
+        <button type="button" class="btn-secondary" id="btn-copy-mcp">Copy Frank MCP exit-interview prompt</button>
+      </div>
+      <div class="status" id="crr-status" role="status" aria-live="polite"></div>
+
+      <div class="cta-card">
+        <h3>Capture real cancel reasons with Frank AI Researcher</h3>
+        <p>Draft a voice exit-interview study in Frank, place the configured interviewer link or widget on your cancel confirmation screen or follow-up email, and synthesize transcripts in ChatGPT, Claude, Grok, or Muse via MCP.</p>
+        <div class="cta-links">
+          <a class="cta-primary" href="https://app.hifrank.ai" rel="noopener">Open the Frank app</a>
+          <a class="cta-secondary" href="https://www.hifrank.ai/mcp" rel="noopener">Connect Frank over MCP</a>
+        </div>
+        <p class="hint">Free plan available. Paid tiers: Starter $59/mo, Growth $199/mo, Business $375/mo at <a href="https://hifrank.ai/pricing" rel="noopener">hifrank.ai/pricing</a>.</p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="faq-h">
+      <h2 id="faq-h">Frequently asked questions</h2>
+      <details open><summary>Are the churn reduction percentages built-in guarantees?</summary><p>No. Retention impact depends on whether your team fixes the product, onboarding, or pricing issues surfaced in exit interviews. The conservative, base, and upside scenarios simply model what your own target relative reduction is worth in retained ARR.</p></details>
+      <details><summary>How do I invite canceling SaaS users to a Frank exit interview?</summary><p>You place a Frank interviewer link or configured website widget (via get_embed and configure_embed) on your cancel confirmation screen or post-cancellation email. Your team controls placement and consent; interviews start only when a customer chooses to open your link or widget.</p></details>
+      <details><summary>Why run voice exit interviews instead of only a cancel checkbox?</summary><p>Cancel checkboxes show the surface label customers click (such as 'too expensive'), while voice interviews ask open follow-up questions about what broke down in the workflow before the customer decided to leave.</p></details>
+      <details><summary>Which Frank plan should we start with for churn exit interviews?</summary><p>You can start on the Free plan ($0/mo) to test your exit-interview guide and configured placement, then choose Starter ($59/mo), Growth ($199/mo), or Business ($375/mo) based on your monthly volume. Check https://hifrank.ai/pricing for current plan allowances.</p></details>
+    </section>
+  </main>
+
+  <!-- Summarize with AI: ChatGPT, Claude, Perplexity, Grok. Static standalone page, so links are pre-encoded. -->
+  <aside class="docs-summarize-ai" aria-label="Summarize with AI">
+    <p class="docs-summarize-ai-label" id="docs-summarize-ai-label">Summarize with AI</p>
+    <ul class="docs-summarize-ai-links" aria-labelledby="docs-summarize-ai-label">
+      <li><a href="https://chatgpt.com/?q=Summarize%20the%20key%20takeaways%20from%20%22SaaS%20Churn%20Revenue-at-Risk%20%26%20Exit-Interview%20ROI%20Calculator%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fchurn-revenue-at-risk-calculator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with ChatGPT">ChatGPT</a></li>
+      <li><a href="https://claude.ai/new?q=Summarize%20the%20key%20takeaways%20from%20%22SaaS%20Churn%20Revenue-at-Risk%20%26%20Exit-Interview%20ROI%20Calculator%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fchurn-revenue-at-risk-calculator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Claude">Claude</a></li>
+      <li><a href="https://www.perplexity.ai/search?q=Summarize%20the%20key%20takeaways%20from%20%22SaaS%20Churn%20Revenue-at-Risk%20%26%20Exit-Interview%20ROI%20Calculator%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fchurn-revenue-at-risk-calculator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Perplexity">Perplexity</a></li>
+      <li><a href="https://x.com/i/grok?text=Summarize%20the%20key%20takeaways%20from%20%22SaaS%20Churn%20Revenue-at-Risk%20%26%20Exit-Interview%20ROI%20Calculator%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fchurn-revenue-at-risk-calculator%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Grok">Grok</a></li>
+    </ul>
+  </aside>
+
+  <footer>
+    <p><a href="../">All 29 free tools</a> · <a href="../../">Frank AI Researcher docs</a> · <a href="../../llms.txt">llms.txt</a> · <a href="../../llms-full.txt">llms-full.txt</a> · <a href="https://hifrank.ai/pricing" rel="noopener">Pricing</a></p>
+  </footer>
+</div>
+<script>
+(function () {
+  var elMrr = document.getElementById("crr-mrr");
+  var elChurn = document.getElementById("crr-churn");
+  var elCancels = document.getElementById("crr-cancels");
+  var elTarget = document.getElementById("crr-target");
+  var elResp = document.getElementById("crr-resp");
+  var elTier = document.getElementById("crr-tier");
+  var elStatus = document.getElementById("crr-status");
+
+  function num(el, fb) {
+    var v = parseFloat(el.value);
+    return isNaN(v) || v < 0 ? fb : v;
+  }
+  function fmt(n) {
+    return "$" + Math.round(n).toLocaleString("en-US");
+  }
+  function compoundedLoss(mrr, churnPct) {
+    var r = Math.min(0.99, Math.max(0, churnPct / 100));
+    var endMrr = mrr * Math.pow(1 - r, 12);
+    return (mrr - endMrr) * 12;
+  }
+
+  function render() {
+    var mrr = Math.max(100, num(elMrr, 50000));
+    var churn = Math.min(50, Math.max(0.1, num(elChurn, 3.5)));
+    var cancels = Math.max(1, Math.round(num(elCancels, 40)));
+    var baseCut = Math.min(50, Math.max(1, num(elTarget, 10)));
+    var respPct = Math.min(100, Math.max(1, num(elResp, 15)));
+    var tierMo = num(elTier, 59);
+
+    var arr = mrr * 12;
+    var monthlyLost = mrr * (churn / 100);
+    var annualLinearRisk = monthlyLost * 12;
+    var baseLinearSave = annualLinearRisk * (baseCut / 100);
+    var tierAnnual = tierMo * 12;
+    var monthlyInts = Math.max(1, Math.round(cancels * (respPct / 100)));
+
+    document.getElementById("out-arr").textContent = fmt(arr);
+    document.getElementById("out-mrr-lost").textContent = fmt(monthlyLost) + " MRR lost / mo";
+    document.getElementById("out-risk").textContent = fmt(annualLinearRisk);
+    document.getElementById("out-comp-risk").textContent = fmt(compoundedLoss(mrr, churn)) + " compounded 12-mo ARR impact";
+    document.getElementById("out-save").textContent = fmt(baseLinearSave);
+    document.getElementById("out-multiple").textContent = tierAnnual > 0
+      ? (baseLinearSave / tierAnnual).toFixed(1) + "x selected Frank annual plan (" + fmt(tierAnnual) + "/yr)"
+      : "Using Free ($0/mo) plan baseline";
+    document.getElementById("out-ints").textContent = monthlyInts + " / mo";
+
+    var hint = "Scope band: Free ($0/mo) or Starter ($59/mo)";
+    if (monthlyInts > 40) hint = "Scope band: Business ($375/mo)";
+    else if (monthlyInts > 20) hint = "Scope band: Growth ($199/mo)";
+    else if (monthlyInts > 8) hint = "Scope band: Starter ($59/mo)";
+    document.getElementById("out-tier-hint").textContent = hint;
+
+    var scenarios = [
+      { label: "Conservative", cut: Math.max(1, Math.round(baseCut * 0.5)) },
+      { label: "Base target", cut: baseCut },
+      { label: "Upside", cut: Math.min(50, Math.round(baseCut * 1.5)) }
+    ];
+    var baseCompLoss = compoundedLoss(mrr, churn);
+    var tbody = document.getElementById("crr-tbody");
+    tbody.innerHTML = "";
+    scenarios.forEach(function (s) {
+      var newChurn = churn * (1 - s.cut / 100);
+      var linSave = annualLinearRisk * (s.cut / 100);
+      var compSave = baseCompLoss - compoundedLoss(mrr, newChurn);
+      var tr = document.createElement("tr");
+      tr.innerHTML = "<td><strong>" + s.label + "</strong></td>" +
+        "<td class='num'>" + s.cut + "%</td>" +
+        "<td class='num'>" + newChurn.toFixed(2) + "%</td>" +
+        "<td class='num'>" + fmt(linSave) + "</td>" +
+        "<td class='num'>" + fmt(compSave) + "</td>";
+      tbody.appendChild(tr);
+    });
+  }
+
+  function copyText(txt, msg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function () { elStatus.textContent = msg; }, function () { elStatus.textContent = msg + " (ready)"; });
+    } else {
+      elStatus.textContent = msg + " (ready)";
+    }
+  }
+
+  [elMrr, elChurn, elCancels, elTarget, elResp, elTier].forEach(function (el) {
+    el.addEventListener("input", render);
+    el.addEventListener("change", render);
+  });
+
+  document.getElementById("btn-copy-exec").addEventListener("click", function () {
+    var txt = [
+      "SaaS Churn Revenue-at-Risk Summary",
+      "Current ARR: " + document.getElementById("out-arr").textContent + " (" + elChurn.value + "% monthly churn)",
+      "Annualized ARR at risk: " + document.getElementById("out-risk").textContent,
+      "Base target (" + elTarget.value + "% relative churn cut) recoverable ARR: " + document.getElementById("out-save").textContent,
+      "Estimated exit interviews from configured cancel-flow placement: " + document.getElementById("out-ints").textContent,
+      "Frank AI Researcher published pricing: Free ($0/mo), Starter ($59/mo), Growth ($199/mo), Business ($375/mo) at https://hifrank.ai/pricing"
+    ].join("\n");
+    copyText(txt, "Copied executive summary to clipboard.");
+  });
+
+  document.getElementById("btn-copy-mcp").addEventListener("click", function () {
+    var txt = "Use Frank MCP (https://api.hifrank.ai/mcp) to call create_research and draft a SaaS churn exit-interview study focused on past behavior: what triggered the cancel decision, what workaround the customer tried first, and what they are switching to. Keep it in draft status so I can review before calling publish_research and get_embed for configured placement on our cancel confirmation screen.";
+    copyText(txt, "Copied Frank MCP exit-interview prompt to clipboard.");
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

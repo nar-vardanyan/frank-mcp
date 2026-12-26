@@ -80,7 +80,7 @@ New free tools: the [Mom Test question checker](tools/mom-test-checker/) flags l
 - [B2B Discovery Script Builder (free, no login)](tools/b2b-discovery-script-builder/): combine 4 B2B buyer personas and 3 discovery stages into a 5-question past-behavior discovery script with interviewer guardrails
 - [Multilingual Research Planner (free, no login)](tools/multilingual-research-planner/): plan cross-market voice interviews across Frank's 50+ languages with live publish_research language code mapping, GDPR/recruitment checklist, and 5 universal questions
 - [Post-Purchase Feedback Interview Kit (free, no login)](tools/post-purchase-feedback-interview-kit/): configured placement snippets (order confirmation card, post-delivery email, and account order-history button) plus 5 customizable past-behavior post-purchase questions
-- [Free Customer Interview Tools hub (free, no login)](tools/): all 24 no-login Frank browser tools for customer interviews, grouped by research stage
+- [Free Customer Interview Tools hub (free, no login)](tools/): all 29 no-login Frank browser tools for customer interviews, grouped by research stage
 - [Frank MCP Config Generator (free, no login)](tools/mcp-config-generator/): pick Claude, ChatGPT, Cursor, Grok, Muse or a generic MCP client and copy the setup for the Frank MCP server at https://api.hifrank.ai/mcp, a first-study starter prompt, and a connection check
 - [Interview Sample Size Calculator (free, no login)](tools/interview-sample-size-calculator/): choose segments, research goal, saturation depth and average interview length, and get a recommended interview count, estimated voice minutes, a wave split, and Frank plan tier scope guidance
 - [15 Copy-Paste MCP Prompt Recipes](mcp-prompt-recipes.md): prompts for ChatGPT, Claude, Grok and Muse connected to the Frank MCP server, with draft, review and explicit confirmation before publishing
@@ -336,3 +336,15 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 - [Switch from Typeform to Frank AI Researcher (Migration Playbook)](./switch-from-typeform.md)
 - [Switch from dscout to Frank AI Researcher (Migration Playbook)](./switch-from-dscout.md)
 - [Frank AI Researcher Migration Pitch Guide: VP and CFO Business Case](./switch-pitch-guide.md)
+
+### Developer MCP Setup Guides (Cursor, Claude Code, VS Code)
+- [Add Frank MCP to Cursor](./add-frank-mcp-to-cursor.md): configure `.cursor/mcp.json` for `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256 + CIMD)
+- [Add Frank MCP to Claude Code](./add-frank-mcp-to-claude-code.md): register `https://api.hifrank.ai/mcp` via `claude mcp add --transport http`
+- [Add Frank MCP to VS Code (Copilot Agent Mode)](./add-frank-mcp-to-vscode-copilot.md): configure `.vscode/mcp.json` `servers` HTTP transport for `https://api.hifrank.ai/mcp`
+
+### New Planning, Procurement & Transcript Analysis Tools
+- [Customer Research Platform Cost Comparison Calculator (free, no login)](tools/competitor-cost-comparison-calculator/): compare published Frank monthly plans ($0/$59/$199/$375) against editable cost assumptions for UserTesting, Respondent, Outset, Listen Labs, and agencies
+- [AI Customer Research Procurement & Security Checklist Generator (free, no login)](tools/research-procurement-checklist-generator/): generate a tailored SOC 2 Type II, GDPR, OAuth MCP, and vendor procurement readiness checklist
+- [SaaS Churn Revenue-at-Risk & Exit-Interview ROI Calculator (free, no login)](tools/churn-revenue-at-risk-calculator/): calculate annual SaaS ARR at risk, retention scenarios, and configured cancel-flow exit interview volume
+- [Quarterly Customer Research Budget Allocator (free, no login)](tools/research-budget-allocator/): split quarterly research budgets across AI voice interviews, quantitative surveys, and researcher-led interviews
+- [Browser-Local Interview Transcript Theme & Quote Extractor (free, no login)](tools/transcript-theme-tagger/): paste a transcript, tag quotes locally in your browser with zero uploads, and export Markdown or CSV

@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browser-Local Interview Transcript Theme &amp; Quote Extractor | Frank AI Researcher</title>
+<meta name="description" content="Paste any customer interview transcript, tag quotes into customizable qualitative themes 100% locally in your browser (zero network uploads), and export clean Markdown or RFC-4180 CSV.">
+<link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/tools/transcript-theme-tagger/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Frank AI Researcher docs">
+<meta property="og:title" content="Browser-Local Interview Transcript Theme &amp; Quote Extractor">
+<meta property="og:description" content="Paste any customer interview transcript, tag quotes into customizable qualitative themes 100% locally in your browser (zero network uploads), and export clean Markdown or RFC-4180 CSV.">
+<meta property="og:url" content="https://nar-vardanyan.github.io/frank-mcp/tools/transcript-theme-tagger/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "WebApplication",
+        "SoftwareApplication"
+      ],
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/transcript-theme-tagger/#app",
+      "name": "Browser-Local Interview Transcript Theme & Quote Extractor",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/tools/transcript-theme-tagger/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires JavaScript.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Paste any customer interview transcript, tag quotes into customizable qualitative themes 100% locally in your browser (zero network uploads), and export clean Markdown or RFC-4180 CSV.",
+      "featureList": [
+        "100% client-side execution in your browser with zero network uploads",
+        "Built-in realistic B2B customer interview sample transcript for instant testing",
+        "Customizable and toggleable theme buckets with keyword matching and speaker/turn attribution",
+        "Live theme frequency summary and filterable tagged quote cards",
+        "One-click Copy Markdown, Download .md, Download RFC-4180 .csv, and Copy Frank MCP Follow-Up Prompt"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.hifrank.ai/#organization",
+        "name": "Frank, the AI researcher by Prelaunch",
+        "url": "https://www.hifrank.ai"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/transcript-theme-tagger/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Frank AI Researcher docs",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free tools",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Browser-Local Interview Transcript Theme & Quote Extractor",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/transcript-theme-tagger/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/transcript-theme-tagger/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does my pasted interview transcript leave my browser?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This tool runs 100% locally in browser JavaScript and makes zero network requests. Nothing is uploaded, logged, or sent to any external server."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What transcript formats work best?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Paste line-by-line or speaker-prefixed transcripts (for example, 'Customer: ...' or 'Alex (VP Product): ...'). The extractor splits turns automatically, skips interviewer-only lines if you toggle that option, and tags every matching customer quote."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I edit the theme buckets and keywords?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can toggle built-in themes on or off and add your own custom theme name and comma-separated keywords directly in the tool."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does this pair with Frank AI Researcher?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frank, the AI researcher by Prelaunch, runs voice interviews, with optional participant video, in 50+ languages and returns full transcripts. You can pull transcripts via list_interviews and get_interview in ChatGPT, Claude, Grok, or Muse, or paste them here for quick local CSV/Markdown coding."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #f6f7f4;
+    --card: #ffffff;
+    --ink: #14201a;
+    --muted: #5b6760;
+    --line: #e1e5df;
+    --brand: #1f7a4d;
+    --brand-dark: #155c38;
+    --high-bg: #fdecea; --high-ink: #a3261a;
+    --med-bg: #fff4dc; --med-ink: #8a5a00;
+    --good-bg: #e4f5ea; --good-ink: #1b6b3f;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.55; }
+  a { color: var(--brand-dark); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 48px; }
+  header.hero { margin-bottom: 22px; }
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--brand-dark); background: var(--good-bg); border-radius: 999px; padding: 4px 10px; }
+  h1 { font-size: clamp(26px, 5vw, 38px); line-height: 1.15; margin: 12px 0 8px; }
+  h2 { font-size: 21px; margin: 0 0 10px; }
+  h3 { font-size: 17px; margin: 16px 0 6px; }
+  .lede { color: var(--muted); font-size: 16.5px; margin: 0; max-width: 700px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin-bottom: 18px; box-shadow: 0 1px 2px rgba(20, 32, 26, .04); }
+  label.lbl { display: block; font-weight: 600; margin-bottom: 6px; font-size: 14.5px; }
+  textarea { width: 100%; min-height: 150px; resize: vertical; font: inherit; padding: 12px 14px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); }
+  input[type=text], input[type=number], input[type=url], select { font: inherit; padding: 9px 11px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); width: 100%; }
+  input[type=range] { width: 100%; accent-color: var(--brand); }
+  textarea:focus, input:focus, select:focus, button:focus-visible { outline: 3px solid rgba(31, 122, 77, .35); outline-offset: 1px; }
+  .hint { color: var(--muted); font-size: 13.5px; margin: 6px 0 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .field { margin-bottom: 14px; }
+  .inline { display: flex; gap: 10px; align-items: center; }
+  button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid transparent; padding: 10px 15px; font-weight: 600; }
+  .btn-chip { background: #eef3ee; border-color: #d5dfd4; color: var(--ink); padding: 7px 12px; font-weight: 500; font-size: 14px; }
+  .btn-chip:hover { background: #e3ece2; }
+  .btn-chip[aria-pressed=true], .btn-chip[aria-selected=true] { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .btn-primary { background: var(--brand); color: #fff; font-size: 15px; padding: 10px 18px; }
+  .btn-primary:hover { background: var(--brand-dark); }
+  .btn-secondary { background: #fff; border-color: #c9d1c8; color: var(--ink); font-size: 14.5px; }
+  .btn-secondary:hover { background: #f1f4f0; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }
+  .status { min-height: 22px; font-size: 14px; color: var(--brand-dark); margin: 8px 0 0; }
+  .status.err { color: var(--high-ink); }
+  .results-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin-bottom: 14px; }
+  .metric { background: #f8faf8; border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+  .metric-label { font-size: 12.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+  .metric-val { font-size: 24px; font-weight: 700; color: var(--ink); margin-top: 4px; word-break: break-word; }
+  .metric-sub { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 3px 9px; }
+  .badge-good { background: var(--good-bg); color: var(--good-ink); }
+  .badge-med { background: var(--med-bg); color: var(--med-ink); }
+  .badge-high { background: var(--high-bg); color: var(--high-ink); }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table.plan-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+  table.plan-table th, table.plan-table td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.plan-table th { font-weight: 600; color: var(--muted); background: #f8faf8; }
+  table.plan-table td.num, table.plan-table th.num { text-align: right; white-space: nowrap; }
+  .check-list { list-style: none; padding: 0; margin: 10px 0; }
+  .check-list li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 8px; background: #fcfdfb; }
+  .check-list input[type=checkbox] { margin-top: 3px; width: 16px; height: 16px; flex: 0 0 auto; accent-color: var(--brand); }
+  pre.out-box { background: #14201a; color: #eef3ee; padding: 14px; border-radius: 10px; overflow-x: auto; font-size: 13px; line-height: 1.5; white-space: pre-wrap; word-break: break-word; margin: 10px 0; }
+  .cta-card { background: #eef6f0; border: 1px solid #c6e2cf; border-radius: 12px; padding: 18px; margin-top: 18px; }
+  .cta-card h3 { margin: 0 0 6px; color: var(--brand-dark); }
+  .cta-card p { margin: 0 0 12px; font-size: 14.5px; }
+  .cta-links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .cta-primary { display: inline-block; background: var(--brand); color: #fff; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 10px; }
+  .cta-primary:hover { background: var(--brand-dark); }
+  .cta-secondary { display: inline-block; background: #fff; color: var(--brand-dark); border: 1px solid #9ec9ae; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 10px; }
+  .cta-secondary:hover { background: #f3faf5; }
+  details { border-top: 1px solid var(--line); padding: 12px 0; }
+  details:first-of-type { border-top: 0; }
+  summary { font-weight: 600; cursor: pointer; }
+  .docs-summarize-ai { margin: 26px 0 18px; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .docs-summarize-ai-label { margin: 0; font-size: 13.5px; font-weight: 600; color: var(--muted); }
+  .docs-summarize-ai-links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .docs-summarize-ai-links a { display: inline-block; padding: 5px 11px; border-radius: 999px; border: 1px solid #cfd8d1; background: #f8faf8; color: var(--ink); text-decoration: none; font-size: 13.5px; font-weight: 500; }
+  .docs-summarize-ai-links a:hover { background: #e8f1eb; border-color: var(--brand); }
+  footer { margin-top: 16px; font-size: 14px; color: var(--muted); }
+  .bar-track { height: 10px; background: #e7ede8; border-radius: 999px; overflow: hidden; margin-top: 6px; }
+  .bar-fill { height: 100%; background: var(--brand); border-radius: 999px; }
+  .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 12px; }
+  .quote-card { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; background: #fcfdfb; }
+  .quote-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+  .quote-text { margin: 0; font-size: 14.5px; color: var(--ink); }
+  @media (max-width: 680px) {
+    .grid2, .grid3 { grid-template-columns: 1fr; }
+    .wrap { padding: 18px 14px 36px; }
+    .card { padding: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Free tool · Analyze &amp; Score</span>
+    <h1>Browser-Local Interview Transcript Theme &amp; Quote Extractor</h1>
+    <p class="lede">Paste any customer interview transcript, tag quotes into customizable qualitative themes 100% locally in your browser (zero network uploads), and export clean Markdown or RFC-4180 CSV.</p>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="ttt-in-h">
+      <h2 id="ttt-in-h">1. Paste your transcript (stays 100% in your browser)</h2>
+      <p class="hint" style="margin-top:0;margin-bottom:10px;"><strong>Privacy note:</strong> All theme matching, quote extraction, and Markdown/CSV exports run locally in your browser with zero network requests.</p>
+      <div class="actions" style="margin-top:0;margin-bottom:12px;">
+        <button type="button" class="btn-secondary" id="btn-load-sample">Load realistic sample transcript</button>
+        <button type="button" class="btn-secondary" id="btn-clear-tx">Clear transcript</button>
+      </div>
+      <div class="field">
+        <label class="lbl" for="tx-input">Interview transcript (one turn per line, e.g. "Speaker: quote")</label>
+        <textarea id="tx-input" placeholder="Paste customer interview transcript lines here..."></textarea>
+      </div>
+      <div class="field">
+        <label style="display:inline-flex;gap:8px;align-items:center;font-weight:500;cursor:pointer;">
+          <input type="checkbox" id="chk-skip-interviewer" checked style="width:16px;height:16px;accent-color:var(--brand);">
+          Skip lines spoken by "Interviewer", "Frank", or "Moderator"
+        </label>
+      </div>
+
+      <h3>Theme buckets (click to toggle)</h3>
+      <div class="pill-row" id="theme-pills"></div>
+
+      <div class="grid2" style="margin-top:10px;">
+        <div class="field">
+          <label class="lbl" for="custom-theme-name">Add custom theme name (optional)</label>
+          <input type="text" id="custom-theme-name" placeholder="e.g. Security & Compliance">
+        </div>
+        <div class="field">
+          <label class="lbl" for="custom-theme-kw">Keywords (comma-separated)</label>
+          <div class="inline">
+            <input type="text" id="custom-theme-kw" placeholder="e.g. soc 2, gdpr, legal, infosec, privacy">
+            <button type="button" class="btn-secondary" id="btn-add-theme" style="white-space:nowrap;">Add theme</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="ttt-out-h">
+      <h2 id="ttt-out-h">2. Extracted themes &amp; tagged quotes</h2>
+      <div class="results-grid">
+        <div class="metric">
+          <div class="metric-label">Participant turns</div>
+          <div class="metric-val" id="m-turns">0</div>
+          <div class="metric-sub">Parsed lines</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Tagged quotes</div>
+          <div class="metric-val" id="m-quotes">0</div>
+          <div class="metric-sub">Matched to active themes</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Active themes hit</div>
+          <div class="metric-val" id="m-themes-hit">0</div>
+          <div class="metric-sub">Out of active buckets</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Top theme</div>
+          <div class="metric-val" id="m-top-theme" style="font-size:18px;">None</div>
+          <div class="metric-sub" id="m-top-count">0 quotes</div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="plan-table" aria-label="Theme frequency breakdown">
+          <thead><tr><th>Theme</th><th class="num">Quotes</th><th class="num">Share of tagged</th><th>Matched keywords</th></tr></thead>
+          <tbody id="theme-tbody"></tbody>
+        </table>
+      </div>
+
+      <h3>Tagged quotes</h3>
+      <div id="quotes-list"></div>
+
+      <div class="actions">
+        <button type="button" class="btn-primary" id="btn-copy-md">Copy Markdown</button>
+        <button type="button" class="btn-secondary" id="btn-dl-md">Download .md</button>
+        <button type="button" class="btn-secondary" id="btn-dl-csv">Download .csv</button>
+        <button type="button" class="btn-secondary" id="btn-copy-mcp">Copy Frank MCP follow-up prompt</button>
+      </div>
+      <div class="status" id="ttt-status" role="status" aria-live="polite"></div>
+
+      <div class="cta-card">
+        <h3>Collect fresh voice transcripts with Frank AI Researcher</h3>
+        <p>Frank, the AI researcher by Prelaunch, runs voice interviews, with optional participant video, with your own customers in 50+ languages and exposes transcripts directly through MCP (list_interviews, get_interview).</p>
+        <div class="cta-links">
+          <a class="cta-primary" href="https://app.hifrank.ai" rel="noopener">Open the Frank app</a>
+          <a class="cta-secondary" href="https://www.hifrank.ai/mcp" rel="noopener">Connect Frank over MCP</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="faq-h">
+      <h2 id="faq-h">Frequently asked questions</h2>
+      <details open><summary>Does my pasted interview transcript leave my browser?</summary><p>No. This tool runs 100% locally in browser JavaScript and makes zero network requests. Nothing is uploaded, logged, or sent to any external server.</p></details>
+      <details><summary>What transcript formats work best?</summary><p>Paste line-by-line or speaker-prefixed transcripts (for example, 'Customer: ...' or 'Alex (VP Product): ...'). The extractor splits turns automatically, skips interviewer-only lines if you toggle that option, and tags every matching customer quote.</p></details>
+      <details><summary>Can I edit the theme buckets and keywords?</summary><p>Yes. You can toggle built-in themes on or off and add your own custom theme name and comma-separated keywords directly in the tool.</p></details>
+      <details><summary>How does this pair with Frank AI Researcher?</summary><p>Frank, the AI researcher by Prelaunch, runs voice interviews, with optional participant video, in 50+ languages and returns full transcripts. You can pull transcripts via list_interviews and get_interview in ChatGPT, Claude, Grok, or Muse, or paste them here for quick local CSV/Markdown coding.</p></details>
+    </section>
+  </main>
+
+  <!-- Summarize with AI: ChatGPT, Claude, Perplexity, Grok. Static standalone page, so links are pre-encoded. -->
+  <aside class="docs-summarize-ai" aria-label="Summarize with AI">
+    <p class="docs-summarize-ai-label" id="docs-summarize-ai-label">Summarize with AI</p>
+    <ul class="docs-summarize-ai-links" aria-labelledby="docs-summarize-ai-label">
+      <li><a href="https://chatgpt.com/?q=Summarize%20the%20key%20takeaways%20from%20%22Browser-Local%20Interview%20Transcript%20Theme%20%26%20Quote%20Extractor%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Ftranscript-theme-tagger%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with ChatGPT">ChatGPT</a></li>
+      <li><a href="https://claude.ai/new?q=Summarize%20the%20key%20takeaways%20from%20%22Browser-Local%20Interview%20Transcript%20Theme%20%26%20Quote%20Extractor%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Ftranscript-theme-tagger%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Claude">Claude</a></li>
+      <li><a href="https://www.perplexity.ai/search?q=Summarize%20the%20key%20takeaways%20from%20%22Browser-Local%20Interview%20Transcript%20Theme%20%26%20Quote%20Extractor%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Ftranscript-theme-tagger%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Perplexity">Perplexity</a></li>
+      <li><a href="https://x.com/i/grok?text=Summarize%20the%20key%20takeaways%20from%20%22Browser-Local%20Interview%20Transcript%20Theme%20%26%20Quote%20Extractor%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Ftranscript-theme-tagger%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Grok">Grok</a></li>
+    </ul>
+  </aside>
+
+  <footer>
+    <p><a href="../">All 29 free tools</a> · <a href="../../">Frank AI Researcher docs</a> · <a href="../../llms.txt">llms.txt</a> · <a href="../../llms-full.txt">llms-full.txt</a> · <a href="https://hifrank.ai/pricing" rel="noopener">Pricing</a></p>
+  </footer>
+</div>
+<script>
+(function () {
+  var SAMPLE_TX = [
+    "Interviewer: Walk me through the last time your team tried to collect feedback before a launch.",
+    "Maya (PM): Last month we tried sending a 12-question survey, and the responses were too vague to tell us why users dropped off during onboarding.",
+    "Interviewer: What happened when you tried scheduling live calls instead?",
+    "Maya (PM): Our calendar filled up fast. Coordinating time zones across Germany and the US took two weeks, and our engineer ended up building a spreadsheet workaround to track notes.",
+    "Interviewer: How did pricing or budget come up when you evaluated research tools?",
+    "Maya (PM): Two enterprise vendors asked for annual contracts above our quarterly budget, and legal flagged that we needed clear GDPR and SOC 2 documentation before signing.",
+    "Interviewer: What triggered you to look for a different workflow this quarter?",
+    "Maya (PM): We saw trial churn spike after step two of setup. We needed real customer quotes fast, without making customers wait for a scheduled Zoom call, and we needed a clean CSV export for our product roadmap review."
+  ].join("\n");
+
+  var themes = [
+    { id: "pricing", name: "Pricing & Budget", active: true, keywords: ["price", "pricing", "budget", "cost", "contract", "expensive", "plan", "quote", "roi"] },
+    { id: "onboarding", name: "Onboarding Friction", active: true, keywords: ["onboarding", "setup", "step two", "dropped off", "confusing", "first time", "activation"] },
+    { id: "workaround", name: "Workflow Workaround", active: true, keywords: ["spreadsheet", "workaround", "manual", "calendar", "time zones", "coordinating", "notes", "survey"] },
+    { id: "switching", name: "Switching Trigger", active: true, keywords: ["churn", "switch", "switched", "cancel", "spike", "replaced", "different workflow", "left"] },
+    { id: "feature", name: "Feature & Export Gap", active: true, keywords: ["export", "csv", "integration", "missing", "roadmap", "api", "mcp", "sync"] },
+    { id: "trust", name: "Trust & Compliance", active: true, keywords: ["gdpr", "soc 2", "legal", "security", "privacy", "compliance", "infosec"] }
+  ];
+
+  var elTx = document.getElementById("tx-input");
+  var elSkip = document.getElementById("chk-skip-interviewer");
+  var elPills = document.getElementById("theme-pills");
+  var elStatus = document.getElementById("ttt-status");
+  var lastResults = { turns: 0, quotes: [], summary: [] };
+
+  function parseTurns(raw) {
+    var lines = raw.split(/\r?\n/).map(function (l) { return l.trim(); }).filter(Boolean);
+    var skipInt = elSkip.checked;
+    var out = [];
+    lines.forEach(function (line, idx) {
+      var speaker = "Participant";
+      var text = line;
+      var m = line.match(/^([^:]{1,45}):\s*(.+)$/);
+      if (m) {
+        speaker = m[1].trim();
+        text = m[2].trim();
+      }
+      if (skipInt && /^(interviewer|frank|moderator|researcher|host)\b/i.test(speaker)) {
+        return;
+      }
+      out.push({ turn: idx + 1, speaker: speaker, text: text });
+    });
+    return out;
+  }
+
+  function renderPills() {
+    elPills.innerHTML = "";
+    themes.forEach(function (th) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "btn-chip";
+      btn.setAttribute("aria-pressed", th.active ? "true" : "false");
+      btn.textContent = th.name;
+      btn.addEventListener("click", function () {
+        th.active = !th.active;
+        renderPills();
+        analyze();
+      });
+      elPills.appendChild(btn);
+    });
+  }
+
+  function analyze() {
+    var turns = parseTurns(elTx.value);
+    var activeThemes = themes.filter(function (t) { return t.active; });
+    var quotes = [];
+    var counts = {};
+    var kwHits = {};
+    activeThemes.forEach(function (t) { counts[t.name] = 0; kwHits[t.name] = {}; });
+
+    turns.forEach(function (t) {
+      var low = t.text.toLowerCase();
+      var matchedThemes = [];
+      var matchedKw = [];
+      activeThemes.forEach(function (th) {
+        var hits = th.keywords.filter(function (k) { return k && low.indexOf(k.toLowerCase()) !== -1; });
+        if (hits.length) {
+          matchedThemes.push(th.name);
+          counts[th.name] += 1;
+          hits.forEach(function (h) {
+            kwHits[th.name][h] = true;
+            if (matchedKw.indexOf(h) === -1) matchedKw.push(h);
+          });
+        }
+      });
+      if (matchedThemes.length) {
+        quotes.push({ turn: t.turn, speaker: t.speaker, text: t.text, themes: matchedThemes, keywords: matchedKw });
+      }
+    });
+
+    var summary = activeThemes.map(function (th) {
+      return { name: th.name, count: counts[th.name], keywords: Object.keys(kwHits[th.name]) };
+    }).sort(function (a, b) { return b.count - a.count; });
+
+    lastResults = { turns: turns.length, quotes: quotes, summary: summary };
+
+    var themesHit = summary.filter(function (s) { return s.count > 0; }).length;
+    var top = summary[0] && summary[0].count > 0 ? summary[0] : null;
+    document.getElementById("m-turns").textContent = String(turns.length);
+    document.getElementById("m-quotes").textContent = String(quotes.length);
+    document.getElementById("m-themes-hit").textContent = String(themesHit);
+    document.getElementById("m-top-theme").textContent = top ? top.name : "None";
+    document.getElementById("m-top-count").textContent = top ? top.count + " quote(s)" : "0 quotes";
+
+    var tbody = document.getElementById("theme-tbody");
+    tbody.innerHTML = "";
+    summary.forEach(function (s) {
+      var share = quotes.length ? Math.round((s.count / quotes.length) * 100) + "%" : "0%";
+      var tr = document.createElement("tr");
+      var td1 = document.createElement("td"); td1.innerHTML = "<strong></strong>"; td1.firstChild.textContent = s.name;
+      var td2 = document.createElement("td"); td2.className = "num"; td2.textContent = String(s.count);
+      var td3 = document.createElement("td"); td3.className = "num"; td3.textContent = share;
+      var td4 = document.createElement("td"); td4.textContent = s.keywords.length ? s.keywords.join(", ") : "No matches yet";
+      tr.appendChild(td1); tr.appendChild(td2); tr.appendChild(td3); tr.appendChild(td4);
+      tbody.appendChild(tr);
+    });
+
+    var qList = document.getElementById("quotes-list");
+    qList.innerHTML = "";
+    if (!quotes.length) {
+      var p = document.createElement("p");
+      p.className = "hint";
+      p.textContent = "No tagged quotes yet. Paste a transcript or click 'Load realistic sample transcript' above.";
+      qList.appendChild(p);
+    } else {
+      quotes.forEach(function (q) {
+        var card = document.createElement("div");
+        card.className = "quote-card";
+        var meta = document.createElement("div");
+        meta.className = "quote-meta";
+        var sp = document.createElement("strong");
+        sp.textContent = "Turn " + q.turn + " · " + q.speaker;
+        meta.appendChild(sp);
+        q.themes.forEach(function (tn) {
+          var b = document.createElement("span");
+          b.className = "badge badge-good";
+          b.textContent = tn;
+          meta.appendChild(b);
+        });
+        var qt = document.createElement("p");
+        qt.className = "quote-text";
+        qt.textContent = q.text;
+        card.appendChild(meta);
+        card.appendChild(qt);
+        qList.appendChild(card);
+      });
+    }
+  }
+
+  function buildMarkdown() {
+    var lines = [
+      "# Transcript Theme & Quote Extraction",
+      "",
+      "- Participant turns analyzed: " + lastResults.turns,
+      "- Tagged quotes: " + lastResults.quotes.length,
+      "",
+      "## Theme Summary",
+      "",
+      "| Theme | Quotes | Matched Keywords |",
+      "| --- | ---: | --- |"
+    ];
+    lastResults.summary.forEach(function (s) {
+      lines.push("| " + s.name + " | " + s.count + " | " + (s.keywords.join(", ") || "None") + " |");
+    });
+    lines.push("", "## Tagged Quotes", "");
+    lastResults.quotes.forEach(function (q) {
+      lines.push("- **Turn " + q.turn + " (" + q.speaker + ")** [" + q.themes.join(", ") + "]: \"" + q.text.replace(/"/g, "'") + "\"");
+    });
+    return lines.join("\n");
+  }
+
+  function csvCell(val) {
+    var s = String(val == null ? "" : val);
+    if (/[",\r\n]/.test(s)) {
+      return '"' + s.replace(/"/g, '""') + '"';
+    }
+    return s;
+  }
+
+  function buildCsv() {
+    var rows = [["turn", "speaker", "themes", "matched_keywords", "quote"]];
+    lastResults.quotes.forEach(function (q) {
+      rows.push([q.turn, q.speaker, q.themes.join("; "), q.keywords.join("; "), q.text]);
+    });
+    return rows.map(function (r) { return r.map(csvCell).join(","); }).join("\r\n");
+  }
+
+  function triggerDownload(filename, mime, content) {
+    var blob = new Blob([content], { type: mime });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+  }
+
+  document.getElementById("btn-load-sample").addEventListener("click", function () {
+    elTx.value = SAMPLE_TX;
+    analyze();
+    elStatus.textContent = "Loaded sample transcript and extracted themes locally.";
+  });
+  document.getElementById("btn-clear-tx").addEventListener("click", function () {
+    elTx.value = "";
+    analyze();
+    elStatus.textContent = "Cleared transcript.";
+  });
+  elTx.addEventListener("input", analyze);
+  elSkip.addEventListener("change", analyze);
+
+  document.getElementById("btn-add-theme").addEventListener("click", function () {
+    var name = document.getElementById("custom-theme-name").value.trim();
+    var kwRaw = document.getElementById("custom-theme-kw").value.trim();
+    if (!name || !kwRaw) {
+      elStatus.textContent = "Enter both a custom theme name and at least one keyword.";
+      return;
+    }
+    var kws = kwRaw.split(",").map(function (k) { return k.trim(); }).filter(Boolean);
+    themes.push({ id: "custom-" + Date.now(), name: name, active: true, keywords: kws });
+    document.getElementById("custom-theme-name").value = "";
+    document.getElementById("custom-theme-kw").value = "";
+    renderPills();
+    analyze();
+    elStatus.textContent = "Added custom theme '" + name + "'.";
+  });
+
+  document.getElementById("btn-copy-md").addEventListener("click", function () {
+    var md = buildMarkdown();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(md).then(function () { elStatus.textContent = "Copied Markdown report to clipboard."; }, function () { elStatus.textContent = "Markdown ready."; });
+    } else {
+      elStatus.textContent = "Markdown ready.";
+    }
+  });
+  document.getElementById("btn-dl-md").addEventListener("click", function () {
+    triggerDownload("transcript-themes.md", "text/markdown;charset=utf-8", buildMarkdown());
+    elStatus.textContent = "Downloaded transcript-themes.md locally.";
+  });
+  document.getElementById("btn-dl-csv").addEventListener("click", function () {
+    triggerDownload("transcript-themes.csv", "text/csv;charset=utf-8", buildCsv());
+    elStatus.textContent = "Downloaded transcript-themes.csv locally.";
+  });
+  document.getElementById("btn-copy-mcp").addEventListener("click", function () {
+    var topThemes = lastResults.summary.filter(function (s) { return s.count > 0; }).slice(0, 3).map(function (s) { return s.name; }).join(", ") || "onboarding and pricing";
+    var txt = "Use Frank MCP (https://api.hifrank.ai/mcp) to call create_research and draft a follow-up customer voice interview study digging deeper into these themes from our latest transcript coding: " + topThemes + ". Keep the study in draft status so I can review the topics before calling publish_research.";
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function () { elStatus.textContent = "Copied Frank MCP follow-up prompt."; }, function () { elStatus.textContent = "Prompt ready."; });
+    } else {
+      elStatus.textContent = "Prompt ready.";
+    }
+  });
+
+  renderPills();
+  elTx.value = SAMPLE_TX;
+  analyze();
+})();
+</script>
+</body>
+</html>
