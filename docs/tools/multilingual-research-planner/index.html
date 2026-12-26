@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multilingual Research Planner | Frank AI Researcher</title>
+<meta name="description" content="Plan cross-market voice interviews across Frank's 50+ supported languages, map each market to live publish_research language codes, and copy a rollout plan and 5 universal questions.">
+<link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/tools/multilingual-research-planner/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Frank AI Researcher docs">
+<meta property="og:title" content="Multilingual Research Planner">
+<meta property="og:description" content="Plan cross-market voice interviews across Frank's 50+ supported languages, map each market to live publish_research language codes, and copy a rollout plan and 5 universal questions.">
+<meta property="og:url" content="https://nar-vardanyan.github.io/frank-mcp/tools/multilingual-research-planner/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "WebApplication",
+        "SoftwareApplication"
+      ],
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/multilingual-research-planner/#app",
+      "name": "Multilingual Research Planner",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/tools/multilingual-research-planner/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires JavaScript.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Plan cross-market voice interviews across Frank's 50+ supported languages, map each market to live publish_research language codes, and copy a rollout plan and 5 universal questions.",
+      "featureList": [
+        "Multi-select market and language chips across Frank's 50+ supported languages",
+        "Transparent mapping to live publish_research language schema codes (en, es, fr, de, it, pt, ja, ko, zh, multi)",
+        "User-editable sample count per market and study split mode",
+        "Published Frank monthly plan tier selector ($0, $59, $199, $375)",
+        "Recruitment, consent, and GDPR rollout checklist plus 5 universal past-behavior questions"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.hifrank.ai/#organization",
+        "name": "Frank",
+        "url": "https://www.hifrank.ai"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/multilingual-research-planner/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Frank AI Researcher docs",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Multilingual Research Planner",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/multilingual-research-planner/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/multilingual-research-planner/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many languages does Frank AI Researcher support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frank AI Researcher runs voice interviews, with optional participant video, in 50+ languages, with no interview length limit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What language codes does the live publish_research MCP tool accept?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The live publish_research tool schema accepts ten language values: en, es, fr, de, it, pt, ja, ko, zh, and multi. For any additional supported language among Frank's 50+ languages, or when combining multiple markets in one study, use multi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Frank recruit international participants for me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Participant recruitment is coming soon. Today you invite your own customers or participants in each target market using your Frank study link."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+
+  :root {
+    --bg: #f6f7f4;
+    --card: #ffffff;
+    --ink: #14201a;
+    --muted: #5b6760;
+    --line: #e1e5df;
+    --brand: #1f7a4d;
+    --brand-dark: #155c38;
+    --high-bg: #fdecea; --high-ink: #a3261a;
+    --med-bg: #fff4dc; --med-ink: #8a5a00;
+    --good-bg: #e4f5ea; --good-ink: #1b6b3f;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.55; }
+  a { color: var(--brand-dark); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 48px; }
+  header.hero { margin-bottom: 22px; }
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--brand-dark); background: var(--good-bg); border-radius: 999px; padding: 4px 10px; }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 12px 0 8px; }
+  h2 { font-size: 22px; margin: 0 0 10px; }
+  h3 { font-size: 17px; margin: 16px 0 6px; }
+  .lede { color: var(--muted); font-size: 17px; margin: 0; max-width: 680px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin-bottom: 18px; box-shadow: 0 1px 2px rgba(20, 32, 26, .04); }
+  label.lbl { display: block; font-weight: 600; margin-bottom: 6px; }
+  textarea { width: 100%; min-height: 150px; resize: vertical; font: inherit; padding: 12px 14px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); }
+  input[type=text], input[type=number], input[type=url], select { font: inherit; padding: 9px 11px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); width: 100%; }
+  input[type=range] { width: 100%; accent-color: var(--brand); }
+  textarea:focus, input:focus, select:focus, button:focus-visible { outline: 3px solid rgba(31, 122, 77, .35); outline-offset: 1px; }
+  .hint { color: var(--muted); font-size: 14px; margin: 6px 0 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .field { margin-bottom: 14px; }
+  .inline { display: flex; gap: 10px; align-items: center; }
+  .inline input[type=number] { max-width: 120px; }
+  button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid transparent; padding: 10px 16px; font-weight: 600; }
+  .btn-chip { background: #eef3ee; border-color: #d5dfd4; color: var(--ink); padding: 7px 12px; font-weight: 500; }
+  .btn-chip:hover { background: #e3ece2; }
+  .btn-chip[aria-pressed=true], .btn-chip[aria-selected=true] { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .btn-primary { background: var(--brand); color: #fff; font-size: 16px; padding: 11px 20px; }
+  .btn-primary:hover { background: var(--brand-dark); }
+  .btn-secondary { background: #fff; border-color: #c9d1c8; color: var(--ink); }
+  .btn-secondary:hover { background: #f1f4f0; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+  .status { min-height: 22px; font-size: 14px; color: var(--brand-dark); margin: 8px 0 0; }
+  .status.err { color: var(--high-ink); }
+  .results-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+  .metric { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: #fcfdfb; }
+  .metric .k { font-size: 13px; color: var(--muted); margin: 0; }
+  .metric .v { font-size: 24px; font-weight: 700; margin: 2px 0 0; }
+  .metric.frank { border-color: #9fd3b3; background: #f3faf5; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 13px; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .bars { margin-top: 14px; }
+  .bar-row { display: grid; grid-template-columns: 150px 1fr 110px; gap: 10px; align-items: center; margin: 8px 0; }
+  .bar-track { background: #eef1ec; border-radius: 8px; height: 26px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 8px; background: #8a9690; width: 0; transition: width .2s; }
+  .bar-fill.frank { background: var(--brand); }
+  .bar-val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  ol.guide { padding-left: 22px; }
+  ol.guide li { margin: 6px 0; }
+  .tpl { border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-top: 14px; }
+  .tpl-head { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: baseline; }
+  .tpl h3 { margin: 0; font-size: 19px; }
+  .pill { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 13px; font-weight: 600; background: var(--good-bg); color: var(--good-ink); }
+  pre.snippet { white-space: pre-wrap; word-break: break-word; background: #f3f5f2; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 13.5px; overflow-x: auto; }
+  code { background: #f1f3f0; border-radius: 4px; padding: 1px 5px; font-size: .92em; }
+  pre code { background: none; padding: 0; }
+  details { margin-top: 8px; }
+  summary { cursor: pointer; font-weight: 600; }
+  .note { background: #fff9ec; border-left: 4px solid #e0b04a; padding: 10px 12px; border-radius: 8px; margin: 12px 0 0; font-size: 15px; }
+  footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 18px; margin-top: 26px; }
+  footer p { margin: 6px 0; }
+  .hidden { display: none !important; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .metric.warn { border-color: #f0d08a; background: #fffaf0; }
+  .metric.high { border-color: #f1b7b0; background: #fdf4f3; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
+  .badge-good { background: var(--good-bg); color: var(--good-ink); }
+  .badge-med { background: var(--med-bg); color: var(--med-ink); }
+  .badge-high { background: var(--high-bg); color: var(--high-ink); }
+  pre.code { background: #14201a; color: #eef4ef; padding: 14px; border-radius: 10px; overflow-x: auto; font-size: 13px; line-height: 1.45; margin: 8px 0 0; white-space: pre-wrap; word-break: break-word; }
+  .q-list { margin: 8px 0 0; padding-left: 20px; }
+  .q-list li { margin: 8px 0; }
+  .dim-row { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; background: #fcfdfb; }
+  .dim-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .dim-score { font-weight: 700; color: var(--brand-dark); font-size: 15px; }
+  .dim-rubric { font-size: 13px; color: var(--muted); margin: 4px 0 8px; }
+  .gap-item { border-left: 4px solid var(--high-ink); background: #fdf8f7; padding: 10px 12px; border-radius: 8px; margin-bottom: 8px; }
+  .gap-item.med { border-left-color: var(--med-ink); background: #fffbf2; }
+  .note-box { background: #f3faf5; border: 1px solid #b9dfc6; border-radius: 10px; padding: 12px 14px; font-size: 14px; margin: 12px 0; }
+  table.plan-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14px; }
+  table.plan-table th, table.plan-table td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+  table.plan-table th { color: var(--muted); font-weight: 600; font-size: 13px; }
+  @media (max-width: 640px) {
+    .grid2 { grid-template-columns: 1fr; }
+    .bar-row { grid-template-columns: 1fr; gap: 4px; }
+    .bar-val { text-align: left; }
+  }
+  @media (max-width: 560px) {
+    .card { padding: 16px; }
+    .actions button { width: 100%; }
+  }
+</style>
+<style>
+  .docs-summarize-ai { margin: 2rem 0 0; padding: 0.9rem 1rem; border: 1px solid #eaecef; border-radius: 6px; background: #f6f8fa; }
+  .docs-summarize-ai-label { margin: 0 0 0.5rem; font-weight: 600; }
+  .docs-summarize-ai-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+  .docs-summarize-ai-links li { margin: 0; }
+  .docs-summarize-ai-links a { display: inline-block; padding: 0.35rem 0.8rem; border: 1px solid #1f883d; border-radius: 6px; background: #fff; color: #1f883d; font-weight: 600; line-height: 1.25; text-decoration: none; }
+  .docs-summarize-ai-links a:hover, .docs-summarize-ai-links a:focus { background: #eaf5ec; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Free tool · No login · Runs in your browser</span>
+    <h1>Multilingual Research Planner</h1>
+    <p class="lede">Select your target languages across Frank's 50+ supported languages, map each market to the live <code>publish_research</code> schema code, and export a structured rollout plan with 5 universal past-behavior questions.</p>
+  </header>
+  <main>
+    <section class="card" aria-labelledby="ml-setup-h">
+      <h2 id="ml-setup-h">1. Target markets &amp; study setup</h2>
+      <div class="field">
+        <label class="lbl" for="topic-input">Study topic or product</label>
+        <input id="topic-input" type="text" value="B2B invoicing" maxlength="90">
+      </div>
+      <div class="field">
+        <label class="lbl">Select target languages (Frank supports 50+ languages)</label>
+        <p class="hint" style="margin-top:0;margin-bottom:8px;">Direct <code>publish_research</code> schema codes: <code>en</code>, <code>es</code>, <code>fr</code>, <code>de</code>, <code>it</code>, <code>pt</code>, <code>ja</code>, <code>ko</code>, <code>zh</code>. Additional languages among Frank's 50+ languages map to <code>multi</code>.</p>
+        <div class="tabs" id="lang-chips" role="group" aria-label="Target languages"></div>
+      </div>
+      <div class="grid3">
+        <div class="field">
+          <label class="lbl" for="sample-input">Interviews per market</label>
+          <input id="sample-input" type="number" min="1" max="500" step="1" value="8">
+        </div>
+        <div class="field">
+          <label class="lbl" for="split-select">Study split mode</label>
+          <select id="split-select">
+            <option value="per-lang">One Frank study per language</option>
+            <option value="combined">Single combined study (language: "multi")</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="lbl" for="plan-select">Frank plan tier</label>
+          <select id="plan-select">
+            <option value="Free ($0/mo)">Free ($0/mo)</option>
+            <option value="Starter ($59/mo)" selected>Starter ($59/mo)</option>
+            <option value="Growth ($199/mo)">Growth ($199/mo)</option>
+            <option value="Business ($375/mo)">Business ($375/mo)</option>
+          </select>
+        </div>
+      </div>
+      <div class="status" id="input-status" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="card" aria-labelledby="plan-h">
+      <h2 id="plan-h">2. Rollout plan &amp; MCP language mapping</h2>
+      <div class="results-grid">
+        <div class="metric frank">
+          <p class="k">Total planned interviews</p>
+          <p class="v" id="out-total">24</p>
+          <p class="hint" id="out-markets">3 markets x 8 each</p>
+        </div>
+        <div class="metric">
+          <p class="k">Frank studies to create</p>
+          <p class="v" id="out-studies">3</p>
+          <p class="hint" id="out-split-hint">One study per language</p>
+        </div>
+        <div class="metric">
+          <p class="k">Selected plan tier</p>
+          <p class="v" id="out-plan" style="font-size:19px;">Starter ($59/mo)</p>
+          <p class="hint">Published monthly rate</p>
+        </div>
+      </div>
+
+      <div style="overflow-x:auto;"><table class="plan-table" aria-label="Market study plan">
+        <thead>
+          <tr><th>Market / Language</th><th>Target sample</th><th><code>publish_research</code> code</th><th>Notes</th></tr>
+        </thead>
+        <tbody id="plan-tbody"></tbody>
+      </table></div>
+
+      <div class="note-box">
+        <strong>Recruitment &amp; privacy checklist:</strong>
+        <ul style="margin:6px 0 0;padding-left:18px;">
+          <li><strong>Bring your own participants:</strong> Frank's managed participant recruitment is coming soon, so invite your own customers or waitlist users in each target market.</li>
+          <li><strong>Security &amp; GDPR:</strong> Frank is SOC 2 Type II and GDPR compliant. Include local-language recording consent and note that participant video is optional (voice interview by default, no interview length limit).</li>
+          <li><strong>MCP language parameter:</strong> Live <code>publish_research</code> accepts <code>zh</code>, <code>en</code>, <code>fr</code>, <code>de</code>, <code>it</code>, <code>ja</code>, <code>ko</code>, <code>pt</code>, <code>es</code>, or <code>multi</code>.</li>
+        </ul>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="btn-primary" id="copy-plan-btn">Copy Rollout Plan</button>
+        <button type="button" class="btn-secondary" id="reset-btn">Reset Defaults</button>
+      </div>
+      <div class="status" id="plan-status" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="card" aria-labelledby="mq-h">
+      <h2 id="mq-h">3. 5 universal past-behavior cross-market questions</h2>
+      <p class="hint" style="margin-top:0;">Written in plain, idiomatic-free English so each question translates cleanly across markets.</p>
+      <ol class="q-list" id="q-list"></ol>
+      <div class="actions">
+        <button type="button" class="btn-primary" id="copy-guide-btn">Copy 5-Question Guide</button>
+        <button type="button" class="btn-secondary" id="copy-mcp-btn">Copy ChatGPT / Claude + Frank MCP Prompt</button>
+      </div>
+      <div class="status" id="guide-status" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+  <!-- Summarize with AI: ChatGPT, Claude, Perplexity, Grok. Static standalone page, so links are pre-encoded. -->
+  <aside class="docs-summarize-ai" aria-label="Summarize with AI">
+    <p class="docs-summarize-ai-label" id="docs-summarize-ai-label">Summarize with AI</p>
+    <ul class="docs-summarize-ai-links" aria-labelledby="docs-summarize-ai-label">
+      <li><a href="https://chatgpt.com/?q=Summarize%20the%20key%20takeaways%20from%20%22Multilingual%20Research%20Planner%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fmultilingual-research-planner%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with ChatGPT">ChatGPT</a></li>
+      <li><a href="https://claude.ai/new?q=Summarize%20the%20key%20takeaways%20from%20%22Multilingual%20Research%20Planner%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fmultilingual-research-planner%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Claude">Claude</a></li>
+      <li><a href="https://www.perplexity.ai/search?q=Summarize%20the%20key%20takeaways%20from%20%22Multilingual%20Research%20Planner%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fmultilingual-research-planner%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Perplexity">Perplexity</a></li>
+      <li><a href="https://x.com/i/grok?text=Summarize%20the%20key%20takeaways%20from%20%22Multilingual%20Research%20Planner%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fmultilingual-research-planner%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Grok">Grok</a></li>
+    </ul>
+  </aside>
+
+  <footer>
+    <p><b>Turn the guide into real interviews.</b> <a href="https://hifrank.ai" rel="noopener">Frank, the AI researcher by Prelaunch</a> runs voice interviews, with optional participant video, in 50+ languages, with no interview length limit. Free plan available. SOC 2 Type II and GDPR. Works with ChatGPT, Claude, Grok and Muse.</p>
+    <p>Participant recruitment is coming soon (today you bring your own customers or participants). Connect the Frank MCP server at <code>https://api.hifrank.ai/mcp</code>. Plans: Free $0/mo, Starter $59/mo, Growth $199/mo, Business $375/mo. See <a href="https://hifrank.ai/pricing" rel="noopener">pricing</a>.</p>
+    <p>Related free tools: <a href="../b2b-discovery-script-builder/">B2B Discovery Script Builder</a>, <a href="../post-purchase-feedback-interview-kit/">Post-Purchase Feedback Interview Kit</a>, <a href="../ai-vs-human-interview-roi-calculator/">AI vs Human Interview ROI Calculator</a>, and <a href="../../mcp-prompt-recipes.html">15 MCP Prompt Recipes</a>.</p>
+  </footer>
+</div>
+
+<script>
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyText(text, label, statusEl) {
+    function done(ok) {
+      statusEl.textContent = ok ? label + " copied to your clipboard." : "Copy failed. Select the text and copy it by hand.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallbackCopy(text)); });
+    } else {
+      done(fallbackCopy(text));
+    }
+  }
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
+  var LANGS = [
+    { id: "en", label: "English", mcp: "en", note: "Direct schema code" },
+    { id: "es", label: "Spanish", mcp: "es", note: "Direct schema code" },
+    { id: "fr", label: "French", mcp: "fr", note: "Direct schema code" },
+    { id: "de", label: "German", mcp: "de", note: "Direct schema code" },
+    { id: "it", label: "Italian", mcp: "it", note: "Direct schema code" },
+    { id: "pt", label: "Portuguese", mcp: "pt", note: "Direct schema code" },
+    { id: "ja", label: "Japanese", mcp: "ja", note: "Direct schema code" },
+    { id: "ko", label: "Korean", mcp: "ko", note: "Direct schema code" },
+    { id: "zh", label: "Chinese", mcp: "zh", note: "Direct schema code" },
+    { id: "nl", label: "Dutch", mcp: "multi", note: "Supported in 50+ languages; use multi in publish_research" },
+    { id: "pl", label: "Polish", mcp: "multi", note: "Supported in 50+ languages; use multi in publish_research" },
+    { id: "sv", label: "Swedish", mcp: "multi", note: "Supported in 50+ languages; use multi in publish_research" },
+    { id: "ar", label: "Arabic", mcp: "multi", note: "Supported in 50+ languages; use multi in publish_research" },
+    { id: "hi", label: "Hindi", mcp: "multi", note: "Supported in 50+ languages; use multi in publish_research" },
+    { id: "tr", label: "Turkish", mcp: "multi", note: "Supported in 50+ languages; use multi in publish_research" }
+  ];
+
+  var selected = { en: true, de: true, es: true };
+
+  function getTopic() {
+    var v = document.getElementById("topic-input").value.trim();
+    return v || "B2B invoicing";
+  }
+
+  function getSample() {
+    var raw = parseInt(document.getElementById("sample-input").value, 10);
+    var st = document.getElementById("input-status");
+    if (isNaN(raw) || raw < 1) {
+      st.className = "status err";
+      st.textContent = "Enter a positive number of interviews per market (1 to 500).";
+      return 1;
+    }
+    if (raw > 500) {
+      st.className = "status err";
+      st.textContent = "Sample capped at 500 per market for planning clarity.";
+      return 500;
+    }
+    st.className = "status";
+    st.textContent = "";
+    return raw;
+  }
+
+  function activeLangs() {
+    var arr = LANGS.filter(function (l) { return !!selected[l.id]; });
+    if (!arr.length) {
+      selected.en = true;
+      arr = [LANGS[0]];
+    }
+    return arr;
+  }
+
+  function buildQuestions() {
+    var t = getTopic();
+    return [
+      "Tell me about the last time you handled " + t + " in your local market. Walk me through what you did step by step.",
+      "Think back to the last time a tool or process for " + t + " did not fit your local language or rules. What happened?",
+      "Tell me about the workarounds your team used in the past month for " + t + ". Which step took the most manual effort?",
+      "Walk me through the last time you shared or explained " + t + " with a colleague or customer in another language. Where did confusion show up?",
+      "Think back to the last time you evaluated a new tool for " + t + " in your region. What made you trust or skip it?"
+    ];
+  }
+
+  function buildPlanText() {
+    var langs = activeLangs();
+    var sample = getSample();
+    var split = document.getElementById("split-select").value;
+    var plan = document.getElementById("plan-select").value;
+    var total = langs.length * sample;
+    var studyCount = split === "combined" ? 1 : langs.length;
+    var lines = [
+      "# Multilingual Research Rollout Plan: " + getTopic(),
+      "Target markets: " + langs.map(function (l) { return l.label; }).join(", "),
+      "Sample per market: " + sample + " (Total planned interviews: " + total + ")",
+      "Study split: " + (split === "combined" ? "Single combined study (publish_research language: multi)" : "One Frank study per language (" + studyCount + " studies)"),
+      "Frank plan tier: " + plan,
+      "",
+      "## Market breakdown"
+    ];
+    langs.forEach(function (l) {
+      var code = split === "combined" ? "multi" : l.mcp;
+      lines.push("- " + l.label + ": " + sample + " interviews | publish_research language=\"" + code + "\" | " + l.note);
+    });
+    lines.push(
+      "",
+      "## Recruitment & GDPR checklist",
+      "- Bring your own participants: Frank participant recruitment is coming soon; invite your own customers or users in each market.",
+      "- Security & compliance: Frank is SOC 2 Type II and GDPR compliant. Provide local consent wording and note optional participant video.",
+      "- Format: Voice interviews, with optional participant video, in 50+ languages, with no interview length limit."
+    );
+    return lines.join("\n");
+  }
+
+  function buildMcpPrompt() {
+    var langs = activeLangs();
+    var split = document.getElementById("split-select").value;
+    var qs = buildQuestions();
+    var langInstructions = split === "combined"
+      ? "When I confirm publication, call publish_research with language: \"multi\" for the combined study covering " + langs.map(function (l) { return l.label; }).join(", ") + "."
+      : "Prepare " + langs.length + " draft studies (" + langs.map(function (l) { return l.label + " -> publish_research language: \"" + l.mcp + "\""; }).join("; ") + ").";
+    return [
+      "Use the Frank AI Researcher MCP server (https://api.hifrank.ai/mcp) to draft multilingual voice interview research for \"" + getTopic() + "\".",
+      "",
+      "Step 1: Call list_products. Reuse an existing product for \"" + getTopic() + "\" or call create_product.",
+      "Step 2: Call create_research with botTypes: [\"audio\"] (voice interviews, with optional participant video, 50+ languages, no interview length limit) using these 5 past-behavior questions:",
+      qs.map(function (q, i) { return (i + 1) + ". " + q; }).join("\n"),
+      "",
+      "Language mapping note: " + langInstructions,
+      "Step 3: Show me every draft study (title, goal, questions, studyId) and stop. Do NOT call publish_research until I explicitly confirm."
+    ].join("\n");
+  }
+
+  function renderChips() {
+    var el = document.getElementById("lang-chips");
+    el.innerHTML = LANGS.map(function (l) {
+      var on = !!selected[l.id];
+      return '<button type="button" class="btn-chip" data-lang="' + l.id + '" aria-pressed="' + (on ? "true" : "false") + '">' + esc(l.label) + ' (' + l.mcp + ')</button>';
+    }).join("");
+    el.querySelectorAll("button[data-lang]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-lang");
+        var count = Object.keys(selected).filter(function (k) { return selected[k]; }).length;
+        if (selected[id] && count === 1) {
+          document.getElementById("input-status").className = "status err";
+          document.getElementById("input-status").textContent = "Keep at least one language selected.";
+          return;
+        }
+        selected[id] = !selected[id];
+        renderChips();
+        renderOutputs();
+      });
+    });
+  }
+
+  function renderOutputs() {
+    var langs = activeLangs();
+    var sample = getSample();
+    var split = document.getElementById("split-select").value;
+    var plan = document.getElementById("plan-select").value;
+    var total = langs.length * sample;
+    var studies = split === "combined" ? 1 : langs.length;
+
+    document.getElementById("out-total").textContent = String(total);
+    document.getElementById("out-markets").textContent = langs.length + (langs.length === 1 ? " market" : " markets") + " x " + sample + " each";
+    document.getElementById("out-studies").textContent = String(studies);
+    document.getElementById("out-split-hint").textContent = split === "combined" ? 'Single study (language: "multi")' : "One study per language";
+    document.getElementById("out-plan").textContent = plan;
+
+    document.getElementById("plan-tbody").innerHTML = langs.map(function (l) {
+      var code = split === "combined" ? "multi" : l.mcp;
+      return "<tr><td>" + esc(l.label) + "</td><td>" + sample + "</td><td><code>" + esc(code) + "</code></td><td>" + esc(l.note) + "</td></tr>";
+    }).join("");
+
+    document.getElementById("q-list").innerHTML = buildQuestions().map(function (q) { return "<li>" + esc(q) + "</li>"; }).join("");
+  }
+
+  document.getElementById("topic-input").addEventListener("input", renderOutputs);
+  document.getElementById("sample-input").addEventListener("input", renderOutputs);
+  document.getElementById("split-select").addEventListener("change", renderOutputs);
+  document.getElementById("plan-select").addEventListener("change", renderOutputs);
+
+  document.getElementById("reset-btn").addEventListener("click", function () {
+    document.getElementById("topic-input").value = "B2B invoicing";
+    document.getElementById("sample-input").value = "8";
+    document.getElementById("split-select").value = "per-lang";
+    document.getElementById("plan-select").value = "Starter ($59/mo)";
+    selected = { en: true, de: true, es: true };
+    renderChips();
+    renderOutputs();
+    document.getElementById("plan-status").textContent = "Defaults restored.";
+  });
+  document.getElementById("copy-plan-btn").addEventListener("click", function () {
+    copyText(buildPlanText(), "Multilingual rollout plan", document.getElementById("plan-status"));
+  });
+  document.getElementById("copy-guide-btn").addEventListener("click", function () {
+    var qs = buildQuestions();
+    var text = "Multilingual Interview Guide (" + getTopic() + ")\n\n" +
+      qs.map(function (q, i) { return (i + 1) + ". " + q; }).join("\n");
+    copyText(text, "5-question guide", document.getElementById("guide-status"));
+  });
+  document.getElementById("copy-mcp-btn").addEventListener("click", function () {
+    copyText(buildMcpPrompt(), "ChatGPT / Claude + Frank MCP prompt", document.getElementById("guide-status"));
+  });
+
+  renderChips();
+  renderOutputs();
+
+</script>
+</body>
+</html>

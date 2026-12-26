@@ -376,3 +376,28 @@ defaults:
       description: "Compare Frank AI Researcher and Hotjar (Contentsquare) across pricing, AI-moderated customer voice interviews vs. heatmaps and session replays, and MCP support."
       hide_signup_cta: true
       hide_research_cta: true
+  - scope:
+      path: tools/win-loss-interview-scorecard/index.html
+    values:
+      seo_title: "Win/Loss Interview Scorecard & Guide Builder (Free, No Login)"
+      description: "Score closed-won and closed-lost deals across 6 buying-decision dimensions, export a structured scorecard, and get 5 tailored past-behavior win/loss interview questions."
+  - scope:
+      path: tools/concept-test-readiness-grader/index.html
+    values:
+      seo_title: "Concept-Test Readiness Grader (Free, No Login)"
+      description: "Grade whether your product concept or prototype is ready for customer voice interviews with an 8-point deterministic checklist, prioritized gaps, and 5 past-behavior questions."
+  - scope:
+      path: tools/b2b-discovery-script-builder/index.html
+    values:
+      seo_title: "B2B Discovery Script Builder (Free, No Login)"
+      description: "Build a 5-question past-behavior B2B discovery script tailored to buyer persona, discovery stage, and domain, with interviewer guardrails and a Frank MCP prompt."
+  - scope:
+      path: tools/multilingual-research-planner/index.html
+    values:
+      seo_title: "Multilingual Research Planner (Free, No Login)"
+      description: "Plan cross-market voice interviews across Frank's 50+ supported languages, map each market to live publish_research language codes, and copy a rollout plan and 5 universal questions."
+  - scope:
+      path: tools/post-purchase-feedback-interview-kit/index.html
+    values:
+      seo_title: "Post-Purchase Feedback Interview Kit (Free, No Login)"
+      description: "Copy-paste configured placement snippets (order confirmation card, post-delivery email, and order-history button) plus 5 past-behavior post-purchase interview questions."

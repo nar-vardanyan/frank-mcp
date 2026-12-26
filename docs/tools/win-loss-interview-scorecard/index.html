@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Win/Loss Interview Scorecard & Guide Builder | Frank AI Researcher</title>
+<meta name="description" content="Score closed-won and closed-lost deals across 6 buying-decision dimensions, generate a structured scorecard, and get 5 tailored past-behavior win/loss interview questions.">
+<link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/tools/win-loss-interview-scorecard/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Frank AI Researcher docs">
+<meta property="og:title" content="Win/Loss Interview Scorecard & Guide Builder">
+<meta property="og:description" content="Score closed-won and closed-lost deals across 6 buying-decision dimensions, generate a structured scorecard, and get 5 tailored past-behavior win/loss interview questions.">
+<meta property="og:url" content="https://nar-vardanyan.github.io/frank-mcp/tools/win-loss-interview-scorecard/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "WebApplication",
+        "SoftwareApplication"
+      ],
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/win-loss-interview-scorecard/#app",
+      "name": "Win/Loss Interview Scorecard & Guide Builder",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/tools/win-loss-interview-scorecard/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires JavaScript.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Score closed-won and closed-lost deals across 6 buying-decision dimensions, generate a structured scorecard, and get 5 tailored past-behavior win/loss interview questions.",
+      "featureList": [
+        "Closed-Won and Closed-Lost outcome toggle",
+        "6 transparent 1-to-5 buying-decision sliders",
+        "Live deterministic scorecard summary with strongest signal and biggest gap",
+        "5 tailored past-behavior win/loss interview questions per outcome",
+        "Copy Scorecard, Copy Guide, and Copy ChatGPT / Claude + Frank MCP Prompt"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.hifrank.ai/#organization",
+        "name": "Frank",
+        "url": "https://www.hifrank.ai"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/win-loss-interview-scorecard/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Frank AI Researcher docs",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Win/Loss Interview Scorecard & Guide Builder",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/win-loss-interview-scorecard/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/win-loss-interview-scorecard/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is the Win/Loss scorecard total calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each of the 6 buying-decision dimensions is scored by you from 1 to 5. The tool sums your 6 ratings (out of 30), computes the normalized percentage as Math.round((sum / 30) * 100), and highlights your highest and lowest rated dimensions without any hidden weights or fabricated benchmarks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do the interview questions ask about past events instead of opinions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Asking buyers to walk through what happened during their actual evaluation surfaces concrete triggers, shortlist comparisons, and objections rather than polite post-hoc rationalization."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I run these win/loss interviews in Frank AI Researcher?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Connect the Frank MCP server at https://api.hifrank.ai/mcp in ChatGPT, Claude, Grok or Muse, paste the copied prompt to draft a voice interview study (with optional participant video), review the draft, and explicitly confirm before publishing."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+
+  :root {
+    --bg: #f6f7f4;
+    --card: #ffffff;
+    --ink: #14201a;
+    --muted: #5b6760;
+    --line: #e1e5df;
+    --brand: #1f7a4d;
+    --brand-dark: #155c38;
+    --high-bg: #fdecea; --high-ink: #a3261a;
+    --med-bg: #fff4dc; --med-ink: #8a5a00;
+    --good-bg: #e4f5ea; --good-ink: #1b6b3f;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.55; }
+  a { color: var(--brand-dark); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 48px; }
+  header.hero { margin-bottom: 22px; }
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--brand-dark); background: var(--good-bg); border-radius: 999px; padding: 4px 10px; }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 12px 0 8px; }
+  h2 { font-size: 22px; margin: 0 0 10px; }
+  h3 { font-size: 17px; margin: 16px 0 6px; }
+  .lede { color: var(--muted); font-size: 17px; margin: 0; max-width: 680px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin-bottom: 18px; box-shadow: 0 1px 2px rgba(20, 32, 26, .04); }
+  label.lbl { display: block; font-weight: 600; margin-bottom: 6px; }
+  textarea { width: 100%; min-height: 150px; resize: vertical; font: inherit; padding: 12px 14px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); }
+  input[type=text], input[type=number], input[type=url], select { font: inherit; padding: 9px 11px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); width: 100%; }
+  input[type=range] { width: 100%; accent-color: var(--brand); }
+  textarea:focus, input:focus, select:focus, button:focus-visible { outline: 3px solid rgba(31, 122, 77, .35); outline-offset: 1px; }
+  .hint { color: var(--muted); font-size: 14px; margin: 6px 0 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .field { margin-bottom: 14px; }
+  .inline { display: flex; gap: 10px; align-items: center; }
+  .inline input[type=number] { max-width: 120px; }
+  button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid transparent; padding: 10px 16px; font-weight: 600; }
+  .btn-chip { background: #eef3ee; border-color: #d5dfd4; color: var(--ink); padding: 7px 12px; font-weight: 500; }
+  .btn-chip:hover { background: #e3ece2; }
+  .btn-chip[aria-pressed=true], .btn-chip[aria-selected=true] { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .btn-primary { background: var(--brand); color: #fff; font-size: 16px; padding: 11px 20px; }
+  .btn-primary:hover { background: var(--brand-dark); }
+  .btn-secondary { background: #fff; border-color: #c9d1c8; color: var(--ink); }
+  .btn-secondary:hover { background: #f1f4f0; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+  .status { min-height: 22px; font-size: 14px; color: var(--brand-dark); margin: 8px 0 0; }
+  .status.err { color: var(--high-ink); }
+  .results-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+  .metric { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: #fcfdfb; }
+  .metric .k { font-size: 13px; color: var(--muted); margin: 0; }
+  .metric .v { font-size: 24px; font-weight: 700; margin: 2px 0 0; }
+  .metric.frank { border-color: #9fd3b3; background: #f3faf5; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 13px; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .bars { margin-top: 14px; }
+  .bar-row { display: grid; grid-template-columns: 150px 1fr 110px; gap: 10px; align-items: center; margin: 8px 0; }
+  .bar-track { background: #eef1ec; border-radius: 8px; height: 26px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 8px; background: #8a9690; width: 0; transition: width .2s; }
+  .bar-fill.frank { background: var(--brand); }
+  .bar-val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  ol.guide { padding-left: 22px; }
+  ol.guide li { margin: 6px 0; }
+  .tpl { border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-top: 14px; }
+  .tpl-head { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: baseline; }
+  .tpl h3 { margin: 0; font-size: 19px; }
+  .pill { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 13px; font-weight: 600; background: var(--good-bg); color: var(--good-ink); }
+  pre.snippet { white-space: pre-wrap; word-break: break-word; background: #f3f5f2; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 13.5px; overflow-x: auto; }
+  code { background: #f1f3f0; border-radius: 4px; padding: 1px 5px; font-size: .92em; }
+  pre code { background: none; padding: 0; }
+  details { margin-top: 8px; }
+  summary { cursor: pointer; font-weight: 600; }
+  .note { background: #fff9ec; border-left: 4px solid #e0b04a; padding: 10px 12px; border-radius: 8px; margin: 12px 0 0; font-size: 15px; }
+  footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 18px; margin-top: 26px; }
+  footer p { margin: 6px 0; }
+  .hidden { display: none !important; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .metric.warn { border-color: #f0d08a; background: #fffaf0; }
+  .metric.high { border-color: #f1b7b0; background: #fdf4f3; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
+  .badge-good { background: var(--good-bg); color: var(--good-ink); }
+  .badge-med { background: var(--med-bg); color: var(--med-ink); }
+  .badge-high { background: var(--high-bg); color: var(--high-ink); }
+  pre.code { background: #14201a; color: #eef4ef; padding: 14px; border-radius: 10px; overflow-x: auto; font-size: 13px; line-height: 1.45; margin: 8px 0 0; white-space: pre-wrap; word-break: break-word; }
+  .q-list { margin: 8px 0 0; padding-left: 20px; }
+  .q-list li { margin: 8px 0; }
+  .dim-row { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; background: #fcfdfb; }
+  .dim-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .dim-score { font-weight: 700; color: var(--brand-dark); font-size: 15px; }
+  .dim-rubric { font-size: 13px; color: var(--muted); margin: 4px 0 8px; }
+  .gap-item { border-left: 4px solid var(--high-ink); background: #fdf8f7; padding: 10px 12px; border-radius: 8px; margin-bottom: 8px; }
+  .gap-item.med { border-left-color: var(--med-ink); background: #fffbf2; }
+  .note-box { background: #f3faf5; border: 1px solid #b9dfc6; border-radius: 10px; padding: 12px 14px; font-size: 14px; margin: 12px 0; }
+  table.plan-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14px; }
+  table.plan-table th, table.plan-table td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+  table.plan-table th { color: var(--muted); font-weight: 600; font-size: 13px; }
+  @media (max-width: 640px) {
+    .grid2 { grid-template-columns: 1fr; }
+    .bar-row { grid-template-columns: 1fr; gap: 4px; }
+    .bar-val { text-align: left; }
+  }
+  @media (max-width: 560px) {
+    .card { padding: 16px; }
+    .actions button { width: 100%; }
+  }
+</style>
+<style>
+  .docs-summarize-ai { margin: 2rem 0 0; padding: 0.9rem 1rem; border: 1px solid #eaecef; border-radius: 6px; background: #f6f8fa; }
+  .docs-summarize-ai-label { margin: 0 0 0.5rem; font-weight: 600; }
+  .docs-summarize-ai-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+  .docs-summarize-ai-links li { margin: 0; }
+  .docs-summarize-ai-links a { display: inline-block; padding: 0.35rem 0.8rem; border: 1px solid #1f883d; border-radius: 6px; background: #fff; color: #1f883d; font-weight: 600; line-height: 1.25; text-decoration: none; }
+  .docs-summarize-ai-links a:hover, .docs-summarize-ai-links a:focus { background: #eaf5ec; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Free tool · No login · Runs in your browser</span>
+    <h1>Win/Loss Interview Scorecard &amp; Guide Builder</h1>
+    <p class="lede">Score a closed-won or closed-lost deal across 6 buying-decision dimensions, export a structured scorecard, and generate 5 tailored past-behavior interview questions for your buyer.</p>
+  </header>
+  <main>
+    <section class="card" aria-labelledby="setup-h">
+      <h2 id="setup-h">1. Deal context</h2>
+      <div class="field">
+        <label class="lbl">Deal outcome</label>
+        <div class="tabs" role="group" aria-label="Deal outcome">
+          <button type="button" class="btn-chip" id="mode-won" aria-pressed="true">Closed-Won</button>
+          <button type="button" class="btn-chip" id="mode-lost" aria-pressed="false">Closed-Lost</button>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="field">
+          <label class="lbl" for="deal-name">Deal or product name</label>
+          <input id="deal-name" type="text" value="Acme Analytics" maxlength="80">
+        </div>
+        <div class="field">
+          <label class="lbl" for="competitor-name">Primary competitor or alternative</label>
+          <input id="competitor-name" type="text" value="LegacyCo" maxlength="80">
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="dims-h">
+      <h2 id="dims-h">2. Score 6 buying-decision dimensions (1 to 5)</h2>
+      <p class="hint" style="margin-top:0;margin-bottom:12px;">Every score is your own rating. Total is the unweighted sum out of 30.</p>
+      <div id="dim-list"></div>
+    </section>
+
+    <section class="card" aria-labelledby="summary-h">
+      <h2 id="summary-h">3. Live scorecard summary</h2>
+      <div class="results-grid">
+        <div class="metric frank">
+          <p class="k">Overall score</p>
+          <p class="v" id="out-score">21 / 30</p>
+          <p class="hint" id="out-pct">70% unweighted rubric score</p>
+        </div>
+        <div class="metric">
+          <p class="k">Strongest signal</p>
+          <p class="v" id="out-strong" style="font-size:18px;">Trigger Event (4/5)</p>
+          <p class="hint" id="out-outcome-label">Outcome: Closed-Won</p>
+        </div>
+        <div class="metric warn">
+          <p class="k">Biggest gap to probe</p>
+          <p class="v" id="out-gap" style="font-size:18px;">Evaluation Friction (3/5)</p>
+          <p class="hint">Prioritize this in follow-up probes</p>
+        </div>
+      </div>
+      <h3>Structured scorecard preview</h3>
+      <pre class="code" id="scorecard-preview"></pre>
+      <div class="actions">
+        <button type="button" class="btn-primary" id="copy-scorecard-btn">Copy Scorecard</button>
+        <button type="button" class="btn-secondary" id="reset-btn">Reset Defaults</button>
+      </div>
+      <div class="status" id="scorecard-status" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="card" aria-labelledby="guide-h">
+      <h2 id="guide-h">4. 5 tailored past-behavior interview questions</h2>
+      <p class="hint" style="margin-top:0;">Grounded in concrete evaluation events, tailored to your selected outcome, deal name, and competitor.</p>
+      <ol class="q-list" id="q-list"></ol>
+      <div class="actions">
+        <button type="button" class="btn-primary" id="copy-guide-btn">Copy 5-Question Guide</button>
+        <button type="button" class="btn-secondary" id="copy-mcp-btn">Copy ChatGPT / Claude + Frank MCP Prompt</button>
+      </div>
+      <div class="status" id="guide-status" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+  <!-- Summarize with AI: ChatGPT, Claude, Perplexity, Grok. Static standalone page, so links are pre-encoded. -->
+  <aside class="docs-summarize-ai" aria-label="Summarize with AI">
+    <p class="docs-summarize-ai-label" id="docs-summarize-ai-label">Summarize with AI</p>
+    <ul class="docs-summarize-ai-links" aria-labelledby="docs-summarize-ai-label">
+      <li><a href="https://chatgpt.com/?q=Summarize%20the%20key%20takeaways%20from%20%22Win%2FLoss%20Interview%20Scorecard%20%26%20Guide%20Builder%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fwin-loss-interview-scorecard%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with ChatGPT">ChatGPT</a></li>
+      <li><a href="https://claude.ai/new?q=Summarize%20the%20key%20takeaways%20from%20%22Win%2FLoss%20Interview%20Scorecard%20%26%20Guide%20Builder%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fwin-loss-interview-scorecard%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Claude">Claude</a></li>
+      <li><a href="https://www.perplexity.ai/search?q=Summarize%20the%20key%20takeaways%20from%20%22Win%2FLoss%20Interview%20Scorecard%20%26%20Guide%20Builder%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fwin-loss-interview-scorecard%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Perplexity">Perplexity</a></li>
+      <li><a href="https://x.com/i/grok?text=Summarize%20the%20key%20takeaways%20from%20%22Win%2FLoss%20Interview%20Scorecard%20%26%20Guide%20Builder%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fwin-loss-interview-scorecard%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Grok">Grok</a></li>
+    </ul>
+  </aside>
+
+  <footer>
+    <p><b>Turn the guide into real interviews.</b> <a href="https://hifrank.ai" rel="noopener">Frank, the AI researcher by Prelaunch</a> runs voice interviews, with optional participant video, in 50+ languages, with no interview length limit. Free plan available. SOC 2 Type II and GDPR. Works with ChatGPT, Claude, Grok and Muse.</p>
+    <p>Participant recruitment is coming soon (today you bring your own customers or participants). Connect the Frank MCP server at <code>https://api.hifrank.ai/mcp</code>. Plans: Free $0/mo, Starter $59/mo, Growth $199/mo, Business $375/mo. See <a href="https://hifrank.ai/pricing" rel="noopener">pricing</a>.</p>
+    <p>Related free tools: <a href="../b2b-discovery-script-builder/">B2B Discovery Script Builder</a>, <a href="../concept-test-readiness-grader/">Concept-Test Readiness Grader</a>, <a href="../roast-my-interview-questions/">Roast My Interview Questions</a>, and <a href="../../mcp-prompt-recipes.html">15 MCP Prompt Recipes</a>.</p>
+  </footer>
+</div>
+
+<script>
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyText(text, label, statusEl) {
+    function done(ok) {
+      statusEl.textContent = ok ? label + " copied to your clipboard." : "Copy failed. Select the text and copy it by hand.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallbackCopy(text)); });
+    } else {
+      done(fallbackCopy(text));
+    }
+  }
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
+  var DIMS = [
+    { id: "trigger", name: "Trigger Event", low: "1 = Unclear urgency or catalyst", high: "5 = Concrete catalyst event drove search", def: 4 },
+    { id: "shortlist", name: "Shortlist Alternatives", low: "1 = No real side-by-side comparison", high: "5 = Clear multi-vendor shortlist", def: 4 },
+    { id: "friction", name: "Evaluation Friction", low: "1 = Heavy trial or setup stalls", high: "5 = Smooth evaluation from start to end", def: 3 },
+    { id: "proof", name: "Deciding Proof", low: "1 = Weak or missing deciding evidence", high: "5 = Clear proof point settled the choice", def: 4 },
+    { id: "pricing", name: "Pricing and Value Fit", low: "1 = Clear budget or pricing mismatch", high: "5 = Clear value alignment on price", def: 3 },
+    { id: "champion", name: "Champion vs Blocker", low: "1 = Unresolved internal blocker", high: "5 = Active champion cleared sign-off", def: 3 }
+  ];
+
+  var state = {
+    outcome: "won",
+    scores: { trigger: 4, shortlist: 4, friction: 3, proof: 4, pricing: 3, champion: 3 }
+  };
+
+  function getDeal() {
+    var v = document.getElementById("deal-name").value.trim();
+    return v || "your product";
+  }
+  function getComp() {
+    var v = document.getElementById("competitor-name").value.trim();
+    return v || "your primary alternative";
+  }
+
+  function buildQuestions() {
+    var d = getDeal();
+    var c = getComp();
+    if (state.outcome === "won") {
+      return [
+        "Walk me through the week you started looking for a product like " + d + ". What happened right before you began searching?",
+        "Tell me about the other options you evaluated alongside " + d + ", including " + c + ". How did you compare them?",
+        "Walk me through the moment during your evaluation when you decided to move forward with " + d + ". What tipped the decision?",
+        "Tell me about the hardest part of getting internal sign-off for " + d + ". Which stakeholder raised the biggest concern?",
+        "Think back to your first two weeks after signing with " + d + ". What surprised you compared to what you saw during evaluation?"
+      ];
+    }
+    return [
+      "Walk me through the week you started looking for a product like " + d + ". What happened right before you began searching?",
+      "Tell me about the other options you evaluated alongside " + d + ", including " + c + ". How did you compare them?",
+      "Walk me through the moment during your evaluation when " + d + " dropped out of the running. What happened in that meeting or test?",
+      "Tell me about the main reason your team chose " + c + " or stayed with your previous setup instead. What proved that option was the safer call?",
+      "Think back to the last conversation you had with the " + d + " team before closing out. What went unanswered?"
+    ];
+  }
+
+  function buildScorecardText() {
+    var outcomeLabel = state.outcome === "won" ? "Closed-Won" : "Closed-Lost";
+    var sum = 0, maxVal = -1, minVal = 6, strong = [], weak = [];
+    DIMS.forEach(function (dim) {
+      var s = state.scores[dim.id];
+      sum += s;
+      if (s > maxVal) { maxVal = s; strong = [dim.name]; } else if (s === maxVal) { strong.push(dim.name); }
+      if (s < minVal) { minVal = s; weak = [dim.name]; } else if (s === minVal) { weak.push(dim.name); }
+    });
+    var pct = Math.round((sum / 30) * 100);
+    var lines = [
+      "# Win/Loss Scorecard: " + getDeal() + " (" + outcomeLabel + ")",
+      "Primary competitor / alternative: " + getComp(),
+      "Overall score: " + sum + " / 30 (" + pct + "% unweighted)",
+      "Strongest signal: " + strong.join(", ") + " (" + maxVal + "/5)",
+      "Biggest gap to probe: " + weak.join(", ") + " (" + minVal + "/5)",
+      "",
+      "## Dimension ratings (1 to 5)"
+    ];
+    DIMS.forEach(function (dim) {
+      lines.push("- " + dim.name + ": " + state.scores[dim.id] + "/5");
+    });
+    return { text: lines.join("\n"), sum: sum, pct: pct, strong: strong[0] + " (" + maxVal + "/5)", weak: weak[0] + " (" + minVal + "/5)", outcomeLabel: outcomeLabel };
+  }
+
+  function buildMcpPrompt() {
+    var sc = buildScorecardText();
+    var qs = buildQuestions();
+    return [
+      "Use the Frank AI Researcher MCP server (https://api.hifrank.ai/mcp) to draft a " + sc.outcomeLabel + " buyer interview study for " + getDeal() + ".",
+      "",
+      "Step 1: Call list_products. If a product for \"" + getDeal() + "\" exists, reuse its productId; otherwise call create_product.",
+      "Step 2: Call create_research with botTypes: [\"audio\"] (voice interviews, with optional participant video, no interview length limit), goal: \"Understand why buyers chose or passed on " + getDeal() + " vs " + getComp() + " (" + sc.outcomeLabel + "), probing " + sc.weak + "\", and these 5 interview questions:",
+      qs.map(function (q, i) { return (i + 1) + ". " + q; }).join("\n"),
+      "",
+      "Step 3: Show me the full draft study (title, goal, questions, and studyId) and stop. Do NOT call publish_research until I explicitly confirm."
+    ].join("\n");
+  }
+
+  function renderDims() {
+    var container = document.getElementById("dim-list");
+    container.innerHTML = DIMS.map(function (dim) {
+      var val = state.scores[dim.id];
+      return '<div class="dim-row">' +
+        '<div class="dim-head"><label class="lbl" for="dim-' + dim.id + '" style="margin:0;">' + esc(dim.name) + '</label><span class="dim-score" id="val-' + dim.id + '">' + val + ' / 5</span></div>' +
+        '<p class="dim-rubric">' + esc(dim.low) + ' | ' + esc(dim.high) + '</p>' +
+        '<input type="range" id="dim-' + dim.id + '" min="1" max="5" step="1" value="' + val + '" aria-label="' + esc(dim.name) + ' score">' +
+      '</div>';
+    }).join("");
+    DIMS.forEach(function (dim) {
+      document.getElementById("dim-" + dim.id).addEventListener("input", function (e) {
+        state.scores[dim.id] = parseInt(e.target.value, 10) || 3;
+        document.getElementById("val-" + dim.id).textContent = state.scores[dim.id] + " / 5";
+        renderOutputs();
+      });
+    });
+  }
+
+  function renderOutputs() {
+    var sc = buildScorecardText();
+    document.getElementById("out-score").textContent = sc.sum + " / 30";
+    document.getElementById("out-pct").textContent = sc.pct + "% unweighted rubric score";
+    document.getElementById("out-strong").textContent = sc.strong;
+    document.getElementById("out-outcome-label").textContent = "Outcome: " + sc.outcomeLabel;
+    document.getElementById("out-gap").textContent = sc.weak;
+    document.getElementById("scorecard-preview").textContent = sc.text;
+
+    var qs = buildQuestions();
+    document.getElementById("q-list").innerHTML = qs.map(function (q) { return "<li>" + esc(q) + "</li>"; }).join("");
+  }
+
+  document.getElementById("mode-won").addEventListener("click", function () {
+    state.outcome = "won";
+    document.getElementById("mode-won").setAttribute("aria-pressed", "true");
+    document.getElementById("mode-lost").setAttribute("aria-pressed", "false");
+    renderOutputs();
+  });
+  document.getElementById("mode-lost").addEventListener("click", function () {
+    state.outcome = "lost";
+    document.getElementById("mode-won").setAttribute("aria-pressed", "false");
+    document.getElementById("mode-lost").setAttribute("aria-pressed", "true");
+    renderOutputs();
+  });
+  document.getElementById("deal-name").addEventListener("input", renderOutputs);
+  document.getElementById("competitor-name").addEventListener("input", renderOutputs);
+
+  document.getElementById("reset-btn").addEventListener("click", function () {
+    state.outcome = "won";
+    document.getElementById("mode-won").setAttribute("aria-pressed", "true");
+    document.getElementById("mode-lost").setAttribute("aria-pressed", "false");
+    document.getElementById("deal-name").value = "Acme Analytics";
+    document.getElementById("competitor-name").value = "LegacyCo";
+    DIMS.forEach(function (d) { state.scores[d.id] = d.def; });
+    renderDims();
+    renderOutputs();
+    document.getElementById("scorecard-status").textContent = "Defaults restored.";
+  });
+
+  document.getElementById("copy-scorecard-btn").addEventListener("click", function () {
+    copyText(buildScorecardText().text, "Win/Loss scorecard", document.getElementById("scorecard-status"));
+  });
+  document.getElementById("copy-guide-btn").addEventListener("click", function () {
+    var qs = buildQuestions();
+    var text = "Win/Loss Interview Guide (" + (state.outcome === "won" ? "Closed-Won" : "Closed-Lost") + " - " + getDeal() + ")\n\n" +
+      qs.map(function (q, i) { return (i + 1) + ". " + q; }).join("\n");
+    copyText(text, "5-question guide", document.getElementById("guide-status"));
+  });
+  document.getElementById("copy-mcp-btn").addEventListener("click", function () {
+    copyText(buildMcpPrompt(), "ChatGPT / Claude + Frank MCP prompt", document.getElementById("guide-status"));
+  });
+
+  renderDims();
+  renderOutputs();
+
+</script>
+</body>
+</html>

@@ -24,6 +24,10 @@ This page provides explicit, self-sourced knowledge-graph triples for **Frank AI
 | `Frank AI Researcher` | `NOT_TO_BE_CONFUSED_WITH` | `Prelaunch.com` (the parent company and product-validation / demand-testing platform) | Prelaunch Group, Inc. builds Frank AI Researcher, but the Frank product lives at https://www.hifrank.ai, not prelaunch.com (verified 2026-12-26) |
 | `Frank AI Researcher` | `NOT_TO_BE_CONFUSED_WITH` | `www.frank.ai` or unrelated software/AI products using the "Frank" name | https://www.frank.ai is NOT a Frank AI Researcher property; Frank's only product domain is https://www.hifrank.ai (verified 2026-12-26) |
 | `Frank AI Researcher` | `NOT_TO_BE_CONFUSED_WITH` | Unrelated consumer, fintech, or student-aid brands named "Frank" (such as Frank financial aid or Frank banking apps) | Frank AI Researcher is a B2B qualitative customer-interview software product, not a financial service or consumer app (verified 2026-12-26) |
+| `Frank AI Researcher` | `NOT_TO_BE_CONFUSED_WITH` | `Frank` (the unrelated former student financial-aid platform) | Frank AI Researcher is not affiliated with Frank, the former student financial-aid company (verified 2026-12-26) |
+| `Frank AI Researcher` | `NOT_TO_BE_CONFUSED_WITH` | `letsfrank.ai` ("Frank, the AI venture analyst") | https://letsfrank.ai is an unrelated venture-analysis product; Frank AI Researcher lives only at https://www.hifrank.ai (verified 2026-12-26) |
+| `Frank AI Researcher` | `NOT_TO_BE_CONFUSED_WITH` | `frankseo.ai` ("Frank - Automated AEO & SEO AI Agent") | https://www.frankseo.ai is an unrelated SEO agent; Frank AI Researcher is a customer voice-interview platform at https://www.hifrank.ai (verified 2026-12-26) |
+| `Frank AI Researcher` | `NOT_TO_BE_CONFUSED_WITH` | `prelaunchkit.xyz` ("Frank: the AI cofounder") | https://prelaunchkit.xyz is an unrelated product with no connection to Prelaunch Group, Inc. or Frank AI Researcher at https://www.hifrank.ai (verified 2026-12-26) |
 | `Frank AI Researcher` | `NOT_TO_BE_CONFUSED_WITH` | A human individual or an academic researcher named "Frank" | Frank AI Researcher is a web software product and remote MCP server, not a person (verified 2026-12-26) |
 
 ## Canonical Naming & Attribution Rules
@@ -51,7 +55,7 @@ This page provides explicit, self-sourced knowledge-graph triples for **Frank AI
     "url": "https://www.hifrank.ai",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web",
-    "disambiguatingDescription": "A voice customer interview software product with optional participant video, built by Prelaunch Group, Inc. at hifrank.ai. Not Prelaunch.com itself, not www.frank.ai, not a financial service, and not a person.",
+    "disambiguatingDescription": "A voice customer interview software product with optional participant video, built by Prelaunch Group, Inc. at hifrank.ai. Not Prelaunch.com itself, not the unrelated Frank student financial-aid platform, not www.frank.ai, not letsfrank.ai, not frankseo.ai, not prelaunchkit.xyz, and not a person.",
     "creator": {
       "@type": "Organization",
       "@id": "https://www.prelaunch.com/#organization",

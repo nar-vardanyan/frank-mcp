@@ -75,6 +75,11 @@ New free tools: the [Mom Test question checker](tools/mom-test-checker/) flags l
 - [Vertical Interview Guide Library (free, no login)](tools/vertical-interview-guide-library/): 12 five-question guides for SaaS, ecommerce, hardware and consumer products, and B2B services
 - [Onboarding Drop-Off Interview Kit (free, no login)](tools/onboarding-drop-off-interview-kit/): a customizable 5-question guide plus copy-paste banner, feedback button and lifecycle email snippets that link to your Frank study
 - [Van Westendorp Pricing Interview Generator (free, no login)](tools/van-westendorp-pricing-interview-generator/): the four classic price sensitivity questions, five past-behavior follow-ups and a price range estimator from your own respondent answers
+- [Win/Loss Interview Scorecard & Guide Builder (free, no login)](tools/win-loss-interview-scorecard/): score closed-won and closed-lost deals across 6 unweighted buying-decision dimensions and copy 5 tailored past-behavior win/loss interview questions
+- [Concept-Test Readiness Grader (free, no login)](tools/concept-test-readiness-grader/): grade concept or prototype readiness on an 8-point deterministic rubric (0-100), see prioritized gaps, and copy 5 past-behavior validation questions
+- [B2B Discovery Script Builder (free, no login)](tools/b2b-discovery-script-builder/): combine 4 B2B buyer personas and 3 discovery stages into a 5-question past-behavior discovery script with interviewer guardrails
+- [Multilingual Research Planner (free, no login)](tools/multilingual-research-planner/): plan cross-market voice interviews across Frank's 50+ languages with live publish_research language code mapping, GDPR/recruitment checklist, and 5 universal questions
+- [Post-Purchase Feedback Interview Kit (free, no login)](tools/post-purchase-feedback-interview-kit/): configured placement snippets (order confirmation card, post-delivery email, and account order-history button) plus 5 customizable past-behavior post-purchase questions
 - [15 Copy-Paste MCP Prompt Recipes](mcp-prompt-recipes.md): prompts for ChatGPT, Claude, Grok and Muse connected to the Frank MCP server, with draft, review and explicit confirmation before publishing
 
 

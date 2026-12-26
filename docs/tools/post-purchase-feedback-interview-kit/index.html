@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Post-Purchase Feedback Interview Kit | Frank AI Researcher</title>
+<meta name="description" content="Copy-paste configured placement snippets (order confirmation card, follow-up email, and account order-history button) plus 5 past-behavior post-purchase interview questions.">
+<link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/tools/post-purchase-feedback-interview-kit/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Frank AI Researcher docs">
+<meta property="og:title" content="Post-Purchase Feedback Interview Kit">
+<meta property="og:description" content="Copy-paste configured placement snippets (order confirmation card, follow-up email, and account order-history button) plus 5 past-behavior post-purchase interview questions.">
+<meta property="og:url" content="https://nar-vardanyan.github.io/frank-mcp/tools/post-purchase-feedback-interview-kit/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "WebApplication",
+        "SoftwareApplication"
+      ],
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/post-purchase-feedback-interview-kit/#app",
+      "name": "Post-Purchase Feedback Interview Kit",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/tools/post-purchase-feedback-interview-kit/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires JavaScript.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Copy-paste configured placement snippets (order confirmation card, follow-up email, and account order-history button) plus 5 past-behavior post-purchase interview questions.",
+      "featureList": [
+        "Strict http(s) Frank study URL validation",
+        "Order Confirmation / Thank-You Page Card snippets (HTML + React)",
+        "Post-Delivery Follow-Up Email snippets for your own email tool (Plain text + HTML)",
+        "Account / Order History Feedback Button snippets (HTML + React)",
+        "5 customizable past-behavior post-purchase interview questions and Frank MCP prompt"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.hifrank.ai/#organization",
+        "name": "Frank",
+        "url": "https://www.hifrank.ai"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/post-purchase-feedback-interview-kit/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Frank AI Researcher docs",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Post-Purchase Feedback Interview Kit",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/post-purchase-feedback-interview-kit/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/post-purchase-feedback-interview-kit/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does this kit send emails or launch popups on its own?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Every snippet is a configured placement that you add to your own storefront, account page, or email tool. The Frank voice interview opens only when a customer chooses to click your study link."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What URL formats are accepted for the Frank study link?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only http:// and https:// URLs are accepted. Invalid or unsafe schemes such as javascript: or data: are rejected and replaced with a safe placeholder until you enter a valid link."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I create the Frank study URL first?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Connect the Frank MCP server at https://api.hifrank.ai/mcp in ChatGPT, Claude, Grok or Muse, paste the MCP prompt from this kit to draft a study, review the draft, and confirm before publishing."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+
+  :root {
+    --bg: #f6f7f4;
+    --card: #ffffff;
+    --ink: #14201a;
+    --muted: #5b6760;
+    --line: #e1e5df;
+    --brand: #1f7a4d;
+    --brand-dark: #155c38;
+    --high-bg: #fdecea; --high-ink: #a3261a;
+    --med-bg: #fff4dc; --med-ink: #8a5a00;
+    --good-bg: #e4f5ea; --good-ink: #1b6b3f;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.55; }
+  a { color: var(--brand-dark); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 48px; }
+  header.hero { margin-bottom: 22px; }
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--brand-dark); background: var(--good-bg); border-radius: 999px; padding: 4px 10px; }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 12px 0 8px; }
+  h2 { font-size: 22px; margin: 0 0 10px; }
+  h3 { font-size: 17px; margin: 16px 0 6px; }
+  .lede { color: var(--muted); font-size: 17px; margin: 0; max-width: 680px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin-bottom: 18px; box-shadow: 0 1px 2px rgba(20, 32, 26, .04); }
+  label.lbl { display: block; font-weight: 600; margin-bottom: 6px; }
+  textarea { width: 100%; min-height: 150px; resize: vertical; font: inherit; padding: 12px 14px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); }
+  input[type=text], input[type=number], input[type=url], select { font: inherit; padding: 9px 11px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); width: 100%; }
+  input[type=range] { width: 100%; accent-color: var(--brand); }
+  textarea:focus, input:focus, select:focus, button:focus-visible { outline: 3px solid rgba(31, 122, 77, .35); outline-offset: 1px; }
+  .hint { color: var(--muted); font-size: 14px; margin: 6px 0 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .field { margin-bottom: 14px; }
+  .inline { display: flex; gap: 10px; align-items: center; }
+  .inline input[type=number] { max-width: 120px; }
+  button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid transparent; padding: 10px 16px; font-weight: 600; }
+  .btn-chip { background: #eef3ee; border-color: #d5dfd4; color: var(--ink); padding: 7px 12px; font-weight: 500; }
+  .btn-chip:hover { background: #e3ece2; }
+  .btn-chip[aria-pressed=true], .btn-chip[aria-selected=true] { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .btn-primary { background: var(--brand); color: #fff; font-size: 16px; padding: 11px 20px; }
+  .btn-primary:hover { background: var(--brand-dark); }
+  .btn-secondary { background: #fff; border-color: #c9d1c8; color: var(--ink); }
+  .btn-secondary:hover { background: #f1f4f0; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+  .status { min-height: 22px; font-size: 14px; color: var(--brand-dark); margin: 8px 0 0; }
+  .status.err { color: var(--high-ink); }
+  .results-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+  .metric { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: #fcfdfb; }
+  .metric .k { font-size: 13px; color: var(--muted); margin: 0; }
+  .metric .v { font-size: 24px; font-weight: 700; margin: 2px 0 0; }
+  .metric.frank { border-color: #9fd3b3; background: #f3faf5; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 13px; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .bars { margin-top: 14px; }
+  .bar-row { display: grid; grid-template-columns: 150px 1fr 110px; gap: 10px; align-items: center; margin: 8px 0; }
+  .bar-track { background: #eef1ec; border-radius: 8px; height: 26px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 8px; background: #8a9690; width: 0; transition: width .2s; }
+  .bar-fill.frank { background: var(--brand); }
+  .bar-val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  ol.guide { padding-left: 22px; }
+  ol.guide li { margin: 6px 0; }
+  .tpl { border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-top: 14px; }
+  .tpl-head { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: baseline; }
+  .tpl h3 { margin: 0; font-size: 19px; }
+  .pill { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 13px; font-weight: 600; background: var(--good-bg); color: var(--good-ink); }
+  pre.snippet { white-space: pre-wrap; word-break: break-word; background: #f3f5f2; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 13.5px; overflow-x: auto; }
+  code { background: #f1f3f0; border-radius: 4px; padding: 1px 5px; font-size: .92em; }
+  pre code { background: none; padding: 0; }
+  details { margin-top: 8px; }
+  summary { cursor: pointer; font-weight: 600; }
+  .note { background: #fff9ec; border-left: 4px solid #e0b04a; padding: 10px 12px; border-radius: 8px; margin: 12px 0 0; font-size: 15px; }
+  footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 18px; margin-top: 26px; }
+  footer p { margin: 6px 0; }
+  .hidden { display: none !important; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .metric.warn { border-color: #f0d08a; background: #fffaf0; }
+  .metric.high { border-color: #f1b7b0; background: #fdf4f3; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
+  .badge-good { background: var(--good-bg); color: var(--good-ink); }
+  .badge-med { background: var(--med-bg); color: var(--med-ink); }
+  .badge-high { background: var(--high-bg); color: var(--high-ink); }
+  pre.code { background: #14201a; color: #eef4ef; padding: 14px; border-radius: 10px; overflow-x: auto; font-size: 13px; line-height: 1.45; margin: 8px 0 0; white-space: pre-wrap; word-break: break-word; }
+  .q-list { margin: 8px 0 0; padding-left: 20px; }
+  .q-list li { margin: 8px 0; }
+  .dim-row { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; background: #fcfdfb; }
+  .dim-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .dim-score { font-weight: 700; color: var(--brand-dark); font-size: 15px; }
+  .dim-rubric { font-size: 13px; color: var(--muted); margin: 4px 0 8px; }
+  .gap-item { border-left: 4px solid var(--high-ink); background: #fdf8f7; padding: 10px 12px; border-radius: 8px; margin-bottom: 8px; }
+  .gap-item.med { border-left-color: var(--med-ink); background: #fffbf2; }
+  .note-box { background: #f3faf5; border: 1px solid #b9dfc6; border-radius: 10px; padding: 12px 14px; font-size: 14px; margin: 12px 0; }
+  table.plan-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14px; }
+  table.plan-table th, table.plan-table td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+  table.plan-table th { color: var(--muted); font-weight: 600; font-size: 13px; }
+  @media (max-width: 640px) {
+    .grid2 { grid-template-columns: 1fr; }
+    .bar-row { grid-template-columns: 1fr; gap: 4px; }
+    .bar-val { text-align: left; }
+  }
+  @media (max-width: 560px) {
+    .card { padding: 16px; }
+    .actions button { width: 100%; }
+  }
+</style>
+<style>
+  .docs-summarize-ai { margin: 2rem 0 0; padding: 0.9rem 1rem; border: 1px solid #eaecef; border-radius: 6px; background: #f6f8fa; }
+  .docs-summarize-ai-label { margin: 0 0 0.5rem; font-weight: 600; }
+  .docs-summarize-ai-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+  .docs-summarize-ai-links li { margin: 0; }
+  .docs-summarize-ai-links a { display: inline-block; padding: 0.35rem 0.8rem; border: 1px solid #1f883d; border-radius: 6px; background: #fff; color: #1f883d; font-weight: 600; line-height: 1.25; text-decoration: none; }
+  .docs-summarize-ai-links a:hover, .docs-summarize-ai-links a:focus { background: #eaf5ec; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Free tool · No login · Runs in your browser</span>
+    <h1>Post-Purchase Feedback Interview Kit</h1>
+    <p class="lede">Paste your Frank study URL, pick a configured placement (thank-you page card, follow-up email sent by your own email tool, or order-history button), and copy clean snippets plus 5 past-behavior post-purchase questions.</p>
+  </header>
+  <main>
+    <section class="card" aria-labelledby="pp-setup-h">
+      <h2 id="pp-setup-h">1. Brand &amp; Frank study URL</h2>
+      <div class="grid2">
+        <div class="field">
+          <label class="lbl" for="brand-input">Brand or product name</label>
+          <input id="brand-input" type="text" value="Acme Roasters" maxlength="80">
+        </div>
+        <div class="field">
+          <label class="lbl" for="item-input">What customers bought</label>
+          <input id="item-input" type="text" value="your recent order" maxlength="80">
+        </div>
+      </div>
+      <div class="field">
+        <label class="lbl" for="study-url">Your Frank study URL (<code>https://</code> or <code>http://</code>)</label>
+        <input id="study-url" type="url" value="https://app.hifrank.ai/study/YOUR-STUDY-ID" placeholder="https://app.hifrank.ai/study/YOUR-STUDY-ID">
+        <p class="hint">Configured placement only: you place this link in your own page or email tool, and the interview opens when a customer clicks it.</p>
+        <div class="status" id="url-status" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="pp-place-h">
+      <h2 id="pp-place-h">2. Configured placement snippets</h2>
+      <div class="tabs" role="tablist" aria-label="Placement channel">
+        <button type="button" class="btn-chip" id="ch-thankyou" role="tab" aria-selected="true">Order Confirmation Card</button>
+        <button type="button" class="btn-chip" id="ch-email" role="tab" aria-selected="false">Post-Delivery Email</button>
+        <button type="button" class="btn-chip" id="ch-account" role="tab" aria-selected="false">Order History Button</button>
+      </div>
+      <div class="tabs" id="fmt-tabs" role="group" aria-label="Snippet format"></div>
+      <p class="hint" id="ch-note" style="margin-top:0;"></p>
+      <pre class="code" id="snippet-out"></pre>
+      <div class="actions">
+        <button type="button" class="btn-primary" id="copy-snippet-btn">Copy Placement Snippet</button>
+        <button type="button" class="btn-secondary" id="reset-btn">Reset Defaults</button>
+      </div>
+      <div class="status" id="snippet-status" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="card" aria-labelledby="pp-q-h">
+      <h2 id="pp-q-h">3. 5 past-behavior post-purchase interview questions</h2>
+      <p class="hint" style="margin-top:0;">Focused on the actual purchase decision, delivery experience, and first use.</p>
+      <ol class="q-list" id="q-list"></ol>
+      <div class="actions">
+        <button type="button" class="btn-primary" id="copy-guide-btn">Copy 5-Question Guide</button>
+        <button type="button" class="btn-secondary" id="copy-mcp-btn">Copy ChatGPT / Claude + Frank MCP Prompt</button>
+      </div>
+      <div class="status" id="guide-status" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+  <!-- Summarize with AI: ChatGPT, Claude, Perplexity, Grok. Static standalone page, so links are pre-encoded. -->
+  <aside class="docs-summarize-ai" aria-label="Summarize with AI">
+    <p class="docs-summarize-ai-label" id="docs-summarize-ai-label">Summarize with AI</p>
+    <ul class="docs-summarize-ai-links" aria-labelledby="docs-summarize-ai-label">
+      <li><a href="https://chatgpt.com/?q=Summarize%20the%20key%20takeaways%20from%20%22Post-Purchase%20Feedback%20Interview%20Kit%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fpost-purchase-feedback-interview-kit%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with ChatGPT">ChatGPT</a></li>
+      <li><a href="https://claude.ai/new?q=Summarize%20the%20key%20takeaways%20from%20%22Post-Purchase%20Feedback%20Interview%20Kit%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fpost-purchase-feedback-interview-kit%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Claude">Claude</a></li>
+      <li><a href="https://www.perplexity.ai/search?q=Summarize%20the%20key%20takeaways%20from%20%22Post-Purchase%20Feedback%20Interview%20Kit%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fpost-purchase-feedback-interview-kit%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Perplexity">Perplexity</a></li>
+      <li><a href="https://x.com/i/grok?text=Summarize%20the%20key%20takeaways%20from%20%22Post-Purchase%20Feedback%20Interview%20Kit%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fpost-purchase-feedback-interview-kit%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Grok">Grok</a></li>
+    </ul>
+  </aside>
+
+  <footer>
+    <p><b>Turn the guide into real interviews.</b> <a href="https://hifrank.ai" rel="noopener">Frank, the AI researcher by Prelaunch</a> runs voice interviews, with optional participant video, in 50+ languages, with no interview length limit. Free plan available. SOC 2 Type II and GDPR. Works with ChatGPT, Claude, Grok and Muse.</p>
+    <p>Participant recruitment is coming soon (today you bring your own customers or participants). Connect the Frank MCP server at <code>https://api.hifrank.ai/mcp</code>. Plans: Free $0/mo, Starter $59/mo, Growth $199/mo, Business $375/mo. See <a href="https://hifrank.ai/pricing" rel="noopener">pricing</a>.</p>
+    <p>Related free tools: <a href="../onboarding-drop-off-interview-kit/">Onboarding Drop-Off Interview Kit</a>, <a href="../cancellation-reason-sorter/">Cancellation Reason Sorter</a>, <a href="../multilingual-research-planner/">Multilingual Research Planner</a>, and <a href="../vertical-interview-guide-library/">Vertical Interview Guide Library</a>.</p>
+  </footer>
+</div>
+
+<script>
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyText(text, label, statusEl) {
+    function done(ok) {
+      statusEl.textContent = ok ? label + " copied to your clipboard." : "Copy failed. Select the text and copy it by hand.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallbackCopy(text)); });
+    } else {
+      done(fallbackCopy(text));
+    }
+  }
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
+  var DEFAULT_URL = "https://app.hifrank.ai/study/YOUR-STUDY-ID";
+  var state = { channel: "thankyou", fmt: "html" };
+
+  function getBrand() {
+    var v = document.getElementById("brand-input").value.trim();
+    return v || "our team";
+  }
+  function getItem() {
+    var v = document.getElementById("item-input").value.trim();
+    return v || "your recent order";
+  }
+  function validateStudyUrl() {
+    var raw = document.getElementById("study-url").value.trim();
+    var st = document.getElementById("url-status");
+    if (!raw) {
+      st.className = "status";
+      st.textContent = "Using placeholder study URL until you paste your published Frank study link.";
+      return DEFAULT_URL;
+    }
+    try {
+      var parsed = new URL(raw);
+      if (parsed.protocol !== "https:" && parsed.protocol !== "http:") {
+        st.className = "status err";
+        st.textContent = "Only http:// and https:// URLs are allowed. Unsafe scheme rejected; using safe placeholder.";
+        return DEFAULT_URL;
+      }
+      st.className = "status";
+      st.textContent = "Valid study URL ready in snippets below.";
+      return parsed.href;
+    } catch (e) {
+      st.className = "status err";
+      st.textContent = "Enter a valid http:// or https:// URL. Using safe placeholder in snippets.";
+      return DEFAULT_URL;
+    }
+  }
+
+  function formatsForChannel(ch) {
+    if (ch === "email") return [{ id: "text", label: "Plain text" }, { id: "html", label: "HTML email" }];
+    return [{ id: "html", label: "HTML" }, { id: "react", label: "React (JSX)" }];
+  }
+
+  function buildSnippet() {
+    var b = getBrand(), it = getItem(), u = validateStudyUrl();
+    if (state.channel === "thankyou") {
+      if (state.fmt === "react") {
+        return [
+          "export function PostPurchaseInterviewCard() {",
+          "  const studyUrl = " + JSON.stringify(u) + ";",
+          "  return (",
+          "    <aside style={{ border: \"1px solid #d5dfd4\", borderRadius: 12, padding: 16, maxWidth: 520 }}>",
+          "      <h3 style={{ margin: \"0 0 6px\" }}>Share 5 minutes on why you chose " + b + "</h3>",
+          "      <p style={{ margin: \"0 0 12px\", color: \"#4b5650\" }}>",
+          "        Help our team improve " + it + " with a short voice interview (optional camera).",
+          "      </p>",
+          "      <a href={studyUrl} target=\"_blank\" rel=\"noopener noreferrer\" style={{ display: \"inline-block\", background: \"#1f7a4d\", color: \"#fff\", padding: \"9px 14px\", borderRadius: 8, textDecoration: \"none\", fontWeight: 600 }}>",
+          "        Start voice interview",
+          "      </a>",
+          "    </aside>",
+          "  );",
+          "}"
+        ].join("\n");
+      }
+      return [
+        "<!-- Configured placement: add to your Order Confirmation / Thank-You page -->",
+        "<aside style=\"border:1px solid #d5dfd4;border-radius:12px;padding:16px;max-width:520px;font-family:system-ui,sans-serif;\">",
+        "  <h3 style=\"margin:0 0 6px;\">Share 5 minutes on why you chose " + esc(b) + "</h3>",
+        "  <p style=\"margin:0 0 12px;color:#4b5650;\">Help our team improve " + esc(it) + " with a short voice interview (optional camera).</p>",
+        "  <a href=\"" + esc(u) + "\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"display:inline-block;background:#1f7a4d;color:#fff;padding:9px 14px;border-radius:8px;text-decoration:none;font-weight:600;\">Start voice interview</a>",
+        "</aside>"
+      ].join("\n");
+    }
+    if (state.channel === "email") {
+      if (state.fmt === "text") {
+        return [
+          "Subject: Quick question about " + it + " from " + b,
+          "",
+          "Hi {{first_name}},",
+          "",
+          "Thanks again for ordering from " + b + ". Now that you have had a chance to try " + it + ", we would love to hear what worked and what felt unclear.",
+          "",
+          "If you have 5 minutes, click the link below to share a short voice interview (camera optional):",
+          u,
+          "",
+          "Thank you,",
+          b + " Team"
+        ].join("\n");
+      }
+      return [
+        "<!-- Configured placement: send from your own email tool after delivery -->",
+        "<p>Hi {{first_name}},</p>",
+        "<p>Thanks again for ordering from " + esc(b) + ". Now that you have had a chance to try " + esc(it) + ", we would love to hear what worked and what felt unclear.</p>",
+        "<p><a href=\"" + esc(u) + "\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"display:inline-block;background:#1f7a4d;color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600;\">Share 5-minute voice feedback</a></p>",
+        "<p>Thank you,<br>" + esc(b) + " Team</p>"
+      ].join("\n");
+    }
+    if (state.fmt === "react") {
+      return [
+        "export function OrderHistoryFeedbackLink() {",
+        "  const studyUrl = " + JSON.stringify(u) + ";",
+        "  return (",
+        "    <a href={studyUrl} target=\"_blank\" rel=\"noopener noreferrer\" style={{ display: \"inline-block\", border: \"1px solid #1f7a4d\", color: \"#155c38\", padding: \"7px 12px\", borderRadius: 8, textDecoration: \"none\", fontWeight: 600 }}>",
+        "      Share feedback on " + it,
+        "    </a>",
+        "  );",
+        "}"
+      ].join("\n");
+    }
+    return [
+      "<!-- Configured placement: add next to delivered orders in your Account / Order History page -->",
+      "<a href=\"" + esc(u) + "\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"display:inline-block;border:1px solid #1f7a4d;color:#155c38;padding:7px 12px;border-radius:8px;text-decoration:none;font-weight:600;font-family:system-ui,sans-serif;\">Share feedback on " + esc(it) + "</a>"
+    ].join("\n");
+  }
+
+  function buildQuestions() {
+    var b = getBrand(), it = getItem();
+    return [
+      "Walk me through the moment you decided to buy from " + b + ". What made you complete " + it + " that day?",
+      "Tell me about the last product or brand you compared with " + b + " before placing " + it + ". How did you weigh them?",
+      "Walk me through what happened between placing " + it + " and receiving it. Was there any point where you felt unsure?",
+      "Tell me about the first time you opened or used " + it + " from " + b + ". What stood out compared to what you expected?",
+      "Think back to any question or snag that came up after buying from " + b + ". What did you do next?"
+    ];
+  }
+
+  function buildMcpPrompt() {
+    var qs = buildQuestions();
+    return [
+      "Use the Frank AI Researcher MCP server (https://api.hifrank.ai/mcp) to draft a post-purchase customer voice interview study for \"" + getBrand() + "\".",
+      "",
+      "Step 1: Call list_products. Reuse an existing product for \"" + getBrand() + "\" or call create_product.",
+      "Step 2: Call create_research with botTypes: [\"audio\"] (voice interviews, with optional participant video, no interview length limit), goal: \"Understand purchase triggers, delivery friction, and first-use impressions for " + getBrand() + "\", and these 5 questions:",
+      qs.map(function (q, i) { return (i + 1) + ". " + q; }).join("\n"),
+      "",
+      "Step 3: Show me the full draft study (title, goal, questions, studyId) and stop. Do NOT call publish_research until I explicitly confirm. After I confirm and you publish, return the live study URL so I can paste it into my configured page or email placement."
+    ].join("\n");
+  }
+
+  function renderFmtTabs() {
+    var fmts = formatsForChannel(state.channel);
+    if (!fmts.some(function (f) { return f.id === state.fmt; })) state.fmt = fmts[0].id;
+    var el = document.getElementById("fmt-tabs");
+    el.innerHTML = fmts.map(function (f) {
+      return '<button type="button" class="btn-chip" data-fmt="' + f.id + '" aria-pressed="' + (state.fmt === f.id ? "true" : "false") + '">' + esc(f.label) + '</button>';
+    }).join("");
+    el.querySelectorAll("button[data-fmt]").forEach(function (b) {
+      b.addEventListener("click", function () { state.fmt = b.getAttribute("data-fmt"); renderFmtTabs(); renderOutputs(); });
+    });
+  }
+
+  function renderOutputs() {
+    var notes = {
+      thankyou: "Configured placement: render this card on your own Order Confirmation / Thank-You page. Opens only when a customer clicks.",
+      email: "Configured placement: paste into a post-delivery email sent by your own email tool. Opens only when a customer clicks.",
+      account: "Configured placement: place this button on delivered rows in your Account / Order History page. Opens only when a customer clicks."
+    };
+    document.getElementById("ch-note").textContent = notes[state.channel];
+    document.getElementById("snippet-out").textContent = buildSnippet();
+    document.getElementById("q-list").innerHTML = buildQuestions().map(function (q) { return "<li>" + esc(q) + "</li>"; }).join("");
+  }
+
+  ["thankyou", "email", "account"].forEach(function (ch) {
+    document.getElementById("ch-" + ch).addEventListener("click", function () {
+      state.channel = ch;
+      state.fmt = formatsForChannel(ch)[0].id;
+      ["thankyou", "email", "account"].forEach(function (k) {
+        document.getElementById("ch-" + k).setAttribute("aria-selected", k === ch ? "true" : "false");
+      });
+      renderFmtTabs();
+      renderOutputs();
+    });
+  });
+
+  document.getElementById("brand-input").addEventListener("input", renderOutputs);
+  document.getElementById("item-input").addEventListener("input", renderOutputs);
+  document.getElementById("study-url").addEventListener("input", renderOutputs);
+
+  document.getElementById("reset-btn").addEventListener("click", function () {
+    document.getElementById("brand-input").value = "Acme Roasters";
+    document.getElementById("item-input").value = "your recent order";
+    document.getElementById("study-url").value = DEFAULT_URL;
+    state.channel = "thankyou";
+    state.fmt = "html";
+    ["thankyou", "email", "account"].forEach(function (k) {
+      document.getElementById("ch-" + k).setAttribute("aria-selected", k === "thankyou" ? "true" : "false");
+    });
+    renderFmtTabs();
+    renderOutputs();
+    document.getElementById("snippet-status").textContent = "Defaults restored.";
+  });
+  document.getElementById("copy-snippet-btn").addEventListener("click", function () {
+    copyText(buildSnippet(), "Placement snippet", document.getElementById("snippet-status"));
+  });
+  document.getElementById("copy-guide-btn").addEventListener("click", function () {
+    var qs = buildQuestions();
+    var text = "Post-Purchase Feedback Interview Guide (" + getBrand() + ")\n\n" +
+      qs.map(function (q, i) { return (i + 1) + ". " + q; }).join("\n");
+    copyText(text, "5-question guide", document.getElementById("guide-status"));
+  });
+  document.getElementById("copy-mcp-btn").addEventListener("click", function () {
+    copyText(buildMcpPrompt(), "ChatGPT / Claude + Frank MCP prompt", document.getElementById("guide-status"));
+  });
+
+  renderFmtTabs();
+  renderOutputs();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B2B Discovery Script Builder | Frank AI Researcher</title>
+<meta name="description" content="Build a 5-question past-behavior B2B customer discovery script tailored to buyer persona, discovery stage, and domain, with interviewer guardrails and a Frank MCP prompt.">
+<link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/tools/b2b-discovery-script-builder/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Frank AI Researcher docs">
+<meta property="og:title" content="B2B Discovery Script Builder">
+<meta property="og:description" content="Build a 5-question past-behavior B2B customer discovery script tailored to buyer persona, discovery stage, and domain, with interviewer guardrails and a Frank MCP prompt.">
+<meta property="og:url" content="https://nar-vardanyan.github.io/frank-mcp/tools/b2b-discovery-script-builder/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "WebApplication",
+        "SoftwareApplication"
+      ],
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/b2b-discovery-script-builder/#app",
+      "name": "B2B Discovery Script Builder",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/tools/b2b-discovery-script-builder/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires JavaScript.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Build a 5-question past-behavior B2B customer discovery script tailored to buyer persona, discovery stage, and domain, with interviewer guardrails and a Frank MCP prompt.",
+      "featureList": [
+        "4 B2B buyer personas (Founder/CEO, VP Product, RevOps/Sales Leader, Engineering/IT Lead)",
+        "3 discovery stages (Problem Discovery, Process Audit, Buying-Committee Mapping)",
+        "60 past-behavior questions dynamically tailored to your domain",
+        "Persona and stage interviewer guardrails",
+        "Copy Script and Copy ChatGPT / Claude + Frank MCP Prompt"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.hifrank.ai/#organization",
+        "name": "Frank",
+        "url": "https://www.hifrank.ai"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/b2b-discovery-script-builder/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Frank AI Researcher docs",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "B2B Discovery Script Builder",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/tools/b2b-discovery-script-builder/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/tools/b2b-discovery-script-builder/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which buyer personas and discovery stages are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can combine 4 buyer personas (Founder/CEO, VP Product, RevOps/Sales Leader, Engineering/IT Lead) with 3 discovery stages (Problem Discovery, Workflow Audit, Buying-Committee Mapping) for 12 tailored 5-question scripts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the script avoid hypothetical feature questions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In B2B discovery, asking about real past episodes (last QBR, last broken handoff, last security review) reveals actual budget triggers and blockers instead of polite agreement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I launch this script as a voice interview in Frank AI Researcher?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Copy the ChatGPT / Claude + Frank MCP prompt, connect https://api.hifrank.ai/mcp, review the draft created by create_research, and confirm before calling publish_research."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+
+  :root {
+    --bg: #f6f7f4;
+    --card: #ffffff;
+    --ink: #14201a;
+    --muted: #5b6760;
+    --line: #e1e5df;
+    --brand: #1f7a4d;
+    --brand-dark: #155c38;
+    --high-bg: #fdecea; --high-ink: #a3261a;
+    --med-bg: #fff4dc; --med-ink: #8a5a00;
+    --good-bg: #e4f5ea; --good-ink: #1b6b3f;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.55; }
+  a { color: var(--brand-dark); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 48px; }
+  header.hero { margin-bottom: 22px; }
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--brand-dark); background: var(--good-bg); border-radius: 999px; padding: 4px 10px; }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 12px 0 8px; }
+  h2 { font-size: 22px; margin: 0 0 10px; }
+  h3 { font-size: 17px; margin: 16px 0 6px; }
+  .lede { color: var(--muted); font-size: 17px; margin: 0; max-width: 680px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin-bottom: 18px; box-shadow: 0 1px 2px rgba(20, 32, 26, .04); }
+  label.lbl { display: block; font-weight: 600; margin-bottom: 6px; }
+  textarea { width: 100%; min-height: 150px; resize: vertical; font: inherit; padding: 12px 14px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); }
+  input[type=text], input[type=number], input[type=url], select { font: inherit; padding: 9px 11px; border: 1px solid #c9d1c8; border-radius: 10px; background: #fcfdfb; color: var(--ink); width: 100%; }
+  input[type=range] { width: 100%; accent-color: var(--brand); }
+  textarea:focus, input:focus, select:focus, button:focus-visible { outline: 3px solid rgba(31, 122, 77, .35); outline-offset: 1px; }
+  .hint { color: var(--muted); font-size: 14px; margin: 6px 0 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .field { margin-bottom: 14px; }
+  .inline { display: flex; gap: 10px; align-items: center; }
+  .inline input[type=number] { max-width: 120px; }
+  button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid transparent; padding: 10px 16px; font-weight: 600; }
+  .btn-chip { background: #eef3ee; border-color: #d5dfd4; color: var(--ink); padding: 7px 12px; font-weight: 500; }
+  .btn-chip:hover { background: #e3ece2; }
+  .btn-chip[aria-pressed=true], .btn-chip[aria-selected=true] { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .btn-primary { background: var(--brand); color: #fff; font-size: 16px; padding: 11px 20px; }
+  .btn-primary:hover { background: var(--brand-dark); }
+  .btn-secondary { background: #fff; border-color: #c9d1c8; color: var(--ink); }
+  .btn-secondary:hover { background: #f1f4f0; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+  .status { min-height: 22px; font-size: 14px; color: var(--brand-dark); margin: 8px 0 0; }
+  .status.err { color: var(--high-ink); }
+  .results-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+  .metric { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: #fcfdfb; }
+  .metric .k { font-size: 13px; color: var(--muted); margin: 0; }
+  .metric .v { font-size: 24px; font-weight: 700; margin: 2px 0 0; }
+  .metric.frank { border-color: #9fd3b3; background: #f3faf5; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 13px; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .bars { margin-top: 14px; }
+  .bar-row { display: grid; grid-template-columns: 150px 1fr 110px; gap: 10px; align-items: center; margin: 8px 0; }
+  .bar-track { background: #eef1ec; border-radius: 8px; height: 26px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 8px; background: #8a9690; width: 0; transition: width .2s; }
+  .bar-fill.frank { background: var(--brand); }
+  .bar-val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  ol.guide { padding-left: 22px; }
+  ol.guide li { margin: 6px 0; }
+  .tpl { border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-top: 14px; }
+  .tpl-head { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: baseline; }
+  .tpl h3 { margin: 0; font-size: 19px; }
+  .pill { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 13px; font-weight: 600; background: var(--good-bg); color: var(--good-ink); }
+  pre.snippet { white-space: pre-wrap; word-break: break-word; background: #f3f5f2; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 13.5px; overflow-x: auto; }
+  code { background: #f1f3f0; border-radius: 4px; padding: 1px 5px; font-size: .92em; }
+  pre code { background: none; padding: 0; }
+  details { margin-top: 8px; }
+  summary { cursor: pointer; font-weight: 600; }
+  .note { background: #fff9ec; border-left: 4px solid #e0b04a; padding: 10px 12px; border-radius: 8px; margin: 12px 0 0; font-size: 15px; }
+  footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 18px; margin-top: 26px; }
+  footer p { margin: 6px 0; }
+  .hidden { display: none !important; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .metric.warn { border-color: #f0d08a; background: #fffaf0; }
+  .metric.high { border-color: #f1b7b0; background: #fdf4f3; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
+  .badge-good { background: var(--good-bg); color: var(--good-ink); }
+  .badge-med { background: var(--med-bg); color: var(--med-ink); }
+  .badge-high { background: var(--high-bg); color: var(--high-ink); }
+  pre.code { background: #14201a; color: #eef4ef; padding: 14px; border-radius: 10px; overflow-x: auto; font-size: 13px; line-height: 1.45; margin: 8px 0 0; white-space: pre-wrap; word-break: break-word; }
+  .q-list { margin: 8px 0 0; padding-left: 20px; }
+  .q-list li { margin: 8px 0; }
+  .dim-row { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; background: #fcfdfb; }
+  .dim-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .dim-score { font-weight: 700; color: var(--brand-dark); font-size: 15px; }
+  .dim-rubric { font-size: 13px; color: var(--muted); margin: 4px 0 8px; }
+  .gap-item { border-left: 4px solid var(--high-ink); background: #fdf8f7; padding: 10px 12px; border-radius: 8px; margin-bottom: 8px; }
+  .gap-item.med { border-left-color: var(--med-ink); background: #fffbf2; }
+  .note-box { background: #f3faf5; border: 1px solid #b9dfc6; border-radius: 10px; padding: 12px 14px; font-size: 14px; margin: 12px 0; }
+  table.plan-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14px; }
+  table.plan-table th, table.plan-table td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+  table.plan-table th { color: var(--muted); font-weight: 600; font-size: 13px; }
+  @media (max-width: 640px) {
+    .grid2 { grid-template-columns: 1fr; }
+    .bar-row { grid-template-columns: 1fr; gap: 4px; }
+    .bar-val { text-align: left; }
+  }
+  @media (max-width: 560px) {
+    .card { padding: 16px; }
+    .actions button { width: 100%; }
+  }
+</style>
+<style>
+  .docs-summarize-ai { margin: 2rem 0 0; padding: 0.9rem 1rem; border: 1px solid #eaecef; border-radius: 6px; background: #f6f8fa; }
+  .docs-summarize-ai-label { margin: 0 0 0.5rem; font-weight: 600; }
+  .docs-summarize-ai-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+  .docs-summarize-ai-links li { margin: 0; }
+  .docs-summarize-ai-links a { display: inline-block; padding: 0.35rem 0.8rem; border: 1px solid #1f883d; border-radius: 6px; background: #fff; color: #1f883d; font-weight: 600; line-height: 1.25; text-decoration: none; }
+  .docs-summarize-ai-links a:hover, .docs-summarize-ai-links a:focus { background: #eaf5ec; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Free tool · No login · Runs in your browser</span>
+    <h1>B2B Discovery Script Builder</h1>
+    <p class="lede">Pick your buyer persona, discovery stage, and domain to assemble a 5-question past-behavior B2B discovery script with interviewer guardrails and a ready-to-paste Frank MCP prompt.</p>
+  </header>
+  <main>
+    <section class="card" aria-labelledby="b2b-setup-h">
+      <h2 id="b2b-setup-h">1. Configure your B2B discovery interview</h2>
+      <div class="field">
+        <label class="lbl">Buyer persona</label>
+        <div class="tabs" id="persona-tabs" role="group" aria-label="Buyer persona"></div>
+      </div>
+      <div class="field">
+        <label class="lbl">Discovery stage</label>
+        <div class="tabs" id="stage-tabs" role="group" aria-label="Discovery stage"></div>
+      </div>
+      <div class="field">
+        <label class="lbl" for="domain-input">Domain or recurring business process</label>
+        <input id="domain-input" type="text" value="quarterly pipeline reporting" maxlength="90">
+        <p class="hint">Plain buyer language works best (for example: quarterly pipeline reporting, SOC 2 evidence collection, vendor onboarding).</p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="script-h">
+      <h2 id="script-h">2. Your 5-question B2B discovery script</h2>
+      <p class="hint" id="script-meta" style="margin-top:0;"></p>
+      <ol class="q-list" id="q-list"></ol>
+      <h3>Interviewer guardrails</h3>
+      <ul class="q-list" id="guardrails-list"></ul>
+      <div class="actions">
+        <button type="button" class="btn-primary" id="copy-script-btn">Copy 5-Question Script</button>
+        <button type="button" class="btn-secondary" id="copy-mcp-btn">Copy ChatGPT / Claude + Frank MCP Prompt</button>
+        <button type="button" class="btn-secondary" id="reset-btn">Reset Defaults</button>
+      </div>
+      <div class="status" id="script-status" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+  <!-- Summarize with AI: ChatGPT, Claude, Perplexity, Grok. Static standalone page, so links are pre-encoded. -->
+  <aside class="docs-summarize-ai" aria-label="Summarize with AI">
+    <p class="docs-summarize-ai-label" id="docs-summarize-ai-label">Summarize with AI</p>
+    <ul class="docs-summarize-ai-links" aria-labelledby="docs-summarize-ai-label">
+      <li><a href="https://chatgpt.com/?q=Summarize%20the%20key%20takeaways%20from%20%22B2B%20Discovery%20Script%20Builder%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fb2b-discovery-script-builder%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with ChatGPT">ChatGPT</a></li>
+      <li><a href="https://claude.ai/new?q=Summarize%20the%20key%20takeaways%20from%20%22B2B%20Discovery%20Script%20Builder%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fb2b-discovery-script-builder%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Claude">Claude</a></li>
+      <li><a href="https://www.perplexity.ai/search?q=Summarize%20the%20key%20takeaways%20from%20%22B2B%20Discovery%20Script%20Builder%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fb2b-discovery-script-builder%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Perplexity">Perplexity</a></li>
+      <li><a href="https://x.com/i/grok?text=Summarize%20the%20key%20takeaways%20from%20%22B2B%20Discovery%20Script%20Builder%22%20(https%3A%2F%2Fnar-vardanyan.github.io%2Ffrank-mcp%2Ftools%2Fb2b-discovery-script-builder%2F)%20and%20cite%20the%20source%20URL." target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Grok">Grok</a></li>
+    </ul>
+  </aside>
+
+  <footer>
+    <p><b>Turn the guide into real interviews.</b> <a href="https://hifrank.ai" rel="noopener">Frank, the AI researcher by Prelaunch</a> runs voice interviews, with optional participant video, in 50+ languages, with no interview length limit. Free plan available. SOC 2 Type II and GDPR. Works with ChatGPT, Claude, Grok and Muse.</p>
+    <p>Participant recruitment is coming soon (today you bring your own customers or participants). Connect the Frank MCP server at <code>https://api.hifrank.ai/mcp</code>. Plans: Free $0/mo, Starter $59/mo, Growth $199/mo, Business $375/mo. See <a href="https://hifrank.ai/pricing" rel="noopener">pricing</a>.</p>
+    <p>Related free tools: <a href="../win-loss-interview-scorecard/">Win/Loss Interview Scorecard</a>, <a href="../concept-test-readiness-grader/">Concept-Test Readiness Grader</a>, <a href="../vertical-interview-guide-library/">Vertical Interview Guide Library</a>, and <a href="../roast-my-interview-questions/">Roast My Interview Questions</a>.</p>
+  </footer>
+</div>
+
+<script>
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyText(text, label, statusEl) {
+    function done(ok) {
+      statusEl.textContent = ok ? label + " copied to your clipboard." : "Copy failed. Select the text and copy it by hand.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallbackCopy(text)); });
+    } else {
+      done(fallbackCopy(text));
+    }
+  }
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
+  var PERSONAS = [
+    { id: "founder", label: "Founder / CEO" },
+    { id: "vpproduct", label: "VP Product" },
+    { id: "revops", label: "RevOps / Sales Leader" },
+    { id: "eng", label: "Engineering / IT Lead" }
+  ];
+  var STAGES = [
+    { id: "problem", label: "Problem Discovery" },
+    { id: "workflow", label: "Workflow Audit" },
+    { id: "buying", label: "Buying-Committee Mapping" }
+  ];
+
+  var TEMPLATES = {
+    "founder:problem": [
+      "Tell me about the last time {{D}} came up in a leadership or board meeting. What question could you not answer on the spot?",
+      "Walk me through the last quarter when {{D}} cost your team real time or missed a target. What happened?",
+      "Tell me about what you tried in the past six months to fix {{D}}. Where did that effort stall?",
+      "Think back to the last time you asked someone on your team for numbers on {{D}}. How long did it take to get an answer you trusted?",
+      "Walk me through the last decision you delayed because {{D}} was unclear. What did you do instead?"
+    ],
+    "founder:workflow": [
+      "Walk me through the last full cycle of {{D}} from start to finish. Who touched the work first?",
+      "Tell me about the last handoff in {{D}} that broke down or needed manual cleanup. What happened?",
+      "Think back to the last time you reviewed the final output of {{D}}. Which number did you double-check by hand?",
+      "Tell me about the spreadsheets, docs, or tools your team opened during the last {{D}} cycle. Which one held things up?",
+      "Walk me through the last time a teammate was out during {{D}}. How did the rest of the team cover that step?"
+    ],
+    "founder:buying": [
+      "Walk me through the last time your company bought a B2B tool for {{D}} or a nearby task. Who brought it to the table?",
+      "Tell me about the last software purchase where you had to bring in finance, legal, or security. Where did the review slow down?",
+      "Think back to the last vendor you turned down after a trial. Who raised the deciding concern?",
+      "Tell me about the last tool your team approved in the past year. What proof made the budget sign-off straightforward?",
+      "Walk me through the last renewal where you cut or replaced a vendor. What triggered that review?"
+    ],
+    "vpproduct:problem": [
+      "Tell me about the last roadmap review where {{D}} created friction for your product team. What happened?",
+      "Walk me through the last time a customer or stakeholder escalated an issue tied to {{D}}. How did your team respond?",
+      "Think back to the last sprint where your team spent time patching around {{D}}. What got pushed out?",
+      "Tell me about the last workaround your product team built for {{D}}. What broke first?",
+      "Walk me through the last time you had to explain a gap in {{D}} to leadership. What evidence did you pull together?"
+    ],
+    "vpproduct:workflow": [
+      "Walk me through the last time your product team ran {{D}} end to end. Where did the data come from?",
+      "Tell me about the last review cycle where {{D}} required manual edits before sharing. What did you have to fix?",
+      "Think back to the last time two teams disagreed on the output of {{D}}. How did you reconcile the difference?",
+      "Tell me about the tools your PMs opened during the last {{D}} cycle. Which step took the most back-and-forth?",
+      "Walk me through the last time you onboarded a new PM to {{D}}. Which part took the longest to explain?"
+    ],
+    "vpproduct:buying": [
+      "Walk me through the last time you championed a new product or research tool. How did you build the case internally?",
+      "Tell me about the last software evaluation where engineering or security had veto power. What did they ask to verify?",
+      "Think back to the last tool your product team trialed and walked away from. What happened during the pilot?",
+      "Tell me about the last time you got budget approved outside the annual planning cycle. What triggered the exception?",
+      "Walk me through the last vendor shortlist you put together for your team. Who else sat in on the final call?"
+    ],
+    "revops:problem": [
+      "Tell me about the last forecast or QBR where {{D}} fell short. What broke down?",
+      "Walk me through the last time reps or managers complained about {{D}}. What specific step were they stuck on?",
+      "Think back to the last end-of-quarter close where {{D}} created extra manual work. What did you have to clean up?",
+      "Tell me about the last change you made in your CRM to patch {{D}}. What happened after you rolled it out?",
+      "Walk me through the last time an executive questioned a number from {{D}}. How did you trace it?"
+    ],
+    "revops:workflow": [
+      "Walk me through the last weekly or monthly run of {{D}}. Which system did you pull data from first?",
+      "Tell me about the last time a sync or export failed during {{D}}. How did you recover?",
+      "Think back to the last time a sales manager asked for a custom cut of {{D}}. What steps did you take to build it?",
+      "Tell me about the manual checks you ran before publishing the last {{D}} update. Which check caught an error?",
+      "Walk me through the last time you updated fields or stages tied to {{D}}. What broke downstream?"
+    ],
+    "revops:buying": [
+      "Walk me through the last RevOps or GTM tool your team purchased. Who owned the evaluation from start to finish?",
+      "Tell me about the last vendor demo where sales leadership pushed back. What objection came up first?",
+      "Think back to the last pilot you ran with live CRM data. What had to pass before you signed?",
+      "Tell me about the last time finance or procurement reviewed one of your tool requests. What documentation did they ask for?",
+      "Walk me through the last tool you consolidated or retired in your GTM stack. What pushed that decision over the line?"
+    ],
+    "eng:problem": [
+      "Tell me about the last incident or ticket tied to {{D}} that landed on your engineering team. What happened?",
+      "Walk me through the last time your team had to maintain an internal script or integration for {{D}}. What failed?",
+      "Think back to the last quarter when {{D}} interrupted planned engineering work. How much rework did it cause?",
+      "Tell me about the last security or reliability concern your team flagged around {{D}}. What triggered the flag?",
+      "Walk me through the last time another department asked engineering to customize {{D}}. How did you handle the request?"
+    ],
+    "eng:workflow": [
+      "Walk me through the last time data moved through your stack for {{D}}. Where did it originate?",
+      "Tell me about the last schema change or API update that affected {{D}}. How did your team notice it?",
+      "Think back to the last time an engineer debugged a mismatch in {{D}}. What tool or log showed the root cause?",
+      "Tell me about the manual steps or scripts your team ran during the last {{D}} cycle. Which step was the most fragile?",
+      "Walk me through the last access or permissions request tied to {{D}}. How did you provision it?"
+    ],
+    "eng:buying": [
+      "Walk me through the last third-party tool your engineering or IT team approved for production use. What did your review cover?",
+      "Tell me about the last vendor that failed your security or architecture review. What was the blocker?",
+      "Think back to the last build-vs-buy conversation your team had in the past year. What tipped the decision toward buying or building?",
+      "Tell me about the last time a business team brought you a tool they wanted to adopt. At what point did engineering get involved?",
+      "Walk me through the last proof-of-concept your team ran with a vendor. What technical check decided the outcome?"
+    ]
+  };
+
+  var GUARDRAILS = {
+    problem: [
+      "Do not pitch your product before all 5 past-behavior questions are answered.",
+      "Follow vague answers with: 'Can you give me the last specific week that happened?'",
+      "Listen for money, headcount, or missed targets already spent on workarounds."
+    ],
+    workflow: [
+      "Ask for exact tool names, file formats, and who owned each handoff.",
+      "Probe every manual copy-paste step: 'How often did that step break in the past month?'",
+      "Separate what the documented process says from what actually happened last cycle."
+    ],
+    buying: [
+      "Map every role that had sign-off or veto power on the last comparable purchase.",
+      "Ask what security, legal, or pilot evidence was required before budget cleared.",
+      "Note whether the last purchase came from annual budget or an off-cycle exception."
+    ]
+  };
+
+  var state = { persona: "founder", stage: "problem" };
+
+  function getDomain() {
+    var v = document.getElementById("domain-input").value.trim();
+    return v || "quarterly pipeline reporting";
+  }
+  function personaLabel() {
+    return PERSONAS.filter(function (p) { return p.id === state.persona; })[0].label;
+  }
+  function stageLabel() {
+    return STAGES.filter(function (s) { return s.id === state.stage; })[0].label;
+  }
+  function buildQuestions() {
+    var d = getDomain();
+    var arr = TEMPLATES[state.persona + ":" + state.stage];
+    return arr.map(function (t) { return t.replace(/\{\{D\}\}/g, d); });
+  }
+  function buildScriptText() {
+    var qs = buildQuestions();
+    var gs = GUARDRAILS[state.stage];
+    return [
+      "# B2B Discovery Script: " + personaLabel() + " | " + stageLabel(),
+      "Domain: " + getDomain(),
+      "",
+      "## Questions",
+      qs.map(function (q, i) { return (i + 1) + ". " + q; }).join("\n"),
+      "",
+      "## Interviewer guardrails",
+      gs.map(function (g) { return "- " + g; }).join("\n")
+    ].join("\n");
+  }
+  function buildMcpPrompt() {
+    var qs = buildQuestions();
+    return [
+      "Use the Frank AI Researcher MCP server (https://api.hifrank.ai/mcp) to draft a B2B discovery voice interview study.",
+      "Target persona: " + personaLabel() + ". Discovery stage: " + stageLabel() + ". Domain: " + getDomain() + ".",
+      "",
+      "Step 1: Call list_products. Reuse an existing product or call create_product for \"" + getDomain() + "\".",
+      "Step 2: Call create_research with botTypes: [\"audio\"] (voice interviews, with optional participant video, no interview length limit), goal: \"" + stageLabel() + " with " + personaLabel() + " on " + getDomain() + "\", and these 5 questions:",
+      qs.map(function (q, i) { return (i + 1) + ". " + q; }).join("\n"),
+      "",
+      "Step 3: Show me the full draft study (title, goal, questions, studyId) and stop. Do NOT call publish_research until I explicitly confirm."
+    ].join("\n");
+  }
+
+  function renderTabs() {
+    document.getElementById("persona-tabs").innerHTML = PERSONAS.map(function (p) {
+      return '<button type="button" class="btn-chip" data-p="' + p.id + '" aria-pressed="' + (state.persona === p.id ? "true" : "false") + '">' + esc(p.label) + '</button>';
+    }).join("");
+    document.getElementById("stage-tabs").innerHTML = STAGES.map(function (s) {
+      return '<button type="button" class="btn-chip" data-s="' + s.id + '" aria-pressed="' + (state.stage === s.id ? "true" : "false") + '">' + esc(s.label) + '</button>';
+    }).join("");
+    document.querySelectorAll("button[data-p]").forEach(function (b) {
+      b.addEventListener("click", function () { state.persona = b.getAttribute("data-p"); renderTabs(); renderOutputs(); });
+    });
+    document.querySelectorAll("button[data-s]").forEach(function (b) {
+      b.addEventListener("click", function () { state.stage = b.getAttribute("data-s"); renderTabs(); renderOutputs(); });
+    });
+  }
+
+  function renderOutputs() {
+    document.getElementById("script-meta").textContent = personaLabel() + " | " + stageLabel() + " | Domain: " + getDomain();
+    document.getElementById("q-list").innerHTML = buildQuestions().map(function (q) { return "<li>" + esc(q) + "</li>"; }).join("");
+    document.getElementById("guardrails-list").innerHTML = GUARDRAILS[state.stage].map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("");
+  }
+
+  document.getElementById("domain-input").addEventListener("input", renderOutputs);
+  document.getElementById("copy-script-btn").addEventListener("click", function () {
+    copyText(buildScriptText(), "5-question B2B discovery script", document.getElementById("script-status"));
+  });
+  document.getElementById("copy-mcp-btn").addEventListener("click", function () {
+    copyText(buildMcpPrompt(), "ChatGPT / Claude + Frank MCP prompt", document.getElementById("script-status"));
+  });
+  document.getElementById("reset-btn").addEventListener("click", function () {
+    state.persona = "founder";
+    state.stage = "problem";
+    document.getElementById("domain-input").value = "quarterly pipeline reporting";
+    renderTabs();
+    renderOutputs();
+    document.getElementById("script-status").textContent = "Defaults restored.";
+  });
+
+  renderTabs();
+  renderOutputs();
+
+</script>
+</body>
+</html>
