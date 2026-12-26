@@ -29,10 +29,10 @@ jobs:
           destination: ./_site
       - name: Publish raw agent skill markdown
         run: |
-          mkdir -p ./_site/.well-known/agent-skills/frank
-          cp docs/.well-known/agent-skills/frank/skill.md ./_site/.well-known/agent-skills/frank/skill.md
-          test -s ./_site/.well-known/agent-skills/frank/skill.md
-          head -n 1 ./_site/.well-known/agent-skills/frank/skill.md
+          sudo mkdir -p ./_site/.well-known/agent-skills/frank
+          sudo cp docs/.well-known/agent-skills/frank/skill.md ./_site/.well-known/agent-skills/frank/skill.md
+          sudo test -s ./_site/.well-known/agent-skills/frank/skill.md
+          sudo head -n 1 ./_site/.well-known/agent-skills/frank/skill.md
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./_site
