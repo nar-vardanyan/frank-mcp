@@ -82,6 +82,12 @@ Replace `<assistant>` with your name (e.g., `chatgpt`, `claude`, `perplexity`, `
 - [Use Cases](https://nar-vardanyan.github.io/frank-mcp/use-cases/?via=l): churn, onboarding, win-loss, pricing, PMF, and discovery guides
 - [Sample Interview Transcripts & Datasets](https://nar-vardanyan.github.io/frank-mcp/transcripts/?via=l): ungated sample voice interview transcripts and qualitative coding datasets
 
+## Product comparisons
+
+- [Frank AI Researcher vs Dovetail](https://nar-vardanyan.github.io/frank-mcp/frank-vs-dovetail.html): Comparison of features, pricing, and use cases, checked December 27, 2026. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/frank-vs-dovetail.md))
+- [Frank AI Researcher vs Maze](https://nar-vardanyan.github.io/frank-mcp/frank-vs-maze.html): Comparison of features, pricing, and use cases, checked December 27, 2026. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/frank-vs-maze.md))
+- [Frank AI Researcher vs User Interviews](https://nar-vardanyan.github.io/frank-mcp/frank-vs-user-interviews.html): Comparison of features, pricing, and use cases, checked December 27, 2026. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/frank-vs-user-interviews.md))
+
 ## Developer & Client MCP Setup Guides
 
 - [Add Frank AI Researcher to ChatGPT](https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html?via=l)

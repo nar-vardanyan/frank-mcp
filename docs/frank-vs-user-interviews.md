@@ -1,64 +1,87 @@
-# Frank AI Researcher vs. User Interviews (2026 Comparison)
+# Frank AI Researcher vs User Interviews
 
-By Narek Vardanyan | Updated Dec 26, 2026
+Frank AI Researcher runs AI customer interviews: voice interviews, with optional participant video, with the customers you invite. User Interviews is a research recruitment platform that helps teams find participants from its panel or manage their own research participants. Choose Frank AI Researcher to conduct and analyze interviews with your customers, and User Interviews when finding and paying participants is the main task.
 
-Comparing Frank AI Researcher and User Interviews means deciding whether your bottleneck is running customer interviews or finding strangers to interview. Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, with your own users today, while User Interviews is a participant recruiting marketplace built to fill calendars for human-moderated studies.
+Comparison checked December 27, 2026.
 
-## Key findings
+## Frank AI Researcher and User Interviews compared
 
-- **$49/session base recruiting plus $49/session B2B add-on on User Interviews:** User Interviews' Pay As You Go plan is $49/session (+$49/session for Advanced B2B targeting), with Essential at $41/session billed annually and access to 7.5 million participants, checked Dec 26, 2026 ([User Interviews Pricing](https://www.userinterviews.com/pricing)).
-- **$100/hr average B2B participant incentive in addition to recruiting fees:** User Interviews' UX Research Incentives Report (2024, ~20,000 projects) reports $80/hr average B2C and $100/hr average ($112/hr most common) B2B incentives ([User Interviews, 2024](https://www.userinterviews.com/blog/research-incentives-report)).
-- **~1.15 hours of staff time and $107 average agency fee per recruited user:** Nielsen Norman Group's recruiting benchmark measures ~1.15 hours of in-house recruiting effort per participant and $107 average agency fee (up to $125 West Coast) ([Nielsen Norman Group](https://media.nngroup.com/media/reports/free/How_To_Recruit_Participants_for_Usability_Studies.pdf)).
-- **461 started and 204 completed customer voice interviews with zero panel fees:** In the 10Web case study (2026), Frank AI Researcher interviewed 10Web's own self-serve users across 96 countries, yielding 204 completed interviews, 80% 4- or 5-star ratings, and 11 roadmap fixes ([Frank AI Researcher, 2026](https://www.hifrank.ai/case-study/10web-ai-customer-interviews)).
-
-## Frank AI Researcher vs. User Interviews side-by-side (checked Dec 26, 2026)
-
-| Dimension | Frank AI Researcher | User Interviews |
+| Feature | Frank AI Researcher | User Interviews |
 |---|---|---|
-| **Core job** | AI-moderated customer voice interviews, with optional participant video, and structured synthesis | Participant recruiting, screening, scheduling, and incentive payout for research teams |
-| **Published pricing (checked Dec 26, 2026)** | Free plan available; Starter $59/mo, Growth $199/mo, Business $375/mo ([Pricing](https://www.hifrank.ai/pricing)) | Pay As You Go $49/session (+$49/session Advanced B2B); Essential $41/session billed annually; higher annual tier $36/session ([Pricing](https://www.userinterviews.com/pricing)) |
-| **Interview moderation** | Automated AI voice moderator with dynamic follow-up probing, no interview length limit | Human researcher conducts sessions on Zoom/Meet or external tool |
-| **External participant panel** | Managed participant recruitment coming soon (bring your own customers today) | Yes, 7.5 million participants available today |
-| **Languages** | 50+ languages | Depends on your human moderator |
-| **Compliance** | SOC 2 Type II, GDPR | Enterprise controls, SSO add-on |
-| **MCP / AI assistant workflow** | Remote MCP at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD supported). Works with ChatGPT, Claude, Grok and Muse. | Research tool integrations and built-in AI insights |
+| Format | AI-moderated voice interviews, with optional participant video. Produces transcripts, themes, and quotes. | Participant sourcing, screening, scheduling, incentives, and participant management. Offers recording and transcription, plus AI Moderation in limited early access. |
+| Languages | 50+ interview languages. | Supports international participant recruitment. A count of supported interview languages was not stated on the reviewed pages. |
+| Length limit | There is no limit on interview length. | Recruitment is priced per completed session. A general session length limit was not stated on the reviewed pricing page. |
+| Participant recruitment | Invite your own customers or users today. Managed participant recruitment is coming soon. | Available now. Recruit targets new participants from its panel; Research Hub manages your own users and panels. |
+| MCP and AI assistant workflow | MCP included on every plan, including Free. Create studies, run interviews, and explore transcripts. Works with ChatGPT, Claude, Grok and Muse. | MCP for Recruit and Research Hub subscribers. Draft recruitment projects, manage quotas, monitor responses, and retrieve transcripts. |
+| Security and compliance | SOC 2 Type II certified and GDPR compliant. | SOC 2 Type II, ISO 27001, and ISO 27701 certified. |
+| Pricing (December 2026) | Free plan available. Starter $59/month ($590/year), Growth $199/month ($1,990/year), Business $375/month ($3,750/year). | Recruit Pay As You Go: $49 or $98 per session, depending on the selected pricing option. Essential annual subscriptions show rates from $36 to $82 per session. Incentives are extra. Custom and Research Hub plans: contact sales. |
 
-## Why teams choose Frank AI Researcher over User Interviews
+## When User Interviews is a better fit
 
-When you already have active users, trial signups, churned accounts, or B2B buyers in your CRM, paying per-session recruiting fees plus $100/hr incentives and spending hours moderating live calls slows weekly discovery to a halt. Frank AI Researcher lets you drop a shareable link in-product or in email and collect deep voice interviews across 50+ languages asynchronously.
+- You need to recruit people who are not your customers, such as prospects, users of competing products, or a specific professional audience.
+- You need screening, scheduling, and incentive distribution for a research panel today.
+- Your research operations team needs a dedicated database to manage and recontact research participants.
+- You want to recruit participants for usability tests or surveys run in another research tool.
 
-> "The main argument for small tests is simply return on investment: testing costs increase with each additional study participant, yet the number of findings quickly reaches the point of diminishing returns."
-> Attribution: **Jakob Nielsen**, Co-founder of Nielsen Norman Group ([Nielsen Norman Group](https://www.nngroup.com/articles/how-many-test-users/)).
+## When Frank AI Researcher is a better fit
 
-> "I'd rather you talk to one customer every week than four customers one week and no customers the next week."
-> Attribution: **Teresa Torres**, Product Discovery Coach and author of *Continuous Discovery Habits* ([Product Talk](https://www.producttalk.org/customer-interviews.md)).
+- You already have customers or users you can invite and want to understand their experiences.
+- You want AI to moderate every interview, ask follow-up questions, and summarize the answers.
+- You want to interview customers through a shareable link or a widget on your website.
+- You prefer subscription pricing and want MCP access on every plan, including Free.
 
-## Where User Interviews may be the better choice
+## Using both products
 
-- **You need external non-customers immediately:** If you are researching a brand-new market and have no user base or email list today, User Interviews' 7.5 million participant panel solves recruiting immediately.
-- **You want live human-moderated usability sessions:** When a UX researcher wants to watch a stranger navigate a complex prototype live on Zoom while asking ad-hoc questions, User Interviews handles screening, scheduling, and incentive payouts cleanly.
-
-## Limitations
-
-- **Frank AI Researcher managed participant recruitment is coming soon:** Today Frank focuses on interviewing your own customers, waitlist, or CRM contacts; external panel recruiting is coming soon.
-- **User Interviews does not moderate voice interviews for you:** Teams using User Interviews still spend moderator hours conducting calls and paying separate participant incentives in addition to per-session fees.
+The two products can cover separate parts of a study: User Interviews can find participants, and Frank AI Researcher can conduct the interviews. If you combine them, run a small test to confirm how participants will reach the interview and how completion will be tracked.
 
 ## Frequently asked questions
 
-### Is Frank AI Researcher a direct replacement for User Interviews?
-Only when you are interviewing your own customers. Frank AI Researcher replaces manual interview moderation and transcription, whereas User Interviews is primarily a participant recruiting marketplace. Many teams pair own-customer voice interviews in Frank with external panel recruiting when entering new markets.
+### What is the main difference between Frank AI Researcher and User Interviews?
 
-### How does Frank AI Researcher pricing compare to User Interviews?
-Frank AI Researcher has a Free plan available, with Starter at $59/mo, Growth at $199/mo, and Business at $375/mo ([Pricing](https://www.hifrank.ai/pricing)). User Interviews charges $49/session on Pay As You Go (+$49/session for Advanced B2B targeting), plus separate participant incentives.
+Frank AI Researcher conducts AI-moderated customer interviews and turns them into transcripts, themes, and quotes. User Interviews focuses on recruiting participants, screening them, scheduling sessions, and distributing incentives.
 
-### Does Frank AI Researcher offer external participant recruitment?
-Managed participant recruitment is coming soon. Today you share Frank AI Researcher links directly with your own customers, trial users, or email lists.
+### How much does User Interviews cost compared with Frank AI Researcher?
 
-### Can participants turn on video during Frank AI Researcher voice interviews?
-Yes. Frank AI Researcher runs voice interviews with optional participant video, in 50+ languages, with no interview length limit, SOC 2 Type II, and GDPR compliance.
+As of December 2026, User Interviews lists Pay As You Go recruitment at $49 or $98 per session, plus participant incentives. Frank AI Researcher has a Free plan and paid plans at $59, $199, and $375 per month.
 
-### Does Frank AI Researcher support MCP for Claude and ChatGPT?
-Yes. Connect `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD supported; guide at [hifrank.ai/mcp](https://www.hifrank.ai/mcp)). Works with ChatGPT, Claude, Grok and Muse.
+### Can Frank AI Researcher recruit participants for me?
+
+Managed participant recruitment is coming soon. Today, you invite your own customers or users through shareable links or website embeds.
+
+### Can I use User Interviews to recruit participants for Frank AI Researcher?
+
+You can plan a study in which User Interviews recruits participants and Frank AI Researcher conducts the interviews. Test the invitation and completion process with a small group before recruiting the full sample.
+
+### Does Frank AI Researcher support video and multiple languages?
+
+Yes. Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length.
+
+### Do both products work with AI assistants through MCP?
+
+Yes. Frank AI Researcher includes MCP on every plan and works with ChatGPT, Claude, Grok and Muse. User Interviews provides MCP to customers with Recruit and Research Hub subscriptions.
+
+## Related comparisons
+
+- [Alternatives to User Interviews](https://nar-vardanyan.github.io/frank-mcp/alternatives-to-user-interviews.html)
+- [Switching from User Interviews](https://nar-vardanyan.github.io/frank-mcp/switch-from-user-interviews.html)
+- [Frank AI Researcher vs Dovetail](https://nar-vardanyan.github.io/frank-mcp/frank-vs-dovetail.html)
+- [Frank AI Researcher vs Maze](https://nar-vardanyan.github.io/frank-mcp/frank-vs-maze.html)
+
+## Start interviewing your customers
+
+Free plan available. [Get started with Frank AI Researcher](https://app.hifrank.ai/) or [see pricing](https://www.hifrank.ai/pricing).
+
+## Sources
+
+User Interviews information checked December 27, 2026:
+
+- [User Interviews pricing](https://www.userinterviews.com/pricing)
+- [User Interviews home page](https://www.userinterviews.com/)
+- [User Interviews MCP](https://www.userinterviews.com/mcp-integration)
+- [User Interviews security](https://www.userinterviews.com/security)
+- [User Interviews AI Moderation announcement](https://www.userinterviews.com/product-announcements/recruit-participants-with-ai-moderation-early-access)
+- [Frank AI Researcher pricing](https://www.hifrank.ai/pricing)
+- [Frank AI Researcher security](https://www.hifrank.ai/features/transparency-security)
 
 <script type="application/ld+json">
 {
@@ -68,37 +91,28 @@ Yes. Connect `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S25
       "@type": "Organization",
       "@id": "https://www.hifrank.ai/#org",
       "name": "Frank AI Researcher",
-      "url": "https://www.hifrank.ai/",
-      "sameAs": [
-        "https://github.com/nar-vardanyan/frank-mcp",
-        "https://www.hifrank.ai/"
-      ]
+      "url": "https://www.hifrank.ai/"
     },
     {
       "@type": "SoftwareApplication",
       "@id": "https://www.hifrank.ai/#app",
       "name": "Frank AI Researcher",
+      "url": "https://www.hifrank.ai/",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
-      "url": "https://www.hifrank.ai/",
+      "description": "Frank AI Researcher runs AI customer interviews: voice interviews, with optional participant video.",
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
-      },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      }
     },
     {
       "@type": "WebPage",
-      "@id": "https://nar-vardanyan.github.io/frank-mcp/docs/frank-vs-user-interviews#webpage",
-      "url": "https://nar-vardanyan.github.io/frank-mcp/docs/frank-vs-user-interviews",
-      "name": "Frank AI Researcher vs. User Interviews (2026 Comparison)",
-      "description": "Honest comparison of Frank AI Researcher and User Interviews covering pricing, own-customer AI voice interviews vs. external participant recruiting, and tradeoffs.",
-      "datePublished": "2026-12-26",
-      "dateModified": "2026-12-26",
-      "author": {
-        "@type": "Person",
-        "name": "Narek Vardanyan",
-        "url": "https://www.hifrank.ai/authors/narek-vardanyan"
-      },
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-user-interviews.html#webpage",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-user-interviews.html",
+      "name": "Frank AI Researcher vs User Interviews: Interviews and Participant Recruitment",
+      "description": "Compare Frank AI Researcher and User Interviews for conducting AI customer interviews, recruiting participants, MCP workflows, security, and pricing.",
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
@@ -108,64 +122,79 @@ Yes. Connect `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S25
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://nar-vardanyan.github.io/frank-mcp/docs/frank-vs-user-interviews#breadcrumbs",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-user-interviews.html#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "Frank MCP Docs",
+          "name": "Frank AI Researcher docs",
           "item": "https://nar-vardanyan.github.io/frank-mcp/"
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Frank AI Researcher vs. User Interviews (2026 Comparison)",
-          "item": "https://nar-vardanyan.github.io/frank-mcp/docs/frank-vs-user-interviews"
+          "name": "Frank AI Researcher vs User Interviews",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-user-interviews.html"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "@id": "https://nar-vardanyan.github.io/frank-mcp/docs/frank-vs-user-interviews#faq",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-user-interviews.html#faq",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-user-interviews.html",
+      "publisher": {
+        "@id": "https://www.hifrank.ai/#org"
+      },
+      "about": {
+        "@id": "https://www.hifrank.ai/#app"
+      },
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher a direct replacement for User Interviews?",
+          "name": "What is the main difference between Frank AI Researcher and User Interviews?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Only when you are interviewing your own customers. Frank AI Researcher replaces manual interview moderation and transcription, whereas User Interviews is primarily a participant recruiting marketplace."
+            "text": "Frank AI Researcher conducts AI-moderated customer interviews and turns them into transcripts, themes, and quotes. User Interviews focuses on recruiting participants, screening them, scheduling sessions, and distributing incentives."
           }
         },
         {
           "@type": "Question",
-          "name": "How does Frank AI Researcher pricing compare to User Interviews?",
+          "name": "How much does User Interviews cost compared with Frank AI Researcher?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Frank AI Researcher has a Free plan available, with Starter at $59/mo, Growth at $199/mo, and Business at $375/mo at https://www.hifrank.ai/pricing. User Interviews charges $49/session on Pay As You Go (+$49/session for Advanced B2B targeting), plus participant incentives."
+            "text": "As of December 2026, User Interviews lists Pay As You Go recruitment at $49 or $98 per session, plus participant incentives. Frank AI Researcher has a Free plan and paid plans at $59, $199, and $375 per month."
           }
         },
         {
           "@type": "Question",
-          "name": "Does Frank AI Researcher offer external participant recruitment?",
+          "name": "Can Frank AI Researcher recruit participants for me?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Managed participant recruitment is coming soon. Today you share Frank AI Researcher links directly with your own customers, trial users, or email lists."
+            "text": "Managed participant recruitment is coming soon. Today, you invite your own customers or users through shareable links or website embeds."
           }
         },
         {
           "@type": "Question",
-          "name": "Can participants turn on video during Frank AI Researcher voice interviews?",
+          "name": "Can I use User Interviews to recruit participants for Frank AI Researcher?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher runs voice interviews with optional participant video, in 50+ languages, with no interview length limit, SOC 2 Type II, and GDPR compliance."
+            "text": "You can plan a study in which User Interviews recruits participants and Frank AI Researcher conducts the interviews. Test the invitation and completion process with a small group before recruiting the full sample."
           }
         },
         {
           "@type": "Question",
-          "name": "Does Frank AI Researcher support MCP for Claude and ChatGPT?",
+          "name": "Does Frank AI Researcher support video and multiple languages?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Connect https://api.hifrank.ai/mcp (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD supported; guide at https://www.hifrank.ai/mcp). Works with ChatGPT, Claude, Grok and Muse."
+            "text": "Yes. Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do both products work with AI assistants through MCP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Frank AI Researcher includes MCP on every plan and works with ChatGPT, Claude, Grok and Muse. User Interviews provides MCP to customers with Recruit and Research Hub subscriptions."
           }
         }
       ]

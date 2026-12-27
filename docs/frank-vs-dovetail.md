@@ -1,63 +1,86 @@
-# Frank AI Researcher vs. Dovetail (2026 Comparison)
+# Frank AI Researcher vs Dovetail
 
-By Narek Vardanyan | Updated Dec 26, 2026
+Frank AI Researcher runs AI customer interviews: voice interviews, with optional participant video, that turn conversations with your customers into transcripts, themes, and quotes. Dovetail is a customer intelligence platform that brings together existing calls, support tickets, surveys, reviews, and documents for analysis. Choose Frank AI Researcher when you need to collect new interviews, and Dovetail when you need a shared repository for feedback from many channels.
 
-Dovetail organizes feedback you already recorded, whereas Frank AI Researcher actually conducts the customer interviews you never had time to schedule. Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, across 50+ languages, while Dovetail One is a customer context repository for tagging, storing, and querying existing calls, tickets, and surveys.
+Comparison checked December 27, 2026.
 
-## Key findings
+## Frank AI Researcher and Dovetail compared
 
-- **Dovetail One Bronze starts at $4,800/year plus 15c credits:** Dovetail's published pricing lists Bronze for 5 users at $4,800/year billed annually plus credits at 15c each (marked "Coming soon" on Dec 26, 2026), with Silver and higher tiers scaling org-wide ([Dovetail Pricing](https://dovetail.com/pricing/)).
-- **Frank AI Researcher starts free with $59/$199/$375 monthly tiers:** Free plan available, with self-serve monthly plans at Starter $59/mo, Growth $199/mo, and Business $375/mo ([Frank Pricing](https://www.hifrank.ai/pricing)).
-- **80% AI adoption paired with 91% accuracy concern:** User Interviews' 2025 State of User Research Report (485 respondents) shows 80% of researchers use AI tools (up from 56% across 759 respondents in 2024), while 91% remain concerned about AI output accuracy ([User Interviews, 2025](https://www.userinterviews.com/state-of-user-research-report)).
-- **204 completed customer interviews across 96 countries in one self-serve rollout:** In the 10Web case study (2026), Frank AI Researcher collected 461 started and 204 completed voice interviews (80% rated 4 or 5 stars) and drove 11 roadmap fixes ([Frank AI Researcher, 2026](https://www.hifrank.ai/case-study/10web-ai-customer-interviews)).
-
-## Frank AI Researcher vs. Dovetail side-by-side (checked Dec 26, 2026)
-
-| Dimension | Frank AI Researcher | Dovetail (Dovetail One) |
+| Feature | Frank AI Researcher | Dovetail |
 |---|---|---|
-| **Primary category** | AI-moderated customer voice interview platform (optional participant video) | Customer insights repository and feedback intelligence layer |
-| **Conducts live customer interviews?** | Yes, AI voice moderator conducts async interviews with follow-up probing | No, ingests existing calls, recordings, docs, tickets, and surveys |
-| **Published pricing (checked Dec 26, 2026)** | Free plan available; Starter $59/mo, Growth $199/mo, Business $375/mo ([Pricing](https://www.hifrank.ai/pricing)) | Bronze $4,800/year (5 users, billed annually, plus 15c credits, marked Coming soon); Silver/Enterprise custom ([Pricing](https://dovetail.com/pricing/)) |
-| **Languages & session length** | 50+ languages, no interview length limit | Transcription across uploaded recordings |
-| **Compliance** | SOC 2 Type II, GDPR | Enterprise governance and workspace controls |
-| **MCP support** | Remote MCP at `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD supported). Works with ChatGPT, Claude, Grok and Muse. | MCP included to bring stored customer context into AI tools |
+| Format | AI-moderated voice interviews, with optional participant video. Produces transcripts, themes, and quotes. | Imports and analyzes existing calls, recordings, documents, support tickets, surveys, and reviews. Also records live audio for transcription. |
+| Languages | 50+ interview languages. | Transcribes 82 languages and translates transcripts into 75 languages. |
+| Length limit | There is no limit on interview length. | Up to 4 hours per audio or video transcription; audio and video files can be up to 10GB. |
+| Participant recruitment | Invite your own customers or users today. Managed participant recruitment is coming soon. | Stores and manages research contacts and customer data. Check with Dovetail for current options to recruit new participants. |
+| MCP and AI assistant workflow | MCP included on every plan, including Free. Create studies, run interviews, and explore transcripts. Works with ChatGPT, Claude, Grok and Muse. | Dovetail MCP brings customer context into AI tools such as Claude, Copilot, Codex, Cursor, and Atlassian Rovo. |
+| Security and compliance | SOC 2 Type II certified and GDPR compliant. | SOC 2 Type II, ISO 27001, ISO 42001, and GDPR. |
+| Pricing (December 2026) | Free plan available. Starter $59/month ($590/year), Growth $199/month ($1,990/year), Business $375/month ($3,750/year). | Dovetail One Bronze: $4,800 per year for the platform and 5 users, plus credits at 15 cents each, billed annually. Silver and Gold: contact sales. A 30-day free trial is offered. |
 
-## Why teams choose Frank AI Researcher over Dovetail
+## When Dovetail is a better fit
 
-A repository only helps when your team already has a steady stream of recorded customer interviews. Lean product teams and founders often buy a repository and realize three months later that almost no new interviews were uploaded because nobody had time to schedule 20 Zoom calls. Frank AI Researcher solves the collection bottleneck first by running voice interviews with your own customers on demand.
+- You already have a large archive of recordings, support tickets, surveys, and reviews and want to analyze them in one place.
+- You need to connect customer feedback to CRM data, revenue, and account information across several departments.
+- Your procurement process requires ISO 27001 or ISO 42001, or you need organization-wide controls such as SSO and SCIM.
+- You need to transcribe recordings in a specific language supported by Dovetail; compare the language lists for your study.
 
-> "To design for users, you must begin with a deep understanding of users."
-> Attribution: **Steve Portigal**, User Research Consultant and author of *Interviewing Users* ([Bookey / Interviewing Users](https://www.bookey.app/book/interviewing-users/quote)).
+## When Frank AI Researcher is a better fit
 
-> "At a minimum, weekly touchpoints with customers by the team building the product, where they're conducting small research activities in pursuit of a desired product outcome."
-> Attribution: **Teresa Torres**, Product Discovery Coach and author of *Continuous Discovery Habits* ([Productboard interview](https://www.productboard.com/blog/creating-value-with-continuous-discovery-a-discussion-with-teresa-torres-part-1/)).
+- You need to hear directly from customers about a new question, such as why they cancelled or stopped using a feature.
+- You want the product to conduct the interviews and ask follow-up questions, rather than uploading recordings from interviews your team already ran.
+- You prefer a monthly subscription with published prices, or want to try the workflow on a Free plan.
+- You want to create interview studies and review results from ChatGPT, Claude, Grok or Muse on any plan.
 
-## Where Dovetail may be the better choice
+## Using both products
 
-- **You already record hundreds of sales, support, and research calls across multiple teams:** Dovetail shines as a cross-company system of record with 40+ integrations, taxonomy tags, and workspace channels for large organizations.
-- **You need multi-source feedback aggregation (Zendesk, Gong, Intercom, surveys):** If your primary pain is unifying existing support tickets and call recordings rather than running new interviews, Dovetail fits that repository role.
-
-## Limitations
-
-- **Frank AI Researcher is not a multi-channel support-ticket warehouse:** Frank focuses on running and synthesizing AI-moderated customer voice interviews rather than ingesting Zendesk or Gong libraries.
-- **Managed participant recruitment is coming soon:** Frank interviews your own customers today; managed external recruitment is coming soon.
+Teams can use both products for different stages: Frank AI Researcher collects new customer interviews, and Dovetail organizes feedback from other channels. If you plan to move interview data between the two, test the export and import process with a small sample.
 
 ## Frequently asked questions
 
-### Can Dovetail conduct AI-moderated customer interviews like Frank AI Researcher?
-No. Dovetail analyzes recordings, calls, docs, and surveys you bring into it. Frank AI Researcher actively conducts AI-moderated voice interviews, with optional participant video, with your customers.
+### What is the main difference between Frank AI Researcher and Dovetail?
 
-### How does Frank AI Researcher pricing compare to Dovetail?
-Frank AI Researcher offers a Free plan available, plus monthly tiers at Starter $59/mo, Growth $199/mo, and Business $375/mo ([Pricing](https://www.hifrank.ai/pricing)). Dovetail One Bronze starts at $4,800/year billed annually plus usage credits.
+Frank AI Researcher conducts AI-moderated customer interviews and analyzes the answers. Dovetail focuses on collecting, organizing, and analyzing customer feedback that your team already has from calls, tickets, surveys, and other sources.
 
-### Can teams use Frank AI Researcher and Dovetail together?
-Yes. Teams with an existing Dovetail repository can run high-volume voice interviews in Frank AI Researcher and route key transcripts or insights into their broader company knowledge base.
+### How does Frank AI Researcher pricing compare with Dovetail?
 
-### Does Frank AI Researcher support MCP like Dovetail?
-Yes. Frank AI Researcher offers a remote MCP server at `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD supported; guide at [hifrank.ai/mcp](https://www.hifrank.ai/mcp)). Works with ChatGPT, Claude, Grok and Muse.
+As of December 2026, Frank AI Researcher offers a Free plan and paid plans at $59, $199, and $375 per month. Dovetail One Bronze costs $4,800 per year for 5 users, plus usage credits, billed annually. Contact Dovetail for Silver and Gold pricing.
 
-### Is Frank AI Researcher SOC 2 Type II and GDPR compliant?
-Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance, supports 50+ languages, and imposes no interview length limit.
+### Does Frank AI Researcher support video and multiple languages?
+
+Yes. Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length.
+
+### Can I use Frank AI Researcher and Dovetail together?
+
+Yes. You can use Frank AI Researcher to conduct new customer interviews and keep Dovetail as your repository for other customer feedback. Test how you will transfer transcripts or recordings between them before setting up a regular workflow.
+
+### Can Frank AI Researcher recruit participants for me?
+
+Managed participant recruitment is coming soon. Today, you invite your own customers or users through shareable links or website embeds.
+
+### Which security certifications do Frank AI Researcher and Dovetail have?
+
+Both are SOC 2 Type II certified and state GDPR compliance. Dovetail also lists ISO 27001 and ISO 42001. Frank AI Researcher is not HIPAA certified and does not offer a Business Associate Agreement.
+
+## Related comparisons
+
+- [Dovetail alternatives](https://nar-vardanyan.github.io/frank-mcp/dovetail-alternatives.html)
+- [Switching from Dovetail](https://nar-vardanyan.github.io/frank-mcp/switch-from-dovetail.html)
+- [Frank AI Researcher vs Maze](https://nar-vardanyan.github.io/frank-mcp/frank-vs-maze.html)
+- [Frank AI Researcher vs User Interviews](https://nar-vardanyan.github.io/frank-mcp/frank-vs-user-interviews.html)
+
+## Start interviewing your customers
+
+Free plan available. [Get started with Frank AI Researcher](https://app.hifrank.ai/) or [see pricing](https://www.hifrank.ai/pricing).
+
+## Sources
+
+Dovetail information checked December 27, 2026:
+
+- [Dovetail pricing](https://dovetail.com/pricing/)
+- [Dovetail transcription and translation](https://docs.dovetail.com/help/projects/transcribe-and-translate)
+- [Dovetail technical limits](https://docs.dovetail.com/help/technical-limits)
+- [Dovetail contacts](https://docs.dovetail.com/help/contacts/index.md)
+- [Frank AI Researcher pricing](https://www.hifrank.ai/pricing)
+- [Frank AI Researcher security](https://www.hifrank.ai/features/transparency-security)
 
 <script type="application/ld+json">
 {
@@ -67,37 +90,28 @@ Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance, supports 5
       "@type": "Organization",
       "@id": "https://www.hifrank.ai/#org",
       "name": "Frank AI Researcher",
-      "url": "https://www.hifrank.ai/",
-      "sameAs": [
-        "https://github.com/nar-vardanyan/frank-mcp",
-        "https://www.hifrank.ai/"
-      ]
+      "url": "https://www.hifrank.ai/"
     },
     {
       "@type": "SoftwareApplication",
       "@id": "https://www.hifrank.ai/#app",
       "name": "Frank AI Researcher",
+      "url": "https://www.hifrank.ai/",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
-      "url": "https://www.hifrank.ai/",
+      "description": "Frank AI Researcher runs AI customer interviews: voice interviews, with optional participant video.",
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
-      },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      }
     },
     {
       "@type": "WebPage",
-      "@id": "https://nar-vardanyan.github.io/frank-mcp/docs/frank-vs-dovetail#webpage",
-      "url": "https://nar-vardanyan.github.io/frank-mcp/docs/frank-vs-dovetail",
-      "name": "Frank AI Researcher vs. Dovetail (2026 Comparison)",
-      "description": "Compare Frank AI Researcher and Dovetail One across pricing, live AI customer voice interviews vs. insights repository workflows, and MCP support.",
-      "datePublished": "2026-12-26",
-      "dateModified": "2026-12-26",
-      "author": {
-        "@type": "Person",
-        "name": "Narek Vardanyan",
-        "url": "https://www.hifrank.ai/authors/narek-vardanyan"
-      },
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-dovetail.html#webpage",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-dovetail.html",
+      "name": "Frank AI Researcher vs Dovetail: AI Customer Interviews Compared",
+      "description": "Compare Frank AI Researcher and Dovetail for collecting new customer interviews, analyzing existing feedback, languages, MCP workflows, security, and pricing.",
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
@@ -107,64 +121,79 @@ Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance, supports 5
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://nar-vardanyan.github.io/frank-mcp/docs/frank-vs-dovetail#breadcrumbs",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-dovetail.html#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "Frank MCP Docs",
+          "name": "Frank AI Researcher docs",
           "item": "https://nar-vardanyan.github.io/frank-mcp/"
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Frank AI Researcher vs. Dovetail (2026 Comparison)",
-          "item": "https://nar-vardanyan.github.io/frank-mcp/docs/frank-vs-dovetail"
+          "name": "Frank AI Researcher vs Dovetail",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-dovetail.html"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "@id": "https://nar-vardanyan.github.io/frank-mcp/docs/frank-vs-dovetail#faq",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-dovetail.html#faq",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-dovetail.html",
+      "publisher": {
+        "@id": "https://www.hifrank.ai/#org"
+      },
+      "about": {
+        "@id": "https://www.hifrank.ai/#app"
+      },
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Can Dovetail conduct AI-moderated customer interviews like Frank AI Researcher?",
+          "name": "What is the main difference between Frank AI Researcher and Dovetail?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Dovetail analyzes recordings, calls, docs, and surveys you bring into it. Frank AI Researcher actively conducts AI-moderated voice interviews, with optional participant video, with your customers."
+            "text": "Frank AI Researcher conducts AI-moderated customer interviews and analyzes the answers. Dovetail focuses on collecting, organizing, and analyzing customer feedback that your team already has from calls, tickets, surveys, and other sources."
           }
         },
         {
           "@type": "Question",
-          "name": "How does Frank AI Researcher pricing compare to Dovetail?",
+          "name": "How does Frank AI Researcher pricing compare with Dovetail?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Frank AI Researcher offers a Free plan available, plus monthly tiers at Starter $59/mo, Growth $199/mo, and Business $375/mo at https://www.hifrank.ai/pricing. Dovetail One Bronze starts at $4,800/year billed annually plus usage credits."
+            "text": "As of December 2026, Frank AI Researcher offers a Free plan and paid plans at $59, $199, and $375 per month. Dovetail One Bronze costs $4,800 per year for 5 users, plus usage credits, billed annually. Contact Dovetail for Silver and Gold pricing."
           }
         },
         {
           "@type": "Question",
-          "name": "Can teams use Frank AI Researcher and Dovetail together?",
+          "name": "Does Frank AI Researcher support video and multiple languages?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Teams with an existing Dovetail repository can run high-volume voice interviews in Frank AI Researcher and route key transcripts or insights into their broader company knowledge base."
+            "text": "Yes. Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length."
           }
         },
         {
           "@type": "Question",
-          "name": "Does Frank AI Researcher support MCP like Dovetail?",
+          "name": "Can I use Frank AI Researcher and Dovetail together?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher offers a remote MCP server at https://api.hifrank.ai/mcp (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD supported; guide at https://www.hifrank.ai/mcp). Works with ChatGPT, Claude, Grok and Muse."
+            "text": "Yes. You can use Frank AI Researcher to conduct new customer interviews and keep Dovetail as your repository for other customer feedback. Test how you will transfer transcripts or recordings between them before setting up a regular workflow."
           }
         },
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher SOC 2 Type II and GDPR compliant?",
+          "name": "Can Frank AI Researcher recruit participants for me?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance, supports 50+ languages, and imposes no interview length limit."
+            "text": "Managed participant recruitment is coming soon. Today, you invite your own customers or users through shareable links or website embeds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which security certifications do Frank AI Researcher and Dovetail have?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both are SOC 2 Type II certified and state GDPR compliance. Dovetail also lists ISO 27001 and ISO 42001. Frank AI Researcher is not HIPAA certified and does not offer a Business Associate Agreement."
           }
         }
       ]

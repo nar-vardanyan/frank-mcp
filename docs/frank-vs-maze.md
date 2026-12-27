@@ -1,63 +1,84 @@
-# Frank AI Researcher vs. Maze (2026 Comparison)
+# Frank AI Researcher vs Maze
 
-By Narek Vardanyan | Updated Dec 26, 2026
+Frank AI Researcher runs AI customer interviews: voice interviews, with optional participant video, to learn why customers buy, stay, or leave. Maze is a product research platform for prototype testing, live website and mobile testing, surveys, card sorting, and interviews. Choose Frank AI Researcher for open-ended conversations with your customers, and Maze to observe how people use a design or complete a task.
 
-Maze excels at testing clickable UI prototypes, while Frank AI Researcher is built for deep AI-moderated customer voice interviews on pricing, churn, discovery, and workflow fit. If you want AI moderation without upgrading to a custom Enterprise contract, Frank AI Researcher gives you self-serve monthly plans starting free today.
+Comparison checked December 27, 2026.
 
-## Key findings
+## Frank AI Researcher and Maze compared
 
-- **Maze gates AI-moderator, MCP, and moderated interviews behind Enterprise custom pricing:** Checked Dec 26, 2026, Maze's Free plan covers 1 study/month and 5 seats (essential prototype testing and surveys), while Enterprise is custom pricing and lists AI-moderator as an Enterprise add-on ([Maze Pricing](https://maze.co/pricing/)).
-- **Frank AI Researcher publishes transparent monthly plans starting free:** Free plan available; Starter $59/mo, Growth $199/mo, and Business $375/mo with AI voice moderation and MCP included ([Frank Pricing](https://www.hifrank.ai/pricing)).
-- **92% of teams rely on interviews vs. 73% usability testing:** User Interviews and Koji's 2026 research methods dataset shows interviews at 92%, usability testing at 73%, and surveys at 72% ([Koji / User Interviews, 2026](https://www.koji.so/visuals/most-used-user-research-methods-2026)).
-- **80% of software features go rarely or never used:** Pendo's Feature Adoption Report across 615 subscriptions shows why validating problem urgency through customer interviews before building prototypes prevents wasted engineering sprints ([Pendo](https://www.pendo.io/resources/the-2019-feature-adoption-report/)).
-
-## Frank AI Researcher vs. Maze side-by-side (checked Dec 26, 2026)
-
-| Dimension | Frank AI Researcher | Maze |
+| Feature | Frank AI Researcher | Maze |
 |---|---|---|
-| **Primary strength** | AI-moderated customer voice interviews (optional participant video) for discovery, churn, win-loss, and concept testing | Unmoderated prototype testing, Figma click flows, card sorting, tree testing, and surveys |
-| **Published pricing (checked Dec 26, 2026)** | Free plan available; Starter $59/mo, Growth $199/mo, Business $375/mo ([Pricing](https://www.hifrank.ai/pricing)) | Free $0 (1 study/mo, 5 seats); Enterprise Custom pricing ([Pricing](https://maze.co/pricing/)) |
-| **AI voice moderation** | Included across plans, 50+ languages, no interview length limit | Enterprise add-on ("AI-moderator") |
-| **External participant panel** | Managed participant recruitment coming soon (bring your own customers today) | Yes, 20M+ participant panel (pay-per-use credits / Enterprise) |
-| **MCP support** | Remote MCP at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD supported). Works with ChatGPT, Claude, Grok and Muse. | Included under Enterprise Maze AI features |
-| **Compliance** | SOC 2 Type II, GDPR | Enterprise controls and security |
+| Format | AI-moderated voice interviews, with optional participant video, producing transcripts, themes, and quotes. | Prototype and usability tests, surveys, card sorting, tree testing, moderated interviews, and AI-moderated studies with optional camera and screen sharing. |
+| Languages | 50+ interview languages. | Maze lists English, Mandarin Chinese, Czech, Danish, Dutch, Finnish, French, German, Greek, Hungarian, Italian, Norwegian, Polish, Portuguese, Romanian, Russian, Spanish, and Swedish for AI-moderated studies. |
+| Length limit | There is no limit on interview length. | Exploratory AI-moderated discussion blocks offer brief (1 to 3 minutes) or thorough (3 to 5 minutes) depth settings. A general limit for an entire study was not stated in the reviewed documentation. |
+| Participant recruitment | Invite your own customers or users today. Managed participant recruitment is coming soon. | Bring your own participants or recruit from the Maze panel. Panel credits are pay-per-use on Free and included on Enterprise. |
+| MCP and AI assistant workflow | MCP included on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse. | MCP server on Enterprise for Claude, ChatGPT, Cursor, and other MCP-compatible tools. |
+| Security and compliance | SOC 2 Type II certified and GDPR compliant. | SOC 2 Type II certified and GDPR compliant. |
+| Pricing (December 2026) | Free plan available. Starter $59/month ($590/year), Growth $199/month ($1,990/year), Business $375/month ($3,750/year). | Free: $0, 1 study per month, 5 seats. Enterprise: custom pricing, contact sales. AI-moderated interviews are an Enterprise add-on. |
 
-## Why teams choose Frank AI Researcher over Maze
+## When Maze is a better fit
 
-Product managers and founders frequently run into a pricing cliff on Maze when they move beyond 1 study per month or need AI-moderated interviews and MCP integration. Frank AI Researcher delivers self-serve AI voice interviews, optional participant video, 50+ languages, and no interview length limit from day one at published monthly prices.
+- You need to test a prototype, website, or mobile app and measure task success, misclicks, paths, or heat maps.
+- You are running card sorting, tree testing, surveys, or other structured usability and quantitative studies.
+- You need to recruit participants from a built-in panel for a study today.
+- You want participants to share their screen while discussing a website or prototype.
 
-> "Testing with 5 people lets you find almost as many usability problems as you'd find using many more test participants."
-> Attribution: **Jakob Nielsen**, Co-founder of Nielsen Norman Group ([Nielsen Norman Group](https://www.nngroup.com/articles/how-many-test-users/)).
+## When Frank AI Researcher is a better fit
 
-> "Talk about their life instead of your idea. Ask about specifics in the past instead of generics or opinions about the future. Talk less and listen more."
-> Attribution: **Rob Fitzpatrick**, author of *The Mom Test* ([Goodreads / The Mom Test](https://www.goodreads.com/quotes/10670144-the-mom-test-1-talk-about-their-life-instead-of)).
+- Your main question is why customers cancelled, what they value, or how they decide to buy.
+- You want AI-moderated interviews without buying an enterprise plan or an add-on.
+- You need to interview customers in a broad range of languages or let conversations continue without a length limit.
+- You want to run interviews from an AI assistant through MCP, including on the Free plan.
 
-## Where Maze may be the better choice
+## Using both products
 
-- **You need clickable Figma prototype metrics:** Maze measures misclick rates, task completion time, heatmaps, card sorting, and tree testing on interactive wireframes.
-- **You need an external consumer panel today:** Maze offers pay-per-use access to a 20M+ participant panel directly inside its platform.
-
-## Limitations
-
-- **Frank AI Researcher is not a Figma click-testing tool:** If your goal is measuring tap accuracy on a visual prototype, keep Maze for UI testing and use Frank AI Researcher for problem discovery, exit interviews, and win-loss conversations.
-- **Managed participant recruitment is coming soon:** Frank AI Researcher focuses on interviewing your own customers today; managed recruitment is coming soon.
+A product team can use Maze to find where users struggle with a design and Frank AI Researcher to explore the reasons behind customer decisions. Keep each study focused on one research question.
 
 ## Frequently asked questions
 
-### Does Maze include AI voice moderation on its Free plan?
-No. As checked Dec 26, 2026 on [maze.co/pricing](https://maze.co/pricing/), Maze's Free plan covers 1 study/month for essential prototype testing and surveys, while AI-moderator is listed as an add-on under Enterprise custom pricing.
+### What is the main difference between Frank AI Researcher and Maze?
 
-### How much does Frank AI Researcher cost compared to Maze?
-Frank AI Researcher has a Free plan available, with Starter at $59/mo, Growth at $199/mo, and Business at $375/mo ([Pricing](https://www.hifrank.ai/pricing)). Maze publishes a limited Free tier and requires custom Enterprise pricing for unlimited studies, MCP, and AI moderation.
+Frank AI Researcher focuses on AI-moderated customer conversations about experiences, needs, and decisions. Maze covers a wider set of usability methods, including prototype testing, website testing, surveys, and card sorting, and offers AI-moderated interviews as an Enterprise add-on.
 
-### Can Frank AI Researcher test Figma prototypes with click heatmaps?
-No. Frank AI Researcher runs AI-moderated voice interviews, with optional participant video, in 50+ languages. Use it for qualitative discovery, concept validation, churn, and win-loss research.
+### How much do Frank AI Researcher and Maze cost?
 
-### Is Frank AI Researcher SOC 2 Type II and GDPR compliant?
-Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance with no interview length limit.
+As of December 2026, Frank AI Researcher has a Free plan, with paid plans at $59, $199, and $375 per month. Maze has a Free plan limited to 1 study per month and 5 seats. Maze Enterprise uses custom pricing.
 
-### How do I connect Frank AI Researcher to Claude or ChatGPT?
-Connect the remote MCP server at `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD supported; guide at [hifrank.ai/mcp](https://www.hifrank.ai/mcp)). Works with ChatGPT, Claude, Grok and Muse.
+### Does Maze offer AI-moderated interviews?
+
+Yes. Maze offers AI-moderated studies on Enterprise plans, and its pricing page lists AI-moderated interviews as an add-on. These studies support audio conversations, configurable camera and screen sharing, and follow-up questions.
+
+### Does Frank AI Researcher support video and multiple languages?
+
+Yes. Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length.
+
+### Can Frank AI Researcher recruit participants for me?
+
+Managed participant recruitment is coming soon. Today, you invite your own customers or users through shareable links or website embeds.
+
+### Can I connect Frank AI Researcher or Maze to an AI assistant?
+
+Yes. Frank AI Researcher includes MCP on every plan and works with ChatGPT, Claude, Grok and Muse. Maze includes its MCP server on Enterprise for tools such as Claude, ChatGPT, and Cursor.
+
+## Related comparisons
+
+- [Switching from Maze](https://nar-vardanyan.github.io/frank-mcp/switch-from-maze.html)
+- [Frank AI Researcher vs Dovetail](https://nar-vardanyan.github.io/frank-mcp/frank-vs-dovetail.html)
+- [Frank AI Researcher vs User Interviews](https://nar-vardanyan.github.io/frank-mcp/frank-vs-user-interviews.html)
+
+## Start interviewing your customers
+
+Free plan available. [Get started with Frank AI Researcher](https://app.hifrank.ai/) or [see pricing](https://www.hifrank.ai/pricing).
+
+## Sources
+
+Maze information checked December 27, 2026:
+
+- [Maze pricing](https://maze.co/pricing/)
+- [Maze AI-moderated studies](https://help.maze.co/articles/9869812038-ai-moderated-studies)
+- [Maze security](https://maze.co/security/)
+- [Frank AI Researcher pricing](https://www.hifrank.ai/pricing)
+- [Frank AI Researcher security](https://www.hifrank.ai/features/transparency-security)
 
 <script type="application/ld+json">
 {
@@ -67,37 +88,28 @@ Connect the remote MCP server at `https://api.hifrank.ai/mcp` (Streamable HTTP, 
       "@type": "Organization",
       "@id": "https://www.hifrank.ai/#org",
       "name": "Frank AI Researcher",
-      "url": "https://www.hifrank.ai/",
-      "sameAs": [
-        "https://github.com/nar-vardanyan/frank-mcp",
-        "https://www.hifrank.ai/"
-      ]
+      "url": "https://www.hifrank.ai/"
     },
     {
       "@type": "SoftwareApplication",
       "@id": "https://www.hifrank.ai/#app",
       "name": "Frank AI Researcher",
+      "url": "https://www.hifrank.ai/",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
-      "url": "https://www.hifrank.ai/",
+      "description": "Frank AI Researcher runs AI customer interviews: voice interviews, with optional participant video.",
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
-      },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      }
     },
     {
       "@type": "WebPage",
-      "@id": "https://nar-vardanyan.github.io/frank-mcp/docs/frank-vs-maze#webpage",
-      "url": "https://nar-vardanyan.github.io/frank-mcp/docs/frank-vs-maze",
-      "name": "Frank AI Researcher vs. Maze (2026 Comparison)",
-      "description": "Side-by-side comparison of Frank AI Researcher and Maze covering pricing, AI voice moderation vs. Figma prototype testing, external panels, and MCP support.",
-      "datePublished": "2026-12-26",
-      "dateModified": "2026-12-26",
-      "author": {
-        "@type": "Person",
-        "name": "Narek Vardanyan",
-        "url": "https://www.hifrank.ai/authors/narek-vardanyan"
-      },
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-maze.html#webpage",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-maze.html",
+      "name": "Frank AI Researcher vs Maze: Customer Interviews and Usability Testing",
+      "description": "Compare Frank AI Researcher and Maze for AI customer interviews, usability testing, languages, recruitment, MCP access, security, and pricing.",
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
@@ -107,64 +119,79 @@ Connect the remote MCP server at `https://api.hifrank.ai/mcp` (Streamable HTTP, 
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://nar-vardanyan.github.io/frank-mcp/docs/frank-vs-maze#breadcrumbs",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-maze.html#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "Frank MCP Docs",
+          "name": "Frank AI Researcher docs",
           "item": "https://nar-vardanyan.github.io/frank-mcp/"
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Frank AI Researcher vs. Maze (2026 Comparison)",
-          "item": "https://nar-vardanyan.github.io/frank-mcp/docs/frank-vs-maze"
+          "name": "Frank AI Researcher vs Maze",
+          "item": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-maze.html"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "@id": "https://nar-vardanyan.github.io/frank-mcp/docs/frank-vs-maze#faq",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-maze.html#faq",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/frank-vs-maze.html",
+      "publisher": {
+        "@id": "https://www.hifrank.ai/#org"
+      },
+      "about": {
+        "@id": "https://www.hifrank.ai/#app"
+      },
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Does Maze include AI voice moderation on its Free plan?",
+          "name": "What is the main difference between Frank AI Researcher and Maze?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. As checked Dec 26, 2026 on maze.co/pricing, Maze Free covers 1 study per month for essential prototype testing and surveys, while AI-moderator is listed as an Enterprise add-on."
+            "text": "Frank AI Researcher focuses on AI-moderated customer conversations about experiences, needs, and decisions. Maze covers a wider set of usability methods, including prototype testing, website testing, surveys, and card sorting, and offers AI-moderated interviews as an Enterprise add-on."
           }
         },
         {
           "@type": "Question",
-          "name": "How much does Frank AI Researcher cost compared to Maze?",
+          "name": "How much do Frank AI Researcher and Maze cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Frank AI Researcher has a Free plan available, with Starter at $59/mo, Growth at $199/mo, and Business at $375/mo at https://www.hifrank.ai/pricing. Maze publishes a limited Free tier and requires custom Enterprise pricing for unlimited studies, MCP, and AI moderation."
+            "text": "As of December 2026, Frank AI Researcher has a Free plan, with paid plans at $59, $199, and $375 per month. Maze has a Free plan limited to 1 study per month and 5 seats. Maze Enterprise uses custom pricing."
           }
         },
         {
           "@type": "Question",
-          "name": "Can Frank AI Researcher test Figma prototypes with click heatmaps?",
+          "name": "Does Maze offer AI-moderated interviews?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Frank AI Researcher runs AI-moderated voice interviews, with optional participant video, in 50+ languages. Use it for qualitative discovery, concept validation, churn, and win-loss research."
+            "text": "Yes. Maze offers AI-moderated studies on Enterprise plans, and its pricing page lists AI-moderated interviews as an add-on. These studies support audio conversations, configurable camera and screen sharing, and follow-up questions."
           }
         },
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher SOC 2 Type II and GDPR compliant?",
+          "name": "Does Frank AI Researcher support video and multiple languages?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance with no interview length limit."
+            "text": "Yes. Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length."
           }
         },
         {
           "@type": "Question",
-          "name": "How do I connect Frank AI Researcher to Claude or ChatGPT?",
+          "name": "Can Frank AI Researcher recruit participants for me?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Connect the remote MCP server at https://api.hifrank.ai/mcp (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD supported; guide at https://www.hifrank.ai/mcp). Works with ChatGPT, Claude, Grok and Muse."
+            "text": "Managed participant recruitment is coming soon. Today, you invite your own customers or users through shareable links or website embeds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I connect Frank AI Researcher or Maze to an AI assistant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Frank AI Researcher includes MCP on every plan and works with ChatGPT, Claude, Grok and Muse. Maze includes its MCP server on Enterprise for tools such as Claude, ChatGPT, and Cursor."
           }
         }
       ]
