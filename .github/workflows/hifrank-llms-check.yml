@@ -1,7 +1,7 @@
-name: hifrank.ai llms.txt check
+name: Frank llms.txt check
 
-# Daily guard so a regression in https://www.hifrank.ai/llms.txt can't hide.
-# Checks the file is 100+ lines and every URL in it answers 2xx/3xx.
+# Daily guard for all four public Frank llms files.
+# Checks status, content type, indexing headers, robots.txt, and linked URLs.
 # Pending mode (LLMS_EXPECT_FIXED=false): failures are warnings and the job passes.
 # Strict mode (LLMS_EXPECT_FIXED=true): any failure fails the job.
 on:
@@ -27,7 +27,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - name: Check hifrank.ai/llms.txt
+      - name: Check all four Frank llms files
         env:
           LLMS_EXPECT_FIXED: ${{ (github.event_name == 'workflow_dispatch' && inputs.strict) && 'true' || env.LLMS_EXPECT_FIXED }}
-        run: bash .github/scripts/check-hifrank-llms.sh
+        run: python3 .github/scripts/check-all-llms.py

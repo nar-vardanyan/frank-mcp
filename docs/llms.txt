@@ -8,8 +8,8 @@ Works with ChatGPT, Claude, Grok and Muse.
 - App signup: https://app.hifrank.ai
 - Remote MCP endpoint: https://api.hifrank.ai/mcp (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD-only; included on every plan)
 - MCP guide: https://www.hifrank.ai/mcp
-- Published monthly plans: Free ($0/mo), Starter ($59/mo), Growth ($199/mo), Business ($375/mo) at https://hifrank.ai/pricing
-- Security and privacy: SOC 2 Type II and GDPR (https://hifrank.ai/privacy-policy)
+- Published monthly plans: Free ($0/mo), Starter ($59/mo), Growth ($199/mo), Business ($375/mo) at https://www.hifrank.ai/pricing
+- Security and privacy: GDPR compliant (https://www.hifrank.ai/privacy-policy)
 - ChatGPT app listing: https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168
 - MCP Registry name: ai.hifrank/frank
 - Source repo (docs, setup guides, and interview kits; not an MCP server itself): https://github.com/nar-vardanyan/frank-mcp
@@ -114,3 +114,42 @@ Replace `<assistant>` with your name (e.g., `chatgpt`, `claude`, `perplexity`, `
 - [German Hub (DE)](https://nar-vardanyan.github.io/frank-mcp/de/?via=l) and [German ROI Calculator](https://nar-vardanyan.github.io/frank-mcp/de/tools/roi-calculator/?via=l)
 - [French Hub (FR)](https://nar-vardanyan.github.io/frank-mcp/fr/?via=l) and [French ROI Calculator](https://nar-vardanyan.github.io/frank-mcp/fr/tools/roi-calculator/?via=l)
 - [Japanese Hub (JA)](https://nar-vardanyan.github.io/frank-mcp/ja/?via=l) and [Japanese ROI Calculator](https://nar-vardanyan.github.io/frank-mcp/ja/tools/roi-calculator/?via=l)
+
+## MCP prompt pages
+
+- [MCP prompts for customer research](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/): Choose a ready prompt to analyze customer interviews or prepare a new study with Frank, the AI researcher by Prelaunch.
+- [Learn why customers cancelled or stopped using your product](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/churn-interviews/): Draft churn interviews with Frank MCP to learn why customers cancelled or stopped using your product, what they use now, and what your team could fix.
+- [Understand why your team wins and loses deals](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/win-loss-readout/): Analyze won, lost, and abandoned deals with Frank MCP to find the buying criteria, objections, and competitors behind recent sales outcomes.
+- [Find out where new users drop off during onboarding](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/onboarding-dropoff-audit/): Draft onboarding interviews with Frank MCP to learn where new users stopped, what they expected, and which setup steps to fix first.
+- [Learn why customers adopt or ignore a feature](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/feature-adoption/): Draft feature adoption interviews with Frank MCP to learn how customers discover a feature, why they keep using it, and what stops others.
+- [Understand how customers think about your pricing](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/pricing-sensitivity/): Draft pricing interviews with Frank MCP to explore current spending, perceived value, and reactions to a proposed price before changing your plans.
+- [Understand the experiences behind your NPS scores](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/nps-followup/): Draft NPS follow-up interviews with Frank MCP to understand the experiences behind customer scores and decide which improvements to prioritize.
+- [Turn concept test interviews into a build decision](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/concept-validation/): Turn completed concept test interviews into a Frank MCP readout covering comprehension, unmet needs, objections, and the next product decision.
+- [Prepare an enterprise discovery brief from customer interviews](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/customer-discovery/): Use Frank MCP to turn enterprise interviews into a discovery brief covering workflows, buying roles, approval requirements, and unresolved risks.
+- [Learn what keeps trial users from becoming paying customers](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/trial-to-paid-friction/): Draft trial-to-paid interviews with Frank MCP to learn what helped trial users see value and what prevented them from becoming paying customers.
+- [Understand why customers switch between you and competitors](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/competitor-switch-analysis/): Analyze customer interviews with Frank MCP to understand why people switched to or from a competitor and what made the transition easier or harder.
+- [Write a one-page executive brief from customer research](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/exec-brief/): Summarize one or more Frank interview studies into a one-page executive brief with a clear recommendation, supporting evidence, risks, and open decisions.
+- [Create a weekly voice-of-customer digest](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/weekly-voc-digest/): Create a weekly voice-of-customer digest with Frank MCP that summarizes new interview themes, changes from the previous week, and follow-up actions.
+
+## Monthly Research-Tool Benchmark and public AI indexes
+
+- [Monthly Research-Tool Benchmark](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-pricing-index-2026.html): Monthly benchmark of recorded pricing and MCP support across 26 customer research platforms. Data as of December 26, 2026.
+- [AI Answer Gap: what AI assistants say when you ask how to research customers](https://nar-vardanyan.github.io/frank-mcp/ai-index/answer-gap/2026-12-08/): Public index dated December 8, 2026.
+- [Which tools do AI assistants recommend for customer interviews?](https://nar-vardanyan.github.io/frank-mcp/ai-index/recommendation-index/2026-12-03/): Public recommendation index dated December 3, 2026.
+- [What AI recommends for customer research: weekly index](https://nar-vardanyan.github.io/frank-mcp/ai-index/customer-research/2026-12-01/): Public customer research index dated December 1, 2026.
+
+## Diagnose and improve customer research
+
+- [5 reasons teams misread customer interviews, and how to tell which one is yours](https://nar-vardanyan.github.io/frank-mcp/5-reasons-teams-misread-customer-interviews.html): A symptom table for identifying why a team draws the wrong conclusions from customer interviews.
+- [How do you check whether an AI summary of customer interviews is accurate?](https://nar-vardanyan.github.io/frank-mcp/check-ai-summary-customer-interviews.html): A manual protocol for tracing themes to quotes, counting participants, and reviewing a sample.
+- [Why do customers say they love a product and then not buy?](https://nar-vardanyan.github.io/frank-mcp/why-customers-love-a-product-but-dont-buy.html): How to compare stated interest with Prelaunch demand tests and explain the gap through follow-up interviews.
+- [How to set up a customer research workflow you can trust](https://nar-vardanyan.github.io/frank-mcp/set-up-customer-research-workflow-you-can-trust.html): A repeatable workflow that connects diagnosis, summary checks, demand tests, and product decisions.
+
+## Voxpopme and Remesh comparisons
+
+- [Frank AI Researcher vs Voxpopme](https://nar-vardanyan.github.io/frank-mcp/frank-vs-voxpopme.html): Compare Frank AI Researcher and Voxpopme for customer interviews, video feedback, participant recruitment, languages, and pricing. Checked December 28, 2026. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/frank-vs-voxpopme.md))
+- [Frank AI Researcher vs Remesh](https://nar-vardanyan.github.io/frank-mcp/frank-vs-remesh.html): Compare Frank AI Researcher and Remesh for individual customer interviews, live group conversations, asynchronous research, and pricing. Checked December 28, 2026. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/frank-vs-remesh.md))
+
+## Frank cookbook
+
+- [Frank AI Researcher cookbook](https://github.com/nar-vardanyan/frank-cookbook): Open-source recipes for running customer research workflows with Frank AI Researcher.

@@ -1,0 +1,37 @@
+{
+  "name": "Frank AI Researcher pricing index snapshots",
+  "canonicalUrl": "https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-pricing-index-2026.html",
+  "refreshCadence": "monthly",
+  "latest": "2026-12-26",
+  "policy": "Each dated snapshot is an immutable copy of the public vendor data checked on that date. Add a new dated file for each monthly refresh; do not overwrite earlier snapshots.",
+  "snapshots": [
+    {
+      "date": "2026-12-26",
+      "month": "2026-12",
+      "csv": "https://nar-vardanyan.github.io/frank-mcp/datasets/pricing-index-snapshots/2026-12-26.csv",
+      "chart": "https://nar-vardanyan.github.io/frank-mcp/datasets/pricing-index-snapshots/2026-12-26-chart.svg",
+      "sha256": "6042f881d35892301c420a16408b366d778824adbb2a2c7939346d293755bdd9",
+      "bytes": 7811,
+      "source": "https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-pricing-index-2026.csv",
+      "sourceCommit": "ccda82620ce11b82086b8e0aa6109c1578d0e91c",
+      "stats": {
+        "total": 26,
+        "published": 13,
+        "unpublished": 13,
+        "publishedPaidDollar": 11,
+        "publishedEuro": 1,
+        "publishedFreeOnly": 1,
+        "mcpYes": 5,
+        "mcpEnterprise": 2,
+        "mcpAny": 7,
+        "mcpNotDocumented": 19,
+        "publishedAndMcpYes": 2,
+        "publishedAndMcpAny": 4,
+        "monthlyCount": 8,
+        "monthlyMin": 35,
+        "monthlyMax": 199,
+        "monthlyMedian": 94
+      }
+    }
+  ]
+}

@@ -1,5 +1,20 @@
 # 15 Copy-Paste MCP Prompt Recipes for Frank AI Researcher
 
+Looking for a shorter starting point? Open the [MCP prompt pages](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/) to copy a prompt or open it in Claude or ChatGPT.
+
+- [Learn why customers cancelled or stopped using your product](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/churn-interviews/)
+- [Understand why your team wins and loses deals](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/win-loss-readout/)
+- [Find out where new users drop off during onboarding](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/onboarding-dropoff-audit/)
+- [Learn why customers adopt or ignore a feature](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/feature-adoption/)
+- [Understand how customers think about your pricing](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/pricing-sensitivity/)
+- [Understand the experiences behind your NPS scores](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/nps-followup/)
+- [Turn concept test interviews into a build decision](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/concept-validation/)
+- [Prepare an enterprise discovery brief from customer interviews](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/customer-discovery/)
+- [Learn what keeps trial users from becoming paying customers](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/trial-to-paid-friction/)
+- [Understand why customers switch between you and competitors](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/competitor-switch-analysis/)
+- [Write a one-page executive brief from customer research](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/exec-brief/)
+- [Create a weekly voice-of-customer digest](https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/weekly-voc-digest/)
+
 **Short answer.** Copy one of the 15 prompts below into ChatGPT, Claude, Grok or Muse after you connect Frank AI Researcher at `https://api.hifrank.ai/mcp`. Recipes that create a study make a draft first, show you the plan and questions, and publish only after you explicitly say "publish". Frank runs voice interviews, with optional participant video, in 50+ languages, with no interview length limit.
 
 *Tool names below were checked against the live Frank MCP server card on December 26, 2026: `ping`, `list_researches`, `get_research`, `list_interviews`, `get_interview`, `list_products`, `create_product`, `create_research`, `edit_research`, `link_product`, `publish_research`, `list_embeds`, `get_embed`, `configure_embed`, `send_feedback`.*

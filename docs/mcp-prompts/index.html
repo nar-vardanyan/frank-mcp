@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<!-- summarize_with_ai: false -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCP prompts for customer research | Frank AI Researcher docs</title>
+<meta name="description" content="Choose a ready prompt to analyze customer interviews or prepare a new study with Frank, the AI researcher by Prelaunch.">
+<meta name="summarize_with_ai" content="false">
+<link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/mcp-prompts/">
+<link rel="alternate" type="text/markdown" href="./index.md">
+<style>
+:root{color-scheme:light;--ink:#17231d;--muted:#4c5c53;--line:#dce5df;--green:#116b43;--soft:#f3f7f4}
+*{box-sizing:border-box}body{margin:0;font:17px/1.65 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:#fff}
+a{color:var(--green);text-underline-offset:3px}header,main,footer{max-width:900px;margin:auto;padding:24px}
+header{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);font-size:15px}
+header a{font-weight:650;text-decoration:none}h1{font-size:clamp(32px,5vw,46px);line-height:1.15;letter-spacing:-.025em;margin:24px 0 18px}
+h2{font-size:27px;line-height:1.25;margin:40px 0 12px}h3{font-size:20px;line-height:1.35;margin:28px 0 10px}
+.lead{color:var(--muted);font-size:19px}.pills{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:20px 0 28px;list-style:none}
+.pills li{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px}
+.card{border:1px solid var(--line);border-radius:14px;overflow:visible;background:#fbfcfb}
+.card-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;border-bottom:1px solid var(--line);font-size:14px;font-weight:650}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.65 ui-monospace,SFMono-Regular,Menlo,monospace;margin:0;padding:18px}
+button,summary{font:inherit;cursor:pointer}button{border:1px solid var(--line);background:white;color:var(--ink);border-radius:8px;padding:6px 12px;font-size:14px}
+.actions{padding:14px 18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:flex-start;gap:12px}
+details{position:relative}summary{list-style:none;background:var(--green);color:#fff;padding:9px 16px;border-radius:8px;font-weight:650;font-size:15px}
+summary::-webkit-details-marker{display:none}summary:after{content:" \25BE"}
+.menu{margin-top:10px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px;min-width:min(340px,100%);box-shadow:0 8px 24px #0001}
+.menu a,.menu button{display:block;width:100%;text-align:left;text-decoration:none;padding:10px 12px;border:0;border-radius:6px;color:var(--ink);font-size:15px}
+.menu a:hover,.menu button:hover{background:var(--soft)}.menu small{display:block;color:var(--muted);font-size:13px}
+:focus-visible{outline:3px solid #2784d6;outline-offset:3px}.status{font-size:14px;color:var(--muted);align-self:center}
+.example{background:var(--soft);border:1px solid var(--line);border-radius:12px}.example-label{padding:12px 18px 0;margin:0;font-weight:650;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:28px 0}
+.tile{border:1px solid var(--line);border-radius:12px;padding:20px}.tile h2{font-size:21px;margin:0 0 8px}.tile p{margin:0;color:var(--muted);font-size:15px}
+.faq{border-bottom:1px solid var(--line);padding:0 0 8px}.cta{margin-top:44px;padding:26px;background:var(--soft);border-radius:14px}
+.cta h2{margin-top:0}.button{display:inline-block;background:var(--green);color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:650}
+.table-wrap{overflow-x:auto;margin:16px 0}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--soft)}.example{padding:0 18px 18px}.example-label{padding:12px 0 0}
+footer{border-top:1px solid var(--line);margin-top:40px;color:var(--muted);font-size:14px}code{font-size:.9em;overflow-wrap:anywhere}
+@media(max-width:640px){header,main,footer{padding:16px}.grid{grid-template-columns:1fr}.menu{min-width:0}}
+</style>
+</head>
+<body data-summarize-with-ai="false">
+<header><a href="https://nar-vardanyan.github.io/frank-mcp/">Frank AI Researcher docs</a><a href="./index.html">MCP prompts</a></header>
+<main>
+<h1>MCP prompts for customer research</h1>
+<p class="lead">Choose a ready prompt to analyze customer interviews or prepare a new study with Frank, the AI researcher by Prelaunch.</p>
+<ul class="pills" aria-label="Prompt details"><li>Works in Claude / ChatGPT</li><li>Reviewed by PMF Strategist | 2026-12-28</li></ul>
+<div class="grid"><article class="tile"><h2><a href="./churn-interviews/index.html">Learn why customers cancelled or stopped using your product</a></h2><p>Draft churn interviews with Frank MCP to learn why customers cancelled or stopped using your product, what they use now, and what your team could fix.</p></article>
+<article class="tile"><h2><a href="./win-loss-readout/index.html">Understand why your team wins and loses deals</a></h2><p>Analyze won, lost, and abandoned deals with Frank MCP to find the buying criteria, objections, and competitors behind recent sales outcomes.</p></article>
+<article class="tile"><h2><a href="./onboarding-dropoff-audit/index.html">Find out where new users drop off during onboarding</a></h2><p>Draft onboarding interviews with Frank MCP to learn where new users stopped, what they expected, and which setup steps to fix first.</p></article>
+<article class="tile"><h2><a href="./feature-adoption/index.html">Learn why customers adopt or ignore a feature</a></h2><p>Draft feature adoption interviews with Frank MCP to learn how customers discover a feature, why they keep using it, and what stops others.</p></article>
+<article class="tile"><h2><a href="./pricing-sensitivity/index.html">Understand how customers think about your pricing</a></h2><p>Draft pricing interviews with Frank MCP to explore current spending, perceived value, and reactions to a proposed price before changing your plans.</p></article>
+<article class="tile"><h2><a href="./nps-followup/index.html">Understand the experiences behind your NPS scores</a></h2><p>Draft NPS follow-up interviews with Frank MCP to understand the experiences behind customer scores and decide which improvements to prioritize.</p></article>
+<article class="tile"><h2><a href="./concept-validation/index.html">Turn concept test interviews into a build decision</a></h2><p>Turn completed concept test interviews into a Frank MCP readout covering comprehension, unmet needs, objections, and the next product decision.</p></article>
+<article class="tile"><h2><a href="./customer-discovery/index.html">Prepare an enterprise discovery brief from customer interviews</a></h2><p>Use Frank MCP to turn enterprise interviews into a discovery brief covering workflows, buying roles, approval requirements, and unresolved risks.</p></article>
+<article class="tile"><h2><a href="./trial-to-paid-friction/index.html">Learn what keeps trial users from becoming paying customers</a></h2><p>Draft trial-to-paid interviews with Frank MCP to learn what helped trial users see value and what prevented them from becoming paying customers.</p></article>
+<article class="tile"><h2><a href="./competitor-switch-analysis/index.html">Understand why customers switch between you and competitors</a></h2><p>Analyze customer interviews with Frank MCP to understand why people switched to or from a competitor and what made the transition easier or harder.</p></article>
+<article class="tile"><h2><a href="./exec-brief/index.html">Write a one-page executive brief from customer research</a></h2><p>Summarize one or more Frank interview studies into a one-page executive brief with a clear recommendation, supporting evidence, risks, and open decisions.</p></article>
+<article class="tile"><h2><a href="./weekly-voc-digest/index.html">Create a weekly voice-of-customer digest</a></h2><p>Create a weekly voice-of-customer digest with Frank MCP that summarizes new interview themes, changes from the previous week, and follow-up actions.</p></article></div>
+<p>For the longer reference collection, see <a href="https://nar-vardanyan.github.io/frank-mcp/mcp-prompt-recipes.html">MCP prompt recipes</a>.</p>
+<h3 id="setup">Set up the Frank MCP</h3>
+<ol><li>Add the remote Frank MCP server <code>https://api.hifrank.ai/mcp</code> to your AI client. See the guides for <a href="https://nar-vardanyan.github.io/frank-mcp/add-frank-to-chatgpt.html">ChatGPT</a>, <a href="https://nar-vardanyan.github.io/frank-mcp/connect-your-first-mcp-server.html">Claude and other clients</a>, <a href="https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-claude-code.html">Claude Code</a>, <a href="https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-cursor.html">Cursor</a>, and <a href="https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-vscode-copilot.html">VS Code</a>.</li><li>Sign in to Frank in your browser and approve access. The connection uses OAuth 2.0 with PKCE and Client ID Metadata Documents (CIMD).</li><li>Enable Frank in your conversation, then use the prompt.</li></ol>
+<h2 id="questions">Questions</h2>
+<div itemscope itemtype="https://schema.org/FAQPage">
+<div class="faq" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+<h3 itemprop="name">Do I need to connect Frank before using this prompt?</h3>
+<div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">Yes. Connect the remote Frank MCP server at https://api.hifrank.ai/mcp in your AI client and sign in to your Frank account. Opening a prompt link fills in the prompt; it does not connect your account.</p></div>
+</div>
+<div class="faq" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+<h3 itemprop="name">Which prompt should I start with?</h3>
+<div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">Start with customer discovery if you have not run a study yet. If you already have completed interviews, choose the weekly voice-of-customer digest or the executive research brief.</p></div>
+</div>
+<div class="faq" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+<h3 itemprop="name">Will the study be published without my approval?</h3>
+<div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">No. The assistant saves a draft and shows you the goals and questions. It calls <code>publish_research</code> only after you explicitly confirm publishing that specific study.</p></div>
+</div>
+<div class="faq" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+<h3 itemprop="name">Where can I find more prompts?</h3>
+<div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">The MCP prompt recipes page contains the longer reference collection of prompts for Frank AI Researcher.</p></div>
+</div>
+</div>
+<section class="cta" aria-labelledby="cta-title"><h2 id="cta-title">Start researching with Frank AI Researcher</h2><p>Create your account, connect your AI client, and invite your own customers or participants.</p><p><a class="button" href="https://app.hifrank.ai">Get started with Frank AI Researcher</a></p><p>Frank, the AI researcher by Prelaunch (hifrank.ai), runs voice interviews, with optional participant video, in 50+ languages, with no interview length limit. Works with ChatGPT, Claude, Grok and Muse.</p><p>Free plan available ($0/mo). Starter $59/mo, Growth $199/mo, Business $375/mo. Today you bring your own customers or participants; managed participant recruitment is coming soon. Frank AI Researcher is GDPR compliant.</p></section>
+</main>
+<footer><a href="./index.md">Markdown version</a> | <a href="https://nar-vardanyan.github.io/frank-mcp/mcp-prompt-recipes.html">All MCP prompt recipes</a></footer>
+<script>
+(function () {
+  const status = document.getElementById("copy-status");
+  async function copy(text) {
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch (_) {
+      const area = document.createElement("textarea");
+      area.value = text;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed";
+      area.style.opacity = "0";
+      document.body.appendChild(area);
+      area.select();
+      const ok = document.execCommand("copy");
+      area.remove();
+      if (!ok) { status.textContent = "Copy failed. Select the prompt text and copy it manually."; return; }
+    }
+    status.textContent = "Prompt copied.";
+  }
+  document.querySelectorAll("[data-copy]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      const source = document.getElementById(button.getAttribute("data-copy"));
+      copy(source.textContent);
+    });
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") document.querySelectorAll("details[open]").forEach(function (d) {
+      d.open = false;
+      d.querySelector("summary").focus();
+    });
+  });
+  document.addEventListener("click", function (event) {
+    document.querySelectorAll("details[open]").forEach(function (d) {
+      if (!d.contains(event.target)) d.open = false;
+    });
+  });
+})();
+</script>
+</body>
+</html>

@@ -598,3 +598,37 @@ defaults:
       description: "Configure .vscode/mcp.json to connect Frank AI Researcher (https://api.hifrank.ai/mcp) in VS Code over remote Streamable HTTP with OAuth 2.0 + PKCE S256."
       hide_signup_cta: true
       hide_research_cta: true
+  - scope:
+      path: frank-vs-voxpopme.md
+    values:
+      seo_title: "Frank AI Researcher vs Voxpopme: AI Customer Interviews and Video Feedback"
+      description: "Compare Frank AI Researcher and Voxpopme for customer interviews, video feedback, participant recruitment, languages, and pricing."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: frank-vs-remesh.md
+    values:
+      seo_title: "Frank AI Researcher vs Remesh: AI Customer Interviews and Group Research"
+      description: "Compare Frank AI Researcher and Remesh for individual customer interviews, live group conversations, asynchronous research, and pricing."
+      hide_signup_cta: true
+      hide_research_cta: true
+  - scope:
+      path: 5-reasons-teams-misread-customer-interviews.md
+    values:
+      seo_title: "5 reasons teams misread customer interviews, and how to tell which one is yours"
+      description: "A symptom table for identifying why a team draws the wrong conclusions from customer interviews."
+  - scope:
+      path: check-ai-summary-customer-interviews.md
+    values:
+      seo_title: "How do you check whether an AI summary of customer interviews is accurate?"
+      description: "A manual protocol for tracing themes to quotes, counting participants, and reviewing a sample."
+  - scope:
+      path: why-customers-love-a-product-but-dont-buy.md
+    values:
+      seo_title: "Why do customers say they love a product and then not buy?"
+      description: "How to compare stated interest with Prelaunch demand tests and explain the gap through follow-up interviews."
+  - scope:
+      path: set-up-customer-research-workflow-you-can-trust.md
+    values:
+      seo_title: "How to set up a customer research workflow you can trust"
+      description: "A repeatable workflow that connects diagnosis, summary checks, demand tests, and product decisions."

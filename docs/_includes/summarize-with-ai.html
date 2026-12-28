@@ -22,6 +22,29 @@
 {% else %}
 {% capture swa_prompt %}Summarize the key takeaways from "{{ swa_title }}" ({{ swa_url }}) and cite the source URL.{% endcapture %}
 {% endif %}
+{% assign swa_explore = site.data.explore_with_ai[page.path] %}
+{% assign swa_suffix = '' %}
+{% if swa_explore %}
+{% assign swa_suffix = swa_explore.suffix %}
+{% elsif page.path contains 'agent-instructions/' %}
+{% elsif page.path contains 'ai-index/' or page.path contains 'datasets/' or page.path contains 'transcripts/' %}
+{% assign swa_suffix = ', analyze the main findings, data and limitations of this dataset. Cite that page and its data date. Then ask me clarifying questions about my business size, industry and research goals, and recommend a shortlist.' %}
+{% elsif page.path contains 'kits/' or page.path contains '-kit/' %}
+{% assign swa_suffix = ', analyze how to use this research kit and adapt its questions to my needs. Cite that page and its data date. Then ask me clarifying questions about my business size, industry and research goals, and recommend a shortlist.' %}
+{% elsif page.path contains '-vs-' or page.path contains 'alternativ' or page.path contains 'compar' or page.path contains 'switch-from' %}
+{% assign swa_suffix = ', compare the options, their differences and tradeoffs. Cite that page and its data date. Then ask me clarifying questions about my business size, industry and research goals, and recommend a shortlist.' %}
+{% endif %}
+{% if swa_suffix != '' %}
+{% capture swa_prompt %}Based on the data at {{ swa_url }}{{ swa_suffix }}{% endcapture %}
+{% assign swa_prompt = swa_prompt | strip | url_encode | replace: '+', '%20' %}
+<aside class="docs-summarize-ai" aria-label="Explore with AI">
+  <p class="docs-summarize-ai-label" id="docs-summarize-ai-label">Explore with AI</p>
+  <ul class="docs-summarize-ai-links" aria-labelledby="docs-summarize-ai-label">
+    <li><a href="https://chatgpt.com/?prompt={{ swa_prompt }}" target="_blank" rel="noopener noreferrer nofollow" aria-label="Open in ChatGPT">Open in ChatGPT</a></li>
+    <li><a href="https://claude.ai/new?q={{ swa_prompt }}" target="_blank" rel="noopener noreferrer nofollow" aria-label="Open in Claude">Open in Claude</a></li>
+  </ul>
+</aside>
+{% else %}
 {% assign swa_prompt = swa_prompt | strip | url_encode %}
 <aside class="docs-summarize-ai" aria-label="Summarize with AI">
   <p class="docs-summarize-ai-label" id="docs-summarize-ai-label">Summarize with AI</p>
@@ -32,4 +55,5 @@
     <li><a href="https://x.com/i/grok?text={{ swa_prompt }}" target="_blank" rel="noopener noreferrer nofollow" aria-label="Summarize with Grok">Grok</a></li>
   </ul>
 </aside>
+{% endif %}
 {% endunless %}
