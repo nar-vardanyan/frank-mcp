@@ -33,6 +33,21 @@ Once Frank is connected, your assistant can:
 
 Frank interviews your own customers, users or prospects, so today you bring your own customers or participants. Participant recruitment and a managed panel are coming soon.
 
+## Product details and pricing
+
+- Voice interviews, with optional participant video.
+- 50+ interview languages.
+- There is no limit on interview length.
+- Managed participant recruitment is coming soon.
+- Frank AI Researcher is GDPR compliant.
+
+Pricing:
+- Free plan available.
+- Starter: $59/month ($590/year)
+- Growth: $199/month ($1,990/year)
+- Business: $375/month ($3,750/year)
+- MCP access is included on every plan.
+
 ## Setup
 
 Every client uses the same server URL:
