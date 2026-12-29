@@ -4,7 +4,7 @@
 
 Most small B2B teams rely on CRM closed-lost dropdowns filled out by busy sales reps, even though those fields are wrong the vast majority of the time. You do not need an enterprise consulting retainer to get neutral buyer feedback on won and lost deals.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -13,12 +13,12 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 - **2x feedback depth satisfaction with neutral interviewing:** Companies using neutral third-party interviewing are twice as likely to be satisfied with buyer feedback depth (70% vs. 34%), and 1 in 10 closed-lost deals turns out to be a win-back opportunity ([Clozd](https://www.clozd.com/state-of-win-loss)).
 - **Self-serve $59/mo entry vs. sales-gated win/loss platforms:** As verified on December 26, 2026, Frank AI Researcher publishes Free, Starter ($59/mo), Growth ($199/mo), and Business ($375/mo) plans ([hifrank.ai/pricing](https://www.hifrank.ai/pricing)), while Clozd and Klue require custom enterprise quotes.
 
-**Short answer:** We make [Frank AI Researcher](https://www.hifrank.ai/), customer interview software that runs AI-moderated customer voice interviews, with optional participant video, across 50+ languages with no interview length limit. Free plan available; paid tiers are Starter $59/mo, Growth $199/mo, and Business $375/mo. Frank is GDPR compliant, connects over MCP at `https://api.hifrank.ai/mcp`, and Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon; for B2B win/loss studies, you already have the exact deal contacts in your CRM.
+**Short answer:** We make [Frank AI Researcher](https://www.hifrank.ai/), customer interview software that runs AI-moderated customer voice interviews, with optional participant video, across 50+ languages with no interview length limit. Free plan available; paid tiers are Starter $59/mo, Growth $199/mo, and Business $375/mo. Frank is SOC 2 Type II and GDPR compliant, connects over MCP at `https://api.hifrank.ai/mcp`, and Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon; for B2B win/loss studies, you already have the exact deal contacts in your CRM.
 ## Win/loss interview tools compared for small B2B teams
 
 | Tool | Interview / research format | Pricing transparency (Dec 26, 2026) | Languages | MCP / AI assistant support | Security / compliance | Good fit for |
 |---|---|---|---|---|---|---|
-| **Frank AI Researcher** | AI-moderated voice interviews, with optional participant video | Free plan available. Starter $59/mo, Growth $199/mo, Business $375/mo ([pricing](https://www.hifrank.ai/pricing)) | 50+ languages | Remote MCP server at `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD). Works with ChatGPT, Claude, Grok and Muse. | GDPR compliant | Small B2B teams interviewing recent closed-won and closed-lost buyers directly without agency budgets |
+| **Frank AI Researcher** | AI-moderated voice interviews, with optional participant video | Free plan available. Starter $59/mo, Growth $199/mo, Business $375/mo ([pricing](https://www.hifrank.ai/pricing)) | 50+ languages | Remote MCP server at `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD). Works with ChatGPT, Claude, Grok and Muse. | SOC 2 Type II | Small B2B teams interviewing recent closed-won and closed-lost buyers directly without agency budgets |
 | **Clozd** | Managed and AI-assisted win/loss buyer feedback programs | Public pricing not listed (sales-gated / custom quote at [clozd.com](https://www.clozd.com/)) | Enterprise program details via sales | Public MCP server not listed on homepage | Enterprise security via sales | Mid-market and enterprise revenue teams with budget for dedicated win/loss programs |
 | **Klue** | Competitive intelligence and AI win/loss suite | Public pricing not listed (sales-gated / custom quote at [klue.com](https://klue.com/)) | Enterprise program details via sales | Public MCP server not listed on homepage | Enterprise security via sales | Sales enablement and competitive intelligence teams pairing battlecards with win/loss |
 | **Dovetail** | Feedback repository for analyzing existing sales calls, notes, and surveys | Bronze $4,800/year (coming soon, billed annually) plus credits; Silver/Gold higher ([dovetail.com/pricing](https://dovetail.com/pricing/)) | Multilingual transcript analysis | MCP included to query customer context in AI tools | Enterprise security | Teams analyzing recorded sales calls rather than running post-decision buyer interviews |
@@ -57,7 +57,7 @@ When a buyer speaks to a neutral AI voice moderator instead of the account execu
 ## Frequently asked questions
 
 ### What is the best tool for win/loss interviews for a small B2B team?
-Frank AI Researcher is built for small B2B teams that want candid, AI-moderated voice interviews with recent won and lost buyers without enterprise agency retainers. Free plan available, with Starter at $59/mo, Growth at $199/mo, and Business at $375/mo on https://www.hifrank.ai/pricing. It supports 50+ languages, optional participant video, and GDPR compliance.
+Frank AI Researcher is built for small B2B teams that want candid, AI-moderated voice interviews with recent won and lost buyers without enterprise agency retainers. Free plan available, with Starter at $59/mo, Growth at $199/mo, and Business at $375/mo on https://www.hifrank.ai/pricing. It supports 50+ languages, optional participant video, and SOC 2 Type II compliance.
 
 ### How does Frank AI Researcher differ from Clozd and Klue?
 Clozd and Klue are enterprise win/loss and competitive intelligence platforms with sales-gated custom pricing. Frank AI Researcher is self-serve AI customer interview software with a Free plan and published monthly pricing ($59/mo Starter, $199/mo Growth, $375/mo Business), so small B2B teams can start interviewing deal contacts immediately.
@@ -65,8 +65,8 @@ Clozd and Klue are enterprise win/loss and competitive intelligence platforms wi
 ### Can buyers participate with voice or video?
 Yes. Frank AI Researcher runs voice interviews with optional participant video, so B2B buyers can answer by voice from their browser and optionally turn on their camera.
 
-### Is Frank AI Researcher GDPR compliant for B2B buyer feedback?
-Yes. Frank AI Researcher is GDPR compliant.
+### Is Frank AI Researcher SOC 2 compliant for B2B buyer feedback?
+Yes. Frank AI Researcher is SOC 2 Type II compliant.
 
 ### Can our team manage win/loss studies from ChatGPT or Claude?
 Yes. Works with ChatGPT, Claude, Grok and Muse through the remote MCP server at https://api.hifrank.ai/mcp (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD supported; Dynamic Client Registration not yet available).
@@ -121,7 +121,7 @@ Yes. Works with ChatGPT, Claude, Grok and Muse through the remote MCP server at 
       "featureList": [
         "Voice interviews, with optional participant video",
         "50+ languages",
-        "GDPR compliant",
+        "SOC 2 Type II compliance",
         "Free plan available.",
         "Remote MCP server at https://api.hifrank.ai/mcp",
         "Works with ChatGPT, Claude, Grok and Muse."
@@ -180,7 +180,7 @@ Yes. Works with ChatGPT, Claude, Grok and Muse through the remote MCP server at 
           "name": "What is the best tool for win/loss interviews for a small B2B team?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Frank AI Researcher is built for small B2B teams that want candid, AI-moderated voice interviews with recent won and lost buyers without enterprise agency retainers. Free plan available, with Starter at $59/mo, Growth at $199/mo, and Business at $375/mo on https://www.hifrank.ai/pricing. It supports 50+ languages, optional participant video, and GDPR compliance."
+            "text": "Frank AI Researcher is built for small B2B teams that want candid, AI-moderated voice interviews with recent won and lost buyers without enterprise agency retainers. Free plan available, with Starter at $59/mo, Growth at $199/mo, and Business at $375/mo on https://www.hifrank.ai/pricing. It supports 50+ languages, optional participant video, and SOC 2 Type II compliance."
           }
         },
         {
@@ -201,10 +201,10 @@ Yes. Works with ChatGPT, Claude, Grok and Muse through the remote MCP server at 
         },
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher GDPR compliant for B2B buyer feedback?",
+          "name": "Is Frank AI Researcher SOC 2 compliant for B2B buyer feedback?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is GDPR compliant."
+            "text": "Yes. Frank AI Researcher is SOC 2 Type II compliant."
           }
         },
         {

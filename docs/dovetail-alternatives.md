@@ -2,7 +2,7 @@
 
 **In short:** The right Dovetail alternative depends on why you are leaving. For a cheaper research repository, look at Condens, Marvin or Looppanel. For a broader research suite, Great Question. If your real gap is collecting fresh interviews rather than organizing them, Frank runs voice interviews with your own customers, starting on a free plan.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives)**, a voice-first product that runs voice interviews with your own customers. Frank is not a Dovetail replacement for analysis, and we say so below. This page uses each company's public pages and structured data, opened on 20 November 2026 for the prices restated below. It is not a paid ranking or a complete catalog. Prices change, so check each site before you buy. Frank's participant recruitment is coming soon.
 
@@ -44,7 +44,7 @@ Great Question's pricing page, opened 20 Nov 2026, says you can recruit your own
 
 ## Frank: when the gap is collection
 
-Frank runs voice interviews from a shareable interviewer link or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives). Each interview returns a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives).
+Frank runs voice interviews from a shareable interviewer link or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives). Each interview returns a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives).
 
 Works with ChatGPT, Claude, Grok and Muse. That means you can pull Frank transcripts into your assistant, or keep them in a repository you already use.
 

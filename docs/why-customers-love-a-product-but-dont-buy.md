@@ -2,7 +2,7 @@
 
 Customers can sincerely praise a product in an interview and still not buy it because the problem is infrequent, the price is too high, switching takes effort, or someone else makes the decision. Compare what people say with what they do in a demand test, then interview both buyers and non-buyers to learn why their actions differed.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Separate stated interest from behavior
 

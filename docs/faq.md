@@ -2,7 +2,7 @@
 
 Frank AI Researcher runs AI customer interviews: voice interviews, with optional participant video, in 50+ languages. Updated December 26, 2026.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Contents
 
@@ -61,7 +61,7 @@ Frank AI Researcher ties its summaries, themes, and insights to the customer con
 
 ### Is Frank AI Researcher GDPR compliant, and who is responsible for the data?
 
-Yes. Frank AI Researcher is GDPR compliant. Prelaunch Group, Inc. is the data controller, and Davit Simonyan is the Data Protection Officer. For questions about personal data or GDPR rights, contact privacy@hifrank.ai or read the privacy policy at https://www.hifrank.ai/privacy-policy.
+Yes. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant. Prelaunch Group, Inc. is the data controller, and Davit Simonyan is the Data Protection Officer. For questions about personal data or GDPR rights, contact privacy@hifrank.ai or read the privacy policy at https://www.hifrank.ai/privacy-policy.
 
 <a id="pii-redaction"></a>
 
@@ -79,7 +79,7 @@ Frank AI Researcher uses Standard Contractual Clauses (SCCs) and the UK Internat
 
 ### Does Frank use customer interviews to train AI models?
 
-No. Frank AI Researcher does not train models across customers using customer or participant data. Frank is GDPR compliant. If you connect another AI assistant through MCP, review that assistant's own data policies as well. Questions about data use can go to privacy@hifrank.ai.
+No. Frank AI Researcher does not train models across customers using customer or participant data. Frank is SOC 2 Type II certified and GDPR compliant. If you connect another AI assistant through MCP, review that assistant's own data policies as well. Questions about data use can go to privacy@hifrank.ai.
 
 <a id="retention-deletion"></a>
 
@@ -91,7 +91,7 @@ Yes. Participants can request access, correction, or deletion of their personal 
 
 ### Can I use Frank for HIPAA-regulated research or protected health information?
 
-No. Frank AI Researcher is not HIPAA certified and does not offer a Business Associate Agreement (BAA). Do not submit protected health information or use Frank for HIPAA-regulated clinical research. Frank is GDPR compliant, which does not replace HIPAA requirements.
+No. Frank AI Researcher is not HIPAA certified and does not offer a Business Associate Agreement (BAA). Do not submit protected health information or use Frank for HIPAA-regulated clinical research. Frank is SOC 2 Type II certified and GDPR compliant, which does not replace HIPAA requirements.
 
 <a id="multilingual-interviews"></a>
 
@@ -133,7 +133,7 @@ Compare important translated quotes with the original-language transcript or rec
 
 ### What security certification does Frank AI Researcher have?
 
-Frank AI Researcher is GDPR compliant. Interviews, transcripts, and insights are encrypted and access-controlled. To request security documentation for a vendor review, contact support@hifrank.ai. For privacy documentation or questions about personal data, contact privacy@hifrank.ai.
+Frank AI Researcher is SOC 2 Type II certified and GDPR compliant. Interviews, transcripts, and insights are encrypted and access-controlled. To request security documentation for a vendor review, contact support@hifrank.ai. For privacy documentation or questions about personal data, contact privacy@hifrank.ai.
 
 <a id="dpa-procurement"></a>
 
@@ -151,7 +151,7 @@ Frank AI Researcher offers enterprise options for higher committed volumes or ad
 
 ### What should healthcare or regulated buyers check before purchasing?
 
-Healthcare buyers should confirm that their study will not include protected health information. Frank AI Researcher is GDPR compliant, but it is not HIPAA certified and does not offer a BAA. Send security questions to support@hifrank.ai and privacy questions to privacy@hifrank.ai.
+Healthcare buyers should confirm that their study will not include protected health information. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant, but it is not HIPAA certified and does not offer a BAA. Send security questions to support@hifrank.ai and privacy questions to privacy@hifrank.ai.
 
 <a id="voice-and-video-interviews"></a>
 

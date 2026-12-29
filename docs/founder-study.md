@@ -41,11 +41,11 @@ It is for founders, co-founders and CEOs with a live product or one in active bu
 
 ## About Frank AI Researcher
 
-Frank AI Researcher runs voice interviews, with optional participant video. Free plan available. Paid plans: Starter $59/mo, Growth $199/mo, Business $375/mo. Interviews run in 50+ languages. Frank is GDPR compliant. Today you bring your own customers or participants, and managed participant recruitment is coming soon. Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher runs voice interviews, with optional participant video. Free plan available. Paid plans: Starter $59/mo, Growth $199/mo, Business $375/mo. Interviews run in 50+ languages. Frank is SOC 2 Type II and GDPR compliant. Today you bring your own customers or participants, and managed participant recruitment is coming soon. Works with ChatGPT, Claude, Grok and Muse.
 
 ## What happens to your answers
 
-A ten minute voice interview for a public study. It's recorded and transcribed. Your answers go into an open report and an anonymized dataset. You're only named if you choose that at the end, and you can be anonymous or not quoted at all. Want your interview deleted? Email {{ page.privacy_email }}. Frank is GDPR compliant.
+A ten minute voice interview for a public study. It's recorded and transcribed. Your answers go into an open report and an anonymized dataset. You're only named if you choose that at the end, and you can be anonymous or not quoted at all. Want your interview deleted? Email {{ page.privacy_email }}. Frank is SOC 2 Type II and GDPR compliant.
 
 **Who runs this study.** Frank, a product of Prelaunch Group, Inc., 2055 Limestone RD STE 200-C, Wilmington, DE 19808, USA. For this study, Prelaunch Group, Inc. decides how your answers are used.
 
@@ -69,7 +69,7 @@ A ten minute voice interview for a public study. It's recorded and transcribed. 
 
 **Your choices.** You can skip any question or stop at any time. You can ask us to delete your interview before publication, or to remove your quote after publication, by emailing **{{ page.privacy_email }}**. We reply within 30 days. Depending on where you live, you may have other rights under the law (for example under GDPR or California law), which are described in our Privacy Policy.
 
-**Security.** Interviews and transcripts are encrypted in transit and at rest. Frank is GDPR compliant.
+**Security.** Interviews and transcripts are encrypted in transit and at rest. Frank is SOC 2 Type II and GDPR compliant.
 
 **More.** [Privacy Policy](https://www.hifrank.ai/privacy-policy?utm_source=frank-mcp-docs&utm_medium=landing&utm_campaign=founder-study-2026) and [security overview](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=landing&utm_campaign=founder-study-2026).
 

@@ -2,7 +2,7 @@
 
 **Short answer:** An AI interviewer is a good fit for structured interviews where you already know what to ask: product feedback, churn, feature adoption, onboarding and interviews in languages your team does not speak. It is a poor fit for open discovery in a problem space you do not understand yet, where a skilled human still does better. That is close to what Nielsen Norman Group found in its January 2026 study, and we agree with most of it. Frank AI Researcher is an AI interviewer, so read this with that in mind.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## What NN/g found
 
@@ -48,10 +48,10 @@ Read the [full NN/g article](https://www.nngroup.com/articles/ai-interviewers/).
 - Do themes link quotes back to the full transcript?
 - Which languages does it support?
 - Who are the participants: your own customers or a panel?
-- Is it GDPR compliant, and how is data handled?
+- Is it SOC 2 compliant, and how is data handled?
 - Can you take the interview yourself before launch?
 
-Frank AI Researcher is voice-first, runs voice interviews with customers you invite, links quotes to transcripts and is GDPR compliant. Frank's participant recruitment is coming soon. More on [how to choose an AI customer interview tool](how-to-choose-an-ai-customer-interview-tool.html) and [AI interviews](ai-moderated-interviews.html).
+Frank AI Researcher is voice-first, runs voice interviews with customers you invite, links quotes to transcripts and is SOC 2 Type II compliant. Frank's participant recruitment is coming soon. More on [how to choose an AI customer interview tool](how-to-choose-an-ai-customer-interview-tool.html) and [AI interviews](ai-moderated-interviews.html).
 
 ## Example transcript excerpt (illustrative)
 

@@ -2,7 +2,7 @@
 
 **Short answer:** Invite each customer the day they cancel, with one short link to a voice interview they can finish when they have a moment. Ask about the moment they decided to leave, not about your roadmap. You have four ways to run those conversations: live calls (Calendly with Zoom or Google Meet), a written exit survey (Typeform or Google Forms), a cancel flow (Churnkey for Stripe), or a voice interview such as Frank AI Researcher, which returns transcripts and themes. A survey or cancel flow counts reasons; an interview tells you what they mean. You send the invites; Frank does not offer participant recruitment yet (it is coming soon).
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 **Last checked:** December 8, 2026. Tool descriptions are quoted from each vendor's own page.
 

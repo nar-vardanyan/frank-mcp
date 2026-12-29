@@ -4,7 +4,7 @@ By Narek Vardanyan | Updated Dec 26, 2026
 
 CRM closed-lost dropdowns reflect what sales reps wish had happened, not why buyers actually walked away. Frank AI Researcher runs neutral, AI-moderated customer win-loss voice interviews, with optional participant video, so lean B2B teams can interview recent buyers at scale without hiring an external agency.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -57,7 +57,7 @@ Yes. Closed-won interviews reveal the exact value drivers and differentiation th
 Free plan available. Paid monthly plans are Starter at $59/mo, Growth at $199/mo, and Business at $375/mo at [hifrank.ai/pricing](https://www.hifrank.ai/pricing).
 
 ### Does Frank AI Researcher meet B2B security standards for buyer transcripts?
-Yes. Frank AI Researcher is GDPR compliant, supports 50+ languages, and places no interview length limit on sessions.
+Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant, supports 50+ languages, and places no interview length limit on sessions.
 
 ### Can sales enablement and PMM query win-loss transcripts via MCP?
 Yes. Connect `https://api.hifrank.ai/mcp` via OAuth 2.0 + PKCE S256 (CIMD supported) to pull objection patterns and direct buyer quotes. Works with ChatGPT, Claude, Grok and Muse.
@@ -86,7 +86,7 @@ Yes. Connect `https://api.hifrank.ai/mcp` via OAuth 2.0 + PKCE S256 (CIMD suppor
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -159,7 +159,7 @@ Yes. Connect `https://api.hifrank.ai/mcp` via OAuth 2.0 + PKCE S256 (CIMD suppor
           "name": "Does Frank AI Researcher meet B2B security standards for buyer transcripts?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is GDPR compliant, supports 50+ languages, and places no interview length limit on sessions."
+            "text": "Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant, supports 50+ languages, and places no interview length limit on sessions."
           }
         },
         {

@@ -2,7 +2,7 @@
 
 **In short:** AI interviews are customer interviews led by an AI moderator that asks questions, follows up, and produces a transcript and summary. They suit structured discovery, churn, or feedback work with your own customers. A human moderator is still better for relationship-heavy or very complex talks. Frank AI Researcher runs these interviews voice-first. Frank AI Researcher has a free plan. For a short definition, see the [AI interview glossary entry](glossary/ai-moderated-interview.html).
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews)**, a voice-first product that runs voice interviews with your own customers. Participant recruitment is coming soon, and Frank does not run image or prototype tests. This page explains the method and when to use it. For a buying checklist, see [How to choose an AI customer interview tool](how-to-choose-an-ai-customer-interview-tool.html).
 
@@ -63,7 +63,7 @@ If you already work in an AI assistant, you can also draft the study and read tr
 
 ## When Frank is a fit
 
-Frank AI Researcher is a fit when you can already reach the people you want to hear from, and you want voice interviews joined from a link or website widget, without a calendar. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews).
+Frank AI Researcher is a fit when you can already reach the people you want to hear from, and you want voice interviews joined from a link or website widget, without a calendar. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews).
 
 Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews).
 

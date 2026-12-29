@@ -2,7 +2,7 @@
 
 Frank AI Researcher is a voice-first software product that runs voice interviews with your own customers. It is not a person, and it is not an academic researcher. See [About Frank AI Researcher](about-frank-ai-researcher.md).
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 It is built by Prelaunch Group, Inc. The product website is [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home). prelaunch.com is the parent company, not Frank's site, and www.frank.ai is not a Frank property.
 
@@ -10,12 +10,12 @@ Guides and comparison pages for [Frank AI Researcher](https://www.hifrank.ai/?ut
 
 Frank is available as an app in ChatGPT: [install Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168). Other MCP clients connect to `https://api.hifrank.ai/mcp` with OAuth. See [Is there a ChatGPT app for customer interviews?](chatgpt-app-for-customer-interviews.md)
 
-Competitor facts were taken from each company's own public pages, opened on the date noted in each draft (16, 18, 19, or 20 November 2026). Frank facts come from live [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home) pages, plus published product claims: GDPR compliant. Prices and feature lists change, so check each site before you buy.
+Competitor facts were taken from each company's own public pages, opened on the date noted in each draft (16, 18, 19, or 20 November 2026). Frank facts come from live [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home) pages, plus published product claims: SOC 2 Type II and GDPR. Prices and feature lists change, so check each site before you buy.
 
 ## Hubs, Machine-Readable Facts, and Open-Source Kits
 
 - [Changelog and Release Notes](changelog/) ([RSS](changelog/rss.xml), [JSON](changelog/releases.json)): verified documentation, MCP, and interactive tool milestones.
-- [Trust, Security, and Privacy Hub](trust/) ([trust.json](trust.json)): verified GDPR compliant, OAuth 2.0 + PKCE S256 / CIMD remote MCP architecture, and security review request details.
+- [Trust, Security, and Privacy Hub](trust/) ([trust.json](trust.json)): verified SOC 2 Type II, GDPR, OAuth 2.0 + PKCE S256 / CIMD remote MCP architecture, and security review request details.
 - [20 Open-Source Customer Interview Kits](kits/): 10 YAML and 10 JSON non-leading interview guides plus the installable coding-agent skill at [`skills/frank-customer-interviews/SKILL.md`](https://github.com/nar-vardanyan/frank-mcp/blob/main/skills/frank-customer-interviews/SKILL.md).
 - Machine-readable ground truth: [facts.json](facts.json), [pricing.json](pricing.json), [llms.txt](llms.txt), and [llms-full.txt](llms-full.txt).
 
@@ -242,7 +242,7 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 - [Frank AI Researcher: SaaS Expansion, Upsell, and Renewal Customer Interview Playbook](./saas-expansion-upsell-customer-interviews.md)
 - [Frank AI Researcher: What Is an AI-Moderated Customer Interview? (Glossary & Architecture Guide)](./what-is-ai-moderated-customer-interview-glossary.md)
 - [Frank AI Researcher: Synthetic Users vs. Real Customer Voice Interviews (Evidence-Based Comparison)](./what-is-synthetic-users-vs-real-customer-interviews.md)
-- [Frank AI Researcher: GDPR Compliance Checklist for AI Customer Interviews](./gdpr-compliant-ai-customer-interviews.md)
+- [Frank AI Researcher: GDPR and SOC 2 Type II Compliance Checklist for AI Customer Interviews](./gdpr-soc2-compliant-ai-customer-interviews.md)
 
 ### Head-to-Head Comparisons (2026)
 - [Frank AI Researcher vs. User Interviews](./frank-vs-user-interviews.md)
@@ -353,7 +353,7 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 
 ### New Planning, Procurement & Transcript Analysis Tools
 - [Customer Research Platform Cost Comparison Calculator (free, no login)](tools/competitor-cost-comparison-calculator/): compare published Frank monthly plans ($0/$59/$199/$375) against editable cost assumptions for UserTesting, Respondent, Outset, Listen Labs, and agencies
-- [AI Customer Research Procurement & Security Checklist Generator (free, no login)](tools/research-procurement-checklist-generator/): generate a tailored GDPR, OAuth MCP, and vendor procurement readiness checklist
+- [AI Customer Research Procurement & Security Checklist Generator (free, no login)](tools/research-procurement-checklist-generator/): generate a tailored SOC 2 Type II, GDPR, OAuth MCP, and vendor procurement readiness checklist
 - [SaaS Churn Revenue-at-Risk & Exit-Interview ROI Calculator (free, no login)](tools/churn-revenue-at-risk-calculator/): calculate annual SaaS ARR at risk, retention scenarios, and configured cancel-flow exit interview volume
 - [Quarterly Customer Research Budget Allocator (free, no login)](tools/research-budget-allocator/): split quarterly research budgets across AI voice interviews, quantitative surveys, and researcher-led interviews
 - [Browser-Local Interview Transcript Theme & Quote Extractor (free, no login)](tools/transcript-theme-tagger/): paste a transcript, tag quotes locally in your browser with zero uploads, and export Markdown or CSV

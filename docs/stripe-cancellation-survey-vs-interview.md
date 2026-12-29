@@ -2,7 +2,7 @@
 
 **Short answer:** Use Stripe's built-in cancellation reason to count why people leave, and a short interview to understand it. The survey is one click inside the cancel flow and covers almost everyone. The interview comes after, reaches fewer people, and tells you the story behind the reason. The free [Frank Churn Interviews for Stripe](https://github.com/nar-vardanyan/frank-stripe-churn-interviews) app connects the two by sending the Stripe reason to Frank AI Researcher before the interview starts.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 *Last updated: Nov 28, 2026.*
 

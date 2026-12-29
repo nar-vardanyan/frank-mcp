@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Switching from Listen Labs to Frank AI Researcher gives product and growth teams self-serve monthly pricing, voice-first customer interviews with optional video, and built-in MCP workflows without enterprise sales lock-in. Follow this four-phase checklist to migrate active studies and validate depth with your own customer base.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -22,7 +22,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Languages** | 50+ languages | 120+ languages documented on homepage |
 | **Participants** | Your own customers via link or website widget (managed recruitment coming soon) | 30M to 50M+ participant network plus bring-your-own list |
 | **MCP workflow** | Remote MCP (`https://api.hifrank.ai/mcp`, OAuth 2.0 + PKCE S256 + CIMD) on every plan | Not documented |
-| **Security & privacy** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | Enterprise custom security review |
+| **Security & privacy** | SOC 2 Type II; GDPR (Prelaunch Group, Inc., no cross-customer model training) | Enterprise custom security review |
 
 ## Step-by-step migration checklist
 
@@ -94,8 +94,8 @@ Yes. Remote MCP (https://api.hifrank.ai/mcp, OAuth 2.0 + PKCE S256 + CIMD) is in
 ### Is there an interview length limit on Frank AI Researcher?
 No. Frank AI Researcher imposes no interview length limit, allowing deep follow-up probing on complex workflows and purchasing decisions.
 
-### Is Frank AI Researcher GDPR compliant?
-Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
+### Is Frank AI Researcher compliant with SOC 2 Type II and GDPR?
+Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
 
 <script type="application/ld+json">
 {
@@ -193,10 +193,10 @@ Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross
         },
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher GDPR compliant?",
+          "name": "Is Frank AI Researcher compliant with SOC 2 Type II and GDPR?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
+            "text": "Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
           }
         }
       ]

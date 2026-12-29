@@ -2,7 +2,7 @@
 
 **Short answer:** If you cannot run live user interviews, pick the alternative that matches your question: analytics and observation for what people do, surveys for how many, and async voice interviews for why. Async voice interviews are the closest substitute for a live interview, because they keep the open questions and follow-ups but drop the scheduling. Frank AI Researcher runs them as voice interviews with users you invite.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Why teams look for alternatives
 
@@ -57,7 +57,7 @@ Aim for about 10 minutes. Start with 10 to 15 people and stop when new interview
 
 ## Start free
 
-Frank AI Researcher has a free plan. Frank AI Researcher is GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher has a free plan. Frank AI Researcher is SOC 2 Type II compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 More: [user feedback without scheduling calls](user-feedback-without-scheduling-calls.html), [AI customer interviews vs surveys](ai-customer-interviews-vs-surveys.html), [focus group alternatives for startups](focus-group-alternatives-for-startups.html), [how to run customer interviews](how-to-run-customer-interviews.html).
 

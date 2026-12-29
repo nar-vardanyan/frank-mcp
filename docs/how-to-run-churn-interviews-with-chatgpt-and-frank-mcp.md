@@ -2,7 +2,7 @@
 
 **In short:** To run churn interviews from ChatGPT, install the Frank app in ChatGPT (or add it as a custom MCP server), ask ChatGPT to draft a study about recently cancelled customers, review the guide yourself, and share the interviewer link in your cancellation email or cancel page. When interviews come back, ask ChatGPT to summarize the transcripts, then check each theme against the original quotes. Frank's participant recruitment is coming soon; you invite people who already cancelled.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-churn-interviews-with-chatgpt-and-frank-mcp)**, a voice-first product that runs voice interviews with your own customers, with a remote MCP server. This page is the ChatGPT workflow for churn. For the research method itself, see [How to find out why customers churn](how-to-find-out-why-customers-churn.md).
 

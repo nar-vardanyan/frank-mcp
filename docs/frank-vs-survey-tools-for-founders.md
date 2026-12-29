@@ -2,7 +2,7 @@
 
 **In short:** For most founding teams, survey tools are the right way to measure how many people feel a certain way, or to track a score over time. voice interviews are the right way to learn why someone bought, stalled, or cancelled, because the interviewer can ask a follow-up. The two methods do different jobs, and they work well together. This page is a fair comparison of those jobs, written for founders who already have customers, users, or a list they can invite themselves.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders)**, a voice-first product that runs voice interviews with your own customers. Frank is not a survey tool, and its participant recruitment is coming soon.
 
@@ -80,7 +80,7 @@ A product-market fit study is a familiar version of this: a survey question can 
 
 Frank AI Researcher runs voice interviews with your own customers. It is a way to get interview-depth answers without scheduling each call. It is not a survey tool, and it does not replace a survey when you need a comparable number.
 
-Participants join from a shareable link or a website widget. Every interview is transcribed, and answers are grouped into themes you can check against the original conversation. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders).
+Participants join from a shareable link or a website widget. Every interview is transcribed, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders).
 
 [MCP](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders), so you can draft a study and read transcripts from an AI assistant. Works with ChatGPT, Claude, Grok and Muse. Setup is in the [Frank MCP connector docs](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders).
 

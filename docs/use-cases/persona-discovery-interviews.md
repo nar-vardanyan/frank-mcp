@@ -4,7 +4,7 @@
 
 **Short answer:** Interview your most active customers about their role, their work and the job your product does for them, so your personas come from evidence instead of guesses.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 Frank AI Researcher (Frank) runs voice-first interviews with your own customers. Today you bring your own customers or participants. Participant recruitment is coming soon. Frank AI Researcher has a free plan.
 
@@ -137,7 +137,7 @@ Cluster by situation and goal, not by demographics. Two people with the same tit
 
 ## Pricing and security
 
-Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=persona-discovery-interviews) for paid plans. Frank is GDPR compliant.
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=persona-discovery-interviews) for paid plans. Frank is SOC 2 Type II and GDPR compliant.
 
 ## Related
 

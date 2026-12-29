@@ -2,7 +2,7 @@
 
 This page is a dated comparison of public MCP servers from 11 user-research products. It was checked on 20 November 2026. Each cell comes from that vendor's own page, or from the server's published OAuth metadata when a docs page did not say whether dynamic client registration (DCR) or Client ID Metadata Documents (CIMD) is supported.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 If a page did not state a fact, the cell says **not documented** and names the page. If two pages from the same vendor disagreed, both are quoted. Nothing here is a ranking, and a vendor's marketing sentence is labeled as that vendor's claim.
 

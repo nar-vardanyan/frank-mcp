@@ -20,7 +20,7 @@ metadata:
 
 # Customer interviews
 
-Frank AI Researcher runs voice-first interviews with your own customers. It supports 50+ interview languages and is GDPR compliant. MCP is on every plan, including Free.
+Frank AI Researcher runs voice-first interviews with your own customers. It supports 50+ interview languages and is SOC 2 Type II and GDPR compliant. MCP is on every plan, including Free.
 
 Works with ChatGPT, Claude, Grok and Muse.
 

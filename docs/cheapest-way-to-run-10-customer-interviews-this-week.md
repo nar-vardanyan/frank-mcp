@@ -2,7 +2,7 @@
 
 **Short answer:** Invite people you already know, use a short voice interview they can answer in their own time, and read the transcripts yourself. The two big costs are recruiting strangers and your own hours on live calls, so avoid both for a first batch of 10. You can run the interviews as live calls on scheduling and video tools you already use (Calendly with Zoom or Google Meet), or as voice interviews with Frank AI Researcher, which has a free plan. Pay for a panel such as Respondent or User Interviews only if you have no one to invite.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 **Last checked:** December 8, 2026. Tool descriptions are quoted from each vendor's own page, listed under Sources. We do not list prices for other vendors; check each pricing page before you start.
 

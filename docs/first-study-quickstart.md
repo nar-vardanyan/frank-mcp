@@ -4,7 +4,7 @@
 
 **Short answer:** Connect `https://api.hifrank.ai/mcp` in your assistant with OAuth, paste the prompt below, and your assistant creates a draft voice interview study in Frank with a 10-minute guide. Nothing goes live and no credits are spent until you ask it to publish.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 Frank AI Researcher (Frank) runs voice-first interviews with your own customers. Today you bring your own customers or participants. Participant recruitment is coming soon. Frank AI Researcher has a free plan.
 
@@ -70,7 +70,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: GDPR compliant.
+- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
 ```
 
 </details>
@@ -131,7 +131,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: GDPR compliant.
+- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
 ```
 
 </details>
@@ -191,7 +191,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: GDPR compliant.
+- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
 ```
 
 </details>
@@ -296,7 +296,7 @@ That calls `publish_research` with `language` and `duration: 10`. Publishing mak
 
 ## Pricing and security
 
-Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=first-study-quickstart) for paid plans. Frank is GDPR compliant.
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=first-study-quickstart) for paid plans. Frank is SOC 2 Type II and GDPR compliant.
 
 ## Related
 

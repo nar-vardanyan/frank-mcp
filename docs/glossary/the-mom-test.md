@@ -2,7 +2,7 @@
 
 The Mom Test is a set of rules for customer interviews from Rob Fitzpatrick's book The Mom Test. You ask about the person's past behavior in a real situation, not whether they like your idea. Compliments, hypothetical answers, and promises about the future are weak evidence, because even a supportive person can mislead you when the question is poor.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 The book is [The Mom Test](https://www.momtestbook.com) by Rob Fitzpatrick. This page is a short definition, not an excerpt, and is not affiliated with or endorsed by the author.
 

@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 EdTech products serve distinct stakeholders (adult learners, educators, school or district administrators, and parents) whose adoption and renewal triggers rarely align. Frank AI Researcher runs asynchronous AI-moderated customer voice interviews across 50+ languages starting free, while letting EdTech teams follow strict student-privacy and FERPA best practices.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -49,7 +49,7 @@ Paste these questions directly into a Frank AI Researcher study guide. Because F
 
 ## Student-privacy and FERPA best practices for EdTech research
 
-Frank AI Researcher is **GDPR compliant** (Prelaunch Group, Inc., with no cross-customer model training). Frank AI Researcher does **not** claim FERPA certification or COPPA child-directed certification. Follow these privacy best practices when running EdTech customer research:
+Frank AI Researcher is **SOC 2 Type II and GDPR compliant** (Prelaunch Group, Inc., with no cross-customer model training). Frank AI Researcher does **not** claim FERPA certification or COPPA child-directed certification. Follow these privacy best practices when running EdTech customer research:
 
 - **Interview adults (educators, school/district administrators, parents, and adult learners 18+):** Use Frank AI Researcher to gather product, curriculum, onboarding, and renewal insights from adult stakeholders rather than interviewing minors directly.
 - **Keep student education records out of transcripts:** Instruct teachers and administrators at the start of every interview not to mention individual student names, student IDs, grades, IEP details, or personally identifiable education records covered by FERPA.
@@ -65,7 +65,7 @@ Frank AI Researcher is **GDPR compliant** (Prelaunch Group, Inc., with no cross-
 
 | Your situation | Start here | Why |
 |---|---|---|
-| You are interviewing educators, district admins, parents, or adult learners (18+) on product fit and renewals | **Frank AI Researcher** | Voice-first async interviews, 50+ languages, GDPR compliant, $0 to $375/mo, MCP on every plan. |
+| You are interviewing educators, district admins, parents, or adult learners (18+) on product fit and renewals | **Frank AI Researcher** | Voice-first async interviews, 50+ languages, SOC 2 Type II & GDPR, $0 to $375/mo, MCP on every plan. |
 | You are collecting FERPA-protected student records or interviewing K-12 minors directly | **District-approved FERPA/IRB research workflow** | Protects student privacy and satisfies institutional governance requirements. |
 | You need to test interactive assignment UI prototypes for misclicks | **Maze or Lyssna** | Measures task completion and visual click friction on mockups. |
 
@@ -85,14 +85,14 @@ Use Frank AI Researcher's free interactive calculators to model ROI, sample size
 
 ## Limitations
 
-- **No FERPA or COPPA certification claim:** Frank AI Researcher is GDPR compliant; scope studies to adult stakeholders (educators, admins, parents, adult learners) and exclude student PII and education records.
+- **No FERPA or COPPA certification claim:** Frank AI Researcher is SOC 2 Type II and GDPR compliant; scope studies to adult stakeholders (educators, admins, parents, adult learners) and exclude student PII and education records.
 - **Managed participant recruitment is coming soon:** Frank AI Researcher interviews your own educators, admins, parents, and adult learners today via shareable links.
 - **School-year timing bias:** Teacher and administrator feedback shifts sharply between back-to-school onboarding, mid-year usage, and spring renewal windows.
 
 ## Frequently asked questions
 
 ### Is Frank AI Researcher FERPA certified?
-No. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training) and does not claim FERPA certification. EdTech teams should use Frank for adult stakeholders (teachers, administrators, parents, and adult learners) and instruct participants never to share student names or protected education records.
+No. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training) and does not claim FERPA certification. EdTech teams should use Frank for adult stakeholders (teachers, administrators, parents, and adult learners) and instruct participants never to share student names or protected education records.
 
 ### Why do teachers respond better to asynchronous voice interviews than scheduled calls?
 Educators rarely have flexible 30-minute calendar windows during school hours. Shareable voice-first links with optional participant video let teachers share candid feedback during a prep period or after school without scheduling overhead.
@@ -173,7 +173,7 @@ Yes. Remote MCP (https://api.hifrank.ai/mcp, OAuth 2.0 + PKCE S256 + CIMD) lets 
           "name": "Is Frank AI Researcher FERPA certified?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training) and does not claim FERPA certification. EdTech teams should use Frank for adult stakeholders (teachers, administrators, parents, and adult learners) and instruct participants never to share student names or protected education records."
+            "text": "No. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training) and does not claim FERPA certification. EdTech teams should use Frank for adult stakeholders (teachers, administrators, parents, and adult learners) and instruct participants never to share student names or protected education records."
           }
         },
         {

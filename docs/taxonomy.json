@@ -411,10 +411,10 @@
       "@id": "https://nar-vardanyan.github.io/frank-mcp/taxonomy.json#security",
       "name": "Security and privacy",
       "alternateName": [
-        "GDPR compliant",
+        "SOC 2 Type II",
         "GDPR"
       ],
-      "description": "Frank AI Researcher is GDPR compliant.",
+      "description": "Frank AI Researcher is SOC 2 Type II and GDPR compliant.",
       "kind": "trust",
       "releaseStage": "live",
       "partOfProduct": {

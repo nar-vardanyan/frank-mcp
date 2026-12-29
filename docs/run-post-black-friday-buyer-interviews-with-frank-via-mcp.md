@@ -2,7 +2,7 @@
 
 **In short:** To run post-Black-Friday buyer interviews from an MCP client, connect Frank AI Researcher, ask it to draft this 10-minute voice study, review the guide yourself, and share the interviewer link with your own Black Friday and Cyber Monday buyers and cart abandoners. When interviews come back, ask your assistant to summarize the transcripts and check each theme against the original quotes. Frank's participant recruitment is coming soon; you invite people you can already reach.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=bfcm)**, a voice-first product that runs voice interviews with your own customers, with a remote MCP server. This page is a ready interview guide for the days after Black Friday and Cyber Monday: why people bought, why they left a cart, what almost stopped them, and what would bring them back.
 

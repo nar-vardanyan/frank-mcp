@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Respondent is a participant recruitment marketplace charging $40/session B2C and $80/session B2B pay-as-you-go, while Frank AI Researcher is an AI-moderated customer voice interview platform starting on a Free plan. Teams interviewing existing users choose Frank to automate moderation and MCP synthesis without marketplace fees.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -22,7 +22,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Conducts AI-moderated interviews?** | Yes, AI voice moderator conducts async interviews with adaptive follow-up probing | No, focuses on recruiting verified participants for researcher-run studies |
 | **Participant sourcing** | Your own customers today; managed participant recruitment coming soon | Built-in marketplace of verified B2B and B2C participants |
 | **Languages & session length** | 50+ languages, no interview length limit | Dependent on screener criteria and researcher-led call length |
-| **Compliance & data handling** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | Verified participant screening and enterprise API onboarding |
+| **Compliance & data handling** | SOC 2 Type II, GDPR (Prelaunch Group, Inc., no cross-customer model training) | Verified participant screening and enterprise API onboarding |
 | **MCP & AI assistant support** | Remote MCP at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256 + CIMD) on every plan. Works with ChatGPT, Claude, Grok and Muse. | API access via sales team; no native remote MCP server listed |
 
 ## Buyer decision matrix
@@ -73,8 +73,8 @@ Yes. Teams that need external B2B participants today can recruit through Respond
 ### Does Frank AI Researcher limit interview duration or language?
 No. Frank AI Researcher supports 50+ languages with no interview length limit and optional participant video.
 
-### Is Frank AI Researcher GDPR compliant?
-Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training.
+### Is Frank AI Researcher compliant with SOC 2 Type II and GDPR?
+Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance under Prelaunch Group, Inc., with no cross-customer model training.
 
 ### Does Frank AI Researcher work with ChatGPT and Claude?
 Yes. Every plan includes Frank's remote MCP server at https://api.hifrank.ai/mcp (OAuth 2.0 + PKCE S256 + CIMD). Works with ChatGPT, Claude, Grok and Muse.
@@ -103,7 +103,7 @@ Yes. Every plan includes Frank's remote MCP server at https://api.hifrank.ai/mcp
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II and GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -173,10 +173,10 @@ Yes. Every plan includes Frank's remote MCP server at https://api.hifrank.ai/mcp
         },
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher GDPR compliant?",
+          "name": "Is Frank AI Researcher compliant with SOC 2 Type II and GDPR?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training."
+            "text": "Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance under Prelaunch Group, Inc., with no cross-customer model training."
           }
         },
         {

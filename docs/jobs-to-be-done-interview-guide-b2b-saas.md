@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Jobs-to-be-Done interviews uncover the exact struggling moment that pushed a B2B buyer to abandon a legacy workflow and hire your product. Frank AI Researcher scales JTBD timeline interviews via AI-moderated customer voice interviews, with optional participant video, so teams can capture 30+ switching stories in days instead of quarters.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -43,7 +43,7 @@ A rigorous JTBD switch interview reconstructs the buyer's timeline backward from
 
 ## Turning JTBD transcripts into positioning and roadmap bets
 
-Because Frank AI Researcher places no interview length limit on sessions and supports optional participant video, buyers can tell full switching stories in their own words. Connect the remote MCP server at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD supported) to cluster Push triggers and Anxiety objections directly into messaging briefs. Works with ChatGPT, Claude, Grok and Muse. Plans start with a Free plan, with Starter at $59/mo, Growth at $199/mo, and Business at $375/mo, all under GDPR compliance (Prelaunch Group, Inc., no cross-customer model training).
+Because Frank AI Researcher places no interview length limit on sessions and supports optional participant video, buyers can tell full switching stories in their own words. Connect the remote MCP server at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD supported) to cluster Push triggers and Anxiety objections directly into messaging briefs. Works with ChatGPT, Claude, Grok and Muse. Plans start with a Free plan, with Starter at $59/mo, Growth at $199/mo, and Business at $375/mo, all under SOC 2 Type II and GDPR compliance (Prelaunch Group, Inc., no cross-customer model training).
 
 ## Limitations
 
@@ -64,7 +64,7 @@ Most B2B SaaS teams see clear Push, Pull, and Anxiety clusters after 12 to 20 co
 Yes. Every Frank AI Researcher plan includes the remote MCP server at https://api.hifrank.ai/mcp using OAuth 2.0 + PKCE S256 (CIMD supported). Works with ChatGPT, Claude, Grok and Muse.
 
 ### What security and compliance standards cover customer JTBD recordings?
-Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc.), with no cross-customer model training on your customer data.
+Frank AI Researcher is SOC 2 Type II certified and GDPR compliant (Prelaunch Group, Inc.), with no cross-customer model training on your customer data.
 
 <script type="application/ld+json">
 {
@@ -90,7 +90,7 @@ Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc.), with no cross-cus
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -171,7 +171,7 @@ Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc.), with no cross-cus
           "name": "What security and compliance standards cover customer JTBD recordings?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc.), with no cross-customer model training on your customer data."
+            "text": "Frank AI Researcher is SOC 2 Type II certified and GDPR compliant (Prelaunch Group, Inc.), with no cross-customer model training on your customer data."
           }
         }
       ]

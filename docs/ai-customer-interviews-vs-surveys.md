@@ -2,7 +2,7 @@
 
 **In short:** Use voice interviews when you need to understand why customers did something. Use surveys when you need a comparable number from a larger group, such as how many people feel a certain way. The two methods answer different questions, and they work well together: interviews surface the reasons, surveys tell you how common those reasons are.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interviews-vs-surveys)**, a voice-first product that runs voice interviews with your own customers. This page is about choosing a method, not about a single tool.
 
@@ -75,7 +75,7 @@ If you cannot say how a finding would change a decision, tighten the question be
 
 ## When Frank is a fit
 
-Frank runs voice interviews with your own customers. It is a way to get interview-depth answers without scheduling each call, not a survey tool. Participants join from a shareable link or a website widget. Every interview is transcribed, and answers are grouped into themes you can check against the original conversation. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interviews-vs-surveys). [MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interviews-vs-surveys), and works with ChatGPT, Claude, Grok and Muse, if you want to read transcripts from an AI assistant.
+Frank runs voice interviews with your own customers. It is a way to get interview-depth answers without scheduling each call, not a survey tool. Participants join from a shareable link or a website widget. Every interview is transcribed, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interviews-vs-surveys). [MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-customer-interviews-vs-surveys), and works with ChatGPT, Claude, Grok and Muse, if you want to read transcripts from an AI assistant.
 
 Use Frank when the decision needs "why" from customers you can already invite. Use a survey (or analytics) when the decision needs a comparable number. Use both when you need the reason and the scale.
 

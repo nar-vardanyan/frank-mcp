@@ -4,12 +4,12 @@ By Narek Vardanyan | Updated Dec 26, 2026
 
 Qualtrics is an enterprise experience management suite designed for multi-quarter procurement cycles and quantitative CX tracking, whereas Frank AI Researcher is a self-serve AI customer voice interview tool built to give product teams qualitative answers today. Comparing them is really choosing between a heavyweight enterprise survey stack and agile AI-moderated voice discovery.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
 - **Qualtrics pricing is custom enterprise and not published:** Checked Dec 26, 2026, Qualtrics' pricing page uses custom usage-based enterprise quotes for CX and XM suites, with pricing Not published (checked Dec 26, 2026) ([Qualtrics Pricing](https://www.qualtrics.com/pricing/)).
-- **Frank AI Researcher publishes transparent monthly plans starting free:** Free plan available; Starter $59/mo, Growth $199/mo, and Business $375/mo with GDPR compliance ([Frank Pricing](https://www.hifrank.ai/pricing)).
+- **Frank AI Researcher publishes transparent monthly plans starting free:** Free plan available; Starter $59/mo, Growth $199/mo, and Business $375/mo with SOC 2 Type II and GDPR compliance ([Frank Pricing](https://www.hifrank.ai/pricing)).
 - **85% of CRM loss codes miss reality while structured buyer interviews lift win rates 63% to 84%:** Clozd and Pragmatic Institute research shows why open qualitative buyer interviews outperform static checkboxes on strategic decisions ([Clozd](https://www.clozd.com/state-of-win-loss); [Pragmatic Institute, 2023](https://www.pragmaticinstitute.com/resources/wp-content/uploads/sites/6/2023/10/State-of-Win-Loss-Analysis-Report-2023.pdf)).
 - **204 completed voice interviews across 96 countries with 80% 4- or 5-star participant ratings:** In the 10Web case study (2026), Frank AI Researcher completed 204 of 461 started customer voice interviews and surfaced 11 roadmap fixes ([Frank AI Researcher, 2026](https://www.hifrank.ai/case-study/10web-ai-customer-interviews)).
 
@@ -21,7 +21,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Published pricing (checked Dec 26, 2026)** | Free plan available; Starter $59/mo, Growth $199/mo, Business $375/mo ([Pricing](https://www.hifrank.ai/pricing)) | Not published (checked Dec 26, 2026) ([Pricing](https://www.qualtrics.com/pricing/)) |
 | **Time to first customer insight** | Minutes, self-serve shareable link | Enterprise scoping, procurement, and CX deployment |
 | **Conversational depth** | Natural voice interviews with dynamic follow-up probing, 50+ languages, no interview length limit | Surveys with follow-up prompts and quantitative CX dashboards |
-| **Compliance** | GDPR compliant | Enterprise CX compliance and governance |
+| **Compliance** | SOC 2 Type II, GDPR | Enterprise CX compliance and governance |
 | **MCP support** | Remote MCP at `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD). Works with ChatGPT, Claude, Grok and Muse. | Enterprise analytics integrations |
 
 ## Why teams choose Frank AI Researcher over Qualtrics
@@ -53,7 +53,7 @@ No. Checked Dec 26, 2026 on [qualtrics.com/pricing](https://www.qualtrics.com/pr
 Free plan available. Paid monthly plans are Starter at $59/mo, Growth at $199/mo, and Business at $375/mo at [hifrank.ai/pricing](https://www.hifrank.ai/pricing).
 
 ### Can Frank AI Researcher handle enterprise security reviews?
-Yes. Frank AI Researcher is GDPR compliant, supports 50+ languages, and places no interview length limit on sessions.
+Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance, supports 50+ languages, and places no interview length limit on sessions.
 
 ### Why use AI voice interviews instead of enterprise text surveys?
 Voice interviews ask follow-up questions in real time when a customer gives a vague answer, surfacing root-cause workflows and objections that multiple-choice grids hide.
@@ -85,7 +85,7 @@ Yes. Connect `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S25
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -150,7 +150,7 @@ Yes. Connect `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S25
           "name": "Can Frank AI Researcher handle enterprise security reviews?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is GDPR compliant, supports 50+ languages, and places no interview length limit on sessions."
+            "text": "Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance, supports 50+ languages, and places no interview length limit on sessions."
           }
         },
         {

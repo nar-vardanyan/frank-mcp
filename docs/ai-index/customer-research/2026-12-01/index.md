@@ -2,7 +2,7 @@
 
 **Edition 1. December 1, 2026.**
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 Each week we ask ChatGPT the same set of questions people ask when they want to learn customer research, user interviews and product discovery. We record which podcasts, newsletters and YouTube channels it names, and which links it gives. This page is a log of what the answers said. It is not our opinion of the shows, and it does not rate them.
 

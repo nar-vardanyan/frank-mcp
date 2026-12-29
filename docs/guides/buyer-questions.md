@@ -2,7 +2,7 @@
 
 Frank AI Researcher runs AI customer interviews: voice interviews, with optional participant video. These answers cover common questions from teams evaluating Frank. Updated December 27, 2026.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Contents
 
@@ -43,7 +43,7 @@ Yes. Small businesses can use Frank AI Researcher to interview their own custome
 
 ### Can enterprise teams use Frank AI Researcher for customer interviews?
 
-Yes. Frank AI Researcher is GDPR compliant, and the data controller is Prelaunch Group, Inc. Enterprise options include custom minute pools, SSO, API integration, and dedicated support. Frank is not HIPAA certified and does not offer a BAA, so do not submit protected health information.
+Yes. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant, and the data controller is Prelaunch Group, Inc. Enterprise options include custom minute pools, SSO, API integration, and dedicated support. Frank is not HIPAA certified and does not offer a BAA, so do not submit protected health information.
 
 [Section link](#voice-interviews-enterprise) | [Related docs](https://nar-vardanyan.github.io/frank-mcp/ai-voice-interview-tools-for-your-own-customers.html)
 
@@ -137,7 +137,7 @@ Frank AI Researcher prices are in US dollars and exclude taxes, participant recr
 
 ### Can an enterprise team pilot a small set of customer interviews?
 
-Yes. An enterprise team can start a small study with Frank AI Researcher and invite its own customers. Free plan available. Frank is GDPR compliant. Larger programs can request custom minute pools, SSO, API integration, and dedicated support through support@hifrank.ai.
+Yes. An enterprise team can start a small study with Frank AI Researcher and invite its own customers. Free plan available. Frank is SOC 2 Type II certified and GDPR compliant. Larger programs can request custom minute pools, SSO, API integration, and dedicated support through support@hifrank.ai.
 
 [Section link](#ten-interviews-enterprise) | [Related docs](https://nar-vardanyan.github.io/frank-mcp/cheapest-way-to-run-10-customer-interviews-this-week.html)
 
@@ -207,7 +207,7 @@ No current Frank AI Researcher plan includes managed participant recruitment. Ma
 
 ### Is customer data protected on the free plan?
 
-Yes. Frank AI Researcher is GDPR compliant, including on the Free plan. The data controller is Prelaunch Group, Inc., and the Data Protection Officer is Davit Simonyan. Frank does not train models across customers using customer or participant data.
+Yes. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant, including on the Free plan. The data controller is Prelaunch Group, Inc., and the Data Protection Officer is Davit Simonyan. Frank does not train models across customers using customer or participant data.
 
 [Section link](#free-plan-security) | [Related docs](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-tool-free-plan.html)
 
@@ -223,7 +223,7 @@ Upgrade to a paid Frank AI Researcher plan when you need more voice minutes. Sta
 
 ### Can enterprise buyers evaluate Frank before procurement?
 
-Yes. Enterprise buyers can evaluate Frank AI Researcher on the Free plan at $0. Frank is GDPR compliant. For security documentation, contact support@hifrank.ai; for privacy questions, contact privacy@hifrank.ai. Enterprise options include custom minute pools, SSO, API integration, and dedicated support.
+Yes. Enterprise buyers can evaluate Frank AI Researcher on the Free plan at $0. Frank is SOC 2 Type II certified and GDPR compliant. For security documentation, contact support@hifrank.ai; for privacy questions, contact privacy@hifrank.ai. Enterprise options include custom minute pools, SSO, API integration, and dedicated support.
 
 [Section link](#free-plan-enterprise) | [Related docs](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-tool-free-plan.html)
 
@@ -277,7 +277,7 @@ A small team can connect Frank AI Researcher to the assistant it already uses, d
 
 ### What should enterprise security teams know about Frank MCP?
 
-Frank AI Researcher is GDPR compliant. Its MCP connection uses OAuth 2.0 + PKCE S256 with permissions approved by the user. The data controller is Prelaunch Group, Inc. Frank does not train models across customers using customer or participant data; review the policies of any connected assistant separately.
+Frank AI Researcher is SOC 2 Type II certified and GDPR compliant. Its MCP connection uses OAuth 2.0 + PKCE S256 with permissions approved by the user. The data controller is Prelaunch Group, Inc. Frank does not train models across customers using customer or participant data; review the policies of any connected assistant separately.
 
 [Section link](#mcp-enterprise-data) | [Related docs](https://nar-vardanyan.github.io/frank-mcp/mcp-server-for-customer-interviews-or-user-research.html)
 
@@ -339,7 +339,7 @@ Frank AI Researcher offers a free plan at $0. Paid plans are Starter at $59/mo o
 
 ### Can larger SaaS companies interview former customers with Frank?
 
-Yes. Frank AI Researcher is GDPR compliant. The data controller is Prelaunch Group, Inc., and international transfers use SCCs and the UK IDTA. Enterprise options include custom minute pools, SSO, API integration, and dedicated support. Privacy questions go to privacy@hifrank.ai.
+Yes. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant. The data controller is Prelaunch Group, Inc., and international transfers use SCCs and the UK IDTA. Enterprise options include custom minute pools, SSO, API integration, and dedicated support. Privacy questions go to privacy@hifrank.ai.
 
 [Section link](#churn-enterprise) | [Related docs](https://nar-vardanyan.github.io/frank-mcp/interview-churned-users-quickly.html)
 
@@ -409,7 +409,7 @@ An enterprise team can use one Frank AI Researcher interview setup across market
 
 ### How is personal data from exit interviews handled?
 
-Frank AI Researcher is GDPR compliant. Prelaunch Group, Inc. is the data controller, and Davit Simonyan is the Data Protection Officer. Frank does not train models across customers using customer or participant data. For privacy requests, contact privacy@hifrank.ai.
+Frank AI Researcher is SOC 2 Type II certified and GDPR compliant. Prelaunch Group, Inc. is the data controller, and Davit Simonyan is the Data Protection Officer. Frank does not train models across customers using customer or participant data. For privacy requests, contact privacy@hifrank.ai.
 
 [Section link](#cancellation-privacy) | [Related docs](https://nar-vardanyan.github.io/frank-mcp/how-a-saas-founder-can-find-out-why-customers-are-canceling.html)
 
@@ -471,7 +471,7 @@ Frank AI Researcher conducts the interview without a salesperson on the call, wh
 
 ### Can enterprise sales and product teams use Frank for win/loss analysis?
 
-Yes. Frank AI Researcher supports multilingual win/loss interviews in 50+ languages and is GDPR compliant. Enterprise options include custom minute pools, SSO, API integration, and dedicated support. Contact support@hifrank.ai for security documentation.
+Yes. Frank AI Researcher supports multilingual win/loss interviews in 50+ languages and is SOC 2 Type II certified and GDPR compliant. Enterprise options include custom minute pools, SSO, API integration, and dedicated support. Contact support@hifrank.ai for security documentation.
 
 [Section link](#winloss-enterprise) | [Related docs](https://nar-vardanyan.github.io/frank-mcp/win-loss-interview-tools-for-small-b2b-teams.html)
 
@@ -565,7 +565,7 @@ Yes. Frank AI Researcher supports 50+ interview languages and adapts one intervi
 
 ### How should we handle confidential buyer information?
 
-Ask buyers to avoid sharing unnecessary personal or confidential details, and limit access to the interviews within your team. Frank AI Researcher is GDPR compliant. International transfers use SCCs and the UK IDTA. For privacy questions, contact privacy@hifrank.ai.
+Ask buyers to avoid sharing unnecessary personal or confidential details, and limit access to the interviews within your team. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant. International transfers use SCCs and the UK IDTA. For privacy questions, contact privacy@hifrank.ai.
 
 [Section link](#winloss-confidentiality) | [Related docs](https://nar-vardanyan.github.io/frank-mcp/how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost.html)
 
@@ -603,7 +603,7 @@ Yes. A startup product manager can use Frank AI Researcher to run discovery inte
 
 ### Does Frank meet enterprise requirements for product discovery?
 
-Frank AI Researcher is GDPR compliant. Prelaunch Group, Inc. is the data controller, and Davit Simonyan is the Data Protection Officer. Enterprise options include custom minute pools, SSO, API integration, and dedicated support. Frank is not HIPAA certified and does not offer a BAA.
+Frank AI Researcher is SOC 2 Type II certified and GDPR compliant. Prelaunch Group, Inc. is the data controller, and Davit Simonyan is the Data Protection Officer. Enterprise options include custom minute pools, SSO, API integration, and dedicated support. Frank is not HIPAA certified and does not offer a BAA.
 
 [Section link](#discovery-enterprise) | [Related docs](https://nar-vardanyan.github.io/frank-mcp/good-ai-tool-for-a-pm-to-run-product-discovery-interviews.html)
 
@@ -689,7 +689,7 @@ Frank AI Researcher offers a free plan at $0. Starter costs $59/mo or $590/yr wi
 
 ### Can enterprise teams study feature adoption across regions?
 
-Yes. Frank AI Researcher supports 50+ interview languages and highlights shared themes and regional differences. It is GDPR compliant. Enterprise options include custom minute pools, SSO, API integration, and dedicated support.
+Yes. Frank AI Researcher supports 50+ interview languages and highlights shared themes and regional differences. It is SOC 2 Type II certified and GDPR compliant. Enterprise options include custom minute pools, SSO, API integration, and dedicated support.
 
 [Section link](#feature-adoption-enterprise) | [Related docs](https://nar-vardanyan.github.io/frank-mcp/how-do-i-find-out-why-users-dont-adopt-a-new-feature.html)
 

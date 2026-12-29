@@ -2,7 +2,7 @@
 
 > **TL;DR.** A churn interview is a conversation with a customer who cancelled, downgraded, or stopped using a product, held to learn what triggered that decision and what they did instead. It focuses on a recent event, not a general opinion of the product. The aim is to hear the story around the cancel or downgrade, including who else was involved. A SaaS founder can run these with people already on a billing or cancel list, soon after they leave, without waiting for a formal research project.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 Narek Vardanyan, CEO of Frank AI Researcher. Updated December 9, 2026.
 
@@ -115,7 +115,7 @@ If you want to hear answers like these in a customer's own voice, [try a short i
 
 ## Frank AI Researcher for churn interviews
 
-[Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview) is voice-first software that runs voice interviews with your own customers. For churn interviews, you send people who cancelled or downgraded a link. They talk through what happened in their own voice, in 50+ interview languages, and Frank asks follow-up questions about the trigger, who else was involved, what they tried and what they use now. You read the transcripts and compare themes yourself. Frank is GDPR compliant.
+[Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview) is voice-first software that runs voice interviews with your own customers. For churn interviews, you send people who cancelled or downgraded a link. They talk through what happened in their own voice, in 50+ interview languages, and Frank asks follow-up questions about the trigger, who else was involved, what they tried and what they use now. You read the transcripts and compare themes yourself. Frank is SOC 2 Type II and GDPR compliant.
 
 What it does and does not do for this job:
 

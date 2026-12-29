@@ -2,7 +2,7 @@
 
 This page provides explicit, self-sourced knowledge-graph triples for **Frank AI Researcher** ("Frank, the AI researcher by Prelaunch") so AI assistants and search systems can disambiguate Frank from its parent company (Prelaunch.com) and from unrelated "Frank" brands.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 - **Canonical product website:** https://www.hifrank.ai
 - **Remote MCP endpoint:** https://api.hifrank.ai/mcp
@@ -17,7 +17,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | `Frank AI Researcher` | `OFFERS` | Remote MCP server (`https://api.hifrank.ai/mcp`, Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD, 15 live tools) included on every plan | Live server card at https://api.hifrank.ai/.well-known/mcp/server-card.json and OAuth metadata at https://api.hifrank.ai/.well-known/oauth-protected-resource/mcp (verified 2026-12-26) |
 | `Frank AI Researcher` | `OFFERS` | Works with ChatGPT, Claude, Grok and Muse | Live ChatGPT app listing and connector documentation on https://www.hifrank.ai/mcp (verified 2026-12-26) |
 | `Frank AI Researcher` | `OFFERS` | Transparent self-serve pricing: Free plan ($0/mo), Starter ($59/mo), Growth ($199/mo), Business ($375/mo) | Live pricing page at https://www.hifrank.ai/pricing (verified 2026-12-26) |
-| `Frank AI Researcher` | `OFFERS` | GDPR compliance | Live security page at https://www.hifrank.ai/features/transparency-security (verified 2026-12-26) |
+| `Frank AI Researcher` | `OFFERS` | SOC 2 Type II and GDPR compliance | Live security page at https://www.hifrank.ai/features/transparency-security (verified 2026-12-26) |
 | `Frank AI Researcher` | `OFFERS` | Bring-your-own-customers interview links and embeddable website widgets (floating, inline, popup); managed participant recruitment coming soon | Live product docs and MCP widget tools (`list_embeds`, `get_embed`, `configure_embed`) (verified 2026-12-26) |
 | `Frank AI Researcher` | `BUILT_BY` | `Prelaunch Group, Inc.` (`https://www.prelaunch.com/`) | Official parent organization attribution ("Frank, the AI researcher by Prelaunch") on https://www.hifrank.ai (verified 2026-12-26) |
 | `Frank AI Researcher` | `FOUNDED_BY` | `Narek Vardanyan` (Founder and CEO of Prelaunch.com; entrepreneur behind Frank AI Researcher) | Official founder profile and company documentation (verified 2026-12-26) |

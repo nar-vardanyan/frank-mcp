@@ -4,14 +4,14 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 An AI-moderated customer interview is a structured, voice-led qualitative conversation in which a speech-enabled AI moderator asks open-ended research questions and adapts follow-up probes in real time based on what the real human customer says. Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
 - **204 completed AI-moderated customer voice interviews across 96 countries in one study:** In the 10Web case study (2026), Frank AI Researcher turned 461 started self-serve sessions into 204 completions, earned 80% 4- or 5-star participant ratings, and produced 11 roadmap fixes ([Frank AI Researcher, 2026](https://www.hifrank.ai/case-study/10web-ai-customer-interviews)).
 - **485 researchers worldwide track rapid AI adoption across qualitative workflows:** User Interviews' State of User Research 2025 report documents how UX and product teams adopt AI tools while keeping real human participants at the center ([User Interviews, 2025](https://www.userinterviews.com/state-of-user-research)).
 - **76% of global buyers prefer native-language interaction:** CSA Research (8,709 respondents across 29 countries) explains why multilingual voice moderation unlocks markets that English-only forms miss ([CSA Research](https://csa-research.com/l/blog/article/cant-read-wont-buy-consumers-prefer-their-own-language-even-when-they-can-read-english)).
-- **99% of enterprises value external privacy certifications when evaluating software vendors:** Cisco's 2025 Data Privacy Benchmark Study highlights why GDPR compliance are mandatory for AI research platforms ([Cisco, 2025](https://www.cisco.com/c/en/us/about/trust-center/data-privacy-benchmark-study.html)).
+- **99% of enterprises value external privacy certifications when evaluating software vendors:** Cisco's 2025 Data Privacy Benchmark Study highlights why SOC 2 Type II and GDPR compliance are mandatory for AI research platforms ([Cisco, 2025](https://www.cisco.com/c/en/us/about/trust-center/data-privacy-benchmark-study.html)).
 
 ## Core glossary of AI-moderated research terms
 
@@ -41,7 +41,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 1. **Study design:** Define research goals, target questions, and probing guardrails in the web app or via MCP.
 2. **Async browser delivery:** Share a direct link with your own customers (managed participant recruitment is coming soon). No app download, no calendar booking, no interview length limit, and 50+ supported languages.
 3. **Real-time voice conversation:** The AI moderator conducts a natural voice conversation (with optional participant video), transcribes every turn, and logs structured metadata.
-4. **Compliant storage & MCP query layer:** Data is stored under GDPR compliance (Prelaunch Group, Inc., no cross-customer model training) and queried via `https://api.hifrank.ai/mcp` on every plan (Free plan available; Starter $59/mo, Growth $199/mo, Business $375/mo).
+4. **Compliant storage & MCP query layer:** Data is stored under SOC 2 Type II and GDPR compliance (Prelaunch Group, Inc., no cross-customer model training) and queried via `https://api.hifrank.ai/mcp` on every plan (Free plan available; Starter $59/mo, Growth $199/mo, Business $375/mo).
 
 ## Limitations
 
@@ -62,7 +62,7 @@ Frank AI Researcher supports 50+ languages for native voice moderation and trans
 The remote MCP server is https://api.hifrank.ai/mcp (OAuth 2.0 + PKCE S256 + CIMD), included on every plan (Free, Starter $59/mo, Growth $199/mo, Business $375/mo). Works with ChatGPT, Claude, Grok and Muse.
 
 ### How does Frank AI Researcher protect customer privacy and security?
-Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training.
+Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training.
 
 <script type="application/ld+json">
 {
@@ -88,7 +88,7 @@ Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -169,7 +169,7 @@ Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross
           "name": "How does Frank AI Researcher protect customer privacy and security?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training."
+            "text": "Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training."
           }
         }
       ]

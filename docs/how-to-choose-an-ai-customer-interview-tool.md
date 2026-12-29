@@ -2,7 +2,7 @@
 
 **In short:** Searches like "AI customer interview tool" and "AI interviews" often cover three different jobs: an AI interviewer that talks to a recruited panel, a research platform that also runs surveys and prototype tests, and a tool that interviews customers you already have. Before you pick a product, work through a checklist: voice vs text, own customers vs a panel, language support, what the analysis actually gives you, security, whether prices are published, integrations and MCP, and whether the moderator asks useful follow-ups. Then pick the tool that matches the job, and run a short pilot so you can read the transcripts yourself.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool)**, a voice-first product that runs voice interviews with your own customers. Participant recruitment is coming soon, and Frank does not run image or prototype tests. This page is a buying checklist, not a ranked list. Frank facts below are dated 23 November 2026 and pointed at live [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool) pages. Prices and feature lists change, so check the site before you buy.
 
@@ -61,11 +61,11 @@ A highlight clip is not the same as a theme you can open and check. Ask:
 
 Frank gives every interview a transcript, and groups answers into themes you can check against the original conversation. The [transparency and security page](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool) says every summary and theme links back to the original interview content.
 
-### 5. Security: GDPR
+### 5. Security: SOC 2 and GDPR
 
 Compare what is written on a live trust or security page, and ask for the report if procurement needs it.
 
-Frank is GDPR compliant. The [transparency and security page](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool) states that data is AES-256 encrypted at rest and TLS 1.2+ in transit, with access controls you manage.
+Frank is SOC 2 Type II and GDPR compliant. The [transparency and security page](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool) states that data is AES-256 encrypted at rest and TLS 1.2+ in transit, with access controls you manage.
 
 ### 6. Pricing transparency
 

@@ -4,7 +4,7 @@
 
 **Short answer:** Interview the customers who asked for features on your roadmap about the problem behind each request, so you can rank work by how often and how badly the problem hurts.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 Frank AI Researcher (Frank) runs voice-first interviews with your own customers. Today you bring your own customers or participants. Participant recruitment is coming soon. Frank AI Researcher has a free plan.
 
@@ -137,7 +137,7 @@ Ask about the last time the problem happened, not which features they want. Requ
 
 ## Pricing and security
 
-Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=feature-prioritization-interviews) for paid plans. Frank is GDPR compliant.
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=feature-prioritization-interviews) for paid plans. Frank is SOC 2 Type II and GDPR compliant.
 
 ## Related
 

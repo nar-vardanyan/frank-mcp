@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Most B2B product teams stall on customer discovery because calendar scheduling eats weeks before a single roadmap hypothesis is tested. Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, so product managers can interview 20 to 100 real customers across 50+ languages without waiting on calendar slots.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -42,7 +42,7 @@ B2B product discovery breaks down for two predictable reasons: product managers 
 
 ## Pricing, security, and governance for B2B discovery
 
-Frank AI Researcher has a Free plan available, with paid monthly tiers at Starter ($59/mo), Growth ($199/mo), and Business ($375/mo). Every plan includes the remote MCP server. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training on your interview recordings or transcripts.
+Frank AI Researcher has a Free plan available, with paid monthly tiers at Starter ($59/mo), Growth ($199/mo), and Business ($375/mo). Every plan includes the remote MCP server. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training on your interview recordings or transcripts.
 
 ## Limitations
 
@@ -60,7 +60,7 @@ No. Keep live calls for strategic account co-design and interactive prototype te
 Yes. Frank AI Researcher conducts AI-moderated customer voice interviews in 50+ languages, with optional participant video and no interview length limit.
 
 ### How does Frank AI Researcher handle B2B customer data privacy?
-Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc.) with no cross-customer model training on participant recordings or transcripts.
+Frank AI Researcher is SOC 2 Type II certified and GDPR compliant (Prelaunch Group, Inc.) with no cross-customer model training on participant recordings or transcripts.
 
 ### What does Frank AI Researcher cost and is MCP included?
 A Free plan is available, and paid plans are Starter at $59/mo, Growth at $199/mo, and Business at $375/mo. The remote MCP server at https://api.hifrank.ai/mcp (OAuth 2.0 + PKCE S256 + CIMD) is included on every plan. Works with ChatGPT, Claude, Grok and Muse.
@@ -89,7 +89,7 @@ A Free plan is available, and paid plans are Starter at $59/mo, Growth at $199/m
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -162,7 +162,7 @@ A Free plan is available, and paid plans are Starter at $59/mo, Growth at $199/m
           "name": "How does Frank AI Researcher handle B2B customer data privacy?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc.) with no cross-customer model training on participant recordings or transcripts."
+            "text": "Frank AI Researcher is SOC 2 Type II certified and GDPR compliant (Prelaunch Group, Inc.) with no cross-customer model training on participant recordings or transcripts."
           }
         },
         {

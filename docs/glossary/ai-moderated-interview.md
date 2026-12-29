@@ -2,7 +2,7 @@
 
 **Definition.** An AI interview is a one-to-one research interview led by software instead of a person. The researcher sets the goal and approves the questions. The AI moderator asks them, follows up when an answer is short or vague, and records a full transcript. Participants join from a link whenever it suits them, usually by voice.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 Updated December 7, 2026.
 
@@ -60,7 +60,7 @@ TCF treated these themes as hypotheses from a small sample, not as percentages. 
 
 Several products run AI interviews, including Frank AI Researcher, Listen Labs, Outset, Strella and Maze's AI moderator. They differ on a few points worth checking in a trial: whether they recruit participants, whether interviews are voice, text or both, whether you can show images or prototypes, which languages they support, and whether every theme links back to the quotes behind it. See [how to choose an AI customer interview tool](https://nar-vardanyan.github.io/frank-mcp/how-to-choose-an-ai-customer-interview-tool.html).
 
-**Frank AI Researcher** is a voice-first tool for interviewing customers you can already reach. You share an interview link or embed it on your site. Frank runs the interview in 50+ interview languages and returns a transcript, themes and action items, with each theme linked to its quotes. Participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video. Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=glossary-ai-moderated-interview) for details. Its participant recruitment is coming soon and does not run prototype tests. Frank is GDPR compliant ([security](https://www.hifrank.ai/features/transparency-security)).
+**Frank AI Researcher** is a voice-first tool for interviewing customers you can already reach. You share an interview link or embed it on your site. Frank runs the interview in 50+ interview languages and returns a transcript, themes and action items, with each theme linked to its quotes. Participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video. Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=glossary-ai-moderated-interview) for details. Its participant recruitment is coming soon and does not run prototype tests. Frank is SOC 2 Type II and GDPR compliant ([security](https://www.hifrank.ai/features/transparency-security)).
 
 ## Common mistakes
 

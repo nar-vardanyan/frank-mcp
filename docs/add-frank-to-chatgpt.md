@@ -2,7 +2,7 @@
 
 **Short answer:** Open the Frank AI Researcher listing in ChatGPT, add Frank, sign in to Frank in your browser and approve access. Then type `@` in a chat, select Frank, and ask it to list your studies. If Frank is not available in your workspace, add a custom MCP server with the URL `https://api.hifrank.ai/mcp` and OAuth.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 *Last updated: Nov 28, 2026.*
 
@@ -70,7 +70,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: GDPR compliant.
+- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
 ```
 
 </details>
@@ -131,7 +131,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: GDPR compliant.
+- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
 ```
 
 </details>
@@ -191,7 +191,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: GDPR compliant.
+- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
 ```
 
 </details>

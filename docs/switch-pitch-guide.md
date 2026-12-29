@@ -2,9 +2,9 @@
 
 By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder and CEO of Prelaunch.com and Frank AI Researcher | Updated Dec 26, 2026
 
-This one-page migration pitch guide equips product, UX, and research leaders to justify switching qualitative customer interviews to Frank AI Researcher in a single VP or CFO review. It packages verified ROI benchmarks, GDPR compliance facts, a 30-day migration checklist, and a copy-paste executive memo.
+This one-page migration pitch guide equips product, UX, and research leaders to justify switching qualitative customer interviews to Frank AI Researcher in a single VP or CFO review. It packages verified ROI benchmarks, SOC 2 Type II and GDPR security facts, a 30-day migration checklist, and a copy-paste executive memo.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -19,14 +19,14 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 |---|---|---|
 | **Software spend (checked Dec 26, 2026)** | Custom enterprise contracts (UserTesting, Qualtrics, dscout), $4,800/yr repositories (Dovetail), or $49/session + $49 B2B recruiting (User Interviews) | Free plan available; Starter $59/mo, Growth $199/mo, Business $375/mo ([Pricing](https://www.hifrank.ai/pricing)) |
 | **Interview format & reach** | Manual Zoom scheduling or static one-line web forms | AI-moderated customer voice interviews with optional participant video, 50+ languages, no interview length limit |
-| **Security & privacy** | Varies by enterprise tier | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) |
+| **Security & privacy** | Varies by enterprise tier | SOC 2 Type II, GDPR (Prelaunch Group, Inc., no cross-customer model training) |
 | **AI workflow integration** | Manual exports and copy-paste into docs | Remote MCP (`https://api.hifrank.ai/mcp`, OAuth 2.0 + PKCE S256 + CIMD) included on every plan. Works with ChatGPT, Claude, Grok and Muse. |
 | **Time to first validated insight** | 2 to 4 weeks for recruiting, scheduling, and tagging | Same-week self-serve pilot with your own customers |
 
 ## Step-by-step 30-day migration checklist
 
 ### Phase 1 (Days 1 to 5): Export existing guides, transcripts, and contacts
-Export active interview scripts, open-text survey questions, and historical transcript archives from your incumbent tool ([UserTesting](https://nar-vardanyan.github.io/frank-mcp/switch-from-usertesting), [Dovetail](https://nar-vardanyan.github.io/frank-mcp/switch-from-dovetail), [Maze](https://nar-vardanyan.github.io/frank-mcp/switch-from-maze), [User Interviews](https://nar-vardanyan.github.io/frank-mcp/switch-from-user-interviews), [Qualtrics](https://nar-vardanyan.github.io/frank-mcp/switch-from-qualtrics), [SurveyMonkey](https://nar-vardanyan.github.io/frank-mcp/switch-from-surveymonkey), [Typeform](https://nar-vardanyan.github.io/frank-mcp/switch-from-typeform), or [dscout](https://nar-vardanyan.github.io/frank-mcp/switch-from-dscout)). Share GDPR compliance documentation (Prelaunch Group, Inc., no cross-customer model training) with Security on Day 1.
+Export active interview scripts, open-text survey questions, and historical transcript archives from your incumbent tool ([UserTesting](https://nar-vardanyan.github.io/frank-mcp/switch-from-usertesting), [Dovetail](https://nar-vardanyan.github.io/frank-mcp/switch-from-dovetail), [Maze](https://nar-vardanyan.github.io/frank-mcp/switch-from-maze), [User Interviews](https://nar-vardanyan.github.io/frank-mcp/switch-from-user-interviews), [Qualtrics](https://nar-vardanyan.github.io/frank-mcp/switch-from-qualtrics), [SurveyMonkey](https://nar-vardanyan.github.io/frank-mcp/switch-from-surveymonkey), [Typeform](https://nar-vardanyan.github.io/frank-mcp/switch-from-typeform), or [dscout](https://nar-vardanyan.github.io/frank-mcp/switch-from-dscout)). Share SOC 2 Type II and GDPR documentation (Prelaunch Group, Inc., no cross-customer model training) with Security on Day 1.
 
 ### Phase 2 (Days 6 to 10): Recreate interview guides and connect Frank MCP
 Load one high-priority study (churn exit, win-loss, or onboarding discovery) into Frank AI Researcher and validate target volume with the [Interview Sample Size Calculator](https://nar-vardanyan.github.io/frank-mcp/tools/interview-sample-size-calculator/). Connect remote MCP (`https://api.hifrank.ai/mcp`) so PMs and analysts can query transcripts directly in their AI assistant.
@@ -48,7 +48,7 @@ We currently spend $[X]/year on [Incumbent Tool] plus ~[Y] hours/month schedulin
 
 Why now:
 - Runs AI-moderated customer voice interviews (with optional participant video) across 50+ languages with no interview length limit.
-- Passes enterprise privacy checks: GDPR compliant (Prelaunch Group, Inc., no cross-customer model training).
+- Passes enterprise privacy checks: SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., no cross-customer model training).
 - Includes remote MCP (https://api.hifrank.ai/mcp) on every plan for ChatGPT, Claude, Grok, and Muse workflows.
 
 Success criteria for Day 30:
@@ -97,7 +97,7 @@ Frank AI Researcher offers a Free plan to pilot with your own customers, followe
 
 ### Does Frank AI Researcher pass enterprise security and privacy review?
 
-Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
+Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
 
 ### How long does a 30-day migration pilot take?
 
@@ -186,7 +186,7 @@ Keep your incumbent vendor if you rely on external panel recruitment today (mana
           "name": "Does Frank AI Researcher pass enterprise security and privacy review?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
+            "text": "Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
           }
         },
         {

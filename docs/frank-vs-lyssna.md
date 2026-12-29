@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Lyssna is a UX testing suite starting at $0 Free and $166/mo Growth for card sorting, preference tests, and 5 in-depth studies per month, while Frank AI Researcher specializes in AI-moderated customer voice interviews starting Free and $59/mo Starter. Both connect to AI assistants, but they optimize for different research depths.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -22,7 +22,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **AI voice moderation** | Core product: adaptive voice interviews with optional participant video | AI follow-up questions on Growth ($166/mo); primary focus is quick unmoderated UX tests |
 | **Languages & session length** | 50+ languages, no interview length limit | Quick studies unlimited; in-depth studies capped at 5/month on Growth |
 | **Participant recruitment** | Your own customers today; managed participant recruitment coming soon | Integrated Lyssna panel and partner panels (billed via separate credits) |
-| **Compliance & data handling** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | Enterprise workspaces, invite-only spaces, and multi-brand controls |
+| **Compliance & data handling** | SOC 2 Type II, GDPR (Prelaunch Group, Inc., no cross-customer model training) | Enterprise workspaces, invite-only spaces, and multi-brand controls |
 | **MCP & AI assistant support** | Remote MCP at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256 + CIMD) on every plan. Works with ChatGPT, Claude, Grok and Muse. | Connects to Claude and ChatGPT to build studies and plan recruitment |
 
 ## Buyer decision matrix
@@ -38,7 +38,7 @@ Use these interactive planning tools to model your study before committing budge
 
 ## Why teams choose Frank AI Researcher over Lyssna
 
-Lyssna excels at rapid design validation: five-second tests, first-click tests, preference polls, and card sorting. However, when product managers or founders need open-ended voice conversations that uncover why accounts churn, why prospects hesitate on pricing, or what workflows break in production, quick click-tests fall short and Lyssna's Growth tier starts at $166/mo. Frank AI Researcher focuses entirely on deep AI-moderated voice interviews (with optional participant video) starting on a Free plan and $59/mo Starter, with 50+ languages, no interview length limit, GDPR compliance, and remote MCP access at `https://api.hifrank.ai/mcp`.
+Lyssna excels at rapid design validation: five-second tests, first-click tests, preference polls, and card sorting. However, when product managers or founders need open-ended voice conversations that uncover why accounts churn, why prospects hesitate on pricing, or what workflows break in production, quick click-tests fall short and Lyssna's Growth tier starts at $166/mo. Frank AI Researcher focuses entirely on deep AI-moderated voice interviews (with optional participant video) starting on a Free plan and $59/mo Starter, with 50+ languages, no interview length limit, SOC 2 Type II and GDPR compliance, and remote MCP access at `https://api.hifrank.ai/mcp`.
 
 > "You can optimize everything and still fail, because you have to optimize for the right things. That's where reflection and qualitative approaches come in."
 > Attribution: **Erika Hall**, Co-founder of Mule Design and author of *Just Enough Research* ([Goodreads / Just Enough Research](https://www.goodreads.com/work/quotes/23754979-just-enough-research)).
@@ -76,8 +76,8 @@ Yes. Frank AI Researcher includes its remote MCP server at https://api.hifrank.a
 ### How many languages does Frank AI Researcher support?
 Frank AI Researcher supports 50+ languages with no interview length limit.
 
-### Is Frank AI Researcher GDPR compliant?
-Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training.
+### Is Frank AI Researcher SOC 2 Type II and GDPR compliant?
+Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance under Prelaunch Group, Inc., with no cross-customer model training.
 
 <script type="application/ld+json">
 {
@@ -103,7 +103,7 @@ Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no 
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II and GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -181,10 +181,10 @@ Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no 
         },
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher GDPR compliant?",
+          "name": "Is Frank AI Researcher SOC 2 Type II and GDPR compliant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training."
+            "text": "Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance under Prelaunch Group, Inc., with no cross-customer model training."
           }
         }
       ]

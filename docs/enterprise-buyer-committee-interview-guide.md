@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Enterprise SaaS deals rarely fail because of one person; they stall when the champion loves the demo while IT security, procurement, or the CFO sees unaddressed risk. Frank AI Researcher runs async AI-moderated customer voice interviews, with optional participant video, across every stakeholder role in the buying group without requiring a single 10-person calendar slot.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -29,7 +29,7 @@ Interviewing only your internal champion gives you a rosy, incomplete picture of
 |---|---|---|---|
 | Internal champion | Workflow pain and career upside | "What internal objections were hardest to answer when pitching this internally?" | Overestimating buyer urgency |
 | Economic buyer (VP / CFO) | ROI, budget trade-offs, consolidation | "Which business metric had to move for this purchase to clear budget review?" | Misaligned value messaging |
-| Technical / IT / Security | GDPR, SSO, data residency | "Which security or architecture question slowed down vendor sign-off?" | Late-stage procurement stalls |
+| Technical / IT / Security | SOC 2, GDPR, SSO, data residency | "Which security or architecture question slowed down vendor sign-off?" | Late-stage procurement stalls |
 | Daily end users | Learning curve and workflow disruption | "What part of your current routine are you most worried a new tool would break?" | Shelfware and low adoption after close |
 
 ## Running multi-stakeholder voice interviews without scheduling gridlock
@@ -41,7 +41,7 @@ Interviewing only your internal champion gives you a rosy, incomplete picture of
 
 ## Enterprise security posture
 
-Enterprise interviewees expect strict data handling. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training. A Free plan is available, with Starter at $59/mo, Growth at $199/mo, and Business at $375/mo.
+Enterprise interviewees expect strict data handling. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training. A Free plan is available, with Starter at $59/mo, Growth at $199/mo, and Business at $375/mo.
 
 ## Limitations
 
@@ -56,7 +56,7 @@ Keep the ask framed as a brief async voice conversation from product leadership,
 Yes. Interviewing the champion, an end user, and a technical or economic stakeholder from the same account exposes internal alignment gaps that single-contact interviews miss.
 
 ### Will enterprise IT and legal approve recording buyer interviews on Frank AI Researcher?
-Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training on customer transcripts or recordings.
+Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training on customer transcripts or recordings.
 
 ### Can global enterprise buying committees respond in different languages?
 Yes. Frank AI Researcher supports 50+ languages with optional participant video and no interview length limit.
@@ -88,7 +88,7 @@ Every plan (Free, Starter $59/mo, Growth $199/mo, Business $375/mo) includes the
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -153,7 +153,7 @@ Every plan (Free, Starter $59/mo, Growth $199/mo, Business $375/mo) includes the
           "name": "Will enterprise IT and legal approve recording buyer interviews on Frank AI Researcher?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training on customer transcripts or recordings."
+            "text": "Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training on customer transcripts or recordings."
           }
         },
         {

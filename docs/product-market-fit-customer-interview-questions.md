@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 The Sean Ellis 40% 'very disappointed' survey gives you a useful PMF pulse score, but a single multiple-choice percentage cannot tell you which segment loves your product or what is holding back the 'somewhat disappointed' cohort. Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, so founders uncover the exact value drivers needed to cross 40%.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -42,7 +42,7 @@ When 25% of users say they would be "very disappointed" if your product disappea
 
 ## Synthesizing PMF interviews across cohorts
 
-With Frank AI Researcher, founders run AI-moderated customer voice interviews across 50+ languages, with optional participant video and no interview length limit. Tag participants by cohort and query transcripts through the remote MCP server at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD supported, included on every plan). Works with ChatGPT, Claude, Grok and Muse. Plans start with a Free plan, followed by Starter ($59/mo), Growth ($199/mo), and Business ($375/mo), with GDPR compliance (Prelaunch Group, Inc., no cross-customer model training).
+With Frank AI Researcher, founders run AI-moderated customer voice interviews across 50+ languages, with optional participant video and no interview length limit. Tag participants by cohort and query transcripts through the remote MCP server at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD supported, included on every plan). Works with ChatGPT, Claude, Grok and Muse. Plans start with a Free plan, followed by Starter ($59/mo), Growth ($199/mo), and Business ($375/mo), with SOC 2 Type II and GDPR compliance (Prelaunch Group, Inc., no cross-customer model training).
 
 ## Limitations
 
@@ -89,7 +89,7 @@ Yes. Connect https://api.hifrank.ai/mcp via OAuth 2.0 + PKCE S256 (CIMD supporte
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",

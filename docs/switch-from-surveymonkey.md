@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Teams switch from SurveyMonkey to Frank AI Researcher when paying $149/mo for Standard Monthly static forms yields one-line answers that never explain customer intent. This playbook shows how to export SurveyMonkey questionnaires, upgrade open-ended feedback into AI-moderated voice interviews starting free, and decide which multiple-choice polls should remain on SurveyMonkey.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -21,7 +21,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Interview format** | AI-moderated customer voice interviews with optional participant video | Static multiple-choice and open-text web surveys |
 | **Languages & length** | 50+ languages, no interview length limit | Varies by plan and manual moderation capacity |
 | **Participant recruitment** | Bring your own customers today; managed participant recruitment coming soon | SurveyMonkey Audience panel add-on plus shareable web links |
-| **Compliance & data handling** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | Enterprise security terms vary by tier |
+| **Compliance & data handling** | SOC 2 Type II, GDPR (Prelaunch Group, Inc., no cross-customer model training) | Enterprise security terms vary by tier |
 | **MCP & AI assistants** | Remote MCP at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256 + CIMD) on every plan. Works with ChatGPT, Claude, Grok and Muse. | Not included on self-serve plans |
 
 ## Step-by-step migration checklist
@@ -88,9 +88,9 @@ No. Frank AI Researcher has no interview length limit and supports 50+ languages
 
 Yes. Remote MCP (`https://api.hifrank.ai/mcp`, OAuth 2.0 + PKCE S256 + CIMD) is included on every plan. Works with ChatGPT, Claude, Grok and Muse.
 
-### Is Frank AI Researcher GDPR compliant?
+### Is Frank AI Researcher SOC 2 Type II and GDPR compliant?
 
-Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
+Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
 
 <script type="application/ld+json">
 {
@@ -188,10 +188,10 @@ Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross
         },
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher GDPR compliant?",
+          "name": "Is Frank AI Researcher SOC 2 Type II and GDPR compliant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
+            "text": "Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
           }
         }
       ]

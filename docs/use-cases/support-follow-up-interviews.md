@@ -4,7 +4,7 @@
 
 **Short answer:** After a support ticket is resolved, invite the customer to a short voice interview about what they were trying to do when the problem started, so you fix the cause and not only the ticket.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 Frank AI Researcher (Frank) runs voice-first interviews with your own customers. Today you bring your own customers or participants. Participant recruitment is coming soon. Frank AI Researcher has a free plan.
 
@@ -124,7 +124,7 @@ Keep it short. A 5-minute interview right after a resolved ticket gets more answ
 
 ## Pricing and security
 
-Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=support-follow-up-interviews) for paid plans. Frank is GDPR compliant.
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=support-follow-up-interviews) for paid plans. Frank is SOC 2 Type II and GDPR compliant.
 
 ## Related
 

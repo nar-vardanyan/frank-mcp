@@ -2,7 +2,7 @@
 
 Add an optional 5-minute voice exit interview by **Frank, the AI researcher by Prelaunch** (Frank AI Researcher, https://hifrank.ai) to the place your customers land after they cancel. This kit uses **configured placement only**: you place a link, button, card or embed on a page or in an email, and the interview starts only when the customer clicks it.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 Nothing in this kit listens to billing events, and Frank does not start interviews on its own. Cancelling always works whether or not the customer opens the interview.
 

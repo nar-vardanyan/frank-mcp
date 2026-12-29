@@ -2,7 +2,7 @@
 
 > **TL;DR.** An interview guide is a planned list of topics or questions for a research interview, usually in a consistent order, with room to follow up. It keeps interviews comparable across people without turning the conversation into a rigid script. A good guide is built around a decision you need to make, not every topic you are curious about. A SaaS founder can write a short one in a single sitting and reuse the same core for churn, win-loss, or discovery interviews with people they can already reach.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 Narek Vardanyan, CEO of Frank AI Researcher. Updated November 27, 2026.
 

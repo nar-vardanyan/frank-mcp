@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 UX consultancies, product studios, and market research agencies face margin pressure when senior researchers spend half a project's budget scheduling calls and cleaning transcripts. Frank AI Researcher lets agencies deliver 30 to 100 multilingual customer voice interviews in days on published monthly tiers ($59 to $375/mo) with MCP synthesis built in.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -79,7 +79,7 @@ Use Frank AI Researcher's free interactive calculators to model ROI, sample size
 
 - **Managed participant recruitment is coming soon:** Agencies use client customer lists or pair Frank with pay-as-you-go recruiting marketplaces today.
 - **AI synthesis does not replace senior researcher judgment:** Agency leads should audit verbatim transcripts and triangulate themes before presenting strategic recommendations to clients.
-- **Client data governance:** Confirm client NDAs and compliance needs; Frank AI Researcher is GDPR compliant with no cross-customer model training.
+- **Client data governance:** Confirm client NDAs and compliance needs; Frank AI Researcher is SOC 2 Type II and GDPR compliant with no cross-customer model training.
 
 ## Frequently asked questions
 
@@ -93,7 +93,7 @@ Yes. Frank AI Researcher runs voice-first customer interviews (with optional par
 Remote MCP (https://api.hifrank.ai/mcp, OAuth 2.0 + PKCE S256 + CIMD) is included on every plan. Researchers pull verbatim quotes and theme matrices directly inside their assistant. Works with ChatGPT, Claude, Grok and Muse.
 
 ### Is client interview data used to train AI models?
-No. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
+No. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
 
 ### Can agencies run interviews with participants sourced from Respondent or User Interviews?
 Yes. Agencies can recruit external participants through any recruiting marketplace and send them a Frank AI Researcher interview link. Managed participant recruitment in Frank is coming soon.
@@ -189,7 +189,7 @@ Yes. Agencies can recruit external participants through any recruiting marketpla
           "name": "Is client interview data used to train AI models?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
+            "text": "No. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
           }
         },
         {

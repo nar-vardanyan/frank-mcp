@@ -2,7 +2,7 @@
 
 **Short answer.** A remote MCP server is an HTTPS endpoint that lets an AI assistant use another service's tools through the Model Context Protocol. On a remote OAuth server such as Frank AI Researcher at `https://api.hifrank.ai/mcp`, the client uses Streamable HTTP, and sign-in uses OAuth 2.0 Authorization Code with PKCE (`S256`) and a Client ID Metadata Document, where the `client_id` is an HTTPS URL. Connect in three steps: add the server URL in the client, sign in to the service in your browser and approve the scopes needed for the task, then run one read-only tool call to confirm the connection.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 *Last checked: December 25, 2026. Server facts below were read from the live Frank authorization metadata and server card on that date.*
 
@@ -70,7 +70,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: GDPR compliant.
+- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
 ```
 
 </details>
@@ -131,7 +131,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: GDPR compliant.
+- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
 ```
 
 </details>
@@ -191,7 +191,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: GDPR compliant.
+- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
 ```
 
 </details>

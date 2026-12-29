@@ -2,7 +2,7 @@
 
 **In short:** Your study is live, but interviews do not start on their own. Copy the interviewer link, test it once yourself, then send it to people you can already reach, with a short note that says how long it takes and why you want their voice. Frank's participant recruitment is coming soon for you.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=first5-kit)**, a voice-first product that runs voice interviews with your own customers. This page is a share kit: where to send the link, three messages you can paste, and a short checklist.
 

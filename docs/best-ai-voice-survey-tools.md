@@ -2,7 +2,7 @@
 
 **In short:** AI voice survey tools come in two kinds: surveys that record a spoken answer to each written question, and AI interviewers that hold a live voice conversation and ask follow-ups. Pick a survey-style tool such as Voiceform, which adds AI follow-ups to spoken answers, for survey-scale studies, and a conversational tool such as Frank, Raconte, Koji or Usercall when you need the "why".
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools)**, a voice-first product that runs voice interviews with your own customers. This page compares AI voice survey and interview tools, using each company's live public pages, opened on 19 November 2026. It is not a paid ranking or a complete catalog. Check each site before you buy. Frank's participant recruitment is coming soon.
 
@@ -37,7 +37,7 @@ If a fact was not on the pages reviewed, it is not assumed missing from the prod
 
 ### 1. Frank: conversational voice interviews with your own customers
 
-Frank runs voice interviews: customers open an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools) and talk with the AI interviewer, which asks follow-ups. Every interview gets a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. It is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools). Works with ChatGPT, Claude, Grok and Muse.
+Frank runs voice interviews: customers open an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools) and talk with the AI interviewer, which asks follow-ups. Every interview gets a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. It is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools). Works with ChatGPT, Claude, Grok and Muse.
 
 **Choose Frank** when you want real conversations with customers you can reach, starting free. **Weaker fit:** you need a recruited audience, or a long survey with many closed questions.
 
@@ -63,7 +63,7 @@ Usercall publishes plans from $89/month with the first interview free, supports 
 2. **Who are you asking?** Your own customers: any link-based tool. People you can't reach: a tool with recruiting.
 3. **Which languages?** Check the stated count against your markets.
 4. **What will it cost for your study?** Multiply minutes per interview by the number of interviews, then add any recruiting.
-5. **Is it secure enough?** Look for GDPR compliance before putting customer voices in it.
+5. **Is it secure enough?** Look for SOC 2 and GDPR before putting customer voices in it.
 
 ## When a voice survey is the wrong tool
 

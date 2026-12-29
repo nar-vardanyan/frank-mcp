@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Two-sided marketplaces must balance supply-side seller economics with demand-side buyer trust, which doubles the research workload across distinct user personas. Frank AI Researcher lets marketplace teams run parallel AI-moderated customer voice interviews with both buyers and sellers across 50+ languages starting on a Free plan.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -96,7 +96,7 @@ Yes. Frank AI Researcher supports 50+ languages with no interview length limit, 
 Frank AI Researcher offers a Free plan, Starter at $59/mo, Growth at $199/mo, and Business at $375/mo, with remote MCP included on every plan. Works with ChatGPT, Claude, Grok and Muse.
 
 ### Is marketplace customer data kept private from model training?
-Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
+Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
 
 <script type="application/ld+json">
 {
@@ -197,7 +197,7 @@ Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross
           "name": "Is marketplace customer data kept private from model training?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
+            "text": "Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
           }
         }
       ]

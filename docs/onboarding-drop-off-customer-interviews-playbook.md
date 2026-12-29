@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Product analytics tell you which onboarding step lost 60% of new signups, but funnels never explain whether users got stuck on permissions, lacked sample data, or simply did not understand the next step. Frank AI Researcher runs async AI-moderated customer voice interviews, with optional participant video, within 24 to 72 hours of signup so teams capture the real activation blocker while memory is fresh.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -41,7 +41,7 @@ Event funnels and session replays show clicks, rage-clicks, and exits, yet they 
 
 ## Automating weekly activation reviews via MCP
 
-Send Frank AI Researcher voice interview links to stalled signups at Day 2 and Day 7. Participants answer on their own time in 50+ languages, with optional participant video and no interview length limit. Product and growth teams then query weekly activation blockers through the remote MCP server at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD supported). Works with ChatGPT, Claude, Grok and Muse. Plans include a Free plan, Starter ($59/mo), Growth ($199/mo), and Business ($375/mo), backed by GDPR compliance (Prelaunch Group, Inc., no cross-customer model training).
+Send Frank AI Researcher voice interview links to stalled signups at Day 2 and Day 7. Participants answer on their own time in 50+ languages, with optional participant video and no interview length limit. Product and growth teams then query weekly activation blockers through the remote MCP server at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD supported). Works with ChatGPT, Claude, Grok and Muse. Plans include a Free plan, Starter ($59/mo), Growth ($199/mo), and Business ($375/mo), backed by SOC 2 Type II and GDPR compliance (Prelaunch Group, Inc., no cross-customer model training).
 
 ## Limitations
 
@@ -88,7 +88,7 @@ Connect https://api.hifrank.ai/mcp via OAuth 2.0 + PKCE S256 (CIMD supported), i
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",

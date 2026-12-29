@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Teams switch from UserTesting to Frank AI Researcher when they want self-serve AI-moderated customer voice interviews on published monthly pricing instead of sales-gated enterprise usability contracts. This migration playbook covers exporting legacy test plans, launching your first parallel voice pilot with your own customers, and deciding which usability tests should stay on UserTesting.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -21,7 +21,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Interview format** | AI-moderated customer voice interviews with optional participant video | Unmoderated task-based screen/video tests and live moderated sessions |
 | **Languages & length** | 50+ languages, no interview length limit | Varies by plan and manual moderation capacity |
 | **Participant recruitment** | Bring your own customers today; managed participant recruitment coming soon | Built-in UserTesting Contributor Network plus custom audience onboarding |
-| **Compliance & data handling** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | Enterprise security terms vary by tier |
+| **Compliance & data handling** | SOC 2 Type II, GDPR (Prelaunch Group, Inc., no cross-customer model training) | Enterprise security terms vary by tier |
 | **MCP & AI assistants** | Remote MCP at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256 + CIMD) on every plan. Works with ChatGPT, Claude, Grok and Muse. | Not included on self-serve plans |
 
 ## Step-by-step migration checklist
@@ -44,7 +44,7 @@ You should keep UserTesting (or run it alongside Frank AI Researcher) if any of 
 
 - You need unmoderated think-aloud screen recordings over live prototypes or staging builds using an external contributor panel.
 - You rely on UserTesting's built-in Contributor Network to reach non-customers immediately (managed participant recruitment on Frank AI Researcher is coming soon).
-- Your compliance team specifically requires HIPAA Business Associate Agreements alongside GDPR.
+- Your compliance team specifically requires HIPAA Business Associate Agreements alongside SOC 2 and GDPR.
 
 ## Buyer decision matrix
 
@@ -90,7 +90,7 @@ Frank AI Researcher runs voice interviews with optional participant video across
 
 ### Is Frank AI Researcher compliant for enterprise security reviews?
 
-Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
+Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
 
 <script type="application/ld+json">
 {
@@ -191,7 +191,7 @@ Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross
           "name": "Is Frank AI Researcher compliant for enterprise security reviews?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
+            "text": "Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
           }
         }
       ]

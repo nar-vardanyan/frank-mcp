@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Both Frank AI Researcher and Conveo run AI-moderated customer interviews in 50+ languages with remote MCP servers, but Conveo focuses on enterprise and agency panel-backed video studies with demo-gated brand pricing while Frank AI Researcher publishes self-serve monthly plans starting Free and $59/mo Starter. Teams choose based on self-serve customer access vs. agency panel campaigns.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -22,7 +22,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Interview format** | Voice interviews, with optional participant video; no interview length limit | AI-led video interviews, camera-flip in-store shop-alongs, monadic tests, Van Westendorp / Gabor-Granger pricing questions |
 | **Languages** | 50+ languages | 50+ languages with automatic transcription and translation |
 | **Participant recruitment** | Your own customers today; managed participant recruitment coming soon | Integrated panel partners (9 providers including Norstat, NewtonX, Respondent, Bilendi) plus CSV upload |
-| **Compliance & data handling** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | ISO 27001, GDPR |
+| **Compliance & data handling** | SOC 2 Type II, GDPR (Prelaunch Group, Inc., no cross-customer model training) | SOC 2 Type II, ISO 27001, GDPR |
 | **MCP & AI assistant support** | Remote MCP at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256 + CIMD) on every plan. Works with ChatGPT, Claude, Grok and Muse. | Remote MCP server at `https://app.conveo.ai/api/mcp` (OAuth or API key) |
 
 ## Buyer decision matrix
@@ -31,14 +31,14 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 |---|---|---|
 | You want self-serve monthly pricing to interview your own customers today | Frank AI Researcher (Free or Starter $59/mo) | No sales demo or $5,000 minimum; voice interviews with optional participant video in 50+ languages and MCP included. |
 | You are an insights agency running panel-backed video shop-alongs or monadic CPG tests | Conveo | Integrated 9-provider panel network, camera-flip in-store video, and built-in Van Westendorp / Gabor-Granger pricing modules. |
-| You need ISO 27001 alongside GDPR for an enterprise consumer brand | Conveo | Lists ISO 27001 in addition to GDPR. |
+| You need ISO 27001 alongside SOC 2 Type II and GDPR for an enterprise consumer brand | Conveo | Lists ISO 27001 in addition to SOC 2 Type II and GDPR. |
 | You are sizing a 50+ language international customer discovery study | [Multilingual Research Planner](https://nar-vardanyan.github.io/frank-mcp/tools/multilingual-research-planner) | Helps scope language coverage and participant counts before launch. |
 
 Use these interactive planning tools to model your study before committing budget: [AI vs. Human Interview ROI Calculator](https://nar-vardanyan.github.io/frank-mcp/tools/ai-vs-human-interview-roi-calculator), [Win-Loss Interview Scorecard](https://nar-vardanyan.github.io/frank-mcp/tools/win-loss-interview-scorecard), and [Multilingual Research Planner](https://nar-vardanyan.github.io/frank-mcp/tools/multilingual-research-planner).
 
 ## Why teams choose Frank AI Researcher over Conveo
 
-Conveo is built for consumer research agencies and enterprise insights teams purchasing panel-backed video studies, camera-flip shop-alongs, and structured pricing-sensitivity modules under demo-gated contracts or a $5,000 agency credit minimum. Product teams, SaaS founders, and growth leads who already have customers in their CRM or product do not need a $5,000 minimum to ask 30 users why they churned or upgraded. Frank AI Researcher lets you start on a Free plan or $59/mo Starter, run voice interviews (with optional participant video) in 50+ languages with no interview length limit, are GDPR compliant, and connect directly via MCP (`https://api.hifrank.ai/mcp`).
+Conveo is built for consumer research agencies and enterprise insights teams purchasing panel-backed video studies, camera-flip shop-alongs, and structured pricing-sensitivity modules under demo-gated contracts or a $5,000 agency credit minimum. Product teams, SaaS founders, and growth leads who already have customers in their CRM or product do not need a $5,000 minimum to ask 30 users why they churned or upgraded. Frank AI Researcher lets you start on a Free plan or $59/mo Starter, run voice interviews (with optional participant video) in 50+ languages with no interview length limit, maintain SOC 2 Type II and GDPR compliance, and connect directly via MCP (`https://api.hifrank.ai/mcp`).
 
 > "Based on 8,709 verified responses from consumers in 29 countries, we found that 76% of online shoppers prefer to buy products with information in their native language and that 40% will not buy from websites in other languages at all."
 > Attribution: **CSA Research**, *Can't Read, Won't Buy* ([CSA Research](https://csa-research.com/l/blog/article/cant-read-wont-buy-consumers-prefer-their-own-language-even-when-they-can-read-english)).
@@ -76,8 +76,8 @@ Yes. Frank AI Researcher includes a remote MCP server at https://api.hifrank.ai/
 ### How do Frank AI Researcher and Conveo compare on languages and video?
 Both support 50+ languages. Frank AI Researcher runs voice interviews with optional participant video and no interview length limit, while Conveo focuses on video-led studies and in-store shop-alongs.
 
-### Is Frank AI Researcher GDPR compliant?
-Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training.
+### Is Frank AI Researcher SOC 2 Type II and GDPR compliant?
+Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance under Prelaunch Group, Inc., with no cross-customer model training.
 
 <script type="application/ld+json">
 {
@@ -103,7 +103,7 @@ Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no 
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II and GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -181,10 +181,10 @@ Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no 
         },
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher GDPR compliant?",
+          "name": "Is Frank AI Researcher SOC 2 Type II and GDPR compliant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training."
+            "text": "Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance under Prelaunch Group, Inc., with no cross-customer model training."
           }
         }
       ]

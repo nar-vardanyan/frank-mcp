@@ -4,7 +4,7 @@ By Narek Vardanyan | Updated Dec 26, 2026
 
 Cancellation dropdown menus tell SaaS teams what customers click to close a modal, not the real workflow breakdown that ended the subscription. Frank AI Researcher runs AI-moderated customer exit voice interviews, with optional participant video, right after cancellation so teams hear the full switching story without booking calendar calls.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -35,7 +35,7 @@ Because Frank AI Researcher probes vague statements like "it felt too expensive"
 
 | Tool | Primary format | Pricing (checked Dec 26, 2026) | Own-customer link trigger | Languages & compliance |
 |---|---|---|---|---|
-| **Frank AI Researcher** | AI-moderated voice interviews (optional participant video) | Free plan available; Starter $59/mo, Growth $199/mo, Business $375/mo ([Pricing](https://www.hifrank.ai/pricing)) | Yes, direct shareable link or post-cancel email | 50+ languages, no interview length limit, GDPR compliant |
+| **Frank AI Researcher** | AI-moderated voice interviews (optional participant video) | Free plan available; Starter $59/mo, Growth $199/mo, Business $375/mo ([Pricing](https://www.hifrank.ai/pricing)) | Yes, direct shareable link or post-cancel email | 50+ languages, no interview length limit, SOC 2 Type II, GDPR |
 | **Typeform** | Conditional text/form cancellation surveys | Basic $39/mo ($28/mo yearly), Plus $79/mo, Business $129/mo ([Pricing](https://www.typeform.com/pricing/)) | Yes, embedded form or redirect | Multilingual forms; no live AI voice moderation |
 | **SurveyMonkey** | Structured web surveys | Basic Free, Standard Monthly $149/mo, Advantage Annual $39/mo billed yearly ([Pricing](https://www.surveymonkey.com/pricing/individual/)) | Yes, link or email | Multilingual surveys; static question paths |
 | **Sprig** | In-product micro-surveys and research studies | Not published (checked Dec 26, 2026) ([Pricing](https://sprig.com/pricing)) | Yes, in-product SDK | Enterprise governance; survey-centric |
@@ -67,7 +67,7 @@ You create an exit interview guide in Frank AI Researcher and place the shareabl
 Free plan available. Paid monthly plans are Starter at $59/mo, Growth at $199/mo, and Business at $375/mo, all listed at [hifrank.ai/pricing](https://www.hifrank.ai/pricing).
 
 ### Is Frank AI Researcher compliant for B2B customer exit data?
-Yes. Frank AI Researcher is GDPR compliant, with no interview length limit on voice sessions.
+Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance, with no interview length limit on voice sessions.
 
 ### Can our product team analyze churn transcripts inside Claude or ChatGPT?
 Yes. Connect the remote MCP server at `https://api.hifrank.ai/mcp` using OAuth 2.0 + PKCE S256 (CIMD supported). Works with ChatGPT, Claude, Grok and Muse.
@@ -96,7 +96,7 @@ Yes. Connect the remote MCP server at `https://api.hifrank.ai/mcp` using OAuth 2
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -169,7 +169,7 @@ Yes. Connect the remote MCP server at `https://api.hifrank.ai/mcp` using OAuth 2
           "name": "Is Frank AI Researcher compliant for B2B customer exit data?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is GDPR compliant, with no interview length limit on voice sessions."
+            "text": "Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance, with no interview length limit on voice sessions."
           }
         },
         {

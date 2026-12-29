@@ -4,7 +4,7 @@
 
 **Short answer:** You can connect Frank AI Researcher to Lovable as a custom MCP server. In Lovable, open **Connectors**, select **Add custom**, choose **MCP server**, and enter Server name `Frank`, Server URL `https://api.hifrank.ai/mcp` and Authentication **OAuth**. After you sign in to Frank and click **Allow**, Lovable shows Frank as **Connected** with 14 tools, so the Lovable chat can create a voice interview study, add Frank's interview widget to your app, and read the interviews back.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 Frank runs voice interviews with your own users. Its participant recruitment is coming soon. ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=use-frank-in-lovable)).
 

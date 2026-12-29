@@ -2,7 +2,7 @@
 
 **In short:** Use this list as a starting interview guide, not as a script you must read word for word. Ask about a recent event, keep the questions open, and follow up when an answer is short or unclear. Copy the questions, replace the bracketed words, and cut anything that does not serve one decision. You still invite your own customers. Frank's participant recruitment is coming soon.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template)**, a voice-first product that runs voice interviews with your own customers. You can paste this guide into a Frank study, or use it on a live call. The questions work without our tool.
 
@@ -89,7 +89,7 @@ Works with ChatGPT, Claude, Grok and Muse. Server URL: `https://api.hifrank.ai/m
 
 ## When Frank is a fit
 
-Frank AI Researcher runs voice interviews with your own customers. You paste a guide, invite people you already have, and read transcripts and themes afterwards. Participants join from a [shareable interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template) or a website widget, so they do not have to book a call. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template). Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher runs voice interviews with your own customers. You paste a guide, invite people you already have, and read transcripts and themes afterwards. Participants join from a [shareable interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template) or a website widget, so they do not have to book a call. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template). Works with ChatGPT, Claude, Grok and Muse.
 
 Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=customer-interview-questions-template) for details.
 

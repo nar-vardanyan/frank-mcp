@@ -9,7 +9,7 @@ intake_form_url: "https://tally.so/r/Kp17gg"
 
 Six free interview guides for startups that want to hear from their own customers. Each one has five open questions, a welcome and a closing message. The questions take about eight minutes, so they suit a short interview. Use them as voice interviews in Frank AI Researcher, or with any interview setup you already have.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 {% assign form_is_placeholder = false %}{% if page.intake_form_url == "FORM_URL_PLACEHOLDER" %}{% assign form_is_placeholder = true %}{% endif %}
 {% capture intake_href %}{% if form_is_placeholder %}#{% else %}{{ page.intake_form_url }}?utm_source=frank-mcp-docs&utm_campaign=100-studies{% endif %}{% endcapture %}

@@ -2,7 +2,7 @@
 
 **Short answer:** Ask churned customers to tell the story of their decision, not to rate you. Cover the timeline, the trigger, what they compared, and what would have kept them. Send the interview link in your cancellation email so people can answer when it suits them, with no call to book. Frank AI Researcher runs these as voice interviews with your own customers and returns transcripts and themes with quotes.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Why a cancel reason is not enough
 
@@ -80,7 +80,7 @@ Start with 10 to 15 churned customers from the last 60 days. Stop when new inter
 
 ## Run it free
 
-Frank AI Researcher has a free plan. Frank AI Researcher runs voice-first interviews in 50+ interview languages and is GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. You can also [run churn interviews from ChatGPT](how-to-run-churn-interviews-with-chatgpt-and-frank-mcp.html).
+Frank AI Researcher has a free plan. Frank AI Researcher runs voice-first interviews in 50+ interview languages and is SOC 2 Type II compliant. Works with ChatGPT, Claude, Grok and Muse. You can also [run churn interviews from ChatGPT](how-to-run-churn-interviews-with-chatgpt-and-frank-mcp.html).
 
 **[Start your churn interviews with Frank AI Researcher](https://hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-to-interview-churned-customers-12-questions)**
 

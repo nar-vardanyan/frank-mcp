@@ -2,7 +2,7 @@
 
 **In short:** The apps we reviewed on Nov 27, 2026, in the ChatGPT app directory or connected through MCP, differ on who you interview (your own customers or a recruited panel), the interview format (voice, video, text), languages, and published pricing. Frank lets ChatGPT draft a study, run voice interviews with your own customers, and read the transcripts, with nothing published until you approve it. Frank is available as an app in ChatGPT: [install Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-for-customer-research-interviews)**, a voice-first product that runs voice interviews with your own customers. This page compares ChatGPT apps for customer interviews. Each row links that app's own ChatGPT listing, and every cell about another product links the vendor's own page, accessed on 27 November 2026. Frank cells come from the Frank docs. It is not a paid ranking or a complete catalog, and vendors change their pages, so check each site before you connect anything. Frank's participant recruitment is coming soon.
 
@@ -19,7 +19,7 @@ Start with the job, then check these criteria on each vendor's own pages. Severa
 | Approval before anything reaches participants | An assistant can create and launch studies. A person should approve what participants see. | Does the vendor say studies stay drafts, or triggers stay paused, until you approve? |
 | Results in the chat | The point of a ChatGPT app is reading evidence where you work. | Can ChatGPT read transcripts, themes and quotes back, and can you open the full transcript? |
 | Languages | Interviews in the participant's own language get fuller answers. | The vendor's language claim, then a test interview in each language you need. |
-| Security and compliance | Interviews are personal data. | GDPR compliant, and how transcripts are stored and deleted. |
+| Security and compliance | Interviews are personal data. | SOC 2 Type II, GDPR, and how transcripts are stored and deleted. |
 | Pricing you can see | Some tools publish prices; others quote after a demo. | Is there a free way to start, and what does one interview cost? |
 | Other assistants | Teams often use more than one AI client. | Is there a remote MCP server for Claude or other clients, with OAuth and no API key? |
 
@@ -113,7 +113,7 @@ An assistant can draft questions, but you still pick the decision and check the 
 
 ## When Frank is a fit
 
-Frank fits when you want to start customer interviews from ChatGPT and get voice conversations with your own customers back in the chat. Frank is voice-first. It supports multilingual interviews and is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-for-customer-research-interviews). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-for-customer-research-interviews) for details.
+Frank fits when you want to start customer interviews from ChatGPT and get voice conversations with your own customers back in the chat. Frank is voice-first. It supports multilingual interviews and is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-for-customer-research-interviews). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-for-customer-research-interviews) for details.
 
 **[Install Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168)** · **[Connect Frank to other assistants at hifrank.ai/mcp](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-for-customer-research-interviews)** · [Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-for-customer-research-interviews)
 

@@ -2,7 +2,7 @@
 
 **Short answer:** Frank Churn Interviews for Stripe is a free, open-source app (MIT) that listens for Stripe subscription cancellations and emails the customer a link to a 10 minute voice interview with Frank AI Researcher. It runs as a Cloudflare Worker you deploy yourself with the Deploy to Cloudflare button. Frank receives the customer's plan, tenure and Stripe cancellation reason as a private note, so the interview can start from what you already know.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 *Last updated: Nov 28, 2026.*
 

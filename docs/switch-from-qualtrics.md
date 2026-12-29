@@ -2,9 +2,9 @@
 
 By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder and CEO of Prelaunch.com and Frank AI Researcher | Updated Dec 26, 2026
 
-Teams switch qualitative research workflows from Qualtrics to Frank AI Researcher when static enterprise surveys fail to explain why customers churn or buy, and custom enterprise renewals outpace research budgets. This playbook covers exporting Qualtrics survey instruments, piloting GDPR-compliant AI voice interviews, and deciding which quantitative XM programs should remain on Qualtrics.
+Teams switch qualitative research workflows from Qualtrics to Frank AI Researcher when static enterprise surveys fail to explain why customers churn or buy, and custom enterprise renewals outpace research budgets. This playbook covers exporting Qualtrics survey instruments, piloting SOC 2 Type II compliant AI voice interviews, and deciding which quantitative XM programs should remain on Qualtrics.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -21,7 +21,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Interview format** | AI-moderated customer voice interviews with optional participant video | Enterprise quantitative surveys, NPS/CSAT programs, and XM analytics |
 | **Languages & length** | 50+ languages, no interview length limit | Varies by plan and manual moderation capacity |
 | **Participant recruitment** | Bring your own customers today; managed participant recruitment coming soon | Qualtrics Research Services managed panels plus own-customer distribution |
-| **Compliance & data handling** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | Enterprise security terms vary by tier |
+| **Compliance & data handling** | SOC 2 Type II, GDPR (Prelaunch Group, Inc., no cross-customer model training) | Enterprise security terms vary by tier |
 | **MCP & AI assistants** | Remote MCP at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256 + CIMD) on every plan. Works with ChatGPT, Claude, Grok and Muse. | Not included on self-serve plans |
 
 ## Step-by-step migration checklist
@@ -33,7 +33,7 @@ Export your Qualtrics QSF survey definitions, open-text response CSVs, and distr
 Convert open-text Qualtrics questions into adaptive Frank AI Researcher voice interview guides (50+ languages, optional participant video, no interview length limit) using the [Survey-to-Interview Converter](https://nar-vardanyan.github.io/frank-mcp/tools/survey-to-interview-converter/). Connect Frank MCP (`https://api.hifrank.ai/mcp`, OAuth 2.0 + PKCE S256 + CIMD) so insights flow straight into team workflows. Works with ChatGPT, Claude, Grok and Muse.
 
 ### Phase 3: Run a parallel pilot with your own customers
-Run a 30-day parallel pilot on one high-value program (such as win-loss or enterprise churn interviews) using Frank AI Researcher's Free plan or Starter ($59/mo) / Growth ($199/mo). Complete security review early using Frank's GDPR compliance documentation (Prelaunch Group, Inc., no cross-customer model training).
+Run a 30-day parallel pilot on one high-value program (such as win-loss or enterprise churn interviews) using Frank AI Researcher's Free plan or Starter ($59/mo) / Growth ($199/mo). Complete security review early using Frank's SOC 2 Type II and GDPR documentation (Prelaunch Group, Inc., no cross-customer model training).
 
 ### Phase 4: Cut over and archive legacy workspace
 Move qualitative discovery, win-loss, and churn programs permanently onto Frank AI Researcher (Starter $59/mo, Growth $199/mo, or Business $375/mo). Right-size your Qualtrics contract at renewal to only the quantitative tracking modules you still need.
@@ -50,7 +50,7 @@ You should keep Qualtrics (or run it alongside Frank AI Researcher) if any of th
 
 | Your situation | Start here | Why |
 |---|---|---|
-| Replacing low-signal open-text Qualtrics exit, win-loss, or discovery surveys with real voice conversations | Frank AI Researcher (Starter $59/mo, Growth $199/mo, or Business $375/mo) | Captures adaptive follow-up depth in 50+ languages with GDPR compliance. |
+| Replacing low-signal open-text Qualtrics exit, win-loss, or discovery surveys with real voice conversations | Frank AI Researcher (Starter $59/mo, Growth $199/mo, or Business $375/mo) | Captures adaptive follow-up depth in 50+ languages with SOC 2 Type II and GDPR compliance. |
 | Running large-N quantitative brand tracking, MaxDiff, or enterprise-wide NPS benchmarking | Stay on Qualtrics for quantitative tracking | Qualtrics is built for large-scale statistical survey modeling and enterprise XM reporting. |
 | Preparing a CFO/VP renewal proposal to trim enterprise research spend | Use the [Migration Pitch Guide](https://nar-vardanyan.github.io/frank-mcp/switch-pitch-guide) + [Win-Loss Scorecard](https://nar-vardanyan.github.io/frank-mcp/tools/win-loss-interview-scorecard/) | Packages ROI math, security compliance, and a 30-day rollout plan for executive sign-off. |
 
@@ -78,7 +78,7 @@ No. Frank AI Researcher replaces qualitative open-text surveys (churn exit, win-
 
 ### Does Frank AI Researcher pass enterprise security and privacy reviews?
 
-Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
+Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
 
 ### How does Frank AI Researcher pricing compare to Qualtrics?
 
@@ -167,7 +167,7 @@ Yes. Remote MCP (`https://api.hifrank.ai/mcp`, OAuth 2.0 + PKCE S256 + CIMD) is 
           "name": "Does Frank AI Researcher pass enterprise security and privacy reviews?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
+            "text": "Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
           }
         },
         {

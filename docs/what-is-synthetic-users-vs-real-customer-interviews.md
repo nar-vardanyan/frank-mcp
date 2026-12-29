@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Synthetic user platforms promise instant research without talking to humans, but empirical testing shows AI-generated respondents suffer from mode collapse and miss the unexpected edge cases that decide B2B product strategy. Frank AI Researcher instead uses AI to moderate real human customer voice interviews, with optional participant video, combining fast turnaround with genuine customer evidence.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -32,7 +32,7 @@ Teams reach for synthetic users because traditional live interviewing feels slow
 | Trustworthiness for roadmap & pricing bets | Hypothesis brainstorming only | Auditable transcripts and verbatim quotes from real accounts |
 | Turnaround time | Minutes | 24 to 72 hours for 20+ real customer voice interviews |
 | Multilingual authenticity | Simulated translation | Real native speakers in 50+ languages, no interview length limit |
-| Compliance & privacy | No PII, but no real customer evidence | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) |
+| Compliance & privacy | No PII, but no real customer evidence | SOC 2 Type II, GDPR (Prelaunch Group, Inc., no cross-customer model training) |
 
 ## Where synthetic personas help vs. where real customers are non-negotiable
 
@@ -59,7 +59,7 @@ Teams routinely collect 20+ completed real customer voice interviews within 24 t
 Yes. Every Frank AI Researcher plan (Free, Starter $59/mo, Growth $199/mo, Business $375/mo) includes the remote MCP server at https://api.hifrank.ai/mcp (OAuth 2.0 + PKCE S256 + CIMD). Works with ChatGPT, Claude, Grok and Muse.
 
 ### How does Frank AI Researcher protect real customer recordings?
-Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training on your customer data.
+Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training on your customer data.
 
 <script type="application/ld+json">
 {
@@ -85,7 +85,7 @@ Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -166,7 +166,7 @@ Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross
           "name": "How does Frank AI Researcher protect real customer recordings?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training on your customer data."
+            "text": "Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training on your customer data."
           }
         }
       ]

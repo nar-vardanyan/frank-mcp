@@ -2,7 +2,7 @@
 
 > **TL;DR.** A discovery interview is a conversation meant to understand a problem, a workflow, or a job someone already has, before you shape a product. It focuses on recent, real events rather than reactions to a solution you have already decided to build. The output is a picture of the problem and current workarounds, not a yes on your idea. A product manager can run these with people they can already reach, as long as the guide stays open and the questions stay about what the person did last time.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 Narek Vardanyan, CEO of Frank AI Researcher. Updated November 27, 2026.
 

@@ -2,7 +2,7 @@
 
 > **TL;DR.** A win-loss interview is a conversation with a buyer from a deal you recently won or lost. The goal is to learn what mattered in the decision, who else was involved, and what almost changed the outcome. It is based on a real closed deal, not a hypothetical purchase or a general review of your category. You invite people from deals already in your CRM or inbox, cover both wins and losses when you can, and leave the conversation as research, not a late attempt to reopen the deal.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 Narek Vardanyan, CEO of Frank AI Researcher. Updated December 9, 2026.
 

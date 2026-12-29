@@ -2,7 +2,7 @@
 
 **Short answer:** ChatGPT is good at drafting an interview guide and at summarizing transcripts you give it. It does not interview your users by itself. If you want to start user research interviews from ChatGPT, add the Frank AI Researcher app: ChatGPT drafts the study, you approve it, and Frank runs voice interviews with the users you invite, then returns transcripts and themes to the chat.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 *Last updated: Nov 28, 2026.*
 

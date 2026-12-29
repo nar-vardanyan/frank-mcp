@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Most product teams launch continuous discovery with enthusiasm and abandon it within six weeks because recruiting and scheduling one customer every week becomes a full-time chore. Frank AI Researcher automates the scheduling and moderation bottleneck with AI-moderated customer voice interviews, with optional participant video, so product trios review fresh customer stories every Monday.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -40,7 +40,7 @@ In *Continuous Discovery Habits*, product trios (product manager, designer, and 
 
 ## Plans and compliance for continuous programs
 
-Because continuous discovery runs every week all year, predictable pricing matters. Frank AI Researcher offers a Free plan, Starter at $59/mo, Growth at $199/mo, and Business at $375/mo, all with GDPR compliance under Prelaunch Group, Inc. (no cross-customer model training).
+Because continuous discovery runs every week all year, predictable pricing matters. Frank AI Researcher offers a Free plan, Starter at $59/mo, Growth at $199/mo, and Business at $375/mo, all with SOC 2 Type II certification and GDPR compliance under Prelaunch Group, Inc. (no cross-customer model training).
 
 ## Limitations
 
@@ -61,7 +61,7 @@ Yes. Frank AI Researcher captures full voice recordings, optional participant vi
 A Free plan is available, and paid plans are Starter ($59/mo), Growth ($199/mo), and Business ($375/mo) at https://www.hifrank.ai/pricing.
 
 ### Is customer data used to train external AI models?
-No. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training.
+No. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training.
 
 <script type="application/ld+json">
 {
@@ -87,7 +87,7 @@ No. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no c
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -168,7 +168,7 @@ No. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no c
           "name": "Is customer data used to train external AI models?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training."
+            "text": "No. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training."
           }
         }
       ]

@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Rally UXR is a governed Research Ops platform and participant CRM that automates recruiting, consent, and scheduling for human-led studies, while Frank AI Researcher conducts and synthesizes the AI-moderated customer voice interviews itself. Many teams either choose based on whether scheduling or moderation is their bottleneck, or pair both tools together.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -22,7 +22,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Interview moderation** | AI-moderated voice interviews (optional video, 50+ languages, no length limit) | Coordinates human-led interviews, surveys, and unmoderated tests |
 | **Governance & panel CRM** | Shareable links and website widgets for your own customers (managed recruitment coming soon) | Custom consent, blocklist, cooldown, do-not-contact rules, and CRM participant panel |
 | **MCP support** | Remote MCP (`https://api.hifrank.ai/mcp`, OAuth 2.0 + PKCE S256 + CIMD) on every plan | Read-only Rally MCP on every plan; Rally Agent automates study setup and outreach |
-| **Security & compliance** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | Enterprise governance, consent enforcement, and custom security |
+| **Security & compliance** | SOC 2 Type II; GDPR (Prelaunch Group, Inc., no cross-customer model training) | Enterprise governance, consent enforcement, and custom security |
 
 ## Core workflow differences
 
@@ -78,8 +78,8 @@ Frank AI Researcher publishes transparent monthly pricing: Free plan available, 
 ### How do their MCP capabilities differ?
 Rally includes read-only Rally MCP on every plan for querying panel and study governance data. Frank AI Researcher includes remote MCP (https://api.hifrank.ai/mcp, OAuth 2.0 + PKCE S256 + CIMD) on every plan to create studies and synthesize customer interview transcripts. Works with ChatGPT, Claude, Grok and Muse.
 
-### Is Frank AI Researcher GDPR compliant?
-Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
+### Is Frank AI Researcher SOC 2 Type II and GDPR compliant?
+Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
 
 <script type="application/ld+json">
 {
@@ -177,10 +177,10 @@ Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross
         },
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher GDPR compliant?",
+          "name": "Is Frank AI Researcher SOC 2 Type II and GDPR compliant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
+            "text": "Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
           }
         }
       ]

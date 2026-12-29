@@ -2,7 +2,7 @@
 
 Frank AI Researcher runs AI customer interviews: voice interviews, with optional participant video, to learn why customers buy, stay, or leave. Maze is a product research platform for prototype testing, live website and mobile testing, surveys, card sorting, and interviews. Choose Frank AI Researcher for open-ended conversations with your customers, and Maze to observe how people use a design or complete a task.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 Comparison checked December 27, 2026.
 
@@ -15,7 +15,7 @@ Comparison checked December 27, 2026.
 | Length limit | There is no limit on interview length. | Exploratory AI-moderated discussion blocks offer brief (1 to 3 minutes) or thorough (3 to 5 minutes) depth settings. A general limit for an entire study was not stated in the reviewed documentation. |
 | Participant recruitment | Invite your own customers or users today. Managed participant recruitment is coming soon. | Bring your own participants or recruit from the Maze panel. Panel credits are pay-per-use on Free and included on Enterprise. |
 | MCP and AI assistant workflow | MCP included on every plan, including Free. Works with ChatGPT, Claude, Grok and Muse. | MCP server on Enterprise for Claude, ChatGPT, Cursor, and other MCP-compatible tools. |
-| Security and compliance | GDPR compliant. | GDPR compliant. |
+| Security and compliance | SOC 2 Type II certified and GDPR compliant. | SOC 2 Type II certified and GDPR compliant. |
 | Pricing (December 2026) | Free plan available. Starter $59/month ($590/year), Growth $199/month ($1,990/year), Business $375/month ($3,750/year). | Free: $0, 1 study per month, 5 seats. Enterprise: custom pricing, contact sales. AI-moderated interviews are an Enterprise add-on. |
 
 ## When Maze is a better fit

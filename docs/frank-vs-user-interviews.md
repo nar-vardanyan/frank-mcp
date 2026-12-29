@@ -2,7 +2,7 @@
 
 Frank AI Researcher runs AI customer interviews: voice interviews, with optional participant video, with the customers you invite. User Interviews is a research recruitment platform that helps teams find participants from its panel or manage their own research participants. Choose Frank AI Researcher to conduct and analyze interviews with your customers, and User Interviews when finding and paying participants is the main task.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 Comparison checked December 27, 2026.
 
@@ -15,7 +15,7 @@ Comparison checked December 27, 2026.
 | Length limit | There is no limit on interview length. | Recruitment is priced per completed session. A general session length limit was not stated on the reviewed pricing page. |
 | Participant recruitment | Invite your own customers or users today. Managed participant recruitment is coming soon. | Available now. Recruit targets new participants from its panel; Research Hub manages your own users and panels. |
 | MCP and AI assistant workflow | MCP included on every plan, including Free. Create studies, run interviews, and explore transcripts. Works with ChatGPT, Claude, Grok and Muse. | MCP for Recruit and Research Hub subscribers. Draft recruitment projects, manage quotas, monitor responses, and retrieve transcripts. |
-| Security and compliance | GDPR compliant. | GDPR compliant, ISO 27001, and ISO 27701 certified. |
+| Security and compliance | SOC 2 Type II certified and GDPR compliant. | SOC 2 Type II, ISO 27001, and ISO 27701 certified. |
 | Pricing (December 2026) | Free plan available. Starter $59/month ($590/year), Growth $199/month ($1,990/year), Business $375/month ($3,750/year). | Recruit Pay As You Go: $49 or $98 per session, depending on the selected pricing option. Essential annual subscriptions show rates from $36 to $82 per session. Incentives are extra. Custom and Research Hub plans: contact sales. |
 
 ## When User Interviews is a better fit

@@ -2,7 +2,7 @@
 
 **In short:** When a customer cancels a Stripe subscription, this open-source app waits a short time, then emails them a link to a short Frank voice interview about why they left. They can talk when they have a minute, and you read the transcript later. You do not have to schedule a call.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=stripe-churn-interviews)** (short name Frank), a voice-first product that interviews your own customers. The Stripe app is a free, independent open-source project. It is not a Stripe product, and it is not affiliated with Stripe. This page describes what it does, how to set it up, and one important limit, using public details as of 28 November 2026. Related guides: [How to interview churned customers quickly](how-to-interview-churned-customers-quickly.md) and [How to find out why customers churn](how-to-find-out-why-customers-churn.md).
 

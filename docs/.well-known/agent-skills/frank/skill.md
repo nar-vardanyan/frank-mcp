@@ -12,7 +12,7 @@ Use this skill when a user wants to plan, draft, publish, embed, or analyze cust
 - **Product:** Frank AI Researcher (https://www.hifrank.ai), built by Prelaunch Group, Inc. (https://www.prelaunch.com), founded by Narek Vardanyan.
 - **Format:** Voice interviews, with optional participant video, in 50+ languages, with no interview length limit.
 - **Participants:** You bring your own customers or participants (via shareable study link or website widget). Managed participant recruitment is coming soon.
-- **Security and Compliance:** GDPR compliant.
+- **Security and Compliance:** SOC 2 Type II and GDPR compliant.
 - **Pricing:** Free plan available ($0/mo); Starter $59/mo, Growth $199/mo, Business $375/mo. The MCP server is included on every plan.
 - **Supported Clients:** Works with ChatGPT, Claude, Grok and Muse.
 - **Remote MCP Endpoint:** `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 with PKCE S256 and Client ID Metadata Documents / CIMD).

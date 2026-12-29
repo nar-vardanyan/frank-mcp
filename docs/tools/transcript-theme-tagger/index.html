@@ -214,7 +214,7 @@
     <span class="eyebrow">Free tool · Analyze &amp; Score</span>
     <h1>Browser-Local Interview Transcript Theme &amp; Quote Extractor</h1>
     <p class="lede">Paste any customer interview transcript, tag quotes into customizable qualitative themes 100% locally in your browser (zero network uploads), and export clean Markdown or RFC-4180 CSV.</p>
-    <p class="frank-facts-block">Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.</p>
+    <p class="frank-facts-block">Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.</p>
   </header>
 
   <main>
@@ -247,7 +247,7 @@
         <div class="field">
           <label class="lbl" for="custom-theme-kw">Keywords (comma-separated)</label>
           <div class="inline">
-            <input type="text" id="custom-theme-kw" placeholder="e.g. gdpr, legal, infosec, privacy">
+            <input type="text" id="custom-theme-kw" placeholder="e.g. soc 2, gdpr, legal, infosec, privacy">
             <button type="button" class="btn-secondary" id="btn-add-theme" style="white-space:nowrap;">Add theme</button>
           </div>
         </div>
@@ -339,7 +339,7 @@
     "Interviewer: What happened when you tried scheduling live calls instead?",
     "Maya (PM): Our calendar filled up fast. Coordinating time zones across Germany and the US took two weeks, and our engineer ended up building a spreadsheet workaround to track notes.",
     "Interviewer: How did pricing or budget come up when you evaluated research tools?",
-    "Maya (PM): Two enterprise vendors asked for annual contracts above our quarterly budget, and legal flagged that we needed clear GDPR documentation before signing.",
+    "Maya (PM): Two enterprise vendors asked for annual contracts above our quarterly budget, and legal flagged that we needed clear GDPR and SOC 2 documentation before signing.",
     "Interviewer: What triggered you to look for a different workflow this quarter?",
     "Maya (PM): We saw trial churn spike after step two of setup. We needed real customer quotes fast, without making customers wait for a scheduled Zoom call, and we needed a clean CSV export for our product roadmap review."
   ].join("\n");
@@ -350,7 +350,7 @@
     { id: "workaround", name: "Workflow Workaround", active: true, keywords: ["spreadsheet", "workaround", "manual", "calendar", "time zones", "coordinating", "notes", "survey"] },
     { id: "switching", name: "Switching Trigger", active: true, keywords: ["churn", "switch", "switched", "cancel", "spike", "replaced", "different workflow", "left"] },
     { id: "feature", name: "Feature & Export Gap", active: true, keywords: ["export", "csv", "integration", "missing", "roadmap", "api", "mcp", "sync"] },
-    { id: "trust", name: "Trust & Compliance", active: true, keywords: ["gdpr", "legal", "security", "privacy", "compliance", "infosec"] }
+    { id: "trust", name: "Trust & Compliance", active: true, keywords: ["gdpr", "soc 2", "legal", "security", "privacy", "compliance", "infosec"] }
   ];
 
   var elTx = document.getElementById("tx-input");

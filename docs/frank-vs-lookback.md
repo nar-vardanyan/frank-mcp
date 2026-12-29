@@ -4,7 +4,7 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Lookback starts at $35/month for a solo researcher seat (with 30-minute recorded sessions running about $20 each in usage credits) focused on live human-moderated observation rooms, while Frank AI Researcher starts Free and $59/mo Starter to run AI-moderated customer voice interviews asynchronously. Teams choose between live observation rooms and autonomous voice moderation.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## Key findings
 
@@ -22,7 +22,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Moderation model** | AI voice moderator runs async interviews 24/7 with adaptive follow-up probing | Human researcher moderates live calls (or runs unmoderated recorded tasks) |
 | **Languages & session length** | 50+ languages, no interview length limit | Metered by recorded minutes via usage credits |
 | **Participant recruitment** | Your own customers today; managed participant recruitment coming soon | Bring your own participants or pair with external recruiting panels |
-| **Compliance & data handling** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | Enterprise security options on custom team plans |
+| **Compliance & data handling** | SOC 2 Type II, GDPR (Prelaunch Group, Inc., no cross-customer model training) | Enterprise security options on custom team plans |
 | **MCP & AI assistant support** | Remote MCP at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256 + CIMD) on every plan. Works with ChatGPT, Claude, Grok and Muse. | Built-in note-taking, timestamped clips, and observer chat; no public remote MCP server listed |
 
 ## Buyer decision matrix
@@ -38,7 +38,7 @@ Use these interactive planning tools to model your study before committing budge
 
 ## Why teams choose Frank AI Researcher over Lookback
 
-Lookback is a strong tool for live usability sessions where engineers and designers sit in a virtual observation room while a human researcher moderates a 30-minute call. However, every Lookback live session still requires scheduling a calendar slot, paying per recorded minute via usage credits (~$20 per 30-minute session), and spending researcher hours moderating and synthesizing calls. Frank AI Researcher removes the calendar bottleneck by running adaptive AI-moderated voice interviews (with optional participant video) in 50+ languages with no interview length limit, GDPR compliance, and remote MCP access (`https://api.hifrank.ai/mcp`) on every plan.
+Lookback is a strong tool for live usability sessions where engineers and designers sit in a virtual observation room while a human researcher moderates a 30-minute call. However, every Lookback live session still requires scheduling a calendar slot, paying per recorded minute via usage credits (~$20 per 30-minute session), and spending researcher hours moderating and synthesizing calls. Frank AI Researcher removes the calendar bottleneck by running adaptive AI-moderated voice interviews (with optional participant video) in 50+ languages with no interview length limit, SOC 2 Type II and GDPR compliance, and remote MCP access (`https://api.hifrank.ai/mcp`) on every plan.
 
 > "Testing with 5 people lets you find almost as many usability problems as you'd find using many more test participants."
 > Attribution: **Jakob Nielsen**, Co-founder of Nielsen Norman Group ([Nielsen Norman Group](https://www.nngroup.com/articles/how-many-test-users/)).
@@ -76,8 +76,8 @@ No. Frank AI Researcher imposes no interview length limit and supports 50+ langu
 ### Can I query Frank AI Researcher transcripts inside Claude or ChatGPT?
 Yes. Every plan includes Frank's remote MCP server at https://api.hifrank.ai/mcp (OAuth 2.0 + PKCE S256 + CIMD). Works with ChatGPT, Claude, Grok and Muse.
 
-### Is Frank AI Researcher GDPR compliant?
-Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training.
+### Is Frank AI Researcher SOC 2 Type II and GDPR compliant?
+Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance under Prelaunch Group, Inc., with no cross-customer model training.
 
 <script type="application/ld+json">
 {
@@ -103,7 +103,7 @@ Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no 
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II and GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -181,10 +181,10 @@ Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no 
         },
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher GDPR compliant?",
+          "name": "Is Frank AI Researcher SOC 2 Type II and GDPR compliant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training."
+            "text": "Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance under Prelaunch Group, Inc., with no cross-customer model training."
           }
         }
       ]

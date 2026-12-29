@@ -2,7 +2,7 @@
 
 **In short:** You can get interview-depth user feedback without a calendar by sharing a voice interviewer as a link or a website widget, so people talk when they have time. Surveys and in-app forms also skip scheduling, but they rarely follow up; use those when you need a comparable number, and use interviews when you need the why.
 
-Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-feedback-without-scheduling-calls)**, a voice-first product that runs voice interviews with your own customers. The options below are methods, not a single tool; we note where Frank is one option. Frank's participant recruitment is coming soon.
 
@@ -56,7 +56,7 @@ In those cases, book a live conversation. You can still use an unscheduled AI in
 
 ## When Frank is a fit
 
-Frank runs voice interviews with your own customers. Participants join from a [shareable interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-feedback-without-scheduling-calls) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-feedback-without-scheduling-calls), so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. It states multilingual interviews. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-feedback-without-scheduling-calls). Works with ChatGPT, Claude, Grok and Muse.
+Frank runs voice interviews with your own customers. Participants join from a [shareable interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-feedback-without-scheduling-calls) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-feedback-without-scheduling-calls), so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. It states multilingual interviews. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-feedback-without-scheduling-calls). Works with ChatGPT, Claude, Grok and Muse.
 
 Frank fits when you want interview-depth answers from customers you can already reach, and you do not want to book a meeting for each one. It is a weaker fit if you need a recruited panel, a live screen-share, or a relationship conversation you should hold yourself. It is not a survey tool.
 
@@ -86,7 +86,7 @@ Keep going until new interviews stop adding themes. In one widely cited study, s
 Yes. Frank is available as an [MCP server](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-feedback-without-scheduling-calls). [Use Frank in Claude](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-feedback-without-scheduling-calls&utm_content=use-in-claude). Works with ChatGPT, Claude, Grok and Muse. New research is created as a draft and is not published to participants until you approve it.
 
 ### Is this secure enough for customer conversations?
-Frank is GDPR compliant. The live security page also states AES-256 encryption at rest and TLS 1.2+ in transit, with access controls you manage. You still choose who on your team can see the data.
+Frank is SOC 2 Type II and GDPR compliant. The live security page also states AES-256 encryption at rest and TLS 1.2+ in transit, with access controls you manage. You still choose who on your team can see the data.
 
 ## Related
 
