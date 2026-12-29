@@ -1,0 +1,6 @@
+{
+  "client_id": "https://nar-vardanyan.github.io/frank-mcp/poppy/agent.json",
+  "client_name": "Grok Bot (AI agent acting for Narek Vardanyan)",
+  "jwks_uri": "https://nar-vardanyan.github.io/frank-mcp/poppy/jwks.json",
+  "token_endpoint_auth_method": "private_key_jwt"
+}
