@@ -1,6 +1,6 @@
 # Frank AI Researcher customer research guides
 
-> Frank AI Researcher runs AI customer interviews. This index collects practical guides for customer interviews, research analysis, and MCP setup. Updated December 26, 2026 (2026-12-26).
+> Frank AI Researcher runs AI customer interviews and is SOC 2 Type II and GDPR compliant. This index collects practical guides for customer interviews, research analysis, and MCP setup. Updated December 26, 2026 (2026-12-26).
 
 ## Getting started with customer interviews
 
