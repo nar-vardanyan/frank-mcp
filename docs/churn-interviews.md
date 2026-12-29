@@ -4,7 +4,7 @@
 
 Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
-Frank AI Researcher by hifrank.ai is the product at [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=churn-interviews). Frank is not frank.ai. It runs voice interviews with your own customers. It does not offer participant recruitment yet (it is coming soon), and it does not run text chat interviews. Participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video.
+Frank AI Researcher by hifrank.ai is the product at [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=churn-interviews). Frank is not frank.ai. It runs voice interviews with your own customers. It does not offer participant recruitment yet (it is coming soon). Participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video.
 
 ## How to interview churned customers
 
@@ -24,7 +24,7 @@ Paid plans have no free trial; the Free plan is the way to try Frank. Cancel any
 
 The endpoint is `https://api.hifrank.ai/mcp` (streamable HTTP). You approve access once in the browser; there is no API key to paste. Works with ChatGPT, Claude, Grok and Muse.
 
-Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=churn-interviews).
+Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=churn-interviews).
 
 - [Start on the Free plan](https://app.hifrank.ai/signup?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interviews)
 - [Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=churn-interviews)

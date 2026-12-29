@@ -42,7 +42,7 @@ Gong and Sybill analyze what was said on recorded calls across deals ([Sybill's 
 
 ## Where Frank fits
 
-Frank is not a win-loss suite. It is an interviewer: you send won and lost buyers a link, an AI interviewer asks short open questions by voice and follows up on thin answers, and you read transcripts and themes you can check against the buyer's exact words. Frank supports multilingual interviews. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-win-loss-analysis-software). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-win-loss-analysis-software) for details.
+Frank is not a win-loss suite. It is an interviewer: you send won and lost buyers a link, an AI interviewer asks short open questions by voice and follows up on thin answers, and you read transcripts and themes you can check against the buyer's exact words. Frank supports multilingual interviews. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-win-loss-analysis-software). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-win-loss-analysis-software) for details.
 
 Works with ChatGPT, Claude, Grok and Muse.
 
@@ -60,7 +60,7 @@ Treat a handful as anecdote. The GTM Lead's guide says "a handful of interviews 
 
 ## Limits of AI interviews
 
-Nielsen Norman Group found AI interviewers stick to the script and may probe when an answer is short or unclear, work best as a complement to human moderation, and that human interviewers still outperform for high-stakes decisions and messy problem spaces ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)). For a large lost deal, keep a human conversation.
+Nielsen Norman Group found AI interviewers stick to the script and may probe when an answer is short or unclear, work best as a complement to human moderation, and that human interviewers still outperform for high-stakes decisions and messy problem spaces ([AI interviews](https://www.nngroup.com/articles/ai-interviewers/)). For a large lost deal, keep a human conversation.
 
 ## How to choose
 

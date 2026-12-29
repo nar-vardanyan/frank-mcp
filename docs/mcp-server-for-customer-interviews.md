@@ -6,7 +6,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 
 **Last checked:** 2026-12-04.
 
-We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews) (short name Frank), voice-first software that runs voice interviews with your own customers in 50+ interview languages. Frank is SOC 2 Type II and GDPR compliant.
+We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=mcp-server-for-customer-interviews) (short name Frank), voice-first software that runs voice interviews with your own customers in 50+ interview languages. Frank is GDPR compliant.
 
 Works with ChatGPT, Claude, Grok and Muse.
 
@@ -141,9 +141,9 @@ No. New studies are drafts. Publishing uses the separate publish_research tool, 
 
 Frank's MCP server is for user research that takes the form of voice interviews with your own customers. You can create studies and read transcripts from a connected assistant. Its participant recruitment is coming soon and it does not run prototype tests.
 
-### Is Frank SOC 2 Type II and GDPR compliant?
+### Is Frank GDPR compliant?
 
-Yes. Frank is SOC 2 Type II and GDPR compliant.
+Yes. Frank is GDPR compliant.
 
 ### Which languages can interviews run in?
 
@@ -229,10 +229,10 @@ Frank runs interviews in 50+ interview languages.
     },
     {
       "@type": "Question",
-      "name": "Is Frank SOC 2 Type II and GDPR compliant?",
+      "name": "Is Frank GDPR compliant?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Frank is SOC 2 Type II and GDPR compliant."
+        "text": "Yes. Frank is GDPR compliant."
       }
     },
     {

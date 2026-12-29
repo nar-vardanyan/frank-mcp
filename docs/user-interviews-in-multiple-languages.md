@@ -22,7 +22,7 @@ Language is also only one layer. Jakob Nielsen describes three levels of interna
 | Follow-ups | Best; a skilled moderator adapts in real time | Slower; each turn is relayed | Probes when answers are short or unclear, or when you told it to ([Nielsen Norman Group](https://www.nngroup.com/articles/ai-interviewers/)) |
 | Best for | Deep discovery in one or two key markets | A few interviews where you must be in the room | Consistent "why" conversations across many languages |
 
-Nielsen Norman Group lists multilingual interviews without translators as one of the cases where AI interviews work well, alongside structured product feedback ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)).
+Nielsen Norman Group lists multilingual interviews without translators as one of the cases where AI interviews work well, alongside structured product feedback ([AI interviews](https://www.nngroup.com/articles/ai-interviewers/)).
 
 ## Step by step
 
@@ -60,11 +60,11 @@ Read transcripts per market first, then compare. Group answers into themes acros
 
 ## When AI interviews are a poor fit
 
-Nielsen Norman Group found AI interviewers work best as a complement to human moderation, and they are a weaker fit for messy discovery, deep domain knowledge, or showing a workflow on screen ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)). In a market where the relationship matters a lot, such as a few large enterprise accounts, use a local human moderator.
+Nielsen Norman Group found AI interviewers work best as a complement to human moderation, and they are a weaker fit for messy discovery, deep domain knowledge, or showing a workflow on screen ([AI interviews](https://www.nngroup.com/articles/ai-interviewers/)). In a market where the relationship matters a lot, such as a few large enterprise accounts, use a local human moderator.
 
 ## When Frank is a fit
 
-Frank runs voice interviews with your own customers and supports multilingual interviews, so one study can reach several markets without hiring a moderator for each. Participants join from a shareable [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages) or a website widget, so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages). Works with ChatGPT, Claude, Grok and Muse.
+Frank runs voice interviews with your own customers and supports multilingual interviews, so one study can reach several markets without hiring a moderator for each. Participants join from a shareable [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages) or a website widget, so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages). Works with ChatGPT, Claude, Grok and Muse.
 
 **[Run a multilingual study free at hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages)** · [AI voice interviewer](https://www.hifrank.ai/ai-voice-interviewer?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages) · [Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-interviews-in-multiple-languages)
 

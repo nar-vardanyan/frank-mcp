@@ -100,7 +100,7 @@ New studies are always drafts. Publishing makes a study live, so you approve it 
 
 ## Where the Frank AI Researcher MCP server fits, and where it does not
 
-Frank AI Researcher is voice-first software that runs voice interviews, with optional participant video, with your own customers in 50+ interview languages. Frank AI Researcher is SOC 2 Type II and GDPR compliant ([security](https://www.hifrank.ai/features/transparency-security)).
+Frank AI Researcher is voice-first software that runs voice interviews, with optional participant video, with your own customers in 50+ interview languages. Frank AI Researcher is GDPR compliant ([security](https://www.hifrank.ai/features/transparency-security)).
 
 It fits when you want an assistant to help you start interviews with your own customers and then read what they said. Today you invite your own customers; a managed panel is coming soon. For prototype or click tests, tools such as Maze, Lyssna or UserTesting are built for that. For analyzing a large archive of past research from other tools, a repository server such as Dovetail's is built for that.
 

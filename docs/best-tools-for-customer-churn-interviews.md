@@ -11,7 +11,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 Churn interviews are different from other research. The people you need just left, owe you nothing, and won't book a call. A good tool:
 
 - **Starts from a link.** On the cancellation confirmation page or in the confirmation email, while memory is fresh.
-- **Needs no scheduling.** AI interviews let people take part when it suits them, without a human facilitator ([Nielsen Norman Group, AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)).
+- **Needs no scheduling.** AI interviews let people take part when it suits them, without a human facilitator ([Nielsen Norman Group, AI interviews](https://www.nngroup.com/articles/ai-interviewers/)).
 - **Asks follow-ups.** "Too expensive" means nothing until you ask what changed. Open questions surface reasons a dropdown can't ([Nielsen Norman Group, Open-Ended vs. Closed Questions](https://www.nngroup.com/articles/open-ended-questions/)).
 - **Focuses on the moment.** The critical incident technique asks people to recall a specific event that affected an outcome ([Nielsen Norman Group, Critical Incident Technique](https://www.nngroup.com/articles/critical-incident-technique/)); for churn, that's the moment they started doubting the product.
 - **Uses your own customers.** You need people who actually cancelled, so recruiting panels matter less here.
@@ -33,7 +33,7 @@ If a fact was not on the pages reviewed, it is not assumed missing from the prod
 
 ### 1. Frank: voice churn interviews from your cancel flow
 
-Put Frank's [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-tools-for-customer-churn-interviews) in the cancellation email, or embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-tools-for-customer-churn-interviews) on the cancellation page. Cancelled customers talk with the AI interviewer by voice whenever they have time, and it asks follow-ups. Every interview gets a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-tools-for-customer-churn-interviews). See [churn interviews](https://www.hifrank.ai/use-case/ai-churn-interviews?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-tools-for-customer-churn-interviews).
+Put Frank's [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-tools-for-customer-churn-interviews) in the cancellation email, or embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-tools-for-customer-churn-interviews) on the cancellation page. Cancelled customers talk with the AI interviewer by voice whenever they have time, and it asks follow-ups. Every interview gets a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-tools-for-customer-churn-interviews). See [churn interviews](https://www.hifrank.ai/use-case/ai-churn-interviews?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-tools-for-customer-churn-interviews).
 
 Works with ChatGPT, Claude, Grok and Muse.
 
@@ -69,7 +69,7 @@ Themes often settle within about a dozen interviews for a fairly similar group (
 
 ## When a tool is the wrong answer
 
-If only a few customers cancel each month, call them yourself. For high-value accounts, a relationship conversation is worth a human. And Nielsen Norman Group found AI interviewers work best as a complement to human moderation ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)).
+If only a few customers cancel each month, call them yourself. For high-value accounts, a relationship conversation is worth a human. And Nielsen Norman Group found AI interviewers work best as a complement to human moderation ([AI interviews](https://www.nngroup.com/articles/ai-interviewers/)).
 
 ## When Frank is a fit
 

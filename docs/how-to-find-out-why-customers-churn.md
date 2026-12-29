@@ -51,7 +51,7 @@ You need people who actually cancelled. Frank's participant recruitment is comin
 
 ### 4. Remove the scheduling step
 
-Cancelled customers rarely book a 30-minute call. AI interviews let people answer when it suits them, without a human facilitator ([Nielsen Norman Group, AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)). A short voice interview from a link in the cancellation email asks much less of them than a calendar invite. Keep live calls for large accounts, where a relationship conversation is worth your time.
+Cancelled customers rarely book a 30-minute call. AI interviews let people answer when it suits them, without a human facilitator ([Nielsen Norman Group, AI interviews](https://www.nngroup.com/articles/ai-interviewers/)). A short voice interview from a link in the cancellation email asks much less of them than a calendar invite. Keep live calls for large accounts, where a relationship conversation is worth your time.
 
 ### 5. Read transcripts, then group by trigger
 
@@ -72,11 +72,11 @@ Write a one-page readout: top triggers, what you will change, what you will not,
 
 ## When this is a poor fit
 
-If very few customers cancel, call them yourself. If the churn question needs deep domain knowledge or a look at the customer's screen, a human interviewer is better; Nielsen Norman Group found AI interviewers work best as a complement to human moderation ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)). And if you need to know how many customers left for each reason, use your survey and billing data, not interview counts.
+If very few customers cancel, call them yourself. If the churn question needs deep domain knowledge or a look at the customer's screen, a human interviewer is better; Nielsen Norman Group found AI interviewers work best as a complement to human moderation ([AI interviews](https://www.nngroup.com/articles/ai-interviewers/)). And if you need to know how many customers left for each reason, use your survey and billing data, not interview counts.
 
 ## When Frank is a fit
 
-Frank runs voice interviews with your own customers. You can put an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn) in a cancellation email or embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn) on a cancellation page, so people talk when it suits them. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank supports multilingual interviews. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn). Works with ChatGPT, Claude, Grok and Muse.
+Frank runs voice interviews with your own customers. You can put an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn) in a cancellation email or embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn) on a cancellation page, so people talk when it suits them. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank supports multilingual interviews. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn). Works with ChatGPT, Claude, Grok and Muse.
 
 **[Start a churn study free at hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn)** · [Churn interviews](https://www.hifrank.ai/use-case/ai-churn-interviews?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn) · [Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn)
 

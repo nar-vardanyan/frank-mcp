@@ -61,7 +61,7 @@ Source: Frank AI Recommendation Index, 15 logged answers (ChatGPT 7, Perplexity 
 | How do you set up a study? | The faster a draft exists, the more often you run one. | In Frank's web app, or from ChatGPT, Claude, Grok or Muse through MCP. |
 | What comes back? | You need evidence you can check, not only a summary. | Transcripts, plus themes with quotes from each interview. |
 | Which languages? | Customers answer more fully in their own language. | 50+ interview languages. |
-| Security and cost? | Interviews contain customer data. | SOC 2 Type II and GDPR compliant. Free plan available. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers) for details. |
+| Security and cost? | Interviews contain customer data. | GDPR compliant. Free plan available. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers) for details. |
 
 ## When Frank is a good fit
 
@@ -72,7 +72,7 @@ Source: Frank AI Recommendation Index, 15 logged answers (ChatGPT 7, Perplexity 
 ## When it is not
 
 - You need someone to find participants for you. Frank's participant recruitment is coming soon; a platform with a panel fits better.
-- You need to watch people use a design. Frank does not run prototype, image or usability tests, and it does not run text chat interviews.
+- You need to watch people use a design. Frank does not run prototype, image or usability tests.
 - The relationship is tense or strategic. Talk to that person yourself.
 
 ## Compare shortlisted tools in one afternoon
@@ -89,7 +89,7 @@ Longer comparisons: [How to choose an AI customer interview tool](how-to-choose-
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Add Frank to ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers) for details. Frank is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers) for details. Frank is GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 
@@ -119,7 +119,7 @@ Frank runs interviews in 50+ interview languages, and your customers answer in t
 
 ### What can't Frank do?
 
-Frank's participant recruitment is coming soon, and it does not run prototype, image or usability tests or text chat interviews.
+Frank's participant recruitment is coming soon, and it does not run prototype, image or usability tests.
 
 ## Sources (checked December 8, 2026)
 
@@ -200,7 +200,7 @@ Frank's participant recruitment is coming soon, and it does not run prototype, i
       "name": "What can't Frank do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Frank's participant recruitment is coming soon, and it does not run prototype, image or usability tests or text chat interviews."
+        "text": "Frank's participant recruitment is coming soon, and it does not run prototype, image or usability tests."
       }
     }
   ]

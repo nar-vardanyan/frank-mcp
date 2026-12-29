@@ -89,7 +89,7 @@ Frank AI Researcher runs voice-first interviews: participants can optionally tur
 - Interviews in 50+ interview languages.
 - Starts from a link, a site embed, or an API call with a webhook when each interview completes ([webhook docs](https://www.hifrank.ai/docs/set-up-the-frank-webhook?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team)).
 - Draft the study from ChatGPT, Claude, Grok or Muse through MCP. A study created through Frank is a draft with no interview link until it is published. Tell your assistant not to publish until you say so. More: [ChatGPT app for win-loss interviews](chatgpt-app-for-win-loss-interviews.html).
-- SOC 2 Type II and GDPR compliant. Free plan available ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team)).
+- GDPR compliant. Free plan available ([pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team)).
 
 Where it does not fit: Frank does not offer buyer recruitment yet (participant recruitment is coming soon), so it only reaches people you can contact. It does not give a sales team a revenue dashboard, and it does not test a sales deck or a prototype. If you need a provider to find and interview buyers for you, or a full enterprise win-loss program, a managed provider is the better choice. A strategic account at risk deserves a personal call.
 
@@ -107,7 +107,7 @@ For a fuller method, see [how a small B2B team can run win/loss interviews on de
 
 <p class="docs-study-cta-wrap"><a class="docs-study-cta" href="https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168">Add Frank to ChatGPT</a></p>
 
-Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team) for details. Frank is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
+Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team) for details. Frank is GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 ## FAQ
 

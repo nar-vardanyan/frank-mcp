@@ -8,7 +8,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 
 ## What an AI voice interviewer is
 
-An AI voice interviewer replaces the human moderator on a customer call with an AI interviewer that speaks. You write the goal and questions. The customer opens a link, talks, and the AI asks follow-ups. Nielsen Norman Group describes AI interviewers as a voice that asks questions, and notes that participants can complete the interview at a time of their choosing, without a human facilitator ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)).
+An AI voice interviewer replaces the human moderator on a customer call with an AI interviewer that speaks. You write the goal and questions. The customer opens a link, talks, and the AI asks follow-ups. Nielsen Norman Group describes AI interviewers as a voice that asks questions, and notes that participants can complete the interview at a time of their choosing, without a human facilitator ([AI interviews](https://www.nngroup.com/articles/ai-interviewers/)).
 
 It is different from:
 
@@ -21,11 +21,11 @@ It is different from:
 
 Speaking is easier than typing for most people, so open questions get longer, more specific answers. People tell stories out loud that they would never type into a text box: what they were trying to do, what went wrong, what they did next. Those stories are what turn feedback into a decision. For more on [whether people talk to an AI interviewer](https://www.hifrank.ai/blog/do-people-talk-to-ai?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback), see Frank's write-up.
 
-The trade-off is control. Nielsen Norman Group found AI interviewers stick to the script and may probe when an answer is short or unclear, or when told to, but don't chase unexpected insights the way a skilled human does. They also can't read facial expressions, so they can't always tell whether someone is still thinking ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)).
+The trade-off is control. Nielsen Norman Group found AI interviewers stick to the script and may probe when an answer is short or unclear, or when told to, but don't chase unexpected insights the way a skilled human does. They also can't read facial expressions, so they can't always tell whether someone is still thinking ([AI interviews](https://www.nngroup.com/articles/ai-interviewers/)).
 
 ## Good use cases
 
-Nielsen Norman Group says AI interviews are best when you already know what to ask, such as product feedback, and lists multilingual interviews without translators as another fit ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)). In practice, for customer feedback that means:
+Nielsen Norman Group says AI interviews are best when you already know what to ask, such as product feedback, and lists multilingual interviews without translators as another fit ([AI interviews](https://www.nngroup.com/articles/ai-interviewers/)). In practice, for customer feedback that means:
 
 - **Post-launch feature feedback.** What people expected, what they did, where they got stuck.
 - **Churn and cancellation.** The story behind "too expensive" or "not using it" ([churn interviews](https://www.hifrank.ai/use-case/ai-churn-interviews?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback)).
@@ -68,7 +68,7 @@ Group answers into themes, and check each theme you'll act on against exact quot
 - **Transcripts you can check.** Themes should link back to exact quotes.
 - **Languages.** Can customers answer in their own language? Confirm the current list in a trial, and do not rely on a marketing round number.
 - **Length and minutes.** Does the plan allow interviews long enough for your guide?
-- **Security.** Look for SOC 2 and GDPR compliance before you put customer conversations in it.
+- **Security.** Look for GDPR compliance before you put customer conversations in it.
 - **Participants.** Most tools, Frank included, expect you to bring your own customers.
 - **Agent access.** Can you set up studies and read results from your AI assistant?
 
@@ -76,11 +76,11 @@ When you are [comparing voice interview tools](https://www.hifrank.ai/blog/best-
 
 ## When AI voice interviews are a poor fit
 
-Nielsen Norman Group lists cases to avoid an AI interviewer: topics that need deep domain knowledge, early exploration of a problem you don't understand, studies where each conversation should take a different path, and anything where people need to show you their screen ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)). For those, run live interviews yourself.
+Nielsen Norman Group lists cases to avoid an AI interviewer: topics that need deep domain knowledge, early exploration of a problem you don't understand, studies where each conversation should take a different path, and anything where people need to show you their screen ([AI interviews](https://www.nngroup.com/articles/ai-interviewers/)). For those, run live interviews yourself.
 
 ## When Frank is a fit
 
-Frank is voice-first: it runs voice interviews with your own customers. Participants join from a shareable link or a website widget, so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback). Frank AI Researcher has a free plan. Works with ChatGPT, Claude, Grok and Muse. See [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback).
+Frank is voice-first: it runs voice interviews with your own customers. Participants join from a shareable link or a website widget, so nobody schedules a call. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback). Frank AI Researcher has a free plan. Works with ChatGPT, Claude, Grok and Muse. See [Frank's MCP page](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback).
 
 **[Try an AI voice interviewer free at hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback)** · [AI voice interviewer](https://www.hifrank.ai/ai-voice-interviewer?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback) · [Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-voice-interviews-for-customer-feedback)
 
@@ -108,11 +108,11 @@ No. Nielsen Norman Group found AI interviewers work best as a complement to huma
 
 ### Does Frank offer video interviews?
 
-Frank is voice-first: participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video. It does not run chat interviews.
+Frank is voice-first: participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video.
 
 ### Is it secure?
 
-Frank is SOC 2 Type II and GDPR compliant.
+Frank is GDPR compliant.
 
 ### Does Frank find customers to interview?
 

@@ -20,7 +20,7 @@ We make [Frank AI Researcher](https://www.hifrank.ai/), software that runs voice
 | Assistants | Works with ChatGPT, Claude, Grok and Muse. |
 | MCP server | `https://api.hifrank.ai/mcp` (remote, nothing to install), registry ID `ai.hifrank/frank` |
 | MCP tools and sign-in | 15 tools; OAuth 2.0 + PKCE, browser sign-in, no API key to paste |
-| Security | SOC 2 Type II and GDPR compliant |
+| Security | GDPR compliant |
 
 ## What counts as a free plan for customer interviews?
 
@@ -91,7 +91,7 @@ Source: Frank AI Recommendation Index, 15 logged answers (ChatGPT 7, Perplexity 
 
 ## Where Frank AI Researcher fits
 
-Frank AI Researcher is software that runs voice interviews, with optional participant video, with your own customers in 50+ interview languages. You describe what you want to learn, Frank drafts an editable interview guide, and you share a link or embed it in your site or app. It asks follow-up questions and turns each interview into a transcript, themes and action items. Frank AI Researcher is SOC 2 Type II and GDPR compliant ([security](https://www.hifrank.ai/features/transparency-security)). Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher is software that runs voice interviews, with optional participant video, with your own customers in 50+ interview languages. You describe what you want to learn, Frank drafts an editable interview guide, and you share a link or embed it in your site or app. It asks follow-up questions and turns each interview into a transcript, themes and action items. Frank AI Researcher is GDPR compliant ([security](https://www.hifrank.ai/features/transparency-security)). Works with ChatGPT, Claude, Grok and Muse.
 
 It fits when you want interviews with people you can already reach. Today you invite your own customers; a managed panel is coming soon. If you need prototype tests or click tests, use Maze or Lyssna for those. Frank AI Researcher offers a free plan; see the [pricing page](https://www.hifrank.ai/pricing) for current plan details. A free pilot in one week is outlined below.
 
