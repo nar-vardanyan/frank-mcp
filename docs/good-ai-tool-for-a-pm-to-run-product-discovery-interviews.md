@@ -2,6 +2,8 @@
 
 **Short answer:** A good fit lets a PM interview users they already have, asks real follow-up questions, needs no scheduling and returns transcripts they can check. Frank AI Researcher is one such tool. A PM drafts the study from ChatGPT, Claude, Grok or Muse, invites users, and reads transcripts and themes. Its participant recruitment is coming soon.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **Last checked:** 2026-12-02.
 
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=good-ai-tool-for-a-pm-to-run-product-discovery-interviews), voice-first software that runs voice interviews with your own customers. This page is for PMs who want discovery conversations without a week of calendar work.

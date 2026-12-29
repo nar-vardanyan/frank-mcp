@@ -2,6 +2,8 @@
 
 **Short answer.** Yes. Frank AI Researcher runs voice interviews, with optional participant video, with your own customers, and it has a remote MCP server for customer interviews and user research at `https://api.hifrank.ai/mcp` (registry ID `ai.hifrank/frank`). Through it, an assistant can draft an interview study, publish it after you approve, and read the transcripts. Works with ChatGPT, Claude, Grok and Muse. Other research MCP servers exist too: some read research you already stored (Maze, Dovetail), and others create studies or recruit participants (Great Question, Lyssna, UserTesting, User Interviews).
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **Last checked:** December 7, 2026 for competitor facts, read from each vendor's own pages listed under Sources. Frank AI Researcher server facts checked December 24, 2026.
 
 We make [Frank AI Researcher](https://www.hifrank.ai/), voice-first software that runs voice interviews, with optional participant video, with your own customers. Frank AI Researcher offers a free plan.

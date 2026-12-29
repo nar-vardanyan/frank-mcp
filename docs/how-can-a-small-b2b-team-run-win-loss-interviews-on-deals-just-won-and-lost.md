@@ -2,6 +2,8 @@
 
 **Short answer:** Invite the decision maker from every deal closed in the last 2 to 4 weeks, won and lost, to a short voice interview they can take when it suits them. Ask what they were trying to get done and what decided it. You can run them as live calls with a neutral teammate (Calendly with Zoom or Google Meet), a short survey (Typeform or Google Forms), a managed win-loss provider (Clozd or Klue), or a voice interview such as Frank AI Researcher, which returns transcripts and themes. You send the invites; Frank does not offer participant recruitment yet (it is coming soon).
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **Last checked:** December 8, 2026. Tool descriptions are quoted from each vendor's own page.
 
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost), voice-first software that runs voice interviews with your own customers. This page is a method for a small team, with the options for each step. It is not a ranking of win-loss platforms.

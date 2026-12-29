@@ -2,6 +2,8 @@
 
 **Short answer:** First decide whether you need participants found for you. If you already have customers you can reach, pick a voice-first AI interviewer that works with your own list, asks follow-up questions, needs no scheduling and returns transcripts you can check. Frank AI Researcher is built for that case and does not offer participant recruitment yet (it is coming soon). If you need a panel, AI interview platforms such as Listen Labs, Outset, Strella, User Intuition and Usercall list recruiting or panel access on their own pages. Live calls (Calendly with Zoom or Google Meet) still suit a few high-stakes conversations.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **Last checked:** December 8, 2026. Tool descriptions are quoted from each vendor's own page, listed under Sources.
 
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-to-run-ai-voice-interviews-with-my-own-customers), voice-first software that runs voice interviews with your own customers. This page compares the main ways to run AI voice interviews with customers you already have, with what each vendor says about itself and when each one is the wrong fit.

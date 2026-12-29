@@ -2,6 +2,8 @@
 
 **Short answer:** Combine two sources and keep them separate. Use product and billing data to see who cancels and when. Then interview the people who just cancelled, by voice and in their own words, to learn why. For the asking step you can use live calls (Calendly with Zoom or Google Meet), a cancel-page survey (Typeform, Google Forms or Churnkey's cancel flow for Stripe), or a voice interview such as Frank AI Researcher, which runs the interviews with customers you invite and returns transcripts and themes. Its participant recruitment is coming soon.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **Last checked:** December 8, 2026. Tool descriptions are quoted from each vendor's own page.
 
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-a-saas-founder-can-find-out-why-customers-are-canceling), voice-first software that runs voice interviews with your own customers. This page covers the whole diagnosis, with interviews as one part of it.

@@ -2,6 +2,8 @@
 
 **Short answer.** Yes. Frank AI Researcher runs voice interviews, with optional participant video, with your own customers, and Frank AI Researcher offers a free plan. Free to start. Current plan details are on the [pricing page](https://www.hifrank.ai/pricing). Other customer interview tools have free tiers too, but they differ in what the free tier lets you do. Maze, Lyssna, UXtweak and Koji each list a free plan; Lyssna's includes user interviews you run yourself, while Maze's and UXtweak's free tiers exclude interviews. Usercall gives you a free sample interview, Lookback and Great Question offer time-limited trials, and Dovetail's pricing page lists no free plan. The deciding question is not "is there a free plan" but "what can I do on it": check whether it runs the interview for you, how many conversations it covers and whether you can invite your own customers.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **Last checked:** December 7, 2026 for competitor facts, read from each vendor's own pages listed under Sources. Frank AI Researcher facts checked December 24, 2026.
 
 We make [Frank AI Researcher](https://www.hifrank.ai/), software that runs voice interviews with your own customers. Free plan available.

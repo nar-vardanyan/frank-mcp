@@ -2,6 +2,8 @@
 
 **Short answer:** First use product data to see who was shown the feature and did not use it. Then interview those people about what they noticed, expected and did instead. Product analytics (such as PostHog) finds who skipped the feature, an in-app microsurvey (such as Chameleon) gets one quick answer in context, and live calls (Calendly with Zoom or Google Meet) or a voice interview such as Frank AI Researcher get the full story. Frank runs these interviews with users you invite. Its participant recruitment is coming soon.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **Last checked:** December 8, 2026. Tool descriptions are quoted from each vendor's own page.
 
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-do-i-find-out-why-users-dont-adopt-a-new-feature), voice-first software that runs voice interviews with your own customers. This page is a method for feature adoption research.

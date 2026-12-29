@@ -2,6 +2,8 @@
 
 **Short answer:** Invite people you already know, use a short voice interview they can answer in their own time, and read the transcripts yourself. The two big costs are recruiting strangers and your own hours on live calls, so avoid both for a first batch of 10. You can run the interviews as live calls on scheduling and video tools you already use (Calendly with Zoom or Google Meet), or as voice interviews with Frank AI Researcher, which has a free plan. Pay for a panel such as Respondent or User Interviews only if you have no one to invite.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **Last checked:** December 8, 2026. Tool descriptions are quoted from each vendor's own page, listed under Sources. We do not list prices for other vendors; check each pricing page before you start.
 
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=cheapest-way-to-run-10-customer-interviews-this-week) (short name Frank), voice-first software that interviews your own customers and returns transcripts and themes. Frank's participant recruitment is coming soon. This page is a practical plan for a 10-interview week. It is not a ranked list of tools.

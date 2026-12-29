@@ -2,6 +2,8 @@
 
 **Short answer:** It depends on who will run the interviews. For a small B2B team, the right tool gets an independent interviewer in front of the buyer within days of the decision, without adding headcount. If you can reach your won and lost buyers yourself, a voice interviewer such as Frank AI Researcher covers that. If you need a vendor to interview buyers for you and run a full program, a managed win-loss provider such as Clozd or Klue fits better. Live calls with a teammate who did not own the deal, or a short survey, work for a handful of deals.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **Last checked:** December 8, 2026. Tool descriptions are quoted from each vendor's own page, listed under Sources.
 
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=best-tool-for-win-loss-interviews-for-a-small-b2b-team), voice-first software that runs voice interviews with your own customers. This page compares the ways a small team can run win/loss interviews, with what each vendor says about itself and when each one is the wrong fit.
