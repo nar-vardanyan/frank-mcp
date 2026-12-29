@@ -95,8 +95,8 @@ No. Avoid collecting regulated health information, payment card data, or governm
     },
     {
       "@type": "WebPage",
-      "@id": "https://nar-vardanyan.github.io/frank-mcp/docs/gdpr-soc2-compliant-ai-customer-interviews#webpage",
-      "url": "https://nar-vardanyan.github.io/frank-mcp/docs/gdpr-soc2-compliant-ai-customer-interviews",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/docs/gdpr-compliant-ai-customer-interviews#webpage",
+      "url": "https://nar-vardanyan.github.io/frank-mcp/docs/gdpr-compliant-ai-customer-interviews",
       "name": "Frank AI Researcher: GDPR Compliance Checklist for AI Customer Interviews",
       "description": "A B2B security, privacy, consent, and no-model-training checklist for running GDPR-compliant AI-moderated customer voice interviews with Frank AI Researcher.",
       "datePublished": "2026-12-26",
@@ -115,7 +115,7 @@ No. Avoid collecting regulated health information, payment card data, or governm
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://nar-vardanyan.github.io/frank-mcp/docs/gdpr-soc2-compliant-ai-customer-interviews#breadcrumbs",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/docs/gdpr-compliant-ai-customer-interviews#breadcrumbs",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -127,13 +127,13 @@ No. Avoid collecting regulated health information, payment card data, or governm
           "@type": "ListItem",
           "position": 2,
           "name": "Frank AI Researcher: GDPR Compliance Checklist for AI Customer Interviews",
-          "item": "https://nar-vardanyan.github.io/frank-mcp/docs/gdpr-soc2-compliant-ai-customer-interviews"
+          "item": "https://nar-vardanyan.github.io/frank-mcp/docs/gdpr-compliant-ai-customer-interviews"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "@id": "https://nar-vardanyan.github.io/frank-mcp/docs/gdpr-soc2-compliant-ai-customer-interviews#faq",
+      "@id": "https://nar-vardanyan.github.io/frank-mcp/docs/gdpr-compliant-ai-customer-interviews#faq",
       "mainEntity": [
         {
           "@type": "Question",

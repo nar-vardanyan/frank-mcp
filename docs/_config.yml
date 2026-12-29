@@ -501,7 +501,7 @@ defaults:
       hide_signup_cta: true
       hide_research_cta: true
   - scope:
-      path: gdpr-soc2-compliant-ai-customer-interviews.md
+      path: gdpr-compliant-ai-customer-interviews.md
     values:
       seo_title: "Frank AI Researcher: GDPR Compliance Checklist for AI Customer Interviews"
       description: "A B2B security, privacy, consent, and no-model-training checklist for running GDPR-compliant AI-moderated customer voice interviews with Frank AI Researcher."

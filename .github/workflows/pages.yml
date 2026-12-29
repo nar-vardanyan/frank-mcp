@@ -33,6 +33,19 @@ jobs:
           sudo cp docs/.well-known/agent-skills/frank/skill.md ./_site/.well-known/agent-skills/frank/skill.md
           sudo test -s ./_site/.well-known/agent-skills/frank/skill.md
           sudo head -n 1 ./_site/.well-known/agent-skills/frank/skill.md
+      - name: Publish redirects for moved Markdown mirrors
+        run: |
+          sudo python3 - <<'PY'
+          import re
+          from pathlib import Path
+          marker = "<!-- Also publish a redirect for the Markdown mirror. -->"
+          for src in Path("docs").glob("*.html"):
+              text = src.read_text()
+              if marker in text:
+                  text = re.sub(r'(https://nar-vardanyan\.github\.io/frank-mcp/[a-z0-9-]+)\.html', r'\1.md', text)
+                  target = Path("_site") / (src.stem + ".md")
+                  target.write_text(text)
+          PY
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./_site

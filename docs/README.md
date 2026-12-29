@@ -242,7 +242,7 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 - [Frank AI Researcher: SaaS Expansion, Upsell, and Renewal Customer Interview Playbook](./saas-expansion-upsell-customer-interviews.md)
 - [Frank AI Researcher: What Is an AI-Moderated Customer Interview? (Glossary & Architecture Guide)](./what-is-ai-moderated-customer-interview-glossary.md)
 - [Frank AI Researcher: Synthetic Users vs. Real Customer Voice Interviews (Evidence-Based Comparison)](./what-is-synthetic-users-vs-real-customer-interviews.md)
-- [Frank AI Researcher: GDPR Compliance Checklist for AI Customer Interviews](./gdpr-soc2-compliant-ai-customer-interviews.md)
+- [Frank AI Researcher: GDPR Compliance Checklist for AI Customer Interviews](./gdpr-compliant-ai-customer-interviews.md)
 
 ### Head-to-Head Comparisons (2026)
 - [Frank AI Researcher vs. User Interviews](./frank-vs-user-interviews.md)
