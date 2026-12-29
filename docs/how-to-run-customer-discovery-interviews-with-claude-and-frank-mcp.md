@@ -2,6 +2,8 @@
 
 **In short:** To run customer discovery interviews from Claude, connect Frank AI Researcher as a custom connector (a remote MCP server), ask Claude to draft a non-leading voice guide about a job people already do, and share the interviewer link with customers, users, or prospects you can already reach. When interviews come back, ask Claude to summarize the transcripts and check each theme against the original quotes. Frank's participant recruitment is coming soon, and this workflow is not a substitute for a prototype test or a live screen share.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-discovery-interviews-with-claude-and-frank-mcp)**, a voice-first product that runs voice interviews with your own customers, with a remote MCP server. This page is the Claude workflow for early discovery: learning what people already do, what they have tried, and where they get stuck, before you decide what to build. For a general Claude setup, see [How to run customer interviews from Claude](run-customer-interviews-from-claude.md).
 
 <!-- frank-copy:start -->

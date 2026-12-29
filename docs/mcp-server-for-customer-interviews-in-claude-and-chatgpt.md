@@ -2,6 +2,8 @@
 
 **Yes. Frank AI Researcher is available as an app in ChatGPT, and the same remote MCP server, `https://api.hifrank.ai/mcp`, connects to Claude as a custom connector. You sign in with OAuth; there is no API key.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-mcp-claude-chatgpt), a voice-first software product that runs voice interviews with your own customers. Frank's participant recruitment is coming soon.
 
 ## One server, two clients
