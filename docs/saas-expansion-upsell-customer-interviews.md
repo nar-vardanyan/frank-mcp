@@ -43,7 +43,7 @@ Account managers and CSMs build friendly relationships with day-to-day champions
 
 ## Operationalizing pre-renewal interviews with MCP
 
-Trigger Frank AI Researcher voice interviews (with optional participant video) 90 to 120 days ahead of renewal for mid-market and long-tail accounts where CSMs cannot run manual deep dives. Connect the remote MCP server at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD supported, included on every plan) to flag expansion opportunities and renewal risks before QBR prep. Works with ChatGPT, Claude, Grok and Muse. Plans include a Free plan, Starter ($59/mo), Growth ($199/mo), and Business ($375/mo), protected by SOC 2 Type II and GDPR compliance (Prelaunch Group, Inc., no cross-customer model training).
+Trigger Frank AI Researcher voice interviews (with optional participant video) 90 to 120 days ahead of renewal for mid-market and long-tail accounts where CSMs cannot run manual deep dives. Connect the remote MCP server at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD supported, included on every plan) to flag expansion opportunities and renewal risks before QBR prep. Works with ChatGPT, Claude, Grok and Muse. Plans include a Free plan, Starter ($59/mo), Growth ($199/mo), and Business ($375/mo), protected by GDPR compliance (Prelaunch Group, Inc., no cross-customer model training).
 
 ## Limitations
 
@@ -64,7 +64,7 @@ Yes. Share the link with both the account admin and everyday end users across 50
 Every plan (Free, Starter $59/mo, Growth $199/mo, Business $375/mo) includes the remote MCP server at https://api.hifrank.ai/mcp (OAuth 2.0 + PKCE S256 + CIMD). Works with ChatGPT, Claude, Grok and Muse.
 
 ### Are account renewal transcripts kept private and compliant?
-Yes. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training.
+Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training.
 
 <script type="application/ld+json">
 {
@@ -90,7 +90,7 @@ Yes. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Pre
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -171,7 +171,7 @@ Yes. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Pre
           "name": "Are account renewal transcripts kept private and compliant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training."
+            "text": "Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training."
           }
         }
       ]

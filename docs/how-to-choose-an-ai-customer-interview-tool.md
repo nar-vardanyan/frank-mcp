@@ -61,11 +61,11 @@ A highlight clip is not the same as a theme you can open and check. Ask:
 
 Frank gives every interview a transcript, and groups answers into themes you can check against the original conversation. The [transparency and security page](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool) says every summary and theme links back to the original interview content.
 
-### 5. Security: SOC 2 and GDPR
+### 5. Security: GDPR
 
 Compare what is written on a live trust or security page, and ask for the report if procurement needs it.
 
-Frank is SOC 2 Type II and GDPR compliant. The [transparency and security page](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool) states that data is AES-256 encrypted at rest and TLS 1.2+ in transit, with access controls you manage.
+Frank is GDPR compliant. The [transparency and security page](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool) states that data is AES-256 encrypted at rest and TLS 1.2+ in transit, with access controls you manage.
 
 ### 6. Pricing transparency
 

@@ -63,7 +63,7 @@ If you already work in an AI assistant, you can also draft the study and read tr
 
 ## When Frank is a fit
 
-Frank AI Researcher is a fit when you can already reach the people you want to hear from, and you want voice interviews joined from a link or website widget, without a calendar. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews).
+Frank AI Researcher is a fit when you can already reach the people you want to hear from, and you want voice interviews joined from a link or website widget, without a calendar. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews).
 
 Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-moderated-interviews).
 

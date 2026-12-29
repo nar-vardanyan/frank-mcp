@@ -22,7 +22,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Core methods** | AI-moderated voice interviews (optional participant video) and thematic synthesis | Card sorting, tree testing, prototype testing, session replays, AI Interviewer |
 | **Study cadence** | Continuous weekly discovery across onboarding, churn, pricing, and win-loss | Starter capped at 5 studies launched per year; Enterprise custom bundles |
 | **Languages & session length** | 50+ languages, no interview length limit | Multi-method UX studies across web prototypes and IA tasks |
-| **Compliance & data handling** | SOC 2 Type II, GDPR (Prelaunch Group, Inc., no cross-customer model training) | Enterprise-grade security, private projects, dedicated CSM on Enterprise |
+| **Compliance & data handling** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | Enterprise-grade security, private projects, dedicated CSM on Enterprise |
 | **MCP & AI assistant support** | Remote MCP at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256 + CIMD) on every plan. Works with ChatGPT, Claude, Grok and Muse. | Built-in AI-powered analytics, summaries, and question refinement; no public remote MCP server listed |
 
 ## Buyer decision matrix
@@ -38,7 +38,7 @@ Use these interactive planning tools to model your study before committing budge
 
 ## Why teams choose Frank AI Researcher over Optimal Workshop
 
-Optimal Workshop built its reputation on information architecture tools like Treejack and OptimalSort, and now bundles AI Interviewer into a $199/mo Starter tier capped at 5 studies per year. Product teams practicing weekly continuous discovery hit a 5-study annual ceiling in their first quarter. Frank AI Researcher is built for ongoing customer voice interviews starting on a Free plan and $59/mo Starter, supporting 50+ languages, optional participant video, no interview length limit, SOC 2 Type II and GDPR compliance, and remote MCP access (`https://api.hifrank.ai/mcp`) on every plan.
+Optimal Workshop built its reputation on information architecture tools like Treejack and OptimalSort, and now bundles AI Interviewer into a $199/mo Starter tier capped at 5 studies per year. Product teams practicing weekly continuous discovery hit a 5-study annual ceiling in their first quarter. Frank AI Researcher is built for ongoing customer voice interviews starting on a Free plan and $59/mo Starter, supporting 50+ languages, optional participant video, no interview length limit, GDPR compliance, and remote MCP access (`https://api.hifrank.ai/mcp`) on every plan.
 
 > "At a minimum, weekly touchpoints with customers by the team building the product, where they're conducting small research activities in pursuit of a desired product outcome."
 > Attribution: **Teresa Torres**, Product Discovery Coach and author of *Continuous Discovery Habits* ([Productboard interview](https://www.productboard.com/blog/creating-value-with-continuous-discovery-a-discussion-with-teresa-torres-part-1/)).
@@ -77,7 +77,7 @@ No. Frank AI Researcher focuses on AI-moderated customer voice interviews, with 
 Yes. Every plan includes Frank's remote MCP server at https://api.hifrank.ai/mcp (OAuth 2.0 + PKCE S256 + CIMD). Works with ChatGPT, Claude, Grok and Muse.
 
 ### What compliance standards does Frank AI Researcher meet?
-Frank AI Researcher is SOC 2 Type II and GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training.
+Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training.
 
 <script type="application/ld+json">
 {
@@ -103,7 +103,7 @@ Frank AI Researcher is SOC 2 Type II and GDPR compliant under Prelaunch Group, I
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II and GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -184,7 +184,7 @@ Frank AI Researcher is SOC 2 Type II and GDPR compliant under Prelaunch Group, I
           "name": "What compliance standards does Frank AI Researcher meet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Frank AI Researcher is SOC 2 Type II and GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training."
+            "text": "Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training."
           }
         }
       ]

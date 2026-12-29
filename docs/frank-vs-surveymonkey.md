@@ -21,7 +21,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Published pricing (checked Dec 26, 2026)** | Free plan available; Starter $59/mo, Growth $199/mo, Business $375/mo ([Pricing](https://www.hifrank.ai/pricing)) | Basic Free (10 questions); Standard Monthly $149/mo; Advantage Annual $39/mo ($468/yr); Premier Annual $139/mo ($1,668/yr) ([Pricing](https://www.surveymonkey.com/pricing/individual/)) |
 | **Dynamic follow-up probing** | Yes, real-time AI voice follow-up questions tailored to each answer | Static skip logic only; cannot probe vague open-text answers |
 | **Languages & session depth** | 50+ languages, no interview length limit | Multilingual surveys on Premier Annual ($1,668/yr) |
-| **Compliance** | SOC 2 Type II, GDPR | Enterprise controls on higher tiers |
+| **Compliance** | GDPR compliant | Enterprise controls on higher tiers |
 | **MCP support** | Remote MCP at `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD). Works with ChatGPT, Claude, Grok and Muse. | Zapier and standard survey integrations |
 
 ## Why teams choose Frank AI Researcher over SurveyMonkey
@@ -53,7 +53,7 @@ Use Frank AI Researcher whenever you do not yet know the full list of reasons be
 Frank AI Researcher offers a Free plan available, Starter at $59/mo, Growth at $199/mo, and Business at $375/mo ([Pricing](https://www.hifrank.ai/pricing)). SurveyMonkey Standard Monthly is $149/mo (1 user), while Advantage Annual is $39/mo billed yearly ($468/yr).
 
 ### Does Frank AI Researcher support multilingual customer interviews without an annual upgrade?
-Yes. Frank AI Researcher supports 50+ languages, optional participant video, and no interview length limit across plans, with SOC 2 Type II and GDPR compliance.
+Yes. Frank AI Researcher supports 50+ languages, optional participant video, and no interview length limit across plans, with GDPR compliance.
 
 ### Can we analyze Frank AI Researcher transcripts inside Claude or ChatGPT?
 Yes. Connect `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD supported; guide at [hifrank.ai/mcp](https://www.hifrank.ai/mcp)). Works with ChatGPT, Claude, Grok and Muse.
@@ -85,7 +85,7 @@ Managed participant recruitment is coming soon. Today you send shareable voice i
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -150,7 +150,7 @@ Managed participant recruitment is coming soon. Today you send shareable voice i
           "name": "Does Frank AI Researcher support multilingual customer interviews without an annual upgrade?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher supports 50+ languages, optional participant video, and no interview length limit across plans, with SOC 2 Type II and GDPR compliance."
+            "text": "Yes. Frank AI Researcher supports 50+ languages, optional participant video, and no interview length limit across plans, with GDPR compliance."
           }
         },
         {

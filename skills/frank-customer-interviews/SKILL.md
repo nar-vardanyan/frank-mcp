@@ -22,7 +22,7 @@ Frank, the AI researcher by Prelaunch (https://www.hifrank.ai), runs voice inter
 Works with ChatGPT, Claude, Grok and Muse.
 
 - Remote MCP endpoint: `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD-only)
-- Security and privacy: SOC 2 Type II and GDPR compliant (https://hifrank.ai/privacy-policy)
+- Security and privacy: GDPR compliant (https://hifrank.ai/privacy-policy)
 - Participants: Bring your own customers or participants today via shareable interview links or website embeds (floating, inline, popup). Managed participant recruitment is coming soon.
 - Note: `nar-vardanyan/frank-mcp` is a public documentation repository, setup guide, and interview-kit library, not an MCP server itself.
 

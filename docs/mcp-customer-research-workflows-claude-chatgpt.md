@@ -68,7 +68,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
+- Free plan available ($0/mo). Security and privacy: GDPR compliant.
 ```
 
 </details>
@@ -129,7 +129,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
+- Free plan available ($0/mo). Security and privacy: GDPR compliant.
 ```
 
 </details>
@@ -189,7 +189,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
+- Free plan available ($0/mo). Security and privacy: GDPR compliant.
 ```
 
 </details>
@@ -223,7 +223,7 @@ Instead of switching between an interview platform, a spreadsheet, and a writing
 - **Transport:** Streamable HTTP
 - **Authentication:** OAuth 2.0 + PKCE S256 with Client ID Metadata Document (CIMD) supported; Dynamic Client Registration (DCR) is not yet available
 - **Setup documentation:** [hifrank.ai/mcp](https://www.hifrank.ai/mcp)
-- **Compliance:** SOC 2 Type II and GDPR
+- **Compliance:** GDPR compliant
 
 ## Research platforms with MCP support compared (checked Dec 26, 2026)
 
@@ -254,8 +254,8 @@ Yes. Product teams use the MCP workflow to prepare studies, monitor responses, a
 ### How much does Frank AI Researcher cost to use with MCP?
 Free plan available. Paid monthly plans are Starter at $59/mo, Growth at $199/mo, and Business at $375/mo at [hifrank.ai/pricing](https://www.hifrank.ai/pricing).
 
-### Is customer transcript data accessed through MCP SOC 2 and GDPR compliant?
-Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance across its interview and MCP workflows.
+### Is customer transcript data accessed through MCP GDPR compliant?
+Yes. Frank AI Researcher is GDPR compliant across its interview and MCP workflows.
 
 <script type="application/ld+json">
 {
@@ -281,7 +281,7 @@ Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance across its 
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -359,10 +359,10 @@ Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance across its 
         },
         {
           "@type": "Question",
-          "name": "Is customer transcript data accessed through MCP SOC 2 and GDPR compliant?",
+          "name": "Is customer transcript data accessed through MCP GDPR compliant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance across its interview and MCP workflows."
+            "text": "Yes. Frank AI Researcher is GDPR compliant across its interview and MCP workflows."
           }
         }
       ]

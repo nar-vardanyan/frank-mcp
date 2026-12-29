@@ -124,7 +124,7 @@ Keep it short. A 5-minute interview right after a resolved ticket gets more answ
 
 ## Pricing and security
 
-Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=support-follow-up-interviews) for paid plans. Frank is SOC 2 Type II and GDPR compliant.
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=support-follow-up-interviews) for paid plans. Frank is GDPR compliant.
 
 ## Related
 

@@ -41,7 +41,7 @@ Event funnels and session replays show clicks, rage-clicks, and exits, yet they 
 
 ## Automating weekly activation reviews via MCP
 
-Send Frank AI Researcher voice interview links to stalled signups at Day 2 and Day 7. Participants answer on their own time in 50+ languages, with optional participant video and no interview length limit. Product and growth teams then query weekly activation blockers through the remote MCP server at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD supported). Works with ChatGPT, Claude, Grok and Muse. Plans include a Free plan, Starter ($59/mo), Growth ($199/mo), and Business ($375/mo), backed by SOC 2 Type II and GDPR compliance (Prelaunch Group, Inc., no cross-customer model training).
+Send Frank AI Researcher voice interview links to stalled signups at Day 2 and Day 7. Participants answer on their own time in 50+ languages, with optional participant video and no interview length limit. Product and growth teams then query weekly activation blockers through the remote MCP server at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD supported). Works with ChatGPT, Claude, Grok and Muse. Plans include a Free plan, Starter ($59/mo), Growth ($199/mo), and Business ($375/mo), backed by GDPR compliance (Prelaunch Group, Inc., no cross-customer model training).
 
 ## Limitations
 
@@ -88,7 +88,7 @@ Connect https://api.hifrank.ai/mcp via OAuth 2.0 + PKCE S256 (CIMD supported), i
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",

@@ -48,10 +48,10 @@ Read the [full NN/g article](https://www.nngroup.com/articles/ai-interviewers/).
 - Do themes link quotes back to the full transcript?
 - Which languages does it support?
 - Who are the participants: your own customers or a panel?
-- Is it SOC 2 compliant, and how is data handled?
+- Is it GDPR compliant, and how is data handled?
 - Can you take the interview yourself before launch?
 
-Frank AI Researcher is voice-first, runs voice interviews with customers you invite, links quotes to transcripts and is SOC 2 Type II compliant. Frank's participant recruitment is coming soon. More on [how to choose an AI customer interview tool](how-to-choose-an-ai-customer-interview-tool.html) and [AI interviews](ai-moderated-interviews.html).
+Frank AI Researcher is voice-first, runs voice interviews with customers you invite, links quotes to transcripts and is GDPR compliant. Frank's participant recruitment is coming soon. More on [how to choose an AI customer interview tool](how-to-choose-an-ai-customer-interview-tool.html) and [AI interviews](ai-moderated-interviews.html).
 
 ## Example transcript excerpt (illustrative)
 

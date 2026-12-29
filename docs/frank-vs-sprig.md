@@ -22,7 +22,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Setup friction** | Shareable browser link works immediately via email, CRM, or in-app CTA | Enterprise onboarding, SDK deployment across web/mobile |
 | **Languages & session depth** | 50+ languages, no interview length limit, dynamic voice follow-ups | Multi-channel adaptive survey architecture |
 | **External participant panels** | Managed participant recruitment coming soon (bring your own customers today) | External panels, email, and in-product targeting |
-| **Compliance & MCP** | SOC 2 Type II, GDPR; remote MCP at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD). Works with ChatGPT, Claude, Grok and Muse. | Enterprise security and organizational governance |
+| **Compliance & MCP** | GDPR compliant; remote MCP at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD). Works with ChatGPT, Claude, Grok and Muse. | Enterprise security and organizational governance |
 
 ## Why teams choose Frank AI Researcher over Sprig
 
@@ -56,7 +56,7 @@ Free plan available. Paid monthly plans are Starter at $59/mo, Growth at $199/mo
 Yes. Teams place a Frank AI Researcher interview link on in-app banners, post-onboarding prompts, or cancellation screens so customers start a voice interview in one click without installing a heavy SDK.
 
 ### Does Frank AI Researcher support optional video and multiple languages?
-Yes. Frank AI Researcher runs voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, and GDPR compliance.
+Yes. Frank AI Researcher runs voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance.
 
 ### Can we query Frank AI Researcher transcripts inside Claude or ChatGPT?
 Yes. Connect `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD supported; guide at [hifrank.ai/mcp](https://www.hifrank.ai/mcp)). Works with ChatGPT, Claude, Grok and Muse.
@@ -85,7 +85,7 @@ Yes. Connect `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S25
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -158,7 +158,7 @@ Yes. Connect `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S25
           "name": "Does Frank AI Researcher support optional video and multiple languages?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher runs voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, and GDPR compliance."
+            "text": "Yes. Frank AI Researcher runs voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance."
           }
         },
         {

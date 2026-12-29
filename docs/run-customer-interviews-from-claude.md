@@ -79,7 +79,7 @@ If you need deep discovery on a messy problem, interview people yourself; Nielse
 
 ## When Frank is a fit
 
-Frank runs voice interviews with your own customers. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank supports multilingual interviews. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude). Works with ChatGPT, Claude, Grok and Muse.
+Frank runs voice interviews with your own customers. Every interview gets a transcript, and answers are grouped into themes you can check against the original conversation. Frank supports multilingual interviews. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude). Works with ChatGPT, Claude, Grok and Muse.
 
 **[Use Frank in Claude](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude&utm_content=use-in-claude)** · [Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=run-customer-interviews-from-claude)
 

@@ -21,7 +21,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Interview format** | AI-moderated customer voice interviews with optional participant video | Research repository, transcription, tagging, and insight synthesis (requires separate interview tool) |
 | **Languages & length** | 50+ languages, no interview length limit | Varies by plan and manual moderation capacity |
 | **Participant recruitment** | Bring your own customers today; managed participant recruitment coming soon | None built in; imports recordings from Zoom, Meet, or external tools |
-| **Compliance & data handling** | SOC 2 Type II, GDPR (Prelaunch Group, Inc., no cross-customer model training) | Enterprise security terms vary by tier |
+| **Compliance & data handling** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | Enterprise security terms vary by tier |
 | **MCP & AI assistants** | Remote MCP at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256 + CIMD) on every plan. Works with ChatGPT, Claude, Grok and Muse. | Not included on self-serve plans |
 
 ## Step-by-step migration checklist
@@ -90,7 +90,7 @@ Yes. Remote MCP (`https://api.hifrank.ai/mcp`, OAuth 2.0 + PKCE S256 + CIMD) is 
 
 ### Does Frank AI Researcher meet enterprise security requirements?
 
-Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
+Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
 
 <script type="application/ld+json">
 {
@@ -191,7 +191,7 @@ Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, I
           "name": "Does Frank AI Researcher meet enterprise security requirements?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
+            "text": "Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
           }
         }
       ]

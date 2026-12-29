@@ -203,7 +203,7 @@ If Frank is not connected, tell me how to add https://api.hifrank.ai/mcp and sig
 | Paid plans, billed monthly | Starter $59/mo, Growth $199/mo, Business $375/mo. See [pricing](https://www.hifrank.ai/pricing). |
 | Interviews | Voice interviews, with optional participant video |
 | Languages | 50+ languages |
-| Security | SOC 2 Type II |
+| Security | GDPR compliant |
 | Participants | Managed participant recruitment coming soon (today you bring your own customers or participants) |
 | Assistants | Works with ChatGPT, Claude, Grok and Muse. |
 

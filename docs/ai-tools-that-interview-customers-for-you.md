@@ -50,7 +50,7 @@ Look for design and reporting as well as moderation. With Frank, you can work fr
 
 ## When Frank is a fit
 
-Frank is voice-first: voice interviews with your own customers. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you) for details. It is a weaker fit if you need recruiting or on-screen tasks.
+Frank is voice-first: voice interviews with your own customers. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you). Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you) for details. It is a weaker fit if you need recruiting or on-screen tasks.
 
 If you are [comparing AI interview platforms](https://www.hifrank.ai/blog/listen-labs-alternatives?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-tools-that-interview-customers-for-you), start with whether you already have customers to invite and whether the tool interviews by voice.
 

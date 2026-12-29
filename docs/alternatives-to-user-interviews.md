@@ -57,7 +57,7 @@ Aim for about 10 minutes. Start with 10 to 15 people and stop when new interview
 
 ## Start free
 
-Frank AI Researcher has a free plan. Frank AI Researcher is SOC 2 Type II compliant. Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher has a free plan. Frank AI Researcher is GDPR compliant. Works with ChatGPT, Claude, Grok and Muse.
 
 More: [user feedback without scheduling calls](user-feedback-without-scheduling-calls.html), [AI customer interviews vs surveys](ai-customer-interviews-vs-surveys.html), [focus group alternatives for startups](focus-group-alternatives-for-startups.html), [how to run customer interviews](how-to-run-customer-interviews.html).
 

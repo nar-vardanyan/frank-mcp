@@ -36,7 +36,7 @@ In Frank, a study created through MCP stays a draft until you approve publishing
 
 Read every question. Take the interview yourself. Fix anything confusing or leading, and avoid pitching a product or a discount in the guide.
 
-The suggested length is about 10 minutes, which fits the Free plan's interview limit. Frank AI Researcher has a free plan. Check [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=bfcm) before you promise a length.
+The suggested length is about 10 minutes. Free plan available. Check [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=bfcm) before you promise a length.
 
 When you are ready, approve publish in your own words. Publishing makes the study live and starts spending interview credits.
 

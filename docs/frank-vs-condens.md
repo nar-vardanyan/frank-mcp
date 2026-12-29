@@ -22,7 +22,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Published pricing (checked Dec 26, 2026)** | Free plan available; Starter $59/mo, Growth $199/mo, Business $375/mo ([Pricing](https://www.hifrank.ai/pricing)) | 15-day trial; Lite 15 EUR/mo (165 EUR/yr); Business 500 EUR/mo billed yearly (6,000 EUR/yr); Enterprise Custom ([Pricing](https://condens.io/pricing/)) |
 | **Languages & session length** | 50+ languages, no interview length limit | Unlimited automated transcription on uploaded files |
 | **MCP / LLM connection** | Remote MCP at `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD supported). Works with ChatGPT, Claude, Grok and Muse. | ChatGPT and Claude connection on Business; custom MCP on Enterprise |
-| **Compliance** | SOC 2 Type II, GDPR | Basic anonymization on Business; SSO and HIPAA add-on |
+| **Compliance** | GDPR compliant | Basic anonymization on Business; SSO and HIPAA add-on |
 
 ## Why teams choose Frank AI Researcher over Condens
 
@@ -55,8 +55,8 @@ Condens Lite starts at 15 EUR/mo for solo transcription, while Condens Business 
 ### Does Frank AI Researcher offer MCP without an Enterprise contract?
 Yes. Frank AI Researcher's remote MCP server at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD supported; guide at [hifrank.ai/mcp](https://www.hifrank.ai/mcp)) works on self-serve plans. Works with ChatGPT, Claude, Grok and Muse.
 
-### Is Frank AI Researcher GDPR and SOC 2 Type II compliant?
-Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance, supports 50+ languages, and places no interview length limit on sessions.
+### Is Frank AI Researcher GDPR compliant?
+Yes. Frank AI Researcher is GDPR compliant, supports 50+ languages, and places no interview length limit on sessions.
 
 ### Can participants include video in Frank AI Researcher interviews?
 Yes. Frank AI Researcher runs voice interviews with optional participant video.
@@ -85,7 +85,7 @@ Yes. Frank AI Researcher runs voice interviews with optional participant video.
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -155,10 +155,10 @@ Yes. Frank AI Researcher runs voice interviews with optional participant video.
         },
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher GDPR and SOC 2 Type II compliant?",
+          "name": "Is Frank AI Researcher GDPR compliant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance, supports 50+ languages, and places no interview length limit on sessions."
+            "text": "Yes. Frank AI Researcher is GDPR compliant, supports 50+ languages, and places no interview length limit on sessions."
           }
         },
         {

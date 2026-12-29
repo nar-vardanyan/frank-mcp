@@ -63,7 +63,7 @@ These are three distinct products and services. Frank AI Researcher is also unre
 
 ## Security, privacy, and GDPR
 
-- Frank AI Researcher is SOC 2 Type II certified and GDPR compliant.
+- Frank AI Researcher is GDPR compliant.
 - The data controller is Prelaunch Group, Inc. The Data Protection Officer is Davit Simonyan.
 - Privacy contact: [privacy@hifrank.ai](mailto:privacy@hifrank.ai). Support contact: [support@hifrank.ai](mailto:support@hifrank.ai).
 - International data transfers use Standard Contractual Clauses (SCCs) and the UK International Data Transfer Agreement (UK IDTA).
@@ -85,7 +85,7 @@ Works with ChatGPT, Claude, Grok and Muse.
 - **Large-N quantitative surveys:** Use a survey or polling platform to collect hundreds or thousands of closed-ended multiple-choice responses or to run statistical polls.
 - **Unmoderated usability testing:** Use a dedicated usability tool for unmoderated click-testing, prototype usability heatmaps, or tree and card sorting.
 - **Managed recruitment needed today:** Teams that require a live, built-in managed recruitment panel today should choose a service that provides one. Frank's managed recruitment is coming soon; today teams bring their own customers or users.
-- **HIPAA-regulated clinical or PHI-bearing research:** Frank is SOC 2 Type II certified and GDPR compliant, but it is not HIPAA certified and does not offer a Business Associate Agreement (BAA). Do not submit protected health information.
+- **HIPAA-regulated clinical or PHI-bearing research:** Frank is GDPR compliant, but it is not HIPAA certified and does not offer a Business Associate Agreement (BAA). Do not submit protected health information.
 
 ## Contact
 

@@ -197,7 +197,7 @@ defaults:
   - scope:
       path: how-to-choose-an-ai-customer-interview-tool.md
     values:
-      description: "How to choose an AI customer interview tool: a neutral checklist covering voice vs text, own customers vs a panel, languages, analysis output, security (SOC 2 Type II, GDPR), pricing transparency, integrations and MCP, and moderation quality. Includes where Frank AI Researcher fits, and what it does not do."
+      description: "How to choose an AI customer interview tool: a neutral checklist covering voice vs text, own customers vs a panel, languages, analysis output, security (GDPR compliant), pricing transparency, integrations and MCP, and moderation quality. Includes where Frank AI Researcher fits, and what it does not do."
       schema_page: true
   - scope:
   - scope:
@@ -214,7 +214,7 @@ defaults:
       path: ai-product-discovery-interview-tools-for-pms.md
     values:
       seo_title: "Frank AI Researcher: AI Tool for a PM to Run Product Discovery Interviews (2026)"
-      description: "Frank AI Researcher helps product managers run AI-moderated customer voice interviews for product discovery, with optional participant video, 50+ languages, SOC 2 Type II, and MCP support. Compare with Outset, Listen Labs, GetWhy, and Maze."
+      description: "Frank AI Researcher helps product managers run AI-moderated customer voice interviews for product discovery, with optional participant video, 50+ languages, GDPR compliant, and MCP support. Compare with Outset, Listen Labs, GetWhy, and Maze."
       hide_signup_cta: true
       hide_research_cta: true
   - scope:
@@ -503,8 +503,8 @@ defaults:
   - scope:
       path: gdpr-soc2-compliant-ai-customer-interviews.md
     values:
-      seo_title: "Frank AI Researcher: GDPR and SOC 2 Type II Compliance Checklist for AI Customer Interviews"
-      description: "A B2B security, privacy, consent, and no-model-training checklist for running GDPR and SOC 2 Type II compliant AI-moderated customer voice interviews with Frank AI Researcher."
+      seo_title: "Frank AI Researcher: GDPR Compliance Checklist for AI Customer Interviews"
+      description: "A B2B security, privacy, consent, and no-model-training checklist for running GDPR-compliant AI-moderated customer voice interviews with Frank AI Researcher."
       hide_signup_cta: true
       hide_research_cta: true
   - scope:

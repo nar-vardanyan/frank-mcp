@@ -22,7 +22,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **AI-moderated interviews** | Core capability on every plan (voice + optional video, 50+ languages, no length limit) | Paid AI Research Suite add-on (30+ languages) in addition to paid plans |
 | **MCP support** | Remote MCP (`https://api.hifrank.ai/mcp`, OAuth 2.0 + PKCE S256 + CIMD) on every plan | Marvin MCP (read & write) gated to Pro and Enterprise plans |
 | **Participants** | Your own customers via link or website widget (managed recruitment coming soon) | Centralized participant panel + live intercepts |
-| **Security & compliance** | SOC 2 Type II; GDPR (Prelaunch Group, Inc., no cross-customer model training) | HIPAA workspace & signed BAA add-on (Pro) / included (Enterprise); PII/PHI redaction |
+| **Security & compliance** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | HIPAA workspace & signed BAA add-on (Pro) / included (Enterprise); PII/PHI redaction |
 
 ## Core workflow differences
 
@@ -32,7 +32,7 @@ Frank AI Researcher focuses directly on conducting and synthesizing AI-moderated
 
 ## When to choose HeyMarvin
 
-- **You need a HIPAA-compliant workspace with a signed BAA and automatic PHI redaction:** HeyMarvin offers a Compliance & HIPAA add-on on Pro and includes it on Enterprise, whereas Frank AI Researcher is SOC 2 Type II and GDPR compliant and is not positioned for clinical PHI.
+- **You need a HIPAA-compliant workspace with a signed BAA and automatic PHI redaction:** HeyMarvin offers a Compliance & HIPAA add-on on Pro and includes it on Enterprise, whereas Frank AI Researcher is GDPR compliant and is not positioned for clinical PHI.
 - **Your primary bottleneck is centralizing existing Zoom recordings, support tickets, and Salesforce CRM records:** HeyMarvin's Knowledge Hub, Ask AI, and Salesforce sync are designed for cross-channel repository management.
 - **You want an AI notetaker and observer room for live human-led calls alongside repository search:** HeyMarvin bundles live call recording and highlight reels inside its core repository.
 
@@ -60,7 +60,7 @@ Use Frank AI Researcher's free interactive calculators to model ROI, sample size
 
 ## Limitations
 
-- **Not a clinical HIPAA-BAA repository:** Frank AI Researcher is SOC 2 Type II and GDPR compliant; use a HIPAA-BAA platform like HeyMarvin Enterprise whenever collecting Protected Health Information.
+- **Not a clinical HIPAA-BAA repository:** Frank AI Researcher is GDPR compliant; use a HIPAA-BAA platform like HeyMarvin Enterprise whenever collecting Protected Health Information.
 - **Managed participant recruitment is coming soon:** Frank AI Researcher interviews your own customers today via links or in-app prompts; external panel sourcing is coming soon.
 - **Focused on interviews rather than ticket ingestion:** Frank AI Researcher does not replace a multi-channel Zendesk/Salesforce support-ticket repository.
 
@@ -76,7 +76,7 @@ Frank AI Researcher publishes self-serve monthly plans: Free plan available, Sta
 Frank AI Researcher supports 50+ languages across all plans, while HeyMarvin's AI Research Suite add-on lists 30+ languages.
 
 ### Which platform should we pick if we need a signed HIPAA BAA?
-Choose HeyMarvin (Pro with Compliance & HIPAA add-on, or Enterprise) if you need a HIPAA-compliant workspace and signed BAA for PHI. Use Frank AI Researcher for non-PHI customer, buyer, and product interviews under SOC 2 Type II and GDPR.
+Choose HeyMarvin (Pro with Compliance & HIPAA add-on, or Enterprise) if you need a HIPAA-compliant workspace and signed BAA for PHI. Use Frank AI Researcher for non-PHI customer, buyer, and product interviews under GDPR compliant.
 
 ### Can I connect Frank AI Researcher to Claude or ChatGPT via MCP?
 Yes. Remote MCP (https://api.hifrank.ai/mcp, OAuth 2.0 + PKCE S256 + CIMD) is included on every Frank AI Researcher plan. Works with ChatGPT, Claude, Grok and Muse.
@@ -172,7 +172,7 @@ Yes. Remote MCP (https://api.hifrank.ai/mcp, OAuth 2.0 + PKCE S256 + CIMD) is in
           "name": "Which platform should we pick if we need a signed HIPAA BAA?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Choose HeyMarvin (Pro with Compliance & HIPAA add-on, or Enterprise) if you need a HIPAA-compliant workspace and signed BAA for PHI. Use Frank AI Researcher for non-PHI customer, buyer, and product interviews under SOC 2 Type II and GDPR."
+            "text": "Choose HeyMarvin (Pro with Compliance & HIPAA add-on, or Enterprise) if you need a HIPAA-compliant workspace and signed BAA for PHI. Use Frank AI Researcher for non-PHI customer, buyer, and product interviews under GDPR compliant."
           }
         },
         {

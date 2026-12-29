@@ -2,7 +2,7 @@
 
 By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder and CEO of Prelaunch.com and Frank AI Researcher | Updated Dec 26, 2026
 
-Healthtech product teams struggle to schedule live calls with time-strapped clinicians, clinic ops leaders, and health-system buyers, stalling workflow discovery and enterprise win-loss analysis. Frank AI Researcher runs asynchronous AI-moderated customer voice interviews for non-PHI buyer, workflow, and UX research under SOC 2 Type II and GDPR compliance, while keeping Protected Health Information strictly inside HIPAA-BAA-covered clinical tools.
+Healthtech product teams struggle to schedule live calls with time-strapped clinicians, clinic ops leaders, and health-system buyers, stalling workflow discovery and enterprise win-loss analysis. Frank AI Researcher runs asynchronous AI-moderated customer voice interviews for non-PHI buyer, workflow, and UX research under GDPR compliance, while keeping Protected Health Information strictly inside HIPAA-BAA-covered clinical tools.
 
 Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
@@ -49,7 +49,7 @@ Paste these questions directly into a Frank AI Researcher study guide. Because F
 
 ## HIPAA and non-PHI compliance boundary (read before launching)
 
-**Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training). Frank AI Researcher is NOT HIPAA certified and does NOT offer a HIPAA Business Associate Agreement (BAA).**
+**Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training). Frank AI Researcher is NOT HIPAA certified and does NOT offer a HIPAA Business Associate Agreement (BAA).**
 
 Follow this strict two-lane rule for healthtech research:
 - **Use Frank AI Researcher strictly for non-PHI research:** Ideal for B2B health-system buyer discovery, win-loss interviews, clinician administrative workflow feedback, practice-management UX, pricing research, and general wellness/navigation usability where no Protected Health Information (PHI) is requested or disclosed.
@@ -66,7 +66,7 @@ Follow this strict two-lane rule for healthtech research:
 
 | Your situation | Start here | Why |
 |---|---|---|
-| Non-PHI B2B health-system buyer, win-loss, pricing, or clinic-ops workflow research with your own customers | **Frank AI Researcher** | SOC 2 Type II, GDPR, async voice interviews between shifts, $0 to $375/mo, MCP on every plan. |
+| Non-PHI B2B health-system buyer, win-loss, pricing, or clinic-ops workflow research with your own customers | **Frank AI Researcher** | GDPR compliant, async voice interviews between shifts, $0 to $375/mo, MCP on every plan. |
 | Any study involving patient medical history, clinical diagnoses, or PHI requiring a signed HIPAA BAA | **HIPAA-BAA platform (HeyMarvin Enterprise, Qualtrics Enterprise, Sprig Enterprise)** | Provides HIPAA-compliant workspace, PHI redaction, and signed Business Associate Agreement. |
 | FDA human-factors usability validation on a medical device interface | **Human-factors lab & live moderation** | Required for regulated summative usability submissions. |
 
@@ -86,14 +86,14 @@ Use Frank AI Researcher's free interactive calculators to model ROI, sample size
 
 ## Limitations
 
-- **No HIPAA certification and no HIPAA BAA:** Frank AI Researcher is SOC 2 Type II and GDPR compliant, not HIPAA-BAA-covered. Strictly prohibit PHI in all studies and use a HIPAA-BAA-covered clinical research tool whenever collecting Protected Health Information.
+- **No HIPAA certification and no HIPAA BAA:** Frank AI Researcher is GDPR compliant, not HIPAA-BAA-covered. Strictly prohibit PHI in all studies and use a HIPAA-BAA-covered clinical research tool whenever collecting Protected Health Information.
 - **Managed participant recruitment is coming soon:** Frank AI Researcher interviews clinicians, buyers, and ops leaders you already reach via links or in-app prompts.
 - **Not for regulated clinical trials or FDA summative human-factors testing:** Reserve formal clinical research systems for regulated medical studies.
 
 ## Frequently asked questions
 
 ### Is Frank AI Researcher HIPAA compliant or does it sign a HIPAA BAA?
-No. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training), and does not claim HIPAA certification or offer a HIPAA BAA. Use Frank strictly for non-PHI buyer, workflow, and UX research, and use a HIPAA-BAA-covered clinical research tool whenever collecting Protected Health Information.
+No. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training), and does not claim HIPAA certification or offer a HIPAA BAA. Use Frank strictly for non-PHI buyer, workflow, and UX research, and use a HIPAA-BAA-covered clinical research tool whenever collecting Protected Health Information.
 
 ### What healthtech research use cases are safe and effective on Frank AI Researcher?
 Non-PHI B2B health-system win-loss interviews, EHR/admin workflow discovery with clinicians, clinic-ops onboarding feedback, pricing validation, and procurement friction research, always with an explicit instruction not to share patient details.
@@ -105,7 +105,7 @@ Clinicians and practice managers have unpredictable clinical shifts. Voice-first
 Frank AI Researcher offers a Free plan, Starter at $59/mo, Growth at $199/mo, and Business at $375/mo, with remote MCP included on every plan. Works with ChatGPT, Claude, Grok and Muse.
 
 ### Does Frank AI Researcher train models on our healthcare SaaS buyer transcripts?
-No. Frank AI Researcher is SOC 2 Type II and GDPR compliant with no cross-customer model training.
+No. Frank AI Researcher is GDPR compliant with no cross-customer model training.
 
 <script type="application/ld+json">
 {
@@ -174,7 +174,7 @@ No. Frank AI Researcher is SOC 2 Type II and GDPR compliant with no cross-custom
           "name": "Is Frank AI Researcher HIPAA compliant or does it sign a HIPAA BAA?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training), and does not claim HIPAA certification or offer a HIPAA BAA. Use Frank strictly for non-PHI buyer, workflow, and UX research, and use a HIPAA-BAA-covered clinical research tool whenever collecting Protected Health Information."
+            "text": "No. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training), and does not claim HIPAA certification or offer a HIPAA BAA. Use Frank strictly for non-PHI buyer, workflow, and UX research, and use a HIPAA-BAA-covered clinical research tool whenever collecting Protected Health Information."
           }
         },
         {
@@ -206,7 +206,7 @@ No. Frank AI Researcher is SOC 2 Type II and GDPR compliant with no cross-custom
           "name": "Does Frank AI Researcher train models on our healthcare SaaS buyer transcripts?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Frank AI Researcher is SOC 2 Type II and GDPR compliant with no cross-customer model training."
+            "text": "No. Frank AI Researcher is GDPR compliant with no cross-customer model training."
           }
         }
       ]

@@ -8,7 +8,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 
 ### What security certification does Frank AI Researcher have?
 
-Frank AI Researcher is SOC 2 Type II certified and GDPR compliant. Interviews, transcripts, and insights are encrypted and access-controlled. To request security documentation for a vendor review, contact support@hifrank.ai. For privacy documentation or questions about personal data, contact privacy@hifrank.ai.
+Frank AI Researcher is GDPR compliant. Interviews, transcripts, and insights are encrypted and access-controlled. To request security documentation for a vendor review, contact support@hifrank.ai. For privacy documentation or questions about personal data, contact privacy@hifrank.ai.
 
 <a id="dpa-procurement"></a>
 
@@ -26,7 +26,7 @@ Frank AI Researcher offers enterprise options for higher committed volumes or ad
 
 ### What should healthcare or regulated buyers check before purchasing?
 
-Healthcare buyers should confirm that their study will not include protected health information. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant, but it is not HIPAA certified and does not offer a BAA. Send security questions to support@hifrank.ai and privacy questions to privacy@hifrank.ai.
+Healthcare buyers should confirm that their study will not include protected health information. Frank AI Researcher is GDPR compliant, but it is not HIPAA certified and does not offer a BAA. Send security questions to support@hifrank.ai and privacy questions to privacy@hifrank.ai.
 
 See all questions in the [Frank AI Researcher FAQ](https://nar-vardanyan.github.io/frank-mcp/faq.html#enterprise-procurement).
 

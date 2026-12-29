@@ -80,7 +80,7 @@ Start with 10 to 15 churned customers from the last 60 days. Stop when new inter
 
 ## Run it free
 
-Frank AI Researcher has a free plan. Frank AI Researcher runs voice-first interviews in 50+ interview languages and is SOC 2 Type II compliant. Works with ChatGPT, Claude, Grok and Muse. You can also [run churn interviews from ChatGPT](how-to-run-churn-interviews-with-chatgpt-and-frank-mcp.html).
+Frank AI Researcher has a free plan. Frank AI Researcher runs voice-first interviews in 50+ interview languages and is GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. You can also [run churn interviews from ChatGPT](how-to-run-churn-interviews-with-chatgpt-and-frank-mcp.html).
 
 **[Start your churn interviews with Frank AI Researcher](https://hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-to-interview-churned-customers-12-questions)**
 

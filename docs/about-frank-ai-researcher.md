@@ -24,7 +24,7 @@ The source repository for these docs and the MCP metadata is [nar-vardanyan/fran
 
 The MCP page is [hifrank.ai/mcp](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=about-frank-ai-researcher). The MCP endpoint is `https://api.hifrank.ai/mcp`.
 
-Frank states that it is SOC 2 Type II and [GDPR](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=about-frank-ai-researcher) compliant.
+Frank states that it is [GDPR](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=about-frank-ai-researcher) compliant.
 
 ## Plans
 

@@ -22,7 +22,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **AI voice interview moderation** | Yes, dynamic voice follow-ups in 50+ languages, no interview length limit | No, behavioral analytics and basic text surveys |
 | **Session replays & heatmaps** | No | Yes, core strength |
 | **MCP support** | Remote MCP at `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD). Works with ChatGPT, Claude, Grok and Muse. | Connect with LLMs (MCP) listed on Free and paid plans |
-| **Compliance** | SOC 2 Type II, GDPR | Enterprise privacy and compliance controls |
+| **Compliance** | GDPR compliant | Enterprise privacy and compliance controls |
 
 ## Why teams pair or choose Frank AI Researcher alongside Hotjar
 
@@ -55,8 +55,8 @@ Frank AI Researcher has a Free plan available, with Starter at $59/mo, Growth at
 ### Can Frank AI Researcher interview international site visitors in their native language?
 Yes. Frank AI Researcher runs voice interviews, with optional participant video, in 50+ languages with no interview length limit.
 
-### Is Frank AI Researcher SOC 2 Type II and GDPR compliant?
-Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance.
+### Is Frank AI Researcher GDPR compliant?
+Yes. Frank AI Researcher is GDPR compliant.
 
 ### Does Frank AI Researcher connect to Claude and ChatGPT via MCP?
 Yes. Connect `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD supported; guide at [hifrank.ai/mcp](https://www.hifrank.ai/mcp)). Works with ChatGPT, Claude, Grok and Muse.
@@ -85,7 +85,7 @@ Yes. Connect `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S25
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -155,10 +155,10 @@ Yes. Connect `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S25
         },
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher SOC 2 Type II and GDPR compliant?",
+          "name": "Is Frank AI Researcher GDPR compliant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance."
+            "text": "Yes. Frank AI Researcher is GDPR compliant."
           }
         },
         {

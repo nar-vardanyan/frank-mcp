@@ -62,7 +62,7 @@ Frank in ChatGPT fits teams that already work in ChatGPT and want to hear from c
 - UX researchers who want interview context around a workflow.
 - Customer success and marketing teams who want customers' own words about renewals, onboarding, or why they bought.
 
-Frank is voice-first, supports multilingual interviews, and is SOC 2 Type II and GDPR compliant.
+Frank is voice-first, supports multilingual interviews, and is GDPR compliant.
 
 ## What it does not do
 

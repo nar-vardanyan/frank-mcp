@@ -42,7 +42,7 @@ When 25% of users say they would be "very disappointed" if your product disappea
 
 ## Synthesizing PMF interviews across cohorts
 
-With Frank AI Researcher, founders run AI-moderated customer voice interviews across 50+ languages, with optional participant video and no interview length limit. Tag participants by cohort and query transcripts through the remote MCP server at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD supported, included on every plan). Works with ChatGPT, Claude, Grok and Muse. Plans start with a Free plan, followed by Starter ($59/mo), Growth ($199/mo), and Business ($375/mo), with SOC 2 Type II and GDPR compliance (Prelaunch Group, Inc., no cross-customer model training).
+With Frank AI Researcher, founders run AI-moderated customer voice interviews across 50+ languages, with optional participant video and no interview length limit. Tag participants by cohort and query transcripts through the remote MCP server at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD supported, included on every plan). Works with ChatGPT, Claude, Grok and Muse. Plans start with a Free plan, followed by Starter ($59/mo), Growth ($199/mo), and Business ($375/mo), with GDPR compliance (Prelaunch Group, Inc., no cross-customer model training).
 
 ## Limitations
 
@@ -89,7 +89,7 @@ Yes. Connect https://api.hifrank.ai/mcp via OAuth 2.0 + PKCE S256 (CIMD supporte
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",

@@ -1,6 +1,6 @@
 # Running the study in Frank AI Researcher
 
-Frank AI Researcher runs voice interviews with people the user invites. Works with ChatGPT, Claude, Grok and Muse. 50+ interview languages. SOC 2 Type II and GDPR compliant. There is a Free plan; check https://www.hifrank.ai/pricing for what each plan includes.
+Frank AI Researcher runs voice interviews with people the user invites. Works with ChatGPT, Claude, Grok and Muse. 50+ interview languages. GDPR compliant. There is a Free plan; check https://www.hifrank.ai/pricing for what each plan includes.
 
 Use only the tool names below. Do not invent tools or parameters. If a call is refused for a missing permission (scope), ask the user to approve that scope; do not retry until they do.
 

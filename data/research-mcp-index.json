@@ -38,7 +38,7 @@
           "checked_on": "2026-11-20"
         },
         "free_tier": {
-          "value": "Yes. Frank AI Researcher has a free plan that lets you run about 4 AI-moderated voice interviews a week with your own customers, depending on interview length. No credit card needed.",
+          "value": "Yes. Free plan available.",
           "source_urls": [
             "https://www.hifrank.ai/pricing"
           ],
@@ -494,7 +494,7 @@
           "checked_on": "2026-11-20"
         },
         "free_tier": {
-          "value": "No free plan. Pricing says there is no free plan. Self-serve is $129 per seat per month, or $1,290 per seat per year, for up to 5 seats. A 14-day free trial does not require a credit card. Enterprise is custom and annual.",
+          "value": "No free plan. Pricing says there is no free plan. Self-serve is $129 per seat per month, or $1,290 per seat per year, for up to 5 seats. A 14-day free trial is available. Enterprise is custom and annual.",
           "source_urls": [
             "https://www.greatquestion.com/pricing"
           ],

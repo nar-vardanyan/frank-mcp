@@ -124,7 +124,7 @@ Do not ask customers to justify the number. Ask about the moment that made them 
 
 ## Pricing and security
 
-Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=nps-follow-up-interviews) for paid plans. Frank is SOC 2 Type II and GDPR compliant.
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=nps-follow-up-interviews) for paid plans. Frank is GDPR compliant.
 
 ## Related
 

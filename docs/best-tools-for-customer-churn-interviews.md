@@ -39,7 +39,7 @@ Works with ChatGPT, Claude, Grok and Muse.
 
 ### 2. User Intuition: pay per quality interview, with researcher support
 
-User Intuition runs AI interviews in voice, video or chat, and says you can bring your own customer list with no recruiting cost or use its 4M+ vetted panel ([userintuition.ai](https://www.userintuition.ai/)). Starter voice interviews are $30 each with your own sample, with no monthly fee and 3 free interviews to start ([Pricing](https://www.userintuition.ai/pricing/)). It states SOC 2 Type II and GDPR compliance ([userintuition.ai](https://www.userintuition.ai/)).
+User Intuition runs AI interviews in voice, video or chat, and says you can bring your own customer list with no recruiting cost or use its 4M+ vetted panel ([userintuition.ai](https://www.userintuition.ai/)). Starter voice interviews are $30 each with your own sample, with no monthly fee and 3 free interviews to start ([Pricing](https://www.userintuition.ai/pricing/)). It states GDPR compliance ([userintuition.ai](https://www.userintuition.ai/)).
 
 ### 3. Koji: per-interview pricing, voice or chat
 
@@ -55,7 +55,7 @@ Usercall publishes plans from $89/month with the first interview free, in 50+ la
 
 ### 6. Raconte: low-cost voice interviews in English or French
 
-Raconte runs AI voice interviews in English or French, and returns transcripts, summaries and per-message sentiment ([raconte.ai](https://raconte.ai/en)). It is free for 60 minutes a month, then billed per minute of active speech ([Pricing](https://raconte.ai/en/pricing)).
+Raconte runs AI voice interviews in English or French, and returns transcripts, summaries and per-message sentiment ([raconte.ai](https://raconte.ai/en)). It has a free monthly allowance, then billed per minute of active speech ([Pricing](https://raconte.ai/en/pricing)).
 
 ## How to run a churn interview program
 

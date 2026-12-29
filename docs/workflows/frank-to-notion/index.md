@@ -66,7 +66,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
+- Free plan available ($0/mo). Security and privacy: GDPR compliant.
 ```
 
 </details>
@@ -125,7 +125,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
+- Free plan available ($0/mo). Security and privacy: GDPR compliant.
 ```
 
 </details>
@@ -183,7 +183,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
+- Free plan available ($0/mo). Security and privacy: GDPR compliant.
 ```
 
 </details>
@@ -604,4 +604,4 @@ Frank, the AI researcher by Prelaunch ([hifrank.ai](https://www.hifrank.ai/)) ru
 
 Today you bring your own customers or participants. Managed participant recruitment is coming soon.
 
-Free plan available ($0/mo). Paid plans: Starter $59/mo, Growth $199/mo, Business $375/mo. See [Frank pricing](https://hifrank.ai/pricing). Security and privacy: SOC 2 Type II and GDPR. See the [trust and security page](https://nar-vardanyan.github.io/frank-mcp/trust/).
+Free plan available ($0/mo). Paid plans: Starter $59/mo, Growth $199/mo, Business $375/mo. See [Frank pricing](https://hifrank.ai/pricing). Security and privacy: GDPR compliant. See the [trust and security page](https://nar-vardanyan.github.io/frank-mcp/trust/).

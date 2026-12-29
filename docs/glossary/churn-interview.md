@@ -115,7 +115,7 @@ If you want to hear answers like these in a customer's own voice, [try a short i
 
 ## Frank AI Researcher for churn interviews
 
-[Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview) is voice-first software that runs voice interviews with your own customers. For churn interviews, you send people who cancelled or downgraded a link. They talk through what happened in their own voice, in 50+ interview languages, and Frank asks follow-up questions about the trigger, who else was involved, what they tried and what they use now. You read the transcripts and compare themes yourself. Frank is SOC 2 Type II and GDPR compliant.
+[Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=churn-interview) is voice-first software that runs voice interviews with your own customers. For churn interviews, you send people who cancelled or downgraded a link. They talk through what happened in their own voice, in 50+ interview languages, and Frank asks follow-up questions about the trigger, who else was involved, what they tried and what they use now. You read the transcripts and compare themes yourself. Frank is GDPR compliant.
 
 What it does and does not do for this job:
 

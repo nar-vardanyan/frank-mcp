@@ -32,7 +32,7 @@ When a shipped feature sits below adoption targets, telemetry usually points to 
 
 Trigger a Frank AI Researcher link to two cohorts: users who opened the new feature once and never returned within 7 days, and power users who adopted it immediately. Comparing both transcripts exposes the exact hurdle separating adopters from dropouts.
 
-Frank AI Researcher moderates natural voice conversations, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, and GDPR compliance. PMs can inspect themes directly in their AI assistant through the remote MCP server at `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD supported, DCR not yet available; guide at [hifrank.ai/mcp](https://www.hifrank.ai/mcp)). Works with ChatGPT, Claude, Grok and Muse.
+Frank AI Researcher moderates natural voice conversations, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance. PMs can inspect themes directly in their AI assistant through the remote MCP server at `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD supported, DCR not yet available; guide at [hifrank.ai/mcp](https://www.hifrank.ai/mcp)). Works with ChatGPT, Claude, Grok and Muse.
 
 ## Feature adoption diagnostics tools compared (checked Dec 26, 2026)
 
@@ -90,7 +90,7 @@ Yes. Connect the remote MCP server at `https://api.hifrank.ai/mcp` (OAuth 2.0 + 
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",

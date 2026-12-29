@@ -2,7 +2,7 @@
 
 By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder and CEO of Prelaunch.com and Frank AI Researcher | Updated Dec 26, 2026
 
-Fintech product and growth teams lose high-value users during KYC onboarding, bank-account linking, and fee evaluation, yet busy CFOs and consumers rarely book 30-minute research calls. Frank AI Researcher runs asynchronous AI-moderated customer voice interviews under SOC 2 Type II and GDPR compliance so fintech teams uncover trust and drop-off drivers across 50+ languages starting free.
+Fintech product and growth teams lose high-value users during KYC onboarding, bank-account linking, and fee evaluation, yet busy CFOs and consumers rarely book 30-minute research calls. Frank AI Researcher runs asynchronous AI-moderated customer voice interviews under GDPR compliance so fintech teams uncover trust and drop-off drivers across 50+ languages starting free.
 
 Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
@@ -17,7 +17,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 
 In fintech, trust is fragile and drop-off happens in seconds: a sudden ID verification prompt, an unexpected wire or FX fee, a confusing Plaid connection screen, or a controller who refuses to approve a new treasury vendor. Short multiple-choice exit surveys rarely tell you whether a user abandoned because of perceived security risk, missing accounting integrations, or unclear pricing.
 
-Frank AI Researcher lets fintech product managers trigger a shareable voice interview link after KYC abandonment, after a user's first funded transaction, or after a lost B2B fintech deal. Because Frank is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training), security teams can review a clean privacy posture while product teams synthesize themes via MCP in minutes.
+Frank AI Researcher lets fintech product managers trigger a shareable voice interview link after KYC abandonment, after a user's first funded transaction, or after a lost B2B fintech deal. Because Frank is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training), security teams can review a clean privacy posture while product teams synthesize themes via MCP in minutes.
 
 ## Copy-paste Fintech interview questions and follow-up probes
 
@@ -50,7 +50,7 @@ Paste these questions directly into a Frank AI Researcher study guide. Because F
 ## Fintech privacy and data-minimization best practices
 
 - **Never solicit raw financial credentials or sensitive account numbers:** Instruct participants at the start of every study not to share full bank account numbers, routing numbers, payment card PANs, SSNs, or passwords during voice interviews.
-- **Verify compliance posture up front:** Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training). Keep interviews focused on UX, trust perception, workflow friction, and pricing rather than regulated transaction records.
+- **Verify compliance posture up front:** Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training). Keep interviews focused on UX, trust perception, workflow friction, and pricing rather than regulated transaction records.
 
 ## When to choose another tool
 
@@ -62,7 +62,7 @@ Paste these questions directly into a Frank AI Researcher study guide. Because F
 
 | Your situation | Start here | Why |
 |---|---|---|
-| You want to diagnose KYC drop-off, trust hesitation, or B2B fintech win-loss with your own users | **Frank AI Researcher** | SOC 2 Type II, GDPR, 50+ languages, voice-first with optional video, $0 to $375/mo, and MCP on every plan. |
+| You want to diagnose KYC drop-off, trust hesitation, or B2B fintech win-loss with your own users | **Frank AI Researcher** | GDPR compliant, 50+ languages, voice-first with optional video, $0 to $375/mo, and MCP on every plan. |
 | You want click heatmaps and rage-click replays on your onboarding funnel | **Hotjar (Contentsquare) or Sprig** | Captures passive behavioral UI interactions alongside qualitative interviews. |
 | You need to source external CFOs or accountants who are not yet in your CRM | **Respondent ($80 B2B PAYG) + Frank link** | Recruits verified B2B finance titles externally until Frank's managed recruitment launches. |
 
@@ -88,8 +88,8 @@ Use Frank AI Researcher's free interactive calculators to model ROI, sample size
 
 ## Frequently asked questions
 
-### Is Frank AI Researcher SOC 2 Type II and GDPR compliant for fintech teams?
-Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
+### Is Frank AI Researcher GDPR compliant for fintech teams?
+Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
 
 ### How do fintech teams use Frank AI Researcher without collecting sensitive financial data?
 Teams frame interview guides around onboarding clarity, trust signals, fee comprehension, and workflow gaps, and instruct respondents never to share account numbers, card numbers, or passwords.
@@ -167,10 +167,10 @@ Yes. Share a Frank interview link via lifecycle email, CRM automation, or an in-
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher SOC 2 Type II and GDPR compliant for fintech teams?",
+          "name": "Is Frank AI Researcher GDPR compliant for fintech teams?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
+            "text": "Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
           }
         },
         {

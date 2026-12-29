@@ -48,7 +48,7 @@ Chattermill calls itself AI-native voice-of-customer software that unifies surve
 
 Frank runs voice interviews. You share an interviewer link or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-feedback-tools) at the moment that matters, such as a cancellation page or post-onboarding email; customers answer by voice when it suits them; and each interview returns a transcript and themes you can check against the original words. Nielsen Norman Group notes participants can complete AI interviews at a time of their choosing, without a human facilitator ([AI-Moderated Interviews](https://www.nngroup.com/articles/ai-interviewers/)).
 
-Frank supports multilingual interviews. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-feedback-tools).
+Frank supports multilingual interviews. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-feedback-tools).
 
 Works with ChatGPT, Claude, Grok and Muse.
 

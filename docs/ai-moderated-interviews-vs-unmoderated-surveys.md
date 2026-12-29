@@ -42,7 +42,7 @@ Survey tools excel at counting pre-defined answers: NPS scores, CSAT tracking, o
 
 ## Pricing and workspace integration
 
-Frank AI Researcher offers a Free plan, Starter at $59/mo, Growth at $199/mo, and Business at $375/mo, all including the remote MCP server at `https://api.hifrank.ai/mcp`. Works with ChatGPT, Claude, Grok and Muse. All recordings and transcripts are protected under SOC 2 Type II and GDPR compliance (Prelaunch Group, Inc., no cross-customer model training).
+Frank AI Researcher offers a Free plan, Starter at $59/mo, Growth at $199/mo, and Business at $375/mo, all including the remote MCP server at `https://api.hifrank.ai/mcp`. Works with ChatGPT, Claude, Grok and Muse. All recordings and transcripts are protected under GDPR compliance (Prelaunch Group, Inc., no cross-customer model training).
 
 ## Limitations
 
@@ -63,7 +63,7 @@ No. Frank AI Researcher places no interview length limit on sessions and support
 Yes. Connect the remote MCP server at https://api.hifrank.ai/mcp (OAuth 2.0 + PKCE S256 + CIMD, included on every plan) to cross-reference qualitative themes with your quantitative metrics. Works with ChatGPT, Claude, Grok and Muse.
 
 ### What plans and security standards does Frank AI Researcher offer?
-A Free plan is available, with Starter at $59/mo, Growth at $199/mo, and Business at $375/mo. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant (Prelaunch Group, Inc., no cross-customer model training).
+A Free plan is available, with Starter at $59/mo, Growth at $199/mo, and Business at $375/mo. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., no cross-customer model training).
 
 <script type="application/ld+json">
 {
@@ -89,7 +89,7 @@ A Free plan is available, with Starter at $59/mo, Growth at $199/mo, and Busines
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -170,7 +170,7 @@ A Free plan is available, with Starter at $59/mo, Growth at $199/mo, and Busines
           "name": "What plans and security standards does Frank AI Researcher offer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A Free plan is available, with Starter at $59/mo, Growth at $199/mo, and Business at $375/mo. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant (Prelaunch Group, Inc., no cross-customer model training)."
+            "text": "A Free plan is available, with Starter at $59/mo, Growth at $199/mo, and Business at $375/mo. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., no cross-customer model training)."
           }
         }
       ]

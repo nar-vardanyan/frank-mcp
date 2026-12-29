@@ -70,7 +70,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
+- Free plan available ($0/mo). Security and privacy: GDPR compliant.
 ```
 
 </details>
@@ -131,7 +131,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
+- Free plan available ($0/mo). Security and privacy: GDPR compliant.
 ```
 
 </details>
@@ -191,7 +191,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 - Remove names, email addresses, and other identifying details from shared summaries. Do not share raw transcripts. Use the permission-protected Frank dashboard study link when referring teammates to a study; the participant interviewer link is a separate URL.
 - If a tool fails or its result is unclear, stop and check the current state before retrying a write.
 - Today you bring your own customers or participants. Managed participant recruitment is coming soon.
-- Free plan available ($0/mo). Security and privacy: SOC 2 Type II, GDPR.
+- Free plan available ($0/mo). Security and privacy: GDPR compliant.
 ```
 
 </details>
@@ -207,7 +207,7 @@ Follow the execution steps below, which define when each tool is used. Replace p
 | Authentication | OAuth 2.0 + PKCE (`S256`), CIMD-only (`client_id_metadata_document_supported: true`) |
 | API key support on `/mcp` | None (OAuth browser sign-in only) |
 | Pricing | Free plan available; paid plans: Starter `$59/mo`, Growth `$199/mo`, Business `$375/mo` ([hifrank.ai/pricing](https://hifrank.ai/pricing)) |
-| Compliance | SOC 2 Type II, GDPR |
+| Compliance | GDPR compliant |
 
 Note: `nar-vardanyan/frank-mcp` is this documentation and setup repository, not the MCP server. Always point Claude Code to `https://api.hifrank.ai/mcp`.
 

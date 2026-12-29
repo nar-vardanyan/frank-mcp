@@ -27,7 +27,7 @@ Asking customers "How likely are you to use this concept from 1 to 5?" invites h
 
 With Frank AI Researcher, PMs and founders write a focused concept-test interview guide, share a single browser link with existing customers or waitlist leads, and collect voice interviews (with optional participant video) in 50+ languages with no interview length limit.
 
-Because Frank probes behind surface reactions ("You mentioned you would wait for your team to approve it, who specifically has to sign off and what objection would they raise first?"), teams uncover real buying blockers in hours. Results stay SOC 2 Type II and GDPR compliant and can be queried inside your AI assistant via the remote MCP server at `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD supported, DCR not yet available; guide at [hifrank.ai/mcp](https://www.hifrank.ai/mcp)). Works with ChatGPT, Claude, Grok and Muse.
+Because Frank probes behind surface reactions ("You mentioned you would wait for your team to approve it, who specifically has to sign off and what objection would they raise first?"), teams uncover real buying blockers in hours. Results stay GDPR compliant and can be queried inside your AI assistant via the remote MCP server at `https://api.hifrank.ai/mcp` (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD supported, DCR not yet available; guide at [hifrank.ai/mcp](https://www.hifrank.ai/mcp)). Works with ChatGPT, Claude, Grok and Muse.
 
 ## Concept testing tools compared (checked Dec 26, 2026)
 
@@ -85,7 +85,7 @@ Yes. Connect `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256, CIMD supported
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",

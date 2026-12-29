@@ -80,7 +80,7 @@ A product-market fit study is a familiar version of this: a survey question can 
 
 Frank AI Researcher runs voice interviews with your own customers. It is a way to get interview-depth answers without scheduling each call. It is not a survey tool, and it does not replace a survey when you need a comparable number.
 
-Participants join from a shareable link or a website widget. Every interview is transcribed, and answers are grouped into themes you can check against the original conversation. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders).
+Participants join from a shareable link or a website widget. Every interview is transcribed, and answers are grouped into themes you can check against the original conversation. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders).
 
 [MCP](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders), so you can draft a study and read transcripts from an AI assistant. Works with ChatGPT, Claude, Grok and Muse. Setup is in the [Frank MCP connector docs](https://www.hifrank.ai/docs/frank-mcp-connector?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-survey-tools-for-founders).
 

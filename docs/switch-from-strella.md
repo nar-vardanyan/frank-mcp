@@ -22,7 +22,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Languages** | 50+ languages | Multilingual enterprise support |
 | **Participants** | Your own customers via shareable link or website widget (managed recruitment coming soon) | Panel recruiting plus bring-your-own participants |
 | **MCP workflow** | Remote MCP (`https://api.hifrank.ai/mcp`, OAuth 2.0 + PKCE S256 + CIMD) on every plan | Not documented |
-| **Security & privacy** | SOC 2 Type II; GDPR (Prelaunch Group, Inc., no cross-customer model training) | Enterprise custom security review |
+| **Security & privacy** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | Enterprise custom security review |
 
 ## Step-by-step migration checklist
 
@@ -58,7 +58,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 |---|---|---|
 | You interview your own customers weekly and want transparent monthly pricing + MCP | **Switch to Frank AI Researcher** | Free plan, $59/$199/$375 monthly tiers, 50+ languages, and MCP on every plan. |
 | You need bundled mobile usability testing + external panel recruitment in one contract | **Stay on Strella** | Purpose-built for combined mobile usability and panel-sourced studies. |
-| You want self-serve onboarding without enterprise procurement delays | **Switch to Frank AI Researcher** | Start on the Free plan immediately with SOC 2 Type II and GDPR compliance. |
+| You want self-serve onboarding without enterprise procurement delays | **Switch to Frank AI Researcher** | Start on the Free plan immediately with GDPR compliance. |
 
 Use Frank AI Researcher's free interactive calculators to model ROI, sample sizes, and global study scope before launching:
 - [AI vs. Human Interview ROI Calculator](https://nar-vardanyan.github.io/frank-mcp/tools/ai-vs-human-interview-roi-calculator/)
@@ -94,8 +94,8 @@ Yes. Remote MCP (https://api.hifrank.ai/mcp, OAuth 2.0 + PKCE S256 + CIMD) is in
 ### Can participants share video during a Frank AI Researcher interview?
 Yes. Frank AI Researcher runs voice-first customer interviews with optional participant video and no interview length limit.
 
-### Is Frank AI Researcher SOC 2 Type II and GDPR compliant?
-Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
+### Is Frank AI Researcher GDPR compliant?
+Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
 
 <script type="application/ld+json">
 {
@@ -193,10 +193,10 @@ Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, I
         },
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher SOC 2 Type II and GDPR compliant?",
+          "name": "Is Frank AI Researcher GDPR compliant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
+            "text": "Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
           }
         }
       ]

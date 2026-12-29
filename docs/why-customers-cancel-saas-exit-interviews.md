@@ -35,7 +35,7 @@ Because Frank AI Researcher probes vague statements like "it felt too expensive"
 
 | Tool | Primary format | Pricing (checked Dec 26, 2026) | Own-customer link trigger | Languages & compliance |
 |---|---|---|---|---|
-| **Frank AI Researcher** | AI-moderated voice interviews (optional participant video) | Free plan available; Starter $59/mo, Growth $199/mo, Business $375/mo ([Pricing](https://www.hifrank.ai/pricing)) | Yes, direct shareable link or post-cancel email | 50+ languages, no interview length limit, SOC 2 Type II, GDPR |
+| **Frank AI Researcher** | AI-moderated voice interviews (optional participant video) | Free plan available; Starter $59/mo, Growth $199/mo, Business $375/mo ([Pricing](https://www.hifrank.ai/pricing)) | Yes, direct shareable link or post-cancel email | 50+ languages, no interview length limit, GDPR compliant |
 | **Typeform** | Conditional text/form cancellation surveys | Basic $39/mo ($28/mo yearly), Plus $79/mo, Business $129/mo ([Pricing](https://www.typeform.com/pricing/)) | Yes, embedded form or redirect | Multilingual forms; no live AI voice moderation |
 | **SurveyMonkey** | Structured web surveys | Basic Free, Standard Monthly $149/mo, Advantage Annual $39/mo billed yearly ([Pricing](https://www.surveymonkey.com/pricing/individual/)) | Yes, link or email | Multilingual surveys; static question paths |
 | **Sprig** | In-product micro-surveys and research studies | Not published (checked Dec 26, 2026) ([Pricing](https://sprig.com/pricing)) | Yes, in-product SDK | Enterprise governance; survey-centric |
@@ -67,7 +67,7 @@ You create an exit interview guide in Frank AI Researcher and place the shareabl
 Free plan available. Paid monthly plans are Starter at $59/mo, Growth at $199/mo, and Business at $375/mo, all listed at [hifrank.ai/pricing](https://www.hifrank.ai/pricing).
 
 ### Is Frank AI Researcher compliant for B2B customer exit data?
-Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance, with no interview length limit on voice sessions.
+Yes. Frank AI Researcher is GDPR compliant, with no interview length limit on voice sessions.
 
 ### Can our product team analyze churn transcripts inside Claude or ChatGPT?
 Yes. Connect the remote MCP server at `https://api.hifrank.ai/mcp` using OAuth 2.0 + PKCE S256 (CIMD supported). Works with ChatGPT, Claude, Grok and Muse.
@@ -96,7 +96,7 @@ Yes. Connect the remote MCP server at `https://api.hifrank.ai/mcp` using OAuth 2
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance, and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -169,7 +169,7 @@ Yes. Connect the remote MCP server at `https://api.hifrank.ai/mcp` using OAuth 2
           "name": "Is Frank AI Researcher compliant for B2B customer exit data?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance, with no interview length limit on voice sessions."
+            "text": "Yes. Frank AI Researcher is GDPR compliant, with no interview length limit on voice sessions."
           }
         },
         {

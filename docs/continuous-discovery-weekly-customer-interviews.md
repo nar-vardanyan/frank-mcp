@@ -40,7 +40,7 @@ In *Continuous Discovery Habits*, product trios (product manager, designer, and 
 
 ## Plans and compliance for continuous programs
 
-Because continuous discovery runs every week all year, predictable pricing matters. Frank AI Researcher offers a Free plan, Starter at $59/mo, Growth at $199/mo, and Business at $375/mo, all with SOC 2 Type II certification and GDPR compliance under Prelaunch Group, Inc. (no cross-customer model training).
+Because continuous discovery runs every week all year, predictable pricing matters. Frank AI Researcher offers a Free plan, Starter at $59/mo, Growth at $199/mo, and Business at $375/mo, all with GDPR compliance under Prelaunch Group, Inc. (no cross-customer model training).
 
 ## Limitations
 
@@ -61,7 +61,7 @@ Yes. Frank AI Researcher captures full voice recordings, optional participant vi
 A Free plan is available, and paid plans are Starter ($59/mo), Growth ($199/mo), and Business ($375/mo) at https://www.hifrank.ai/pricing.
 
 ### Is customer data used to train external AI models?
-No. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training.
+No. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training.
 
 <script type="application/ld+json">
 {
@@ -87,7 +87,7 @@ No. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Prel
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -168,7 +168,7 @@ No. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Prel
           "name": "Is customer data used to train external AI models?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training."
+            "text": "No. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training."
           }
         }
       ]

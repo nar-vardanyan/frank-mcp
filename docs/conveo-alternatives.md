@@ -24,7 +24,7 @@ Frank is row 1. Conveo is included so the table shows the tool people are compar
 
 ## What Conveo is, and why people look elsewhere
 
-Conveo describes itself as a fully AI-powered video interview platform covering study design, recruitment, interviews and analysis, with "AI-led, video-first asynchronous interviews across languages, globally, 24/7" ([Conveo, Product](https://conveo.ai/product), 20 Nov 2026). It recruits through CSV lists, external panels and QR codes, and its product-page FAQ describes integrated recruitment via Respondent.io, typically a $6 recruitment fee per participant plus incentives of usually $1 per interview minute (about $21 for a 15-minute interview). You can also use your own panel or recruiter with a respondent link ([Conveo, Product FAQ](https://conveo.ai/product), fee detail as reviewed 20 Nov 2026). The page lists GDPR, SOC 2 Type II and ISO 27001:2022, plus zero AI model training on client data (same source, as reviewed 20 Nov 2026). Its site offers "Start for free" and "Book a demo" ([conveo.ai](https://conveo.ai/)). On 20 November 2026, https://www.conveo.ai/pricing redirected to the book-a-demo page. A public interview-platform price list is not documented.
+Conveo describes itself as a fully AI-powered video interview platform covering study design, recruitment, interviews and analysis, with "AI-led, video-first asynchronous interviews across languages, globally, 24/7" ([Conveo, Product](https://conveo.ai/product), 20 Nov 2026). It recruits through CSV lists, external panels and QR codes, and its product-page FAQ describes integrated recruitment via Respondent.io, typically a $6 recruitment fee per participant plus incentives of usually $1 per interview minute (about $21 for a 15-minute interview). You can also use your own panel or recruiter with a respondent link ([Conveo, Product FAQ](https://conveo.ai/product), fee detail as reviewed 20 Nov 2026). The page lists GDPR and ISO 27001:2022, plus zero AI model training on client data (same source, as reviewed 20 Nov 2026). Its site offers "Start for free" and "Book a demo" ([conveo.ai](https://conveo.ai/)). On 20 November 2026, https://www.conveo.ai/pricing redirected to the book-a-demo page. A public interview-platform price list is not documented.
 
 Teams usually look for an alternative for one of four reasons:
 
@@ -37,7 +37,7 @@ Teams usually look for an alternative for one of four reasons:
 
 ### 1. Frank: voice interviews with your own customers
 
-Frank is voice-first. You create a study, share an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives) or embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives), and customers talk with the AI interviewer when they have time. Every interview gets a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. It is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives).
+Frank is voice-first. You create a study, share an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives) or embed a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives), and customers talk with the AI interviewer when they have time. Every interview gets a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. It is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=conveo-alternatives).
 
 Works with ChatGPT, Claude, Grok and Muse.
 
@@ -53,7 +53,7 @@ Outset supports text, voice, video and voice-to-voice responses, 40+ languages, 
 
 ### 4. Koji: self-serve, with voice, chat or phone
 
-Koji runs AI interviews by voice, chat or phone in 30+ languages, with self-recruiting or a panel, and documents an MCP connector ([koji.so](https://www.koji.so/), 20 Nov 2026). Its homepage lists GDPR, a HIPAA BAA, and SOC 2 Type II and ISO 27001:2022 controls "verified by Aikido" (same source). Koji's own Conveo comparison gives its voice pricing as €79/month for 79 credits, at 3 credits per voice interview ([Koji blog](https://www.koji.so/blog/conveo-alternatives-2026), 20 Nov 2026).
+Koji runs AI interviews by voice, chat or phone in 30+ languages, with self-recruiting or a panel, and documents an MCP connector ([koji.so](https://www.koji.so/), 20 Nov 2026). Its homepage lists GDPR, a HIPAA BAA, and ISO 27001:2022 controls "verified by Aikido" (same source). Koji's own Conveo comparison gives its voice pricing as €79/month for 79 credits, at 3 credits per voice interview ([Koji blog](https://www.koji.so/blog/conveo-alternatives-2026), 20 Nov 2026).
 
 ### 5. Usercall: published self-serve pricing
 

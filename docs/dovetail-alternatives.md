@@ -40,11 +40,11 @@ Looppanel's site, opened 20 Nov 2026, describes transcription and translation in
 
 ### Great Question
 
-Great Question's pricing page, opened 20 Nov 2026, says you can recruit your own customers with no per-participant fee, and that external recruitment and incentives are charged per participant. Self-serve is $129 per seat per month, or $1,290 per seat per year, up to 5 seats, with a 14-day free trial and no credit card. AI interviews are an Enterprise add-on. MCP is listed on the page; which plan includes it is not spelled out beyond that listing ([Pricing](https://www.greatquestion.com/pricing)).
+Great Question's pricing page, opened 20 Nov 2026, says you can recruit your own customers with no per-participant fee, and that external recruitment and incentives are charged per participant. Self-serve is $129 per seat per month, or $1,290 per seat per year, up to 5 seats, with a 14-day free trial. AI interviews are an Enterprise add-on. MCP is listed on the page; which plan includes it is not spelled out beyond that listing ([Pricing](https://www.greatquestion.com/pricing)).
 
 ## Frank: when the gap is collection
 
-Frank runs voice interviews from a shareable interviewer link or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives). Each interview returns a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives).
+Frank runs voice interviews from a shareable interviewer link or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives). Each interview returns a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives).
 
 Works with ChatGPT, Claude, Grok and Muse. That means you can pull Frank transcripts into your assistant, or keep them in a repository you already use.
 

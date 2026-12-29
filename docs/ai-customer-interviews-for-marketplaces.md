@@ -96,7 +96,7 @@ Yes. Frank AI Researcher supports 50+ languages with no interview length limit, 
 Frank AI Researcher offers a Free plan, Starter at $59/mo, Growth at $199/mo, and Business at $375/mo, with remote MCP included on every plan. Works with ChatGPT, Claude, Grok and Muse.
 
 ### Is marketplace customer data kept private from model training?
-Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
+Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
 
 <script type="application/ld+json">
 {
@@ -197,7 +197,7 @@ Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, I
           "name": "Is marketplace customer data kept private from model training?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
+            "text": "Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
           }
         }
       ]

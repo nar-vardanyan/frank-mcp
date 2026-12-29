@@ -23,7 +23,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Participants** | Your own customers via link or widget (managed recruitment coming soon) | 3 million global testers via participant credits + free bring-your-own audience |
 | **Languages** | 50+ languages | Global multilingual tester access |
 | **MCP support** | Remote MCP (`https://api.hifrank.ai/mcp`, OAuth 2.0 + PKCE S256 + CIMD) on every plan | Not documented |
-| **Security & compliance** | SOC 2 Type II; GDPR (Prelaunch Group, Inc., no cross-customer model training) | Enterprise security review |
+| **Security & compliance** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | Enterprise security review |
 
 ## Core workflow differences
 
@@ -79,8 +79,8 @@ Yes. Unlike static self-guided surveys, Frank AI Researcher listens to each cust
 ### Does Frank AI Researcher include MCP access?
 Yes. Remote MCP (https://api.hifrank.ai/mcp, OAuth 2.0 + PKCE S256 + CIMD) is included on every plan. Works with ChatGPT, Claude, Grok and Muse.
 
-### Is Frank AI Researcher SOC 2 Type II and GDPR compliant?
-Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
+### Is Frank AI Researcher GDPR compliant?
+Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
 
 <script type="application/ld+json">
 {
@@ -178,10 +178,10 @@ Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, I
         },
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher SOC 2 Type II and GDPR compliant?",
+          "name": "Is Frank AI Researcher GDPR compliant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
+            "text": "Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
           }
         }
       ]

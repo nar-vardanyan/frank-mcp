@@ -15,7 +15,7 @@ Comparison checked December 27, 2026.
 | Length limit | There is no limit on interview length. | Up to 4 hours per audio or video transcription; audio and video files can be up to 10GB. |
 | Participant recruitment | Invite your own customers or users today. Managed participant recruitment is coming soon. | Stores and manages research contacts and customer data. Check with Dovetail for current options to recruit new participants. |
 | MCP and AI assistant workflow | MCP included on every plan, including Free. Create studies, run interviews, and explore transcripts. Works with ChatGPT, Claude, Grok and Muse. | Dovetail MCP brings customer context into AI tools such as Claude, Copilot, Codex, Cursor, and Atlassian Rovo. |
-| Security and compliance | SOC 2 Type II certified and GDPR compliant. | SOC 2 Type II, ISO 27001, ISO 42001, and GDPR. |
+| Security and compliance | GDPR compliant. | ISO 27001, ISO 42001, and GDPR. |
 | Pricing (December 2026) | Free plan available. Starter $59/month ($590/year), Growth $199/month ($1,990/year), Business $375/month ($3,750/year). | Dovetail One Bronze: $4,800 per year for the platform and 5 users, plus credits at 15 cents each, billed annually. Silver and Gold: contact sales. A 30-day free trial is offered. |
 
 ## When Dovetail is a better fit
@@ -60,7 +60,7 @@ Managed participant recruitment is coming soon. Today, you invite your own custo
 
 ### Which security certifications do Frank AI Researcher and Dovetail have?
 
-Both are SOC 2 Type II certified and state GDPR compliance. Dovetail also lists ISO 27001 and ISO 42001. Frank AI Researcher is not HIPAA certified and does not offer a Business Associate Agreement.
+Both state GDPR compliance. Dovetail also lists ISO 27001 and ISO 42001. Frank AI Researcher is not HIPAA certified and does not offer a Business Associate Agreement.
 
 ## Related comparisons
 
@@ -195,7 +195,7 @@ Dovetail information checked December 27, 2026:
           "name": "Which security certifications do Frank AI Researcher and Dovetail have?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Both are SOC 2 Type II certified and state GDPR compliance. Dovetail also lists ISO 27001 and ISO 42001. Frank AI Researcher is not HIPAA certified and does not offer a Business Associate Agreement."
+            "text": "Both state GDPR compliance. Dovetail also lists ISO 27001 and ISO 42001. Frank AI Researcher is not HIPAA certified and does not offer a Business Associate Agreement."
           }
         }
       ]

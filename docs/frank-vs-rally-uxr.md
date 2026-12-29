@@ -22,7 +22,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Interview moderation** | AI-moderated voice interviews (optional video, 50+ languages, no length limit) | Coordinates human-led interviews, surveys, and unmoderated tests |
 | **Governance & panel CRM** | Shareable links and website widgets for your own customers (managed recruitment coming soon) | Custom consent, blocklist, cooldown, do-not-contact rules, and CRM participant panel |
 | **MCP support** | Remote MCP (`https://api.hifrank.ai/mcp`, OAuth 2.0 + PKCE S256 + CIMD) on every plan | Read-only Rally MCP on every plan; Rally Agent automates study setup and outreach |
-| **Security & compliance** | SOC 2 Type II; GDPR (Prelaunch Group, Inc., no cross-customer model training) | Enterprise governance, consent enforcement, and custom security |
+| **Security & compliance** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | Enterprise governance, consent enforcement, and custom security |
 
 ## Core workflow differences
 
@@ -78,8 +78,8 @@ Frank AI Researcher publishes transparent monthly pricing: Free plan available, 
 ### How do their MCP capabilities differ?
 Rally includes read-only Rally MCP on every plan for querying panel and study governance data. Frank AI Researcher includes remote MCP (https://api.hifrank.ai/mcp, OAuth 2.0 + PKCE S256 + CIMD) on every plan to create studies and synthesize customer interview transcripts. Works with ChatGPT, Claude, Grok and Muse.
 
-### Is Frank AI Researcher SOC 2 Type II and GDPR compliant?
-Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
+### Is Frank AI Researcher GDPR compliant?
+Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
 
 <script type="application/ld+json">
 {
@@ -177,10 +177,10 @@ Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, I
         },
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher SOC 2 Type II and GDPR compliant?",
+          "name": "Is Frank AI Researcher GDPR compliant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
+            "text": "Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
           }
         }
       ]

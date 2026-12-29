@@ -6,7 +6,7 @@ Frank AI Researcher runs AI customer interviews. This guide covers personal data
 
 ### Is Frank AI Researcher GDPR compliant, and who is responsible for the data?
 
-Yes. Frank AI Researcher is SOC 2 Type II certified and GDPR compliant. Prelaunch Group, Inc. is the data controller, and Davit Simonyan is the Data Protection Officer. For questions about personal data or GDPR rights, contact privacy@hifrank.ai or read the privacy policy at https://www.hifrank.ai/privacy-policy.
+Yes. Frank AI Researcher is GDPR compliant. Prelaunch Group, Inc. is the data controller, and Davit Simonyan is the Data Protection Officer. For questions about personal data or GDPR rights, contact privacy@hifrank.ai or read the privacy policy at https://www.hifrank.ai/privacy-policy.
 
 <a id="pii-redaction"></a>
 
@@ -24,7 +24,7 @@ Frank AI Researcher uses Standard Contractual Clauses (SCCs) and the UK Internat
 
 ### Does Frank use customer interviews to train AI models?
 
-No. Frank AI Researcher does not train models across customers using customer or participant data. Frank is SOC 2 Type II certified and GDPR compliant. If you connect another AI assistant through MCP, review that assistant's own data policies as well. Questions about data use can go to privacy@hifrank.ai.
+No. Frank AI Researcher does not train models across customers using customer or participant data. Frank is GDPR compliant. If you connect another AI assistant through MCP, review that assistant's own data policies as well. Questions about data use can go to privacy@hifrank.ai.
 
 <a id="retention-deletion"></a>
 
@@ -36,7 +36,7 @@ Yes. Participants can request access, correction, or deletion of their personal 
 
 ### Can I use Frank for HIPAA-regulated research or protected health information?
 
-No. Frank AI Researcher is not HIPAA certified and does not offer a Business Associate Agreement (BAA). Do not submit protected health information or use Frank for HIPAA-regulated clinical research. Frank is SOC 2 Type II certified and GDPR compliant, which does not replace HIPAA requirements.
+No. Frank AI Researcher is not HIPAA certified and does not offer a Business Associate Agreement (BAA). Do not submit protected health information or use Frank for HIPAA-regulated clinical research. Frank is GDPR compliant, which does not replace HIPAA requirements.
 
 See all questions in the [Frank AI Researcher FAQ](https://nar-vardanyan.github.io/frank-mcp/faq.html#privacy-and-data-protection).
 

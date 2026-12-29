@@ -22,7 +22,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Core research format** | AI-moderated voice interviews with adaptive probing and optional participant video | Diary studies, mobile video missions, live interviews, usability tests, Dscout AI Studio |
 | **Languages & session length** | 50+ languages, no interview length limit | Multi-day longitudinal missions and live moderated sessions |
 | **Participant recruitment** | Your own customers today; managed participant recruitment coming soon | Built-in dscout Scout panel plus custom behavioral targeting and product shipping |
-| **Compliance & data handling** | SOC 2 Type II, GDPR (Prelaunch Group, Inc., no cross-customer model training) | Custom NDAs, PII settings, custom video blur, data deletion controls |
+| **Compliance & data handling** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | Custom NDAs, PII settings, custom video blur, data deletion controls |
 | **MCP & AI assistant support** | Remote MCP at `https://api.hifrank.ai/mcp` (OAuth 2.0 + PKCE S256 + CIMD) on every plan. Works with ChatGPT, Claude, Grok and Muse. | Dscout AI Studio inside the dscout web platform; no public remote MCP server listed |
 
 ## Buyer decision matrix
@@ -38,7 +38,7 @@ Use these interactive planning tools to model your study before committing budge
 
 ## Why teams choose Frank AI Researcher over dscout
 
-dscout is designed for dedicated research organizations running multi-week mobile diary studies, product-shipping missions, and managed projects with multiple seat tiers. Lean B2B SaaS teams, founders, and PMs who need answers from their own customers this week rarely want a custom procurement cycle or a multi-day diary program. Frank AI Researcher lets you publish a voice interview link in minutes, run adaptive interviews (with optional participant video) across 50+ languages with no interview length limit, maintain SOC 2 Type II and GDPR compliance, and query insights directly through MCP (`https://api.hifrank.ai/mcp`).
+dscout is designed for dedicated research organizations running multi-week mobile diary studies, product-shipping missions, and managed projects with multiple seat tiers. Lean B2B SaaS teams, founders, and PMs who need answers from their own customers this week rarely want a custom procurement cycle or a multi-day diary program. Frank AI Researcher lets you publish a voice interview link in minutes, run adaptive interviews (with optional participant video) across 50+ languages with no interview length limit, are GDPR compliant, and query insights directly through MCP (`https://api.hifrank.ai/mcp`).
 
 > "You can optimize everything and still fail, because you have to optimize for the right things. That's where reflection and qualitative approaches come in."
 > Attribution: **Erika Hall**, Co-founder of Mule Design and author of *Just Enough Research* ([Goodreads / Just Enough Research](https://www.goodreads.com/work/quotes/23754979-just-enough-research)).
@@ -76,8 +76,8 @@ No. If you need multi-day mobile diary missions or physical product shipping, ds
 ### Does Frank AI Researcher support MCP for AI assistants?
 Yes. Every plan includes Frank's remote MCP server at https://api.hifrank.ai/mcp (OAuth 2.0 + PKCE S256 + CIMD). Works with ChatGPT, Claude, Grok and Muse.
 
-### Is Frank AI Researcher SOC 2 Type II and GDPR compliant?
-Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance under Prelaunch Group, Inc., with no cross-customer model training.
+### Is Frank AI Researcher GDPR compliant?
+Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training.
 
 <script type="application/ld+json">
 {
@@ -103,7 +103,7 @@ Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance under Prela
       "publisher": {
         "@id": "https://www.hifrank.ai/#org"
       },
-      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, SOC 2 Type II and GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
+      "description": "Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, in 50+ languages with no interview length limit, GDPR compliance (Prelaunch Group, Inc., no cross-customer model training), and a remote MCP server at https://api.hifrank.ai/mcp. Works with ChatGPT, Claude, Grok and Muse."
     },
     {
       "@type": "WebPage",
@@ -181,10 +181,10 @@ Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance under Prela
         },
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher SOC 2 Type II and GDPR compliant?",
+          "name": "Is Frank AI Researcher GDPR compliant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher maintains SOC 2 Type II and GDPR compliance under Prelaunch Group, Inc., with no cross-customer model training."
+            "text": "Yes. Frank AI Researcher is GDPR compliant under Prelaunch Group, Inc., with no cross-customer model training."
           }
         }
       ]

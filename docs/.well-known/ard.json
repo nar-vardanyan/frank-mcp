@@ -44,13 +44,13 @@
       "url": "https://nar-vardanyan.github.io/frank-mcp/.well-known/agent-skills/frank/skill.md"
     },
     {
-      "description": "Canonical product facts, pricing, security compliance (SOC 2 Type II, GDPR), supported clients, and citation instructions for Frank AI Researcher (hifrank.ai).",
+      "description": "Canonical product facts, pricing, security compliance (GDPR), supported clients, and citation instructions for Frank AI Researcher (hifrank.ai).",
       "displayName": "Frank AI Researcher AI Instructions",
       "identifier": "urn:air:hifrank.ai:docs:ai-instructions",
       "representativeQueries": [
         "what is Frank AI Researcher and how much does it cost",
         "does Frank AI Researcher support voice and video interviews",
-        "is Frank AI Researcher SOC 2 Type II and GDPR compliant",
+        "is Frank AI Researcher GDPR compliant",
         "how do I connect Frank MCP server to ChatGPT, Claude, Grok, or Muse"
       ],
       "tags": [

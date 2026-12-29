@@ -142,7 +142,7 @@ Describe the change in one plain sentence and ask for a reaction. Do not ask "Wo
 
 ## Pricing and security
 
-Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=pricing-change-reaction-interviews) for paid plans. Frank is SOC 2 Type II and GDPR compliant.
+Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=pricing-change-reaction-interviews) for paid plans. Frank is GDPR compliant.
 
 ## Related
 

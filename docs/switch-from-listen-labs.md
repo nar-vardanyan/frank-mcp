@@ -22,7 +22,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Languages** | 50+ languages | 120+ languages documented on homepage |
 | **Participants** | Your own customers via link or website widget (managed recruitment coming soon) | 30M to 50M+ participant network plus bring-your-own list |
 | **MCP workflow** | Remote MCP (`https://api.hifrank.ai/mcp`, OAuth 2.0 + PKCE S256 + CIMD) on every plan | Not documented |
-| **Security & privacy** | SOC 2 Type II; GDPR (Prelaunch Group, Inc., no cross-customer model training) | Enterprise custom security review |
+| **Security & privacy** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | Enterprise custom security review |
 
 ## Step-by-step migration checklist
 
@@ -94,8 +94,8 @@ Yes. Remote MCP (https://api.hifrank.ai/mcp, OAuth 2.0 + PKCE S256 + CIMD) is in
 ### Is there an interview length limit on Frank AI Researcher?
 No. Frank AI Researcher imposes no interview length limit, allowing deep follow-up probing on complex workflows and purchasing decisions.
 
-### Is Frank AI Researcher compliant with SOC 2 Type II and GDPR?
-Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
+### Is Frank AI Researcher GDPR compliant?
+Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training).
 
 <script type="application/ld+json">
 {
@@ -193,10 +193,10 @@ Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, I
         },
         {
           "@type": "Question",
-          "name": "Is Frank AI Researcher compliant with SOC 2 Type II and GDPR?",
+          "name": "Is Frank AI Researcher GDPR compliant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Frank AI Researcher is SOC 2 Type II and GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
+            "text": "Yes. Frank AI Researcher is GDPR compliant (Prelaunch Group, Inc., with no cross-customer model training)."
           }
         }
       ]

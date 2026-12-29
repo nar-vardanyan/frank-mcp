@@ -93,8 +93,7 @@
     "languagesSupported": "50+ languages",
     "participants": "Bring your own customers or participants today via shareable links or website embeds (floating, inline, popup). Managed participant recruitment is coming soon.",
     "securityCompliance": [
-      "SOC 2 Type II",
-      "GDPR"
+      "GDPR compliant"
     ],
     "privacyPolicyUrl": "https://hifrank.ai/privacy-policy",
     "pricingUrl": "https://hifrank.ai/pricing",
@@ -146,7 +145,7 @@
     {
       "id": "compliance",
       "label": "Security and Privacy",
-      "value": "SOC 2 Type II and GDPR",
+      "value": "GDPR compliant",
       "anchor": "https://nar-vardanyan.github.io/frank-mcp/trust/#security-summary"
     },
     {

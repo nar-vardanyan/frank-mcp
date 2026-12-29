@@ -27,7 +27,7 @@ So voice tends to buy depth, and can cost completion. Two practical lessons foll
 |---|---|---|---|---|
 | **Frank** | Conversational AI voice interviews ([hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools)) | Multilingual interviews | Participant recruitment coming soon; invite your own customers by link or widget | Free plan available; see [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools) for details |
 | **Voiceform** | Voice and video interviews and surveys; pick voice or video responses, AI follow-ups ([voiceform.com](https://www.voiceform.com/)) | 50 languages ([voiceform.com](https://www.voiceform.com/)) | Share a link, embed, or use Voiceform's pre-vetted respondents ([voiceform.com](https://www.voiceform.com/)) | Lite plan with a free trial: 200 answers/month, 40 AI follow-ups/month, 2:30 per-question recording limit; price not shown in the page text ([Pricing](https://www.voiceform.com/pricing)) |
-| **Raconte** | Conversational AI voice interviews ([raconte.ai](https://raconte.ai/en)) | English or French ([raconte.ai](https://raconte.ai/en)) | Email and link invitations ([Pricing](https://raconte.ai/en/pricing)) | Free: 60 interview minutes/month, no credit card; then $0.12 per minute of active speech ([Pricing](https://raconte.ai/en/pricing)) |
+| **Raconte** | Conversational AI voice interviews ([raconte.ai](https://raconte.ai/en)) | English or French ([raconte.ai](https://raconte.ai/en)) | Email and link invitations ([Pricing](https://raconte.ai/en/pricing)) | Free monthly interview allowance; then $0.12 per minute of active speech ([Pricing](https://raconte.ai/en/pricing)) |
 | **Koji** | AI interviews by voice, chat or phone ([koji.so](https://www.koji.so/)) | 30+ languages ([koji.so](https://www.koji.so/)) | Self-recruit or panel ([koji.so](https://www.koji.so/)) | €79/month for 79 credits; 3 credits per voice interview ([Koji blog](https://www.koji.so/blog/conveo-alternatives-2026)) |
 | **Usercall** | AI voice interviews ([Pricing](https://www.usercall.co/pricing)) | 50+ languages ([Pricing](https://www.usercall.co/pricing)) | Recruits for you, or bring your own ([Recruit](https://www.usercall.co/recruit-participants)) | First interview free; Lite $89/month or $899/year ([Pricing](https://www.usercall.co/pricing)) |
 
@@ -37,7 +37,7 @@ If a fact was not on the pages reviewed, it is not assumed missing from the prod
 
 ### 1. Frank: conversational voice interviews with your own customers
 
-Frank runs voice interviews: customers open an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools) and talk with the AI interviewer, which asks follow-ups. Every interview gets a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. It is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools). Works with ChatGPT, Claude, Grok and Muse.
+Frank runs voice interviews: customers open an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools) and talk with the AI interviewer, which asks follow-ups. Every interview gets a transcript, and answers are grouped into themes you can check against the original quote. Frank supports multilingual interviews. It is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools). Works with ChatGPT, Claude, Grok and Muse.
 
 **Choose Frank** when you want real conversations with customers you can reach, starting free. **Weaker fit:** you need a recruited audience, or a long survey with many closed questions.
 
@@ -47,7 +47,7 @@ Voiceform lets you write questions, choose voice or video responses, and have AI
 
 ### 3. Raconte: low-cost English and French voice interviews
 
-Raconte runs AI voice interviews in English or French, with transcripts, summaries and per-message sentiment, and hosts data in the EU ([raconte.ai](https://raconte.ai/en)). It is free for 60 minutes a month, then $0.12 per minute of active speech, with silences not billed ([Raconte, Pricing](https://raconte.ai/en/pricing)).
+Raconte runs AI voice interviews in English or French, with transcripts, summaries and per-message sentiment, and hosts data in the EU ([raconte.ai](https://raconte.ai/en)). It has a free monthly allowance, then $0.12 per minute of active speech, with silences not billed ([Raconte, Pricing](https://raconte.ai/en/pricing)).
 
 ### 4. Koji: voice, chat or phone in one tool
 
@@ -63,7 +63,7 @@ Usercall publishes plans from $89/month with the first interview free, supports 
 2. **Who are you asking?** Your own customers: any link-based tool. People you can't reach: a tool with recruiting.
 3. **Which languages?** Check the stated count against your markets.
 4. **What will it cost for your study?** Multiply minutes per interview by the number of interviews, then add any recruiting.
-5. **Is it secure enough?** Look for SOC 2 and GDPR before putting customer voices in it.
+5. **Is it secure enough?** Look for GDPR compliance before putting customer voices in it.
 
 ## When a voice survey is the wrong tool
 

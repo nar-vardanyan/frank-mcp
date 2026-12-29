@@ -45,7 +45,7 @@ Listen Labs is included as the reference row. Cells say "not publicly listed" wh
 
 ### 1. Frank AI Researcher (our product): for interviewing customers you already have
 
-Frank AI Researcher runs voice interviews with your own customers. You share an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=listen-labs-alternatives) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=listen-labs-alternatives), interviews run in parallel, and you read transcripts and themes. Interviews are multilingual. Frank is [available as an app in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168), and its remote MCP server (`https://api.hifrank.ai/mcp`). Works with ChatGPT, Claude, Grok and Muse. Frank is SOC 2 Type II and [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=listen-labs-alternatives).
+Frank AI Researcher runs voice interviews with your own customers. You share an [interviewer link](https://www.hifrank.ai/docs/navigating-your-ai-interviewer-dashboard?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=listen-labs-alternatives) or a [website widget](https://www.hifrank.ai/docs/website-widget-embedding-frank-on-your-site?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=listen-labs-alternatives), interviews run in parallel, and you read transcripts and themes. Interviews are multilingual. Frank is [available as an app in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168), and its remote MCP server (`https://api.hifrank.ai/mcp`). Works with ChatGPT, Claude, Grok and Muse. Frank is [GDPR compliant](https://www.hifrank.ai/features/transparency-security?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=listen-labs-alternatives).
 
 - **Pricing:** Frank AI Researcher has a free plan. See [pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=listen-labs-alternatives) for details.
 - **Best for:** teams that already have customers to invite and want a free start and published prices.
@@ -101,7 +101,7 @@ Frank AI Researcher runs voice interviews with your own customers. You share an 
 - **Languages:** not publicly listed on the pages opened
 - **Participants:** Positions itself as reducing long recruitment cycles; panel details not publicly listed ([source](https://conveo.ai/), accessed Nov 27, 2026)
 - **ChatGPT / MCP:** MCP and API listed under its open platform; supported clients not publicly listed ([source](https://conveo.ai/), accessed Nov 27, 2026)
-- **Also:** Describes itself as built for enterprise teams, with SOC 2, GDPR and single sign-on ([source](https://conveo.ai/), accessed Nov 27, 2026)
+- **Also:** Describes itself as built for enterprise teams, with GDPR and single sign-on ([source](https://conveo.ai/), accessed Nov 27, 2026)
 - **Pricing:** not publicly listed (conveo.ai/pricing redirects to a Book a demo page) ([source](https://conveo.ai/pricing), accessed Nov 27, 2026). Free option: "Start for free" sign-up offered; plan limits not publicly listed ([source](https://conveo.ai/), accessed Nov 27, 2026).
 
 ### 8. Voicepanel: for teams that want a fully managed research project or an enterprise license

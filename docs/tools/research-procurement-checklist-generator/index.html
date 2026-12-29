@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Customer Research Procurement &amp; Security Checklist Generator | Frank AI Researcher</title>
-<meta name="description" content="Generate a tailored SOC 2 Type II, GDPR, OAuth MCP, and vendor procurement checklist for VP Product, Legal, and InfoSec teams evaluating Frank, the AI researcher by Prelaunch.">
+<meta name="description" content="Generate a tailored GDPR, OAuth MCP, and vendor procurement checklist for VP Product, Legal, and InfoSec teams evaluating Frank, the AI researcher by Prelaunch.">
 <link rel="canonical" href="https://nar-vardanyan.github.io/frank-mcp/tools/research-procurement-checklist-generator/">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Frank AI Researcher docs">
 <meta property="og:title" content="AI Customer Research Procurement &amp; Security Checklist Generator">
-<meta property="og:description" content="Generate a tailored SOC 2 Type II, GDPR, OAuth MCP, and vendor procurement checklist for VP Product, Legal, and InfoSec teams evaluating Frank, the AI researcher by Prelaunch.">
+<meta property="og:description" content="Generate a tailored GDPR, OAuth MCP, and vendor procurement checklist for VP Product, Legal, and InfoSec teams evaluating Frank, the AI researcher by Prelaunch.">
 <meta property="og:url" content="https://nar-vardanyan.github.io/frank-mcp/tools/research-procurement-checklist-generator/">
 <script type="application/ld+json">
 {
@@ -33,10 +33,10 @@
         "price": "0",
         "priceCurrency": "USD"
       },
-      "description": "Generate a tailored SOC 2 Type II, GDPR, OAuth MCP, and vendor procurement checklist for VP Product, Legal, and InfoSec teams evaluating Frank, the AI researcher by Prelaunch.",
+      "description": "Generate a tailored GDPR, OAuth MCP, and vendor procurement checklist for VP Product, Legal, and InfoSec teams evaluating Frank, the AI researcher by Prelaunch.",
       "featureList": [
         "Interactive scoping across company size, GDPR regional scope, OAuth MCP client review, optional participant video, and participant sourcing",
-        "Maps directly to Frank AI Researcher verified posture: SOC 2 Type II, GDPR, OAuth 2.0 + PKCE S256, CIMD-only remote MCP at https://api.hifrank.ai/mcp",
+        "Maps directly to Frank AI Researcher verified posture: GDPR compliant, OAuth 2.0 + PKCE S256, CIMD-only remote MCP at https://api.hifrank.ai/mcp",
         "Interactive checkboxes with live readiness progress counter",
         "One-click Copy Markdown Checklist, Copy InfoSec Review Summary, and Copy Frank MCP Pilot Prompt"
       ],
@@ -80,7 +80,7 @@
           "name": "What security and privacy standards does Frank AI Researcher maintain?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Frank AI Researcher maintains SOC 2 Type II and GDPR compliance. You can review the privacy policy at https://hifrank.ai/privacy-policy and security details at https://www.hifrank.ai/features/transparency-security."
+            "text": "Frank AI Researcher is GDPR compliant. You can review the privacy policy at https://hifrank.ai/privacy-policy and security details at https://www.hifrank.ai/features/transparency-security."
           }
         },
         {
@@ -216,7 +216,7 @@
   <header class="hero">
     <span class="eyebrow">Free tool · Plan &amp; Scope</span>
     <h1>AI Customer Research Procurement &amp; Security Checklist Generator</h1>
-    <p class="lede">Generate a tailored SOC 2 Type II, GDPR, OAuth MCP, and vendor procurement checklist for VP Product, Legal, and InfoSec teams evaluating Frank, the AI researcher by Prelaunch.</p>
+    <p class="lede">Generate a tailored GDPR, OAuth MCP, and vendor procurement checklist for VP Product, Legal, and InfoSec teams evaluating Frank, the AI researcher by Prelaunch.</p>
     <p class="frank-facts-block">Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.</p>
   </header>
 
@@ -267,7 +267,7 @@
         </div>
         <div class="metric">
           <div class="metric-label">Compliance baseline</div>
-          <div class="metric-val">SOC 2 + GDPR</div>
+          <div class="metric-val">GDPR</div>
           <div class="metric-sub">Verified Frank posture</div>
         </div>
         <div class="metric">
@@ -307,7 +307,7 @@
 
     <section class="card" aria-labelledby="faq-h">
       <h2 id="faq-h">Frequently asked questions</h2>
-      <details open><summary>What security and privacy standards does Frank AI Researcher maintain?</summary><p>Frank AI Researcher maintains SOC 2 Type II and GDPR compliance. You can review the privacy policy at https://hifrank.ai/privacy-policy and security details at https://www.hifrank.ai/features/transparency-security.</p></details>
+      <details open><summary>What security and privacy standards does Frank AI Researcher maintain?</summary><p>Frank AI Researcher is GDPR compliant. You can review the privacy policy at https://hifrank.ai/privacy-policy and security details at https://www.hifrank.ai/features/transparency-security.</p></details>
       <details><summary>How does authentication work for the Frank remote MCP server?</summary><p>The live Frank remote MCP server at https://api.hifrank.ai/mcp uses Streamable HTTP with OAuth 2.0, PKCE S256, and CIMD (Client ID Metadata Document) authentication. It does not accept static API keys on /mcp, and every write or publish action runs under the signed-in user's OAuth scopes.</p></details>
       <details><summary>Is participant video required in Frank interviews?</summary><p>No. Frank runs voice interviews, with optional participant video. Teams with strict recording policies can keep studies voice-only and configure participant consent text before publishing.</p></details>
       <details><summary>Does this checklist replace formal legal or InfoSec sign-off?</summary><p>No. It organizes the exact technical and compliance items your InfoSec, Legal, and Procurement reviewers usually request so you can assemble a complete review packet before starting a pilot.</p></details>
@@ -346,7 +346,7 @@
     var video = elVideo.value;
     var mcp = elMcp.value;
     var items = [
-      { id: "soc2", owner: "InfoSec", title: "Verify SOC 2 Type II attestation and security overview", detail: "Review Frank's SOC 2 Type II posture and transparency documentation at https://www.hifrank.ai/features/transparency-security." },
+      { id: "security-review", owner: "InfoSec", title: "Verify GDPR compliance and security overview", detail: "Review Frank's GDPR compliance posture and transparency documentation at https://www.hifrank.ai/features/transparency-security." },
       { id: "privacy", owner: "Legal", title: "Review privacy policy and data handling terms", detail: "Check https://hifrank.ai/privacy-policy for transcript storage, retention, and deletion workflows." },
       { id: "byo", owner: "Research Ops", title: "Confirm participant sourcing policy (BYO customers today)", detail: "Today you invite your own customers via link or configured website widget; managed participant recruitment in Frank is coming soon." },
       { id: "consent", owner: "Legal", title: "Approve participant consent notice before publishing", detail: "Set clear recording disclosure in study welcome text or widget consent settings (configure_embed) prior to inviting customers." },
@@ -414,7 +414,7 @@
       "VENDOR SECURITY & PROCUREMENT BRIEF: Frank, the AI researcher by Prelaunch (https://hifrank.ai)",
       "Scope: " + elSize.options[elSize.selectedIndex].text + " | Region: " + elRegion.options[elRegion.selectedIndex].text,
       "Interview format: Voice interviews, with optional participant video; no interview length limit; 50+ languages.",
-      "Compliance posture: SOC 2 Type II and GDPR compliant. Privacy policy: https://hifrank.ai/privacy-policy",
+      "Compliance posture: GDPR compliant. Privacy policy: https://hifrank.ai/privacy-policy",
       "Participant sourcing: Bring your own customers today (managed participant recruitment is coming soon).",
       "Remote MCP server: https://api.hifrank.ai/mcp (Streamable HTTP, OAuth 2.0 + PKCE S256, CIMD-only; works with ChatGPT, Claude, Grok and Muse).",
       "Published pricing: Free ($0/mo), Starter ($59/mo), Growth ($199/mo), Business ($375/mo) at https://hifrank.ai/pricing.",

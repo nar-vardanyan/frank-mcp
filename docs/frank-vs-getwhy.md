@@ -23,7 +23,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 | **Participants** | Your own customers via link or website widget (managed recruitment coming soon) | Global external panel with eight-step screening and fraud checks |
 | **Languages** | 50+ languages | Global multilingual enterprise studies |
 | **MCP support** | Remote MCP (`https://api.hifrank.ai/mcp`, OAuth 2.0 + PKCE S256 + CIMD) on every plan | Not documented |
-| **Security & compliance** | SOC 2 Type II; GDPR (Prelaunch Group, Inc., no cross-customer model training) | Enterprise custom security review |
+| **Security & compliance** | GDPR compliant (Prelaunch Group, Inc., no cross-customer model training) | Enterprise custom security review |
 
 ## Core workflow differences
 
@@ -41,7 +41,7 @@ Frank AI Researcher is designed for product, growth, and research teams that alr
 
 | Your situation | Start here | Why |
 |---|---|---|
-| You interview your own customers and want self-serve monthly pricing ($0 to $375/mo) with MCP | **Frank AI Researcher** | Published monthly tiers, 50+ languages, optional video, SOC 2 Type II, GDPR, and MCP on every plan. |
+| You interview your own customers and want self-serve monthly pricing ($0 to $375/mo) with MCP | **Frank AI Researcher** | Published monthly tiers, 50+ languages, optional video, GDPR compliant, and MCP on every plan. |
 | You want managed enterprise video studies with external panel recruitment and researcher QA | **GetWhy** | Combines eight-step screened external panels with optional full-service research execution. |
 | You need continuous weekly discovery with zero sales-call friction | **Frank AI Researcher** | Start on the Free plan today without custom enterprise contracting. |
 

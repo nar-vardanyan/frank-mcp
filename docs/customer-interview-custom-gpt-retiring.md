@@ -87,7 +87,7 @@ If the app is not available in your workspace, add a custom MCP server in ChatGP
 - Run text chat interviews.
 - Replace your other GPTs. It is one app for customer interviews, not a general GPT replacement.
 
-Frank is SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse, plus other MCP clients that support remote servers with OAuth.
+Frank is GDPR compliant. Works with ChatGPT, Claude, Grok and Muse, plus other MCP clients that support remote servers with OAuth.
 
 ## Get started
 
