@@ -2,6 +2,8 @@
 
 **Short answer:** Point a Stripe webhook for `customer.subscription.deleted` at a small worker that waits about an hour, then emails the customer a personal note from you with a link to a 10 minute voice interview. Frank AI Researcher runs the interview, so nobody has to book a call. The free, open-source [Frank Churn Interviews for Stripe](https://github.com/nar-vardanyan/frank-stripe-churn-interviews) app does all of this and deploys to Cloudflare with one button.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 *Last updated: Nov 28, 2026.*
 
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-to-automatically-interview-customers-who-cancel-in-stripe), which runs voice interviews with your own customers in 50+ languages. We published this app so that churn interviews can start without anyone booking a call.
