@@ -2,6 +2,8 @@
 
 **In short:** A win-loss interview is a conversation with a buyer after a deal is won, lost, or abandoned. The cheapest reliable way to run these on a small B2B team is to interview your own buyers, not a panel of strangers, and to do it while the decision is still fresh. Frank AI Researcher runs those conversations as voice interviews in 50+ languages and returns transcripts and themes. You invite the buyers; Frank does not find them for you (participant recruitment is coming soon).
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-to-run-win-loss-interviews-on-recent-deals)** (short name Frank), a voice-first product for interviews with customers you already have. This page is a method guide for interviewing recent deals, using public product details as of 28 November 2026. It is not a ranked list of win-loss platforms.
 
 ## Why recent deals, not a yearly batch

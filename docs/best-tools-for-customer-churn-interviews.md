@@ -2,6 +2,8 @@
 
 **In short:** The best churn interview tool is one cancelled customers will actually use: a short interview they can start from the cancellation page or email, with follow-up questions and transcripts. Frank runs voice churn interviews with your own customers on a free plan. User Intuition, Koji, TheySaid, Usercall and Raconte are other AI options with public prices.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-tools-for-customer-churn-interviews)**, a voice-first product that runs voice interviews with your own customers. This page compares Frank with other churn interview tools, using each company's live public pages and structured data, opened on 19 November 2026. It is not a paid ranking or a complete catalog. Prices change, so check each site before you buy. Frank's participant recruitment is coming soon.
 
 ## What a churn interview tool must do

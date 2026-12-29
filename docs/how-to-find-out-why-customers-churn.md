@@ -2,6 +2,8 @@
 
 **In short:** To find out why customers churn, talk to people who cancelled recently, ideally within days, and ask them to walk through what happened: the moment they started doubting the product, what they tried, and what they switched to. A cancellation survey tells you the category; a short voice interview tells you the story behind it.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-find-out-why-customers-churn)**, a voice-first product that runs voice interviews with your own customers. The method below works with live calls or any AI interviewer; we note where Frank is one option. Frank's participant recruitment is coming soon.
 
 ## Why cancellation surveys are not enough

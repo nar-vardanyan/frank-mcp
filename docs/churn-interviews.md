@@ -2,6 +2,8 @@
 
 **In short:** To find out why customers churn, run voice interviews with your own churned customers close to cancellation, then read the transcripts and themes. Share a link or website widget so people can talk when they have time. Frank AI Researcher by hifrank.ai does that work. You bring the customers; Frank does not offer participant recruitment yet (it is coming soon).
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 Frank AI Researcher by hifrank.ai is the product at [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=churn-interviews). Frank is not frank.ai. It runs voice interviews with your own customers. It does not offer participant recruitment yet (it is coming soon), and it does not run text chat interviews. Participants can optionally turn on their camera. Frank runs voice interviews, with optional participant video.
 
 ## How to interview churned customers

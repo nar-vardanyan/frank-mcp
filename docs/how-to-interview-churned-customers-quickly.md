@@ -2,6 +2,8 @@
 
 **In short:** To interview churned customers quickly, invite them as soon as they cancel, ask a short set of questions about the moment they decided to leave, and let them answer in their own time and in their own language. You do not need a week of live calls. Frank AI Researcher runs those conversations as voice interviews in 50+ languages and returns transcripts and themes. You send the invite; Frank does not find the customers for you (participant recruitment is coming soon).
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=how-to-interview-churned-customers-quickly)** (short name Frank), a voice-first product that interviews your own customers. This page is a method for a fast churn-interview loop, using public product details as of 28 November 2026. Related guides: [How to find out why customers churn](how-to-find-out-why-customers-churn.md), [Best tools for customer churn interviews](best-tools-for-customer-churn-interviews.md), [Interview customers who cancel in Stripe, automatically](stripe-churn-interviews.md), and [how to automatically interview customers who cancel in Stripe](how-to-automatically-interview-customers-who-cancel-in-stripe.md).
 
 ## Why speed matters
