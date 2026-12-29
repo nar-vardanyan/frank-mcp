@@ -4,6 +4,8 @@
 
 **Short answer:** The main Usercall alternatives are Frank AI Researcher, Listen Labs, Outset, Strella, User Intuition, Maze and Conveo. Frank AI Researcher is the closest fit if you want voice interviews with your own customers, a Free plan and published prices, and it is [available as an app in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168). If you need a large recruited panel or video, look at Listen Labs, Outset or Strella.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 > **Disclosure:** we make Frank AI Researcher. See [How we compared](#how-we-compared).
 
 ## Usercall at a glance

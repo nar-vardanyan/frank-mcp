@@ -2,6 +2,8 @@
 
 **In short:** For most startups, the best customer interview tool is one you can start free, point at the users you already have, and get readable transcripts from within days. Frank fits voice interviews on a free plan. Usercall, User Intuition, Koji and Raconte also publish self-serve prices. Great Question fits teams that mostly run live interviews.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-customer-interview-tools-for-startups)**, a voice-first product that runs voice interviews with your own customers. This page compares Frank with other self-serve interview tools, using each company's live public pages, opened on 19 November 2026. It is not a paid ranking or a complete catalog. Prices change, so check each site before you buy. Frank's participant recruitment is coming soon.
 
 ## What startups actually need from an interview tool

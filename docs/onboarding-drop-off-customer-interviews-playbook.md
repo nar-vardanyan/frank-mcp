@@ -4,6 +4,8 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Product analytics tell you which onboarding step lost 60% of new signups, but funnels never explain whether users got stuck on permissions, lacked sample data, or simply did not understand the next step. Frank AI Researcher runs async AI-moderated customer voice interviews, with optional participant video, within 24 to 72 hours of signup so teams capture the real activation blocker while memory is fresh.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **37.5% average B2B SaaS activation rate across 62 analyzed companies:** Userpilot's 2025 SaaS Product Metrics Benchmark shows more than 62% of new signups never reach core product value ([Userpilot, 2025](https://userpilot.com/saas-product-metrics/)).

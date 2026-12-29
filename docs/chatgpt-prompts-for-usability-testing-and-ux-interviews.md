@@ -2,6 +2,8 @@
 
 **In short:** These ChatGPT prompts help you plan and analyze usability tests and the UX interviews around them: write realistic tasks and a neutral test script, prepare a follow-up interview about how people use the live product, and turn your notes and transcripts into findings. Replace the text in [brackets] with your own details. A usability test means watching someone try a task. Frank AI Researcher does not run usability tests or show designs or prototypes. It runs voice interviews, which you can use before or after a test to hear how people use your live product in their own work. Frank is available as an app in ChatGPT.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-prompts-usability-testing), a voice-first product that runs voice interviews with your own customers. Frank's participant recruitment is coming soon.
 
 ## How to use these prompts

@@ -4,6 +4,8 @@
 
 Most teams assume software licenses are the main cost of running 10 customer interviews. In practice, external recruiting fees, participant incentives, and calendar scheduling consume far more budget than the interview platform itself.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **$80 to $100/hr average participant incentives:** User Interviews' 2024 UX Research Incentives Report (analyzing roughly 20,000 projects) found average incentives for moderated 1:1 remote interviews were $80/hr for B2C and $100/hr for B2B, with $112/hr as the most common B2B rate ([User Interviews, 2024](https://www.userinterviews.com/blog/research-incentives-report)).

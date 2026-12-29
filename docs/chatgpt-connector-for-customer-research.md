@@ -2,6 +2,8 @@
 
 **Short answer:** A ChatGPT connector for customer research lets ChatGPT create studies and read results in a research product. Before you connect one, check six things: whether studies stay drafts until you approve them, which scopes it asks for, who the participants are, how the interviews are run, how you disconnect, and what it costs. Frank AI Researcher is one example, and this page uses it to show what each answer looks like.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 *Last updated: Nov 28, 2026.*
 
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=chatgpt-connector-for-customer-research), so treat the Frank answers below as ours. The checklist works for any connector, and each item says what to look for.

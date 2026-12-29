@@ -2,6 +2,8 @@
 
 **Short answer.** Copy one of the five prompts below into your assistant after you connect Frank AI Researcher at `https://api.hifrank.ai/mcp`. The assistant checks the connection, creates a draft voice interview study, and shows you the study plan and questions. It publishes the study only after you explicitly confirm, then gives you the shareable interviewer link.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 *Tool names below were checked against the live Frank MCP server card on December 26, 2026.*
 
 We make [Frank, the AI researcher by Prelaunch](https://www.hifrank.ai/). Frank AI Researcher runs voice interviews, with optional participant video, with your own customers. Works with ChatGPT, Claude, Grok and Muse.

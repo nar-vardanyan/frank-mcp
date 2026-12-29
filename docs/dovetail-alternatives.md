@@ -2,6 +2,8 @@
 
 **In short:** The right Dovetail alternative depends on why you are leaving. For a cheaper research repository, look at Condens, Marvin or Looppanel. For a broader research suite, Great Question. If your real gap is collecting fresh interviews rather than organizing them, Frank runs voice interviews with your own customers, starting on a free plan.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=dovetail-alternatives)**, a voice-first product that runs voice interviews with your own customers. Frank is not a Dovetail replacement for analysis, and we say so below. This page uses each company's public pages and structured data, opened on 20 November 2026 for the prices restated below. It is not a paid ranking or a complete catalog. Prices change, so check each site before you buy. Frank's participant recruitment is coming soon.
 
 ## Why are you looking?

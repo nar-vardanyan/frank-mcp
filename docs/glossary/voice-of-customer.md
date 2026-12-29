@@ -2,6 +2,8 @@
 
 Voice of customer (VoC) is the practice of collecting and organizing what customers say about their needs, the words they use, and their experience, then using that evidence in product and messaging decisions. Interviews, support tickets, reviews, and surveys can all feed a VoC program. Interviews help you hear the reasons behind those words.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 Updated November 27, 2026.
 
 ## How it's used

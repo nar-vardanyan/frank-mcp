@@ -4,6 +4,8 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 The Sean Ellis 40% 'very disappointed' survey gives you a useful PMF pulse score, but a single multiple-choice percentage cannot tell you which segment loves your product or what is holding back the 'somewhat disappointed' cohort. Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, so founders uncover the exact value drivers needed to cross 40%.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **40% 'very disappointed' is the widely used PMF benchmark:** Superhuman's Rahul Vohra popularized applying Sean Ellis's 40% threshold, moving Superhuman from 22% to 32% purely by focusing on its core persona before climbing past 40% ([Signalcast / a16z summary](https://www.signalcast.app/episode/a16z-podcast/how-superhuman-took-over-silicon-valley-email)).

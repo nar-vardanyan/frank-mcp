@@ -2,6 +2,8 @@
 
 Choose a workflow to use Frank AI Researcher with Slack, Linear, Notion, or PostHog.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 [Markdown version](./index.md)
 
 <!-- frank-copy:start -->

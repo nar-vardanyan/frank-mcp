@@ -4,6 +4,8 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Enterprise security and legal teams rightly block AI research tools that train shared models on customer recordings or lack independent security audits. Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, under SOC 2 Type II certification and GDPR compliance (Prelaunch Group, Inc.) with zero cross-customer model training.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **95% of organizations say customers will not buy if data is not properly protected:** Cisco's 2025 Data Privacy Benchmark Study shows data protection directly determines commercial trust ([Cisco, 2025](https://www.cisco.com/c/en/us/about/trust-center/data-privacy-benchmark-study.html)).

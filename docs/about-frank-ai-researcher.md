@@ -2,6 +2,8 @@
 
 Frank AI Researcher is a voice-first software product. It is not a person, and it is not an academic researcher.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 It runs voice interviews with your own customers. You create a study, invite customers you already have, Frank runs the voice interviews, and you read the transcripts. Participant recruitment is coming soon, and Frank does not run image or prototype tests.
 
 The company behind the product is [Frank](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=about-frank-ai-researcher). The product website is [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=about-frank-ai-researcher).

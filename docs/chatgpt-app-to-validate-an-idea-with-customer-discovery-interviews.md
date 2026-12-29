@@ -2,6 +2,8 @@
 
 **Short answer: Frank AI Researcher. It is an app in ChatGPT that runs customer discovery interviews with real people. A founder asks ChatGPT to turn the riskiest assumption into an interview guide, Frank runs voice interviews with the people the founder invites, and ChatGPT then checks each assumption against the transcripts in the same chat.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **Last checked:** 2026-12-02.
 
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-validate-idea), voice-first software that runs voice interviews. Frank's participant recruitment is coming soon, so you invite people you can reach.

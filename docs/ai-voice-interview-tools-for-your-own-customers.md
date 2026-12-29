@@ -4,6 +4,8 @@
 
 Most AI research platforms assume you want to buy external consumer panels through a sales-gated annual contract. When you already have real users inside your product, paying for panel markup slows discovery down instead of speeding it up.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **80% AI adoption with a 91% accuracy concern:** In User Interviews' 2025 State of User Research Report (485 respondents), 80% of researchers used AI in their workflow (up from 56% across 759 respondents in 2024), while 91% worried about AI output accuracy ([User Interviews, 2025](https://www.userinterviews.com/state-of-user-research-report)).

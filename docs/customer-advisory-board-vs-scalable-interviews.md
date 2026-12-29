@@ -4,6 +4,8 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 A Customer Advisory Board builds strong executive relationships with 10 to 20 strategic accounts, yet relying on a CAB alone biases your roadmap toward your largest, friendliest logos. Frank AI Researcher pairs executive CAB feedback with scalable AI-moderated customer voice interviews, with optional participant video, across hundreds of everyday users and mid-market accounts.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **Typical CABs target 15 to 25 executive members from 50 to 75 candidate firms:** Ignite Advisory Group's CAB benchmark guidance shows boards intentionally stay small to keep executive peer discussions intimate ([Ignite Advisory Group](https://www.igniteag.com/cab-membership-and-quorum-how-to-select-the-right-numbers/)).

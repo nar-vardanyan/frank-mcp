@@ -4,6 +4,8 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Synthetic user platforms promise instant research without talking to humans, but empirical testing shows AI-generated respondents suffer from mode collapse and miss the unexpected edge cases that decide B2B product strategy. Frank AI Researcher instead uses AI to moderate real human customer voice interviews, with optional participant video, combining fast turnaround with genuine customer evidence.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **Synthetic respondents show mode collapse and narrower variation than real humans:** Nielsen Norman Group's October 2026 study comparing 604 human respondents against 120 synthetic respondents found synthetic answers converged on fewer distinct perspectives and lost minority subgroup variation ([Nielsen Norman Group, 2026](https://www.nngroup.com/articles/synthetic-users-vs-human-respondents/)).

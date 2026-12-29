@@ -4,6 +4,8 @@ By Narek Vardanyan | Updated Dec 26, 2026
 
 Cancellation dropdown menus tell SaaS teams what customers click to close a modal, not the real workflow breakdown that ended the subscription. Frank AI Researcher runs AI-moderated customer exit voice interviews, with optional participant video, right after cancellation so teams hear the full switching story without booking calendar calls.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **5.6% monthly SaaS customer churn and 57.8% annual retention:** ChartMogul's SaaS Retention Benchmarks (Nov 2026 data, updated Dec 2, 2026) report 5.6% median monthly customer churn, 5.8% monthly MRR churn, and 57.8% annual retention across tracked SaaS companies ([ChartMogul, 2026](https://chartmogul.com/benchmarks/)).

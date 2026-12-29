@@ -2,6 +2,8 @@
 
 **Short answer:** Publish a 10 minute churn study in Frank, click Deploy to Cloudflare on the [Frank Churn Interviews for Stripe](https://github.com/nar-vardanyan/frank-stripe-churn-interviews) repo, paste your keys, add a Stripe webhook endpoint for `customer.subscription.deleted` and `customer.subscription.updated`, then put the signing secret on the worker. Cancel a test subscription to check it. It takes about ten minutes if your Frank, Stripe, Cloudflare and email accounts already exist.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 *Last updated: Nov 28, 2026.*
 
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=set-up-churn-interviews-on-stripe-webhooks), which runs voice interviews with your own customers in 50+ languages. The app on this page is free and MIT licensed.

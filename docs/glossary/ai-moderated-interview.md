@@ -2,6 +2,8 @@
 
 **Definition.** An AI interview is a one-to-one research interview led by software instead of a person. The researcher sets the goal and approves the questions. The AI moderator asks them, follows up when an answer is short or vague, and records a full transcript. Participants join from a link whenever it suits them, usually by voice.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 Updated December 7, 2026.
 
 ## How it works

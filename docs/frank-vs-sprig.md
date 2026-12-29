@@ -4,6 +4,8 @@ By Narek Vardanyan | Updated Dec 26, 2026
 
 Sprig is built for enterprise in-product micro-surveys across high-traffic apps, whereas Frank AI Researcher is built for self-serve AI-moderated customer voice interviews that dig into root-cause stories. When you need depth without signing an opaque enterprise survey contract, Frank AI Researcher lets you start free and hear customers in their own words.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **Sprig pricing is enterprise-only and unpriced publicly:** Sprig's pricing page lists an Enterprise survey platform priced by response volume and modules, with pricing Not published (checked Dec 26, 2026) ([Sprig Pricing](https://sprig.com/pricing)).

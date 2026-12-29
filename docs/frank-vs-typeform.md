@@ -4,6 +4,8 @@ By Narek Vardanyan | Updated Dec 26, 2026
 
 Typeform makes filling out a form feel nicer, but a pretty form still stops short of a real customer conversation. Frank AI Researcher runs live AI-moderated customer voice interviews, with optional participant video, that adapt to every answer in real time instead of forcing busy users to type paragraphs into text boxes.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **Typeform monthly plans run $39 to $129/mo for forms (and $169/mo for Talent video/Clarify with AI):** Checked Dec 26, 2026, Typeform's core monthly plans are Basic $39/mo ($28/mo yearly, 100 responses/mo), Plus $79/mo ($56/mo yearly, 1,000 responses/mo), and Business $129/mo ($91/mo yearly), with Talent at $169/mo ($119/mo yearly) ([Typeform Pricing](https://www.typeform.com/pricing/)).

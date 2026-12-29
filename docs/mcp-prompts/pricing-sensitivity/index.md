@@ -9,6 +9,8 @@
 
 Draft pricing interviews with Frank MCP to explore current spending, perceived value, and reactions to a proposed price before changing your plans.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 Replace the [bracketed] variables before sending.
 
 ```text

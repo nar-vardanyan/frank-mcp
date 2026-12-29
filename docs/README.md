@@ -2,6 +2,8 @@
 
 Frank AI Researcher is a voice-first software product that runs voice interviews with your own customers. It is not a person, and it is not an academic researcher. See [About Frank AI Researcher](about-frank-ai-researcher.md).
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 It is built by Prelaunch Group, Inc. The product website is [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home). prelaunch.com is the parent company, not Frank's site, and www.frank.ai is not a Frank property.
 
 Guides and comparison pages for [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home). To connect Frank to your AI assistant, see [hifrank.ai/mcp](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=home). A machine-readable summary is in [llms.txt](llms.txt), and the full reference bundle is in [llms-full.txt](llms-full.txt).

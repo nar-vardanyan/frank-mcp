@@ -2,6 +2,8 @@
 
 **Short answer: Yes. Frank AI Researcher is an app in ChatGPT that runs user research interviews. ChatGPT on its own can plan a study, write questions and analyze transcripts you paste in, but it does not talk to your users. With the Frank AI Researcher app connected, ChatGPT drafts the interview guide in Frank, Frank runs voice interviews with users you invite, and the transcripts and themes come back to the same chat.** [Open Frank in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **Last checked:** 2026-12-02.
 
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=chatgpt-app-user-research-interviews), voice-first software that runs voice interviews with your own users. Frank's participant recruitment is coming soon.

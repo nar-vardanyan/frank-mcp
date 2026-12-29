@@ -4,6 +4,8 @@ By Narek Vardanyan | Updated Dec 26, 2026
 
 Product analytics show you the exact click where users abandon a new feature, but event funnels never explain what the user expected to happen next. Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, with non-adopters right inside your product so PMs uncover missing context, trust gaps, and workflow friction fast.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **80% of software features are rarely or never used:** Pendo's Feature Adoption Report across 615 software subscriptions found that 80% of features in the average product go rarely or never used, representing up to $29.5 billion in wasted engineering investment across publicly traded cloud software companies ([Pendo](https://www.pendo.io/resources/the-2019-feature-adoption-report/)).

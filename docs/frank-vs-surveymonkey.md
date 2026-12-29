@@ -4,6 +4,8 @@ By Narek Vardanyan | Updated Dec 26, 2026
 
 SurveyMonkey is built to count structured multiple-choice responses, while Frank AI Researcher is built to uncover the unscripted "why" through AI-moderated customer voice interviews. If your team keeps reading one-line open-text survey cells that leave more questions than answers, switching discovery studies to voice interviews changes the quality of every product decision.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **SurveyMonkey Standard Monthly costs $149/month for 1 user:** Checked Dec 26, 2026, SurveyMonkey offers Basic (Free, 10 questions/survey), Standard Monthly at $149/mo (1 user, 1,000 responses/mo), Advantage Annual at $39/mo ($468 billed yearly), and Premier Annual at $139/mo ($1,668 billed yearly) ([SurveyMonkey Pricing](https://www.surveymonkey.com/pricing/individual/)).

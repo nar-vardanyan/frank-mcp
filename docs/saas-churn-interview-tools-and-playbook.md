@@ -4,6 +4,8 @@
 
 Multiple-choice cancel dropdowns tell SaaS founders what bucket a customer clicked, not why the product failed them. Churned users rarely book a 30-minute Zoom call, but they will answer a low-friction voice interview link right after cancelling.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **5.6% median monthly customer churn:** According to ChartMogul's SaaS Churn and Retention Benchmarks (November 2026 data, updated December 2, 2026), the median SaaS company loses 5.6% of its customers and 5.8% of its MRR per month, retaining 57.8% of customers over a year ([ChartMogul, Dec 2026](https://chartmogul.com/benchmarks/)).

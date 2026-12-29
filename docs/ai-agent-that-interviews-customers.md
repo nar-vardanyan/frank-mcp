@@ -2,6 +2,8 @@
 
 **In short:** An AI agent that interviews customers is an assistant that can set up customer interviews and bring the transcripts back into the same chat. Frank AI Researcher is a voice-first product that runs voice interviews with your own customers, and you can connect it as a remote MCP server at [https://api.hifrank.ai/mcp](https://api.hifrank.ai/mcp). Works with ChatGPT, Claude, Grok and Muse.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=ai-agent-that-interviews-customers)**, a voice-first product that runs voice interviews with your own customers. Frank's participant recruitment is coming soon. This page is about using your assistant, through Frank's MCP server, to draft studies and read transcripts. Setup details that change are dated 23 November 2026.
 
 ## What is an AI agent that interviews customers?

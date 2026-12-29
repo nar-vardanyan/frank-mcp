@@ -2,6 +2,8 @@
 
 **Short answer:** Use a focus group when you want people to react to each other, such as brainstorming or hearing how a group talks about a topic. For most startup questions (why people buy, why they leave, what confuses them), one-on-one interviews answer better, because no one's opinion is shaped by the loudest person in the room. Async voice interviews let you run 20 of those in a week without booking a single call. Frank AI Researcher runs them as voice interviews with customers you invite.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## When a focus group is the right call
 
 Nielsen Norman Group defines a focus group as a facilitated session of about 1 to 2 hours with 6 to 9 people. It works when participants with similar goals can build on each other's answers and recall more detail together.

@@ -4,6 +4,8 @@
 
 Product managers skip weekly customer discovery not because they dislike talking to users, but because scheduling, moderating, and synthesizing calls consumes an entire sprint. Asynchronous AI voice interviews remove the calendar bottleneck while keeping real customer quotes intact.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **Interviews lead all research methods at 92%:** User research method tracking (2026 State of User Research data) shows interviews remain the most widely used method at 92%, ahead of usability testing (73%) and surveys (72%) ([User Interviews / Koji, 2026](https://www.koji.so/visuals/most-used-user-research-methods-2026)).

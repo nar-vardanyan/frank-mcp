@@ -2,6 +2,8 @@
 
 **Short answer:** Read the raw request body, verify the `Stripe-Signature` header with an HMAC-SHA256 of `timestamp.body` using your signing secret (WebCrypto works in Workers), reject old timestamps, then act on `customer.subscription.deleted`. If customers cancel at period end, also watch `customer.subscription.updated` for `cancel_at_period_end` changing to true, and dedupe so one cancellation triggers one action. The open-source [Frank Churn Interviews for Stripe](https://github.com/nar-vardanyan/frank-stripe-churn-interviews) worker does exactly this, MIT licensed.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 *Last updated: Nov 28, 2026.*
 
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=stripe-customer-subscription-deleted-webhook-cloudflare-worker). The worker on this page uses these events to invite canceled customers to a short voice interview, but the webhook handling applies to any follow-up you want to run when a subscription ends.

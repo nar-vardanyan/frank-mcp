@@ -4,6 +4,8 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Teams switch from Maze to Frank AI Researcher when they need AI-moderated customer voice interviews and MCP workflows without paying Enterprise custom pricing for Maze's AI-moderator add-on. This playbook outlines exporting Maze studies, launching self-serve voice interviews starting on a Free plan, and deciding which Figma prototype tests should remain in Maze.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **Frank AI Researcher starts free with $59/$199/$375 monthly plans and MCP on every plan:** Free plan available, Starter $59/mo, Growth $199/mo, Business $375/mo, plus remote MCP (`https://api.hifrank.ai/mcp`, OAuth 2.0 + PKCE S256 + CIMD) ([Frank Pricing](https://www.hifrank.ai/pricing)). Works with ChatGPT, Claude, Grok and Muse.

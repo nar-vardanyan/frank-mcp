@@ -2,6 +2,8 @@
 
 In qualitative research, saturation is the point at which new interviews repeat themes you already have, rather than adding new ones. It is a judgment about whether more conversations are still changing what you understand, not a fixed interview count for every study. How soon it arrives depends on how focused the question is and how similar the people are.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 Updated November 27, 2026.
 
 ## How it's used

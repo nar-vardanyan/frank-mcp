@@ -2,6 +2,8 @@
 
 **In short:** You interview customers at scale by letting an AI interviewer run consistent voice conversations in parallel, so you are not scheduling and moderating each call yourself. You still set the questions, invite people you can already reach, and read the transcripts and themes; a larger volume is not a substitute for a clear decision or for checking the quotes.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-interview-customers-at-scale)**, a voice-first product that runs voice interviews with your own customers. The method below works with any AI interviewer that can share a link; we note where Frank is one option. Frank's participant recruitment is coming soon.
 
 ## What "at scale" should mean

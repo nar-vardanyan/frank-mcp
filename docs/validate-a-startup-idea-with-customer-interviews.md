@@ -2,6 +2,8 @@
 
 **In short:** Validate a startup idea by interviewing people about a job they already do, not by asking whether they like your idea. Ask about the last time they hit the problem, what they tried, what they use now, and what they already pay in money or time. You find those people yourself and invite them. Frank's participant recruitment is coming soon, and an interview is not a substitute for people actually using something.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=validate-a-startup-idea-with-customer-interviews)**, a voice-first product that runs voice interviews with your own customers. If you do not have customers yet, you can still use this guide on live calls or in any interview tool, with people you can already reach. The method does not require our tool.
 
 ## What these interviews can and cannot prove

@@ -2,6 +2,8 @@
 
 **In short:** AI qualitative research platforms split into two groups: tools that collect qualitative data by running AI interviews (Frank, Listen Labs, Outset, Conveo) and tools that analyze data you already have (Dovetail, Marvin, Condens). Most teams need one of each. Frank fits voice interviews with your own customers, starting on a free plan.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-qualitative-research-platforms)**, a voice-first product that runs voice interviews with your own customers. This page compares AI qualitative research platforms, using each company's live public pages and structured data, opened on 19 November 2026. It is not a paid ranking or a complete catalog. Prices change, so check each site before you buy. Frank's participant recruitment is coming soon.
 
 ## Collect, analyze, or both?

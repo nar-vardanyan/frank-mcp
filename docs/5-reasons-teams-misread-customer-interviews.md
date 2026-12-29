@@ -2,6 +2,8 @@
 
 Teams misread customer interviews when they hear from a narrow group, ask questions that suggest an answer, overcount repeated comments, treat praise as purchase intent, or lose context during analysis. Match the symptom in your findings to the table below to identify which problem to check.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Match the symptom to a likely cause
 
 Frank AI Researcher runs AI customer interviews and produces transcripts, themes, and quotes. Whatever tool you use to collect or summarize interviews, start with what looks wrong in the result. This post is a lookup table for choosing a check; the related guides below cover broader interview and sharing problems.

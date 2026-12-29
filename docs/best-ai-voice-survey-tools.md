@@ -2,6 +2,8 @@
 
 **In short:** AI voice survey tools come in two kinds: surveys that record a spoken answer to each written question, and AI interviewers that hold a live voice conversation and ask follow-ups. Pick a survey-style tool such as Voiceform, which adds AI follow-ups to spoken answers, for survey-scale studies, and a conversational tool such as Frank, Raconte, Koji or Usercall when you need the "why".
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-voice-survey-tools)**, a voice-first product that runs voice interviews with your own customers. This page compares AI voice survey and interview tools, using each company's live public pages, opened on 19 November 2026. It is not a paid ranking or a complete catalog. Check each site before you buy. Frank's participant recruitment is coming soon.
 
 ## Why voice instead of a typed survey

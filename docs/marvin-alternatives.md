@@ -2,6 +2,8 @@
 
 **Short answer**
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 Frank AI Researcher collects new voice interviews; Marvin is a research repository. Share a Frank interviewer link or website widget; Frank runs voice interviews with your own customers and returns transcripts and themes. It works with MCP. Frank AI Researcher has a free plan. Marvin has a free plan; AI interviews are an add-on for paid plans, with paid prices behind a demo.
 
 **Last checked:** 2026-11-20.

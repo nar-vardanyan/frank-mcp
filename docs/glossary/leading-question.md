@@ -2,6 +2,8 @@
 
 A leading question is a question that nudges the person toward a particular answer, often by smuggling in a preference, a cause, or a compliment. It makes agreement easy and makes disconfirming evidence harder to hear. Open questions about a recent event are usually a clearer starting point.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 Updated November 27, 2026.
 
 ## How it's used

@@ -4,6 +4,8 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Collecting 50 customer interviews creates zero product value if the transcripts sit uncoded in a shared drive while engineering builds on gut feel. Frank AI Researcher combines AI-moderated customer voice interviews, with optional participant video, and a remote MCP server so product teams move from raw transcripts to auditable roadmap evidence in hours.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **204 completed customer interviews synthesized into 11 shipped roadmap fixes:** In the 10Web case study (2026), Frank AI Researcher processed 204 completed customer voice interviews (from 461 started across 96 countries, 80% 4- or 5-star ratings) into 11 concrete product fixes ([Frank AI Researcher, 2026](https://www.hifrank.ai/case-study/10web-ai-customer-interviews)).

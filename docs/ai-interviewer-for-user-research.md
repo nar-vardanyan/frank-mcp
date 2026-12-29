@@ -2,6 +2,8 @@
 
 **Short answer:** An AI interviewer is a good fit for structured interviews where you already know what to ask: product feedback, churn, feature adoption, onboarding and interviews in languages your team does not speak. It is a poor fit for open discovery in a problem space you do not understand yet, where a skilled human still does better. That is close to what Nielsen Norman Group found in its January 2026 study, and we agree with most of it. Frank AI Researcher is an AI interviewer, so read this with that in mind.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## What NN/g found
 
 NN/g's Maria Rosala ran a study with 10 experienced research leaders and ResearchOps professionals across 8 countries, using two commercial AI interviewers with the same guide. NN/g notes the study was not sponsored. Key findings:

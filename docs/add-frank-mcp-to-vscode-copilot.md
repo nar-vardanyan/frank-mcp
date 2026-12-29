@@ -4,6 +4,8 @@
 
 [Frank, the AI researcher by Prelaunch](https://www.hifrank.ai/) (`hifrank.ai`), runs voice interviews, with optional participant video, with your own customers in 50+ languages with no interview length limit. Works with ChatGPT, Claude, Grok and Muse, and connects to VS Code via standard remote Streamable HTTP MCP configuration.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 <!-- frank-copy:start -->
 ## Copy for Claude Code / Cursor / ChatGPT
 

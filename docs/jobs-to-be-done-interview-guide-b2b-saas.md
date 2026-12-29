@@ -4,6 +4,8 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Jobs-to-be-Done interviews uncover the exact struggling moment that pushed a B2B buyer to abandon a legacy workflow and hire your product. Frank AI Researcher scales JTBD timeline interviews via AI-moderated customer voice interviews, with optional participant video, so teams can capture 30+ switching stories in days instead of quarters.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **72% of new products fail when teams guess customer jobs instead of validating demand:** Simon-Kucher & Partners' multi-year research shows 72% of launched innovations miss financial targets ([The Marketing Journal](https://www.marketingjournal.org/monetizinginnovation/)).

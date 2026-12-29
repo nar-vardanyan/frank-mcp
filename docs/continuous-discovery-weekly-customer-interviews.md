@@ -4,6 +4,8 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Most product teams launch continuous discovery with enthusiasm and abandon it within six weeks because recruiting and scheduling one customer every week becomes a full-time chore. Frank AI Researcher automates the scheduling and moderation bottleneck with AI-moderated customer voice interviews, with optional participant video, so product trios review fresh customer stories every Monday.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **Weekly customer touchpoints outperform episodic quarterly research:** Teresa Torres emphasizes talking to customers every week to avoid confirmation bias and keep opportunity solution trees grounded in fresh evidence ([Productboard interview](https://www.productboard.com/blog/creating-value-with-continuous-discovery-a-discussion-with-teresa-torres-part-1/)).

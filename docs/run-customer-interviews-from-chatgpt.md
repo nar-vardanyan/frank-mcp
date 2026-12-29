@@ -2,6 +2,8 @@
 
 **Short answer:** You can run customer interviews from ChatGPT by adding the Frank AI Researcher app. In a chat you describe what you want to learn, ChatGPT drafts a study in Frank, you review and approve it, and Frank runs voice interviews with the customers you invite. When people have finished, you ask ChatGPT for the transcripts and themes. ChatGPT does not talk to your customers itself, and nothing is published until you approve it.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 *Last updated: Nov 28, 2026.*
 
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=run-customer-interviews-from-chatgpt) (short name Frank), a voice-first product that runs voice interviews with your own customers in 50+ languages. Frank's participant recruitment is coming soon, so this page is for teams who already have people to invite.

@@ -4,6 +4,8 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 BallparkHQ is an enterprise user research platform combining surveys, self-guided usability tasks, live interviews, and a 3 million tester panel behind quote-based plans, while Frank AI Researcher focuses on self-serve AI-moderated customer voice interviews starting free. Teams compare them on pricing transparency, voice probing depth, and prototype testing scope.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **Frank AI Researcher starts free with $59/$199/$375 monthly tiers and MCP on every plan:** Free plan available, Starter $59/mo, Growth $199/mo, and Business $375/mo, plus remote MCP (`https://api.hifrank.ai/mcp`, OAuth 2.0 + PKCE S256 + CIMD) ([Frank Pricing](https://www.hifrank.ai/pricing)). Works with ChatGPT, Claude, Grok and Muse.

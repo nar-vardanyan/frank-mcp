@@ -2,6 +2,8 @@
 
 **Short answer:** In Grok Bot, open Connect apps, choose Add a custom connector, set the type to Remote HTTPS and enter `https://api.hifrank.ai/mcp`. Then sign in to Frank in your browser and approve access. In a chat, type `@` to attach Frank, and ask it to list your studies.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 *Last updated: Dec 10, 2026.*
 
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=add-grok-bot&utm_content=add-frank-to-grok-bot), a voice-first product that runs voice interviews with your own customers. This is the setup page. For what to do after it works, see [How to run customer interviews from Claude](run-customer-interviews-from-claude.html).

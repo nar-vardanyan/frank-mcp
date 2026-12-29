@@ -2,6 +2,8 @@
 
 **In short:** A product-market fit survey can tell you whether people would miss your product. It usually cannot tell you why. Ask recent users the Sean Ellis question, then interview them about the benefit, the alternative, and what is missing. Use the score to see if you are close; use the interviews to decide what to protect or fix. You invite your own users. Frank's participant recruitment is coming soon.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=measure-product-market-fit-with-customer-interviews)**, a voice-first product that runs voice interviews with your own customers and connects to AI agents through MCP. You can also run this as a form plus a few live calls. The method does not require our tool.
 
 ## What the score can and cannot tell you

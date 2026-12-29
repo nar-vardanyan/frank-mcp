@@ -2,6 +2,8 @@
 
 **Frank is an AI user researcher that runs short voice interviews. If you built your app with Replit, Lovable, Bolt, v0 or Base44, the next step is hearing from the people who use it. Add Frank's website widget and your users can talk to Frank right inside your app.** Frank AI Researcher has a free plan.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 Builder docs checked 27 November 2026. Each guide cites the builder's own docs.
 
 ## Two ways to add Frank

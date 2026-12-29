@@ -4,6 +4,8 @@ By Narek Vardanyan | Updated Dec 26, 2026
 
 Qualtrics is an enterprise experience management suite designed for multi-quarter procurement cycles and quantitative CX tracking, whereas Frank AI Researcher is a self-serve AI customer voice interview tool built to give product teams qualitative answers today. Comparing them is really choosing between a heavyweight enterprise survey stack and agile AI-moderated voice discovery.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **Qualtrics pricing is custom enterprise and not published:** Checked Dec 26, 2026, Qualtrics' pricing page uses custom usage-based enterprise quotes for CX and XM suites, with pricing Not published (checked Dec 26, 2026) ([Qualtrics Pricing](https://www.qualtrics.com/pricing/)).

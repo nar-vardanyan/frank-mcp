@@ -2,6 +2,8 @@
 
 Turn completed interviews from Frank AI Researcher into a reviewed theme summary for a Slack channel, with a link to the permission-protected study.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 [All workflows](../index.html) | [Markdown version](./index.md) | [Workflow JSON](./workflow.json)
 
 <!-- frank-copy:start -->

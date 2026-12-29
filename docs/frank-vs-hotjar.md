@@ -4,6 +4,8 @@ By Narek Vardanyan | Updated Dec 26, 2026
 
 Hotjar (now part of Contentsquare) shows you where users rage-clicked or scrolled away, while Frank AI Researcher talks to those customers by voice to uncover why they hesitated or left. They are complementary layers of product discovery, but when you need deep customer interviews rather than heatmaps, Frank AI Researcher is built specifically for qualitative voice moderation.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **Hotjar (Contentsquare) offers Free ($0 for 200k sessions) and Growth ($49/mo monthly, $39/mo yearly):** Checked Dec 26, 2026 on Contentsquare's pricing page, Experience Analytics includes Free ($0, 1 project, replays, heatmaps, funnels, basic surveys, LLM MCP connection), Growth ($49/mo monthly or $39/mo billed yearly, 3 projects), and Pro (Custom pricing) ([Contentsquare Pricing](https://contentsquare.com/pricing/)).

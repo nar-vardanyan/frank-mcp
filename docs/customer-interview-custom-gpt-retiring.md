@@ -2,6 +2,8 @@
 
 **Short answer.** OpenAI is retiring custom GPTs on Dec 11, 2026, and moving them to plugins and projects. If your interview GPT wrote guides, move it to a ChatGPT project or migrate it to a plugin; if you want to interview real customers instead of a simulated one, add the Frank AI Researcher app in ChatGPT, which runs voice interviews with people you invite and returns the transcripts to your chat. [Add Frank to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **Last checked:** December 9, 2026.
 
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=custom-gpt-retiring), voice-first software that runs voice interviews with your own customers. This page covers what OpenAI says about the retirement and where each kind of interview GPT can go. Frank fits one of those cases, and the others are covered too.

@@ -4,6 +4,8 @@ By Narek Vardanyan | Updated Dec 26, 2026
 
 Great Question is a research CRM built for teams scheduling human-moderated sessions, while Frank AI Researcher removes scheduling altogether by running AI-moderated customer voice interviews on demand. If you want AI moderation without upgrading to a custom annual Enterprise contract, Frank AI Researcher delivers self-serve monthly plans starting free today.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **Great Question Self-serve starts at $129/seat/month and gates AI moderation behind Enterprise:** Checked Dec 26, 2026, Great Question Self-serve is $129 per seat/month (14-day free trial, 5 seats max), while Enterprise is custom annual pricing with AI moderation listed as an Enterprise add-on ([Great Question Pricing](https://greatquestion.co/pricing)).

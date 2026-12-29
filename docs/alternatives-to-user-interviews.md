@@ -2,6 +2,8 @@
 
 **Short answer:** If you cannot run live user interviews, pick the alternative that matches your question: analytics and observation for what people do, surveys for how many, and async voice interviews for why. Async voice interviews are the closest substitute for a live interview, because they keep the open questions and follow-ups but drop the scheduling. Frank AI Researcher runs them as voice interviews with users you invite.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Why teams look for alternatives
 
 Live interviews are worth the effort, but they are hard to keep up: calendars rarely align, a small team can run only a few a day, and customers in other time zones or languages are hard to reach. Sometimes the question is also one interviews answer poorly. Nielsen Norman Group points out that interviews collect reported behavior, not observed behavior, and that memory, missing details and social-desirability bias limit what people tell you. If you need to know what people actually do, observe them or look at behavioral data.

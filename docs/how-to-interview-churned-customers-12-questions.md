@@ -2,6 +2,8 @@
 
 **Short answer:** Ask churned customers to tell the story of their decision, not to rate you. Cover the timeline, the trigger, what they compared, and what would have kept them. Send the interview link in your cancellation email so people can answer when it suits them, with no call to book. Frank AI Researcher runs these as voice interviews with your own customers and returns transcripts and themes with quotes.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Why a cancel reason is not enough
 
 A cancel-flow dropdown tells you which box someone ticked. "Too expensive" can mean the price went up, the product stopped being used, a cheaper option appeared, or a budget owner said no. Each of those needs a different fix. A short conversation separates them.

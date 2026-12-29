@@ -2,6 +2,8 @@
 
 **Short answer:** Open the Frank AI Researcher listing in ChatGPT, add Frank, sign in to Frank in your browser and approve access. Then type `@` in a chat, select Frank, and ask it to list your studies. If Frank is not available in your workspace, add a custom MCP server with the URL `https://api.hifrank.ai/mcp` and OAuth.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 *Last updated: Nov 28, 2026.*
 
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=add-frank-to-chatgpt), a voice-first product that runs voice interviews with your own customers. This is the setup page. For what to do after it works, see [Run customer interviews from ChatGPT](run-customer-interviews-from-chatgpt.html).

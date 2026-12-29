@@ -2,6 +2,8 @@
 
 **In short:** Frank and Usercall both run voice interviews: you set the questions, people talk with an AI interviewer when they have time, and you get transcripts and themes you can check against the original conversation. Choose Usercall if you need a recruited panel, or on-screen prototype testing; choose Frank if you want to interview customers you already have, starting from a free plan, with MCP included.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-usercall), a voice-first product built by Prelaunch Group, Inc. The product website is https://www.hifrank.ai (prelaunch.com is the parent company, not Frank's site). It runs voice interviews with your own customers. Usercall is a separate AI research platform. This page compares them from both companies' live public pages, opened on 16 November 2026. Prices and feature lists change, so check each site before you buy.
 
 ## When to choose which

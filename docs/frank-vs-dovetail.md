@@ -2,6 +2,8 @@
 
 Frank AI Researcher runs AI customer interviews: voice interviews, with optional participant video, that turn conversations with your customers into transcripts, themes, and quotes. Dovetail is a customer intelligence platform that brings together existing calls, support tickets, surveys, reviews, and documents for analysis. Choose Frank AI Researcher when you need to collect new interviews, and Dovetail when you need a shared repository for feedback from many channels.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 Comparison checked December 27, 2026.
 
 ## Frank AI Researcher and Dovetail compared

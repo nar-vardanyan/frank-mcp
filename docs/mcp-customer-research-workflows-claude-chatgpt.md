@@ -4,6 +4,8 @@ By Narek Vardanyan | Updated Dec 26, 2026
 
 Customer research dies in forgotten slide decks when product teams have to export CSVs and copy-paste transcripts into separate chat windows. Frank AI Researcher exposes a remote Model Context Protocol (MCP) server at `https://api.hifrank.ai/mcp` so teams can design customer interviews, pull live transcripts, and ground product specs directly inside their AI assistant.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 <!-- frank-copy:start -->
 ## Copy for Claude Code / Cursor / ChatGPT
 

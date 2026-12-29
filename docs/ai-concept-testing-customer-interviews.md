@@ -4,6 +4,8 @@ By Narek Vardanyan | Updated Dec 26, 2026
 
 Multiple-choice concept surveys reward polite enthusiasm and hide fatal positioning flaws until after engineering ships. Frank AI Researcher runs AI-moderated concept testing customer voice interviews, with optional participant video, so product teams stress-test value propositions, workflows, and willingness to switch with their own customers before writing code.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **72% of new product innovations fail to meet financial goals:** Simon-Kucher & Partners' global pricing and innovation research reported by Madhavan Ramanujam found that 72% of new products introduced over five years fail ([The Marketing Journal / Simon-Kucher](https://www.marketingjournal.org/monetizinginnovation/)).

@@ -4,6 +4,8 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 English-only research systematically distorts global product roadmaps because non-native speakers give shorter, safer answers in a second language or skip the interview entirely. Frank AI Researcher conducts AI-moderated customer voice interviews in 50+ languages, with optional participant video, so teams capture native-language nuance across every market without hiring local moderators.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **76% of online buyers prefer native-language product information, and 40% will not buy in another language:** CSA Research's global survey of 8,709 verified respondents across 29 countries proves English-only outreach leaves massive market insight untapped ([CSA Research](https://csa-research.com/l/blog/article/cant-read-wont-buy-consumers-prefer-their-own-language-even-when-they-can-read-english)).

@@ -2,6 +2,8 @@
 
 **In short:** If you use Typeform for customer feedback but need real interviews, choose a tool that asks follow-up questions instead of only collecting form answers. Frank runs voice interviews with your own customers on a free plan. Koji, TheySaid and Voiceform mix forms with AI follow-ups. Typeform's own Research Flow adds AI studies, sold by demo.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=typeform-alternative-for-customer-interviews)**, a voice-first product that runs voice interviews with your own customers. This page compares Frank with Typeform and other tools, using each company's live public pages and structured data, opened on 19 November 2026. It is not a paid ranking or a complete catalog. Prices change, so check each site before you buy. Frank's participant recruitment is coming soon.
 
 ## Why a form isn't an interview

@@ -2,6 +2,8 @@
 
 **Short answer**
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 Frank AI Researcher is a voice-first alternative to Conveo for interviewing your own customers. Share a link or website widget; Frank runs voice interviews and returns transcripts and themes. It works with MCP. Frank AI Researcher has a free plan. Conveo is a video-first AI interview platform; a public price list is not documented.
 
 **Last checked:** 2026-11-20.

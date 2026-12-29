@@ -4,6 +4,8 @@ By Narek Vardanyan | Updated Dec 26, 2026
 
 Condens helps UX teams transcribe and tag interviews they already ran by hand, while Frank AI Researcher conducts the customer voice interviews automatically from start to finish. Choosing between them depends on whether you need a structured research repository or an AI interviewer that eliminates calendar scheduling altogether.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **Condens starts at 15 EUR/month for solo transcription, jumping to 500 EUR/month yearly for AI search:** Checked Dec 26, 2026, Condens offers a 15-day trial, Lite from 15 EUR/mo (165 EUR/yr, 1 Contributor), Business from 500 EUR/mo paid yearly (6,000 EUR/yr, 5 Contributors, AI search + ChatGPT/Claude connection), and Enterprise custom pricing for custom MCP ([Condens Pricing](https://condens.io/pricing/)).

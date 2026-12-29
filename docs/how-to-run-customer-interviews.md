@@ -2,6 +2,8 @@
 
 **In short:** Set one decision, write 6 to 8 open questions about a recent event, invite your own customers, and stop when new conversations stop adding themes. You can moderate the calls yourself, or use a voice interview that people take from a link when they have time. An AI agent such as Claude or ChatGPT can draft the guide and summarize transcripts; you still approve the questions, send the invite, and check the quotes.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-run-customer-interviews)**, a voice-first product that runs voice interviews with your own customers and connects to AI agents through MCP. This guide names other approaches too, and the method works without our tool.
 
 ## Who does what

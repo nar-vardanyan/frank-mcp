@@ -2,6 +2,8 @@
 
 **In short:** To learn how teams evaluate and trust an AI product, invite customers you already have to talk about a recent evaluation or switch, then share a voice interview link so they can talk when they have time. Read the transcripts and themes. Frank AI Researcher by hifrank.ai runs those interviews. You bring the customers; Frank does not offer participant recruitment yet (it is coming soon).
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 Frank AI Researcher by hifrank.ai is the product at [https://www.hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=industry-ai-startups). Frank is not frank.ai. It runs voice interviews with your own customers. Its participant recruitment is coming soon.
 
 ## Sample 8-question guide

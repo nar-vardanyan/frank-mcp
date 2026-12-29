@@ -2,6 +2,8 @@
 
 **In short:** Searches like "AI customer interview tool" and "AI interviews" often cover three different jobs: an AI interviewer that talks to a recruited panel, a research platform that also runs surveys and prototype tests, and a tool that interviews customers you already have. Before you pick a product, work through a checklist: voice vs text, own customers vs a panel, language support, what the analysis actually gives you, security, whether prices are published, integrations and MCP, and whether the moderator asks useful follow-ups. Then pick the tool that matches the job, and run a short pilot so you can read the transcripts yourself.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool)**, a voice-first product that runs voice interviews with your own customers. Participant recruitment is coming soon, and Frank does not run image or prototype tests. This page is a buying checklist, not a ranked list. Frank facts below are dated 23 November 2026 and pointed at live [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=how-to-choose-an-ai-customer-interview-tool) pages. Prices and feature lists change, so check the site before you buy.
 
 ## What AI customer interviews and AI interviews are

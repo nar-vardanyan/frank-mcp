@@ -2,6 +2,8 @@
 
 To check an AI summary of customer interviews, trace every theme to exact quotes, count the distinct participants behind each theme, and have a second person review a sample against the original transcripts. Correct or remove any claim that the transcripts do not support.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Set up the audit
 
 Frank AI Researcher runs AI customer interviews and produces transcripts, themes, and quotes you can use for this audit. The same manual protocol works with summaries from other tools. If you have not identified the source of a doubtful finding, start with the diagnostic table in the previous post.

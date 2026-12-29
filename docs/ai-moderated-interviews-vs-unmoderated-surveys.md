@@ -4,6 +4,8 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Static Likert surveys give you clean bar charts when you already know the exact options to measure, but they fail whenever you need to understand why customers behave unexpectedly. Frank AI Researcher runs AI-moderated customer voice interviews, with optional participant video, so teams capture adaptive spoken follow-ups without sacrificing response volume.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **204 completed customer voice interviews across 96 countries with 80% 4- or 5-star ratings:** In the 10Web case study (2026), Frank AI Researcher reached self-serve customers who skipped static forms (461 started, 204 completed) and produced 11 roadmap fixes ([Frank AI Researcher, 2026](https://www.hifrank.ai/case-study/10web-ai-customer-interviews)).

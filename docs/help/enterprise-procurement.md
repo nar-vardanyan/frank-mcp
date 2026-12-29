@@ -2,6 +2,8 @@
 
 Frank AI Researcher runs AI customer interviews. This guide helps procurement, legal, and security teams evaluate the product.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 <a id="security-certification"></a>
 
 ### What security certification does Frank AI Researcher have?

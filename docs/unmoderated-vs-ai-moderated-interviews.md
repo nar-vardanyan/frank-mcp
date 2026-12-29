@@ -4,6 +4,8 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Unmoderated tests measure whether users can complete a fixed UI task without help, while AI-moderated customer interviews uncover why customers buy, churn, or struggle in their own words. With Frank AI Researcher, product teams combine asynchronous speed with dynamic voice follow-up probing across 50+ languages starting on a Free plan.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **Frank AI Researcher brings dynamic AI voice probing and MCP to self-serve monthly plans:** Free plan available, Starter $59/mo, Growth $199/mo, and Business $375/mo, with remote MCP (`https://api.hifrank.ai/mcp`, OAuth 2.0 + PKCE S256 + CIMD) included on every tier ([Frank Pricing](https://www.hifrank.ai/pricing)). Works with ChatGPT, Claude, Grok and Muse.

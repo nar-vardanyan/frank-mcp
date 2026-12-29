@@ -2,6 +2,8 @@
 
 **Short answer.** A remote MCP server is an HTTPS endpoint that lets an AI assistant use another service's tools through the Model Context Protocol. On a remote OAuth server such as Frank AI Researcher at `https://api.hifrank.ai/mcp`, the client uses Streamable HTTP, and sign-in uses OAuth 2.0 Authorization Code with PKCE (`S256`) and a Client ID Metadata Document, where the `client_id` is an HTTPS URL. Connect in three steps: add the server URL in the client, sign in to the service in your browser and approve the scopes needed for the task, then run one read-only tool call to confirm the connection.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 *Last checked: December 25, 2026. Server facts below were read from the live Frank authorization metadata and server card on that date.*
 
 We make [Frank, the AI researcher by Prelaunch](https://www.hifrank.ai/). Frank AI Researcher runs voice interviews, with optional participant video, with your own customers. Works with ChatGPT, Claude, Grok and Muse.

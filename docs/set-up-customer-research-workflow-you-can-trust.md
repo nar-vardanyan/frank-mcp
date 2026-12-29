@@ -2,6 +2,8 @@
 
 Set up a customer research workflow you can trust by writing down the decision before each study, collecting interviews with neutral questions, auditing the summary, and checking important findings against customer behavior. Give each step an owner and keep a record of the evidence behind every decision.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## The workflow at a glance
 
 | Stage | What the team does | What to save |

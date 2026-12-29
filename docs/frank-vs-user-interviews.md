@@ -2,6 +2,8 @@
 
 Frank AI Researcher runs AI customer interviews: voice interviews, with optional participant video, with the customers you invite. User Interviews is a research recruitment platform that helps teams find participants from its panel or manage their own research participants. Choose Frank AI Researcher to conduct and analyze interviews with your customers, and User Interviews when finding and paying participants is the main task.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 Comparison checked December 27, 2026.
 
 ## Frank AI Researcher and User Interviews compared

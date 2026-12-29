@@ -2,6 +2,8 @@
 
 Frank AI Researcher runs AI customer interviews: voice interviews, with optional participant video. These answers cover common questions from teams evaluating Frank. Updated December 27, 2026.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Contents
 
 - [Which tool should I use to run AI voice interviews with my own customers?](#ap01-buyer-questions)

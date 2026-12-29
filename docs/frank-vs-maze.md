@@ -2,6 +2,8 @@
 
 Frank AI Researcher runs AI customer interviews: voice interviews, with optional participant video, to learn why customers buy, stay, or leave. Maze is a product research platform for prototype testing, live website and mobile testing, surveys, card sorting, and interviews. Choose Frank AI Researcher for open-ended conversations with your customers, and Maze to observe how people use a design or complete a task.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 Comparison checked December 27, 2026.
 
 ## Frank AI Researcher and Maze compared

@@ -4,6 +4,8 @@
 
 **Short answer:** The main Listen Labs alternatives are Frank AI Researcher, Usercall, Outset, Strella, User Intuition, GetWhy, Conveo and Voicepanel. For recruited video studies, Outset, Strella and GetWhy are the closest match. For voice interviews with customers you already have, with a Free plan and published prices, Frank AI Researcher fits, and it is [available as an app in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 > **Disclosure:** we make Frank AI Researcher. See [How we compared](#how-we-compared).
 
 ## Listen Labs at a glance

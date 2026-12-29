@@ -4,6 +4,8 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Enterprise SaaS deals rarely fail because of one person; they stall when the champion loves the demo while IT security, procurement, or the CFO sees unaddressed risk. Frank AI Researcher runs async AI-moderated customer voice interviews, with optional participant video, across every stakeholder role in the buying group without requiring a single 10-person calendar slot.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **About 10 internal individuals sit on the average B2B buying group:** 6sense's global study of nearly 10,000 B2B buyers found the average buying journey spans most of a year and involves roughly 10 internal stakeholders plus third-party input ([6sense, 2025](https://6sense.com/science-of-b2b/meet-the-b2b-buying-group/)).

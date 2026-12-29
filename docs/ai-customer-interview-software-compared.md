@@ -4,6 +4,8 @@
 
 **Short answer:** AI customer interview software runs one-to-one interviews with an AI moderator that asks your questions, follows up, and summarizes the answers. The right pick depends on who you interview (your own customers or a recruited panel), the format (voice, video or text), and whether prices are published. Frank AI Researcher runs voice interviews with your own customers, has a Free plan, and is [available as an app in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168); Listen Labs, Outset and GetWhy are a better fit when you need a recruited panel or video.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 > **Disclosure:** we make Frank AI Researcher. See [How we compared](#how-we-compared).
 
 ## Quick picks

@@ -4,6 +4,8 @@
 
 Most small B2B teams rely on CRM closed-lost dropdowns filled out by busy sales reps, even though those fields are wrong the vast majority of the time. You do not need an enterprise consulting retainer to get neutral buyer feedback on won and lost deals.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **85% of CRM loss reasons are wrong:** The State of Win-Loss Analysis Report (Clozd / Pragmatic Institute) found that 85% of CRM loss reasons are inaccurate and the wrong competitor is tagged 65% of the time ([Clozd / Pragmatic Institute](https://www.pragmaticinstitute.com/resources/wp-content/uploads/sites/6/2023/10/State-of-Win-Loss-Analysis-Report-2023.pdf)).

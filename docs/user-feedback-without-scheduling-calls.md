@@ -2,6 +2,8 @@
 
 **In short:** You can get interview-depth user feedback without a calendar by sharing a voice interviewer as a link or a website widget, so people talk when they have time. Surveys and in-app forms also skip scheduling, but they rarely follow up; use those when you need a comparable number, and use interviews when you need the why.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 **We make [Frank AI Researcher](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=user-feedback-without-scheduling-calls)**, a voice-first product that runs voice interviews with your own customers. The options below are methods, not a single tool; we note where Frank is one option. Frank's participant recruitment is coming soon.
 
 ## Why scheduling gets in the way

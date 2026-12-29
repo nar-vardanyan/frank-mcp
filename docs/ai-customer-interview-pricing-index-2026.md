@@ -7,6 +7,8 @@
 <nav aria-label="Benchmark sections"><a href="#vendor-breakdown">Vendor breakdown</a> | <a href="#monthly-history">Monthly History</a> | <a href="#about-this-data">About this data</a> | <a href="#embed-this-chart">Embed this chart</a></nav>
 <p>Download the <a href="https://nar-vardanyan.github.io/frank-mcp/datasets/pricing-index-snapshots/2026-12-26.csv">archived CSV for December 26, 2026</a> or the <a href="https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-pricing-index-2026.csv">current CSV</a>.</p>
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Vendor breakdown
 
 <div class="fb-scroll" role="region" aria-label="Vendor pricing and MCP support" tabindex="0">

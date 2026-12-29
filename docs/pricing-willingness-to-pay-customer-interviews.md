@@ -4,6 +4,8 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Pricing surveys tell you what number buyers click on a screen, but they rarely explain which value metric feels fair or why a buyer balks at a tier jump. Frank AI Researcher pairs qualitative willingness-to-pay customer voice interviews, with optional participant video, alongside structured pricing research so SaaS teams package and price with evidence.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **72% of new products fail to meet financial goals due to poor monetization fit:** Simon-Kucher & Partners' global pricing survey shows nearly three-quarters of innovations fail commercially when willingness to pay is ignored until launch ([The Marketing Journal](https://www.marketingjournal.org/monetizinginnovation/)).

@@ -4,6 +4,8 @@ By [Narek Vardanyan](https://www.hifrank.ai/authors/narek-vardanyan), Founder an
 
 Waiting until a 30-day renewal notice or a polite QBR slide deck to ask about expansion leaves millions in net revenue retention on the table. Frank AI Researcher runs neutral AI-moderated customer voice interviews, with optional participant video, 90 to 120 days before renewal so CS and product teams spot upsell triggers and silent churn risk early.
 
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## Key findings
 
 - **Expansion now represents 40% of B2B SaaS revenue at $1.00 expansion CAC:** Benchmarkit and Emergence's 2025 SaaS Benchmarks report shows installed-base expansion is the most capital-efficient growth lever in SaaS ([SaaSletter / Benchmarkit, 2025](https://www.saasletter.com/p/saas-benchmarks-2025)).
