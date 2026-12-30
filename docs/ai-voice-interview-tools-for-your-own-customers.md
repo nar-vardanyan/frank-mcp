@@ -39,7 +39,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 1. **Add the remote MCP server:** In your assistant's MCP or connector settings, add `https://api.hifrank.ai/mcp`. Frank uses Streamable HTTP with OAuth 2.0 + PKCE (`S256`) and Client ID Metadata Documents (CIMD). Dynamic Client Registration is not yet available. See the [Frank MCP setup guide](https://www.hifrank.ai/mcp) for client steps.
 2. **Sign in and authorize:** Complete browser sign-in to your Frank AI Researcher account and approve the requested scopes.
 3. **Draft your interview guide:** Ask your assistant to create a draft study in Frank for your customer segment (for example, onboarding drop-offs or active power users). New studies stay in draft until you review and approve publishing.
-4. **Publish and invite customers:** Approve publishing to get a shareable interview link, or embed the Frank widget inside your app. Send the link to your own customers via email, Slack, or an in-app prompt.
+4. **Publish and invite customers:** Approve publishing to get a shareable interview link, or embed the Frank widget inside your app. Send the link to your own customers via email, Slack, or an in-app prompt. According to the [Gadget Flow case study](https://thegadgetflow.com/blog/why-visitors-leave-product-pages-frank-ai/), 62% of visitors who started an interview on Gadget Flow's product pages completed it, and Gadget Flow notes that the sample is small.
 5. **Pull transcripts and themes:** Once responses arrive, ask your assistant through MCP to list completed interviews, read transcripts, and summarize recurring themes.
 
 ### Option B: Run directly in the Frank web app

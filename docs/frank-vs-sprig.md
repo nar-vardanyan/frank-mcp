@@ -28,6 +28,8 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 
 In-product micro-surveys capture quick scores, but typing detailed context into a tiny corner widget is painful on mobile and desktop. Speaking naturally in a voice interview with dynamic follow-up questions yields far richer workflow stories, and Frank AI Researcher does not require a sales call or SDK rollout to launch your first study.
 
+According to the [Gadget Flow case study](https://thegadgetflow.com/blog/why-visitors-leave-product-pages-frank-ai/), 62% of visitors who started an interview on Gadget Flow's product pages completed it, and Gadget Flow notes that the sample is small.
+
 > "To design for users, you must begin with a deep understanding of users."
 > Attribution: **Steve Portigal**, User Research Consultant and author of *Interviewing Users* ([Bookey / Interviewing Users](https://www.bookey.app/book/interviewing-users/quote)).
 

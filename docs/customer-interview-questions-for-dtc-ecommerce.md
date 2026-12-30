@@ -30,6 +30,8 @@ Want a guide for your exact product? Try the [customer interview guide generator
 
 Paste these eight questions into a new Frank study, take the interview yourself before you share it, then send the interviewer link to people you already know, or embed a website widget. People can talk when they have time, without booking a call. You invite customers you already have; Frank's participant recruitment is coming soon.
 
+According to the [Gadget Flow case study](https://thegadgetflow.com/blog/why-visitors-leave-product-pages-frank-ai/), 62% of visitors who started an interview on Gadget Flow's product pages completed it, and Gadget Flow notes that the sample is small.
+
 [Open Frank AI Researcher](https://hifrank.ai/?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=industry-dtc-ecommerce) to start a study, or [try a live interview](https://www.hifrank.ai/try-frank?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=industry-dtc-ecommerce) first.
 
 If you work in Claude or ChatGPT, connect Frank as an MCP server at `https://api.hifrank.ai/mcp`. Works with ChatGPT, Claude, Grok and Muse. A study created through MCP stays a draft until you approve publishing.

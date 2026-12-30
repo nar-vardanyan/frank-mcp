@@ -21,6 +21,8 @@ Sources: [Guest, Bunce & Johnson, Field Methods, 2006](https://www.sfu.ca/~palys
 
 Nielsen Norman Group's research-methods framework puts surveys in a distinct spot: among common UX methods, they are the one that is both quantitative and attitudinal. That is why they are a good fit for questions like "what percentage of users feel confident after filing?", and a poor fit for questions like "why are people abandoning the cart?" ([Should You Run a Survey?](https://www.nngroup.com/articles/should-you-run-a-survey/)).
 
+According to the [Gadget Flow case study](https://thegadgetflow.com/blog/why-visitors-leave-product-pages-frank-ai/), 62% of visitors who started an interview on Gadget Flow's product pages completed it, and Gadget Flow notes that the sample is small.
+
 ## When to use a survey
 
 Choose a survey when the decision depends on a number you can compare over time or across groups.

@@ -28,6 +28,8 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 
 Watching 30 silent session replays tells you that users paused on the pricing page or abandoned onboarding at step 3, but it cannot tell you whether they got confused by jargon, needed manager approval, or noticed a missing integration. Pairing a behavioral trigger with a Frank AI Researcher voice interview link lets customers explain their exact mental model in their own voice.
 
+According to the [Gadget Flow case study](https://thegadgetflow.com/blog/why-visitors-leave-product-pages-frank-ai/), 62% of visitors who started an interview on Gadget Flow's product pages completed it, and Gadget Flow notes that the sample is small.
+
 > "Testing with 5 people lets you find almost as many usability problems as you'd find using many more test participants."
 > Attribution: **Jakob Nielsen**, Co-founder of Nielsen Norman Group ([Nielsen Norman Group](https://www.nngroup.com/articles/how-many-test-users/)).
 
