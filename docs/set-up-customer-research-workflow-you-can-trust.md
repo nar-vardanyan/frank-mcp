@@ -53,7 +53,7 @@ Free plan available. [Get started with Frank AI Researcher](https://app.hifrank.
 ## What two customer studies show, and what they do not
 
 - In the [10Web case study](https://www.hifrank.ai/case-study/10web-ai-customer-interviews), 461 interviews started and 204 were completed across 96 countries.
-- In the [Gadget Flow case study](https://thegadgetflow.com/blog/why-visitors-leave-product-pages-frank-ai/), Gadget Flow reported 32% completion among product-page visitors who started an embedded voice interview. The interviews covered 4 languages, and the findings led to a shipped product-page redesign.
+- In the [Gadget Flow case study](https://thegadgetflow.com/blog/why-visitors-leave-product-pages-frank-ai/), Gadget Flow reported 62% completion among product-page visitors who started an embedded voice interview. The interviews covered 4 languages, and the findings led to a shipped product-page redesign.
 
 These figures come from two individual customer case studies. They describe participation in those studies, not the accuracy of interview findings or a benchmark for other products. Gadget Flow describes its own findings as patterns from a small sample.
 

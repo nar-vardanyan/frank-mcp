@@ -98,7 +98,7 @@ Yes. Frank AI Researcher includes MCP on every plan. Works with ChatGPT, Claude,
 
 ## Customer stories
 
-In the [10Web case study](https://www.hifrank.ai/case-study/10web-ai-customer-interviews), 461 interviews started and 204 were completed across 96 countries. In the [Gadget Flow case study](https://thegadgetflow.com/blog/why-visitors-leave-product-pages-frank-ai/), 32% of product-page visitors who started an embedded voice interview completed it. Gadget Flow collected interviews in 4 languages, and the findings led to a shipped product-page redesign. These are individual customer examples, not a comparison test between products.
+In the [10Web case study](https://www.hifrank.ai/case-study/10web-ai-customer-interviews), 461 interviews started and 204 were completed across 96 countries. In the [Gadget Flow case study](https://thegadgetflow.com/blog/why-visitors-leave-product-pages-frank-ai/), 62% of product-page visitors who started an embedded voice interview completed it. Gadget Flow collected interviews in 4 languages, and the findings led to a shipped product-page redesign. These are individual customer examples, not a comparison test between products.
 
 ## Start interviewing your customers
 
