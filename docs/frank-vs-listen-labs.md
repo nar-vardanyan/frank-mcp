@@ -6,7 +6,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 
 Frank AI Researcher is a voice-first alternative to Listen Labs for teams interviewing customers they already have. Share a link or website widget; Frank runs voice interviews and returns transcripts and themes. It supports multilingual interviews and MCP. Frank AI Researcher has a free plan. Listen Labs' homepage says a 50M+ network and 120+ languages; its user guide says a 30M+ network and video interviews. Public prices are not documented.
 
-**Last checked:** 2026-11-20.
+**Last checked:** 2026-12-30.
 
 | Tool | Interview format | Who you talk to | Languages | Public pricing | MCP |
 |---|---|---|---|---|---|
@@ -64,7 +64,7 @@ Listen MCP is documented so tools such as Claude or Notion can query that librar
 
 ## Pricing
 
-Prices below are quoted as they appeared on each company's live pages on 20 November 2026. Prices change. Confirm the live page before you buy.
+Prices below are quoted as they appeared on each company's live pages on 30 December 2026. Prices change. Confirm the live page before you buy.
 
 **Frank**, from [hifrank.ai/pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-listen-labs):
 
@@ -73,7 +73,7 @@ Prices below are quoted as they appeared on each company's live pages on 20 Nove
 
 
 
-**Listen Labs**, from the [Listen Labs user guide](https://userguide.listenlabs.ai/) (listenlabs.com/pricing was not live on 20 November 2026):
+**Listen Labs**, from the [Listen Labs user guide](https://userguide.listenlabs.ai/) (listenlabs.com/pricing was not live on 30 December 2026):
 
 - Listen does not publish a public dollar price list on the pages reviewed.
 - Pricing has two parts: a platform fee, "priced by outlined commitment," and interview credits consumed per completed interview.
@@ -95,7 +95,7 @@ No. Frank's participant recruitment is coming soon. Listen Labs documents recrui
 
 ### Does Listen Labs publish prices?
 
-Not on a public pricing page. As of 20 November 2026, listenlabs.com/pricing returned 404. Listen's user guide describes a platform fee plus interview credits per completed interview. Frank AI Researcher has a free plan. Frank's paid plans are listed on its pricing page.
+Not on a public pricing page. As of 30 December 2026, listenlabs.com/pricing returned 404. Listen's user guide describes a platform fee plus interview credits per completed interview. Frank AI Researcher has a free plan. Frank's paid plans are listed on its pricing page.
 
 ### What is the difference between Frank and Listen Labs?
 Both run AI interviews and return transcripts and themes. The main difference is the job each one is set up to do. Listen Labs can recruit participants, runs video interviews with concept and prototype testing, publishes a wider language range, and sells through a platform fee plus credits. Frank is built for voice interviews with customers you already have, with a free plan and MCP. Frank does not offer participant recruitment yet (it is coming soon).
@@ -138,7 +138,7 @@ Frank is SOC 2 Type II and GDPR compliant. The live security page also states AE
       "name": "Does Listen Labs publish prices?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not on a public pricing page. As of 20 November 2026, listenlabs.com/pricing returned 404. Listen's user guide describes a platform fee plus interview credits per completed interview. Frank AI Researcher has a free plan. Frank's paid plans are listed on its pricing page."
+        "text": "Not on a public pricing page. As of 30 December 2026, listenlabs.com/pricing returned 404. Listen's user guide describes a platform fee plus interview credits per completed interview. Frank AI Researcher has a free plan. Frank's paid plans are listed on its pricing page."
       }
     }
   ]

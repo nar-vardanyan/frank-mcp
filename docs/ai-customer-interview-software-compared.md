@@ -1,6 +1,6 @@
 # AI Customer Interview Software: 12 Tools Compared (2026)
 
-**Last updated:** Nov 27, 2026. Competitor facts accessed Nov 27, 2026.
+**Last updated:** Dec 30, 2026. Competitor pricing rechecked Dec 30, 2026.
 
 **Short answer:** AI customer interview software runs one-to-one interviews with an AI moderator that asks your questions, follows up, and summarizes the answers. The right pick depends on who you interview (your own customers or a recruited panel), the format (voice, video or text), and whether prices are published. Frank AI Researcher runs voice interviews with your own customers, has a Free plan, and is [available as an app in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168); Listen Labs, Outset and GetWhy are a better fit when you need a recruited panel or video.
 
@@ -190,7 +190,7 @@ No. Frank runs voice interviews with customers you invite. If you need a recruit
   "headline": "AI Customer Interview Software: 12 Tools Compared (2026)",
   "description": "AI customer interview software compared: 12 tools on interview mode, languages, public pricing, free plans and ChatGPT or MCP availability, each fact sourced to the vendor's own site, accessed Nov 27, 2026.",
   "datePublished": "2026-11-27",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-12-30",
   "inLanguage": "en",
   "mainEntityOfPage": "https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-software-compared.html",
   "author": {

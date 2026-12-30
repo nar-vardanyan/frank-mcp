@@ -1,6 +1,6 @@
 # Listen Labs Alternatives: 8 AI Interview Platforms Compared (2026)
 
-**Last updated:** Nov 27, 2026. Competitor facts accessed Nov 27, 2026.
+**Last updated:** Dec 30, 2026. Competitor pricing rechecked Dec 30, 2026.
 
 **Short answer:** The main Listen Labs alternatives are Frank AI Researcher, Usercall, Outset, Strella, User Intuition, GetWhy, Conveo and Voicepanel. For recruited video studies, Outset, Strella and GetWhy are the closest match. For voice interviews with customers you already have, with a Free plan and published prices, Frank AI Researcher fits, and it is [available as an app in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168).
 
@@ -145,7 +145,7 @@ Frank AI Researcher is available as an app in ChatGPT. Strella says it is a conn
   "headline": "Listen Labs Alternatives: 8 AI Interview Platforms Compared (2026)",
   "description": "Listen Labs alternatives compared: 8 AI interview platforms, including Frank AI Researcher, on interview mode, languages, public pricing, free plans and ChatGPT or MCP availability, sourced to each vendor's site, accessed Nov 27, 2026.",
   "datePublished": "2026-11-27",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-12-30",
   "inLanguage": "en",
   "mainEntityOfPage": "https://nar-vardanyan.github.io/frank-mcp/listen-labs-alternatives.html",
   "author": {

@@ -6,7 +6,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 
 Frank AI Researcher is a voice-first alternative to GetWhy for teams that interview their own customers. Share a link or website widget; Frank runs voice interviews and returns transcripts and themes. It supports multilingual interviews and MCP. Frank AI Researcher has a free plan. GetWhy runs AI video interviews and can recruit from a 300M-participant network; public prices are not documented.
 
-**Last checked:** 2026-11-20.
+**Last checked:** 2026-12-30.
 
 | Tool | Interview format | Who you talk to | Languages | Public pricing | MCP |
 |---|---|---|---|---|---|

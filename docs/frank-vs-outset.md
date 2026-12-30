@@ -6,7 +6,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 
 Frank AI Researcher is a voice-first alternative to Outset for interviewing your own customers. Share a link or website widget; Frank runs voice interviews and returns transcripts and themes. It works with MCP. Frank AI Researcher has a free plan. Outset runs video, voice or text interviews, can recruit participants, and offers custom pricing.
 
-**Last checked:** 2026-11-20.
+**Last checked:** 2026-12-30.
 
 | Tool | Interview format | Who you talk to | Languages | Public pricing | MCP |
 |---|---|---|---|---|---|
@@ -64,7 +64,7 @@ A hosted MCP connector is documented so a team can launch studies, analyze resul
 
 ## Pricing
 
-Prices below are quoted as they appeared on each company's live pricing page on 20 November 2026. Prices change. Confirm the live page before you buy.
+Prices below are quoted as they appeared on each company's live pricing page on 30 December 2026. Prices change. Confirm the live page before you buy.
 
 **Frank**, from [hifrank.ai/pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-outset):
 

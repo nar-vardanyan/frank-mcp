@@ -672,21 +672,20 @@
           "checked_on": "2026-11-20"
         },
         "plan_required_for_mcp": {
-          "value": "Interviews or Enterprise. Building-with-AI says the MCP server is not included on Free or Insights, and that sign-in on another plan stops with the message that the MCP connector is not included in the plan. The upgrading page says the API, API keys, and the MCP connector are included on Interviews and Enterprise.",
+          "value": "Pro and up. The upgrading page says the MCP connection for AI assistants is included from Pro. Free does not include it. Older Insights or Interviews subscriptions keep their current price if the customer stays subscribed.",
           "source_urls": [
-            "https://www.koji.so/docs/building-with-ai",
-            "https://www.koji.so/docs/upgrading-your-plan"
+            "https://www.koji.so/docs/upgrading-your-plan",
+            "https://www.koji.so/docs/plan-comparison-guide"
           ],
-          "checked_on": "2026-11-20"
+          "checked_on": "2026-12-30"
         },
         "free_tier": {
-          "value": "Yes. Free is \u20ac0, with 10 one-time credits at sign-up and no card required, 1 active study, and 1 seat. The plan guide says a text interview costs 1 credit and a voice interview costs 3 credits, so 10 credits is ten text interviews or three voice interviews. The Free plan does not include the MCP server. Interviews is \u20ac79 per month or \u20ac790 per year.",
+          "value": "Yes. Free is \u20ac0, with 100 credits once at signup, and 1 seat. The plan guide says a text interview costs 12 credits and a voice interview costs 7 credits a minute. The Free plan does not include the MCP server. Pro is \u20ac99 per month or \u20ac990 per year.",
           "source_urls": [
             "https://www.koji.so/docs/plan-comparison-guide",
-            "https://www.koji.so/docs/upgrading-your-plan",
-            "https://www.koji.so/docs/building-with-ai"
+            "https://www.koji.so/docs/upgrading-your-plan"
           ],
-          "checked_on": "2026-11-20"
+          "checked_on": "2026-12-30"
         },
         "auth": {
           "value": "OAuth 2.1 with PKCE (S256) and Dynamic Client Registration (RFC 7591). The auth docs say the client registers at https://www.koji.so/oauth/register. Authorization-server metadata publishes that registration_endpoint. CIMD: not documented. The auth page does not mention it, and the metadata has no client_id_metadata_document_supported field.",

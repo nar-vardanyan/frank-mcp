@@ -6,7 +6,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 
 Frank AI Researcher collects new voice interviews; Marvin is a research repository. Share a Frank interviewer link or website widget; Frank runs voice interviews with your own customers and returns transcripts and themes. It works with MCP. Frank AI Researcher has a free plan. Marvin has a free plan; AI interviews are an add-on for paid plans, with paid prices behind a demo.
 
-**Last checked:** 2026-11-20.
+**Last checked:** 2026-12-30.
 
 | Tool | What it is | Interview format | Who you talk to | Public pricing | MCP |
 |---|---|---|---|---|---|

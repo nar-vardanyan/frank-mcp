@@ -1,6 +1,6 @@
 # Usercall Alternatives: 7 AI Interview Tools Compared (2026)
 
-**Last updated:** Nov 27, 2026. Competitor facts accessed Nov 27, 2026.
+**Last updated:** Dec 30, 2026. Competitor pricing rechecked Dec 30, 2026.
 
 **Short answer:** The main Usercall alternatives are Frank AI Researcher, Listen Labs, Outset, Strella, User Intuition, Maze and Conveo. Frank AI Researcher is the closest fit if you want voice interviews with your own customers, a Free plan and published prices, and it is [available as an app in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168). If you need a large recruited panel or video, look at Listen Labs, Outset or Strella.
 
@@ -134,7 +134,7 @@ On published entry prices, Usercall's Lite plan is $89/mo or $899 yearly. Frank 
   "headline": "Usercall Alternatives: 7 AI Interview Tools Compared (2026)",
   "description": "Usercall alternatives compared: 7 AI interview tools, including Frank AI Researcher, on interview mode, languages, public pricing, free plans and ChatGPT or MCP availability, sourced to each vendor's site, accessed Nov 27, 2026.",
   "datePublished": "2026-11-27",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-12-30",
   "inLanguage": "en",
   "mainEntityOfPage": "https://nar-vardanyan.github.io/frank-mcp/usercall-alternatives.html",
   "author": {

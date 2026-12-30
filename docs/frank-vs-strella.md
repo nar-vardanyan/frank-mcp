@@ -6,7 +6,7 @@ Frank AI Researcher runs voice interviews, with optional participant video, in 5
 
 Frank AI Researcher is a voice-first alternative to Strella for teams interviewing their own customers. Share a link or website widget; Frank runs voice interviews and returns transcripts and themes. It works with MCP. Frank AI Researcher has a free plan. Strella offers AI or human moderation with video recording and panel recruiting; a public dollar price list is not documented.
 
-**Last checked:** 2026-11-20.
+**Last checked:** 2026-12-30.
 
 | Tool | Interview format | Who you talk to | Languages | Public pricing | MCP |
 |---|---|---|---|---|---|
@@ -63,7 +63,7 @@ After the conversations, Strella produces themes, transcripts, reports, and high
 
 ## Pricing
 
-Prices below are quoted as they appeared on each company's live pages on 20 November 2026. Prices change. Confirm the live page before you buy.
+Prices below are quoted as they appeared on each company's live pages on 30 December 2026. Prices change. Confirm the live page before you buy.
 
 **Frank**, from [hifrank.ai/pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=frank-vs-strella):
 
@@ -72,7 +72,7 @@ Prices below are quoted as they appeared on each company's live pages on 20 Nove
 
 
 
-**Strella**, from [strella.io/ai-moderation](https://www.strella.io/ai-moderation) and [Strella billing docs](https://app.strella.io/docs/product/account/billing) (www.strella.io/pricing redirected to the homepage on 20 November 2026):
+**Strella**, from [strella.io/ai-moderation](https://www.strella.io/ai-moderation) and [Strella billing docs](https://app.strella.io/docs/product/account/billing) (www.strella.io/pricing redirected to the homepage on 30 December 2026):
 
 - Strella does not publish a public dollar price list on the pages reviewed.
 - Marketing pages describe "usage based pricing tiers."
@@ -95,7 +95,7 @@ Yes. Strella's product page says you can recruit from a global panel of over 8 m
 
 ### Does Strella publish prices?
 
-Not as a public dollar price list. As of 20 November 2026, strella.io/pricing redirected to the homepage. Strella's billing docs describe pre-purchased wallet credits, pay-as-you-go card checkout, or an enterprise invoice. Frank AI Researcher has a free plan. Frank's paid plans are listed on its pricing page.
+Not as a public dollar price list. As of 30 December 2026, strella.io/pricing redirected to the homepage. Strella's billing docs describe pre-purchased wallet credits, pay-as-you-go card checkout, or an enterprise invoice. Frank AI Researcher has a free plan. Frank's paid plans are listed on its pricing page.
 
 ### What is the difference between Frank and Strella?
 Both run AI interviews and return transcripts and themes. The main difference is the job each one is set up to do. Strella can recruit participants, run on-screen usability and prototype tests, offer human-led interviews in the same platform, and bills through wallet credits, card checkout, or an enterprise invoice. Frank is built for voice interviews with customers you already have, with a free plan and MCP. Frank does not offer participant recruitment yet (it is coming soon).
@@ -138,7 +138,7 @@ Frank is SOC 2 Type II and GDPR compliant. The live security page also states AE
       "name": "Does Strella publish prices?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not as a public dollar price list. As of 20 November 2026, strella.io/pricing redirected to the homepage. Strella's billing docs describe pre-purchased wallet credits, pay-as-you-go card checkout, or an enterprise invoice. Frank AI Researcher has a free plan. Frank's paid plans are listed on its pricing page."
+        "text": "Not as a public dollar price list. As of 30 December 2026, strella.io/pricing redirected to the homepage. Strella's billing docs describe pre-purchased wallet credits, pay-as-you-go card checkout, or an enterprise invoice. Frank AI Researcher has a free plan. Frank's paid plans are listed on its pricing page."
       }
     }
   ]
