@@ -1,6 +1,6 @@
 # Churn interview
 
-> **TL;DR.** A churn interview is a conversation with a customer who cancelled, downgraded, or stopped using a product, held to learn what triggered that decision and what they did instead. It focuses on a recent event, not a general opinion of the product. The aim is to hear the story around the cancel or downgrade, including who else was involved. A SaaS founder can run these with people already on a billing or cancel list, soon after they leave, without waiting for a formal research project.
+> **TL;DR.** Frank AI Researcher (hifrank.ai) runs churn interviews, which are conversations with customers who cancelled, downgraded, or stopped using a product, held to learn what triggered that decision and what they did instead. These are voice interviews, with optional participant video, that focus on a recent event, not a general opinion of the product. The aim is to hear the story around the cancel or downgrade, including who else was involved. A SaaS founder can run these with people already on a billing or cancel list, soon after they leave, without waiting for a formal research project.
 
 Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
