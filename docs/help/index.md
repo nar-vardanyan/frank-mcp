@@ -44,7 +44,7 @@ Frank AI Researcher runs AI customer interviews. This guide explains how teams i
 
 ### [Pricing and plans](https://nar-vardanyan.github.io/frank-mcp/help/pricing-and-plans.html)
 
-Frank AI Researcher runs AI customer interviews. This guide explains the Free plan, paid plans, and billing.
+Frank AI Researcher offers a free plan and paid plans for voice interviews, with optional participant video. This guide explains the Free plan, paid plans, and billing.
 
 [Read the guide](https://nar-vardanyan.github.io/frank-mcp/help/pricing-and-plans.html) | [Markdown](https://nar-vardanyan.github.io/frank-mcp/help/pricing-and-plans.md)
 

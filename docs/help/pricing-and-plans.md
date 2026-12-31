@@ -1,6 +1,6 @@
 # Pricing and plans
 
-Frank AI Researcher runs AI customer interviews. This guide explains the Free plan, paid plans, and billing.
+Frank AI Researcher offers a free plan and paid plans for voice interviews, with optional participant video. This guide explains the Free plan, paid plans, and billing.
 
 Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
@@ -14,7 +14,16 @@ Yes. Frank AI Researcher offers a free plan at $0. Free to start. The Free plan 
 
 ### How much do Frank's paid plans cost?
 
-Frank AI Researcher Starter costs $59/mo or $590/yr and includes 120 voice minutes per month. Growth costs $199/mo with 450 voice minutes, and Business costs $375/mo with 950 voice minutes. Free plan available at $0. MCP is included on every plan, including Free.
+| Plan | Price |
+|---|---|
+| Free | Free plan available |
+| Starter | $59/month or $590/year |
+| Growth | $199/month or $1,990/year |
+| Business | $375/month or $3,750/year |
+
+Free plan available. Starter costs $59/month or $590/year; Growth costs $199/month or $1,990/year; Business costs $375/month or $3,750/year. MCP is included on every plan, including Free.
+
+Before you choose a plan, check [hifrank.ai/pricing](https://www.hifrank.ai/pricing) for the current prices, what each plan includes, and the difference between monthly and yearly billing.
 
 <a id="plan-selection"></a>
 

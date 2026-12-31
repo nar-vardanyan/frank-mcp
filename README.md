@@ -4,11 +4,9 @@
 
 [![Frank AI Researcher MCP connector](https://glama.ai/mcp/connectors/ai.hifrank/frank/badges/score.svg)](https://glama.ai/mcp/connectors/ai.hifrank/frank)
 
-**Frank, the AI researcher by Prelaunch** (short name: **Frank AI Researcher**) runs customer interviews with your own customers: voice interviews, with optional participant video. Connect Frank to your AI assistant to draft interview studies, share the interviewer link or website widget with your customers, and read the transcripts and themes in chat.
+**Frank AI Researcher**, also known as Frank, the AI researcher by Prelaunch ([hifrank.ai](https://www.hifrank.ai)), runs customer interviews with your own customers, users, and prospects. It is for founders, product managers (PMs), UX researchers, product marketers, and sales and customer success (CS) leaders at SaaS and product teams. Teams use it for churn interviews, win/loss interviews, product discovery, and pricing research.
 
-Works with ChatGPT, Claude, Grok and Muse.
-
-Free plan available.
+You create a study and share an interview link with the people you want to hear from. Participants take voice interviews, with optional participant video, and you then read the transcripts and summaries. Frank AI Researcher also connects to ChatGPT, Claude, Grok and Muse through the remote MCP server at `https://api.hifrank.ai/mcp`. See [Pricing and plans](https://nar-vardanyan.github.io/frank-mcp/help/pricing-and-plans.html) for the free plan and paid plans.
 
 - **MCP endpoint:** `https://api.hifrank.ai/mcp` (Streamable HTTP, hosted, nothing to install)
 - **Sign-in:** OAuth 2.1 with PKCE (S256) in your browser. No API key to paste.
@@ -20,6 +18,8 @@ Free plan available.
 - **Support:** [support@hifrank.ai](mailto:support@hifrank.ai)
 
 This repository holds the usage documentation, client configs and MCP metadata for the hosted Frank server at `api.hifrank.ai`. No server source code lives here.
+
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
 ## What it does
 

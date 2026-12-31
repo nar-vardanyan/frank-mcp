@@ -22,6 +22,11 @@ include:
 # Page-specific descriptions. Kept out of the markdown files so those
 # sources stay front-matter-free and GitHub Pages still publishes the .md copies.
 defaults:
+  - scope:
+      path: help/pricing-and-plans.md
+    values:
+      seo_title: "Frank AI Researcher pricing and plans"
+      description: "Frank AI Researcher pricing and plans. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year."
   # Embeddable tools: iframe pages are noindex, keep them out of the sitemap.
   - scope:
       path: embed
