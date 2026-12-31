@@ -117,6 +117,8 @@ Your billing and product data show who cancels. For the why, use live calls (Cal
 - [Churn interviews](churn-interviews.html)
 - [I'm a SaaS founder losing customers. How can I interview churned users quickly?](how-can-a-saas-founder-interview-churned-users-quickly.html)
 - [ChatGPT app for churn interviews](chatgpt-app-for-churn-interviews.html)
+- [How should I interview customers who canceled during their first month?](interview-customers-canceled-first-month.html)
+- [How do I find out whether customers canceled because of a price increase?](why-customers-cancel-after-price-increase.html)
 
 <script type="application/ld+json">
 {

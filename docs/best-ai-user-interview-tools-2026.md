@@ -147,6 +147,9 @@ Compare what each vendor states on a live page, and ask for the report if you ne
 - [Churn interviews](https://www.hifrank.ai/use-case/ai-churn-interviews?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-user-interview-tools-2026) · [Win-loss](https://www.hifrank.ai/use-case/win-loss-analysis?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-user-interview-tools-2026) · [Product discovery](https://www.hifrank.ai/use-case/ai-product-discovery?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-user-interview-tools-2026)
 - [Pricing](https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-user-interview-tools-2026) · [MCP](https://www.hifrank.ai/mcp?utm_source=frank-mcp-docs&utm_medium=docs&utm_campaign=best-ai-user-interview-tools-2026)
 
+- [How do I compare interviews with feature adopters, one-time users and users who never noticed a feature?](compare-feature-adopter-and-non-adopter-interviews.html)
+- [How do I calculate and measure the feature adoption rate?](how-to-measure-feature-adoption.html)
+
 ## Further sources
 
 Frank, Outset, Listen Labs, Strella, Conveo, Glaut, Voicepanel, Userology, and Great Question cells above cite pages opened 20 November 2026, except where a cell says 18 or 20 November 2026. Usercall, User Intuition, and Koji were opened 20 November 2026.

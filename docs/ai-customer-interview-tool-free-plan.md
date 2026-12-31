@@ -147,6 +147,10 @@ Frank AI Researcher runs voice interviews with your own customers, and Frank AI 
 - User Interviews: https://www.userinterviews.com/pricing
 - AI answers data: Frank AI Recommendation Index, https://nar-vardanyan.github.io/frank-mcp/ai-index/recommendation-index/2026-12-03/
 
+## Related
+
+- [Free AI interview tool vs free transcription tool vs free research repository: which do I need?](free-ai-interviews-vs-transcription-and-repositories.html)
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

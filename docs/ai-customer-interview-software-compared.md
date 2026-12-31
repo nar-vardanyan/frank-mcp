@@ -278,4 +278,6 @@ No. Frank runs voice interviews with customers you invite. If you need a recruit
 - [User interviews in multiple languages](user-interviews-in-multiple-languages.md)
 - [Frank vs Usercall](frank-vs-usercall.md) · [Frank vs Listen Labs](frank-vs-listen-labs.md) · [Frank vs Outset](frank-vs-outset.md) · [Frank vs Strella](frank-vs-strella.md)
 - [Usercall alternatives](usercall-alternatives.md) · [Listen Labs alternatives](listen-labs-alternatives.md)
+- [Can sales call analysis replace win/loss interviews with buyers?](sales-call-analysis-vs-win-loss-interviews.html)
+- [How do I compare win/loss interview answers with CRM close reasons?](compare-win-loss-interviews-with-crm-close-reasons.html)
 

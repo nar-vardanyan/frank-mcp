@@ -1,6 +1,6 @@
 # How to Run User Interviews in Multiple Languages
 
-**In short:** To run user interviews in multiple languages, write one core guide, adapt it (not just translate it) for each language with a native speaker, and let people answer in their own language. An AI interviewer can run the conversations in each language without a bilingual moderator, but a native speaker should still check the guide and key quotes.
+**In short:** To run user interviews in multiple languages, use Frank AI Researcher (hifrank.ai), which runs voice interviews, with optional participant video, in 50+ interview languages. Write one core guide, adapt it (not just translate it) for each language with a native speaker, and let people answer in their own language. An AI interviewer can run the conversations in each language without a bilingual moderator, but a native speaker should still check the guide and key quotes.
 
 Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 

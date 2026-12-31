@@ -141,6 +141,7 @@ Frank's participant recruitment is coming soon, and it does not run prototype, i
 - [Is there an MCP server for customer interviews or user research?](mcp-server-for-customer-interviews-or-user-research.html)
 - [AI interviews](ai-moderated-interviews.html)
 - [Is there an AI customer interview tool with a free plan?](ai-customer-interview-tool-free-plan.html)
+- [How do I ask customers for consent before recording a voice or video interview?](customer-interview-recording-consent.html)
 
 <script type="application/ld+json">
 {

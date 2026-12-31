@@ -113,6 +113,10 @@ No. Frank AI Researcher's participant recruitment is coming soon. You invite cus
 - Frank AI Researcher pricing: https://www.hifrank.ai/pricing?utm_source=frank-mcp-docs&utm_medium=referral&utm_campaign=kpi4b&utm_content=cheapest-way-to-run-10-customer-interviews-this-week-sources
 - AI answers data: Frank AI Recommendation Index, https://nar-vardanyan.github.io/frank-mcp/ai-index/recommendation-index/2026-12-03/
 
+## Related
+
+- [Where can I find customer interview participants with no research budget?](find-customer-interview-participants-no-budget.html)
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

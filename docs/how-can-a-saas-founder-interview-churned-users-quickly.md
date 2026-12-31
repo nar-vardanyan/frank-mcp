@@ -116,6 +116,8 @@ Calendly with Zoom or Google Meet for live calls, Typeform or Google Forms for a
 - [How to interview churned customers: 12 questions](how-to-interview-churned-customers-12-questions.html)
 - [I'm a SaaS founder. What's the best way to find out why customers are canceling?](how-a-saas-founder-can-find-out-why-customers-are-canceling.html)
 - [Stripe cancellation survey vs churn interview](stripe-cancellation-survey-vs-interview.html)
+- [What can I learn when churned customers don't respond to interview invitations?](churned-customers-not-responding-to-interviews.html)
+- [Voluntary vs involuntary churn: which canceled customers should I interview?](voluntary-vs-involuntary-churn-interviews.html)
 
 <script type="application/ld+json">
 {

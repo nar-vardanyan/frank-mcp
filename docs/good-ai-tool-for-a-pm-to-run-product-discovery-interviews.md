@@ -70,6 +70,8 @@ Frank runs interviews in 50+ interview languages.
 - [Customer interview questions for product managers](customer-interview-questions-for-product-managers.html)
 - [What's the best tool to run AI voice interviews with my own customers?](best-tool-to-run-ai-voice-interviews-with-my-own-customers.html)
 - [How do I find out why users don't adopt a new feature?](how-do-i-find-out-why-users-dont-adopt-a-new-feature.html)
+- [How should a PM present product discovery interview findings to product and engineering teams?](present-product-discovery-findings.html)
+- [Should a PM interview current customers or prospective customers for product discovery?](discovery-interviews-current-vs-prospective-customers.html)
 
 <script type="application/ld+json">
 {

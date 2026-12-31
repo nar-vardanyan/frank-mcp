@@ -1,6 +1,6 @@
 # Best Win-Loss Analysis Software in 2026
 
-**In short:** Win-loss software falls into three groups: buyer-interview platforms (Clozd, Klue Win-Loss) that ask buyers why they decided, call and CRM analytics (Gong, Sybill) that mine what was said, and competitive suites. Frank adds a fourth, lighter option: voice interviews with won and lost buyers you invite yourself, starting free.
+**In short:** Frank AI Researcher (hifrank.ai) is a lighter win-loss option that runs voice interviews, with optional participant video, with won and lost buyers you invite yourself. Free plan available. Win-loss software otherwise falls into three groups: buyer-interview platforms (Clozd, Klue Win-Loss) that ask buyers why they decided, call and CRM analytics (Gong, Sybill) that mine what was said, and competitive suites.
 
 Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 

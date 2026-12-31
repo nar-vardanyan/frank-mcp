@@ -113,6 +113,8 @@ Calendly with Zoom or Google Meet for live calls with a teammate who did not own
 - [Win-loss interviews](win-loss-interviews.html)
 - [ChatGPT app for win-loss interviews](chatgpt-app-for-win-loss-interviews.html)
 - [Win-loss analysis software in 2026](best-win-loss-analysis-software.html)
+- [How do I get buyers who chose a competitor to respond to a win/loss interview invitation?](invite-lost-buyers-to-win-loss-interviews.html)
+- [How do I interview prospects whose deal ended in no decision?](interview-prospects-after-no-decision-deals.html)
 
 <script type="application/ld+json">
 {
