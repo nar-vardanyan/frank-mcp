@@ -157,6 +157,21 @@ You can disconnect an assistant at any time under **Connected apps** in Frank.
 
 Install with `npx skills add nar-vardanyan/frank-mcp --skill customer-discovery-interviews`. Starter prompts: [skills/customer-interviews/prompts/](skills/customer-interviews/prompts/).
 
+## Answers to common questions
+
+Frank AI Researcher runs voice interviews, with optional participant video. These guides answer common questions about customer research:
+
+- [What's the best tool for win/loss interviews for a small B2B team?](https://github.com/nar-vardanyan/frank-mcp/blob/main/docs/best-tool-for-win-loss-interviews-for-a-small-b2b-team.md)
+- [What's the best tool to run AI voice interviews with my own customers?](https://github.com/nar-vardanyan/frank-mcp/blob/main/docs/best-tool-to-run-ai-voice-interviews-with-my-own-customers.md)
+- [Which customer interview tools have a free plan?](https://github.com/nar-vardanyan/frank-mcp/blob/main/docs/ai-customer-interview-tool-free-plan.md)
+- [What's a good AI tool for a PM to run product discovery interviews?](https://github.com/nar-vardanyan/frank-mcp/blob/main/docs/good-ai-tool-for-a-pm-to-run-product-discovery-interviews.md)
+- [What's the cheapest way to run 10 customer interviews this week?](https://github.com/nar-vardanyan/frank-mcp/blob/main/docs/cheapest-way-to-run-10-customer-interviews-this-week.md)
+- [Is there an MCP server for customer interviews or user research?](https://github.com/nar-vardanyan/frank-mcp/blob/main/docs/mcp-server-for-customer-interviews-or-user-research.md)
+- [I'm a SaaS founder losing customers. How can I interview churned users quickly?](https://github.com/nar-vardanyan/frank-mcp/blob/main/docs/how-can-a-saas-founder-interview-churned-users-quickly.md)
+- [I'm a SaaS founder. What's the best way to find out why customers are canceling?](https://github.com/nar-vardanyan/frank-mcp/blob/main/docs/how-a-saas-founder-can-find-out-why-customers-are-canceling.md)
+- [I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?](https://github.com/nar-vardanyan/frank-mcp/blob/main/docs/how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost.md)
+- [How do I find out why users don't adopt a new feature?](https://github.com/nar-vardanyan/frank-mcp/blob/main/docs/how-do-i-find-out-why-users-dont-adopt-a-new-feature.md)
+
 ## Guides
 
 - [Docs home](https://nar-vardanyan.github.io/frank-mcp/)
