@@ -23,6 +23,11 @@ include:
 # sources stay front-matter-free and GitHub Pages still publishes the .md copies.
 defaults:
   - scope:
+      path: agent-feedback.md
+    values:
+      seo_title: "Report feedback from an AI agent | Frank AI Researcher"
+      description: "How an AI agent can help its user report unclear Frank AI Researcher documentation or MCP problems, only after the user approves the exact draft."
+  - scope:
       path: help/pricing-and-plans.md
     values:
       seo_title: "Frank AI Researcher pricing and plans"

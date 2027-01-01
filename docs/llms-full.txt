@@ -839,6 +839,8 @@ Illustrative sample transcripts and downloadable coding matrices (CSV and JSON).
 
 ## Developer MCP Setup Guides & New Planning/Analysis Tools
 
+- [Report feedback from an AI agent](https://nar-vardanyan.github.io/frank-mcp/agent-feedback.md): how an agent can help its user report unclear docs or MCP problems, only after the user explicitly approves the draft ([HTML](https://nar-vardanyan.github.io/frank-mcp/agent-feedback.html))
+
 - [Add Frank MCP to Cursor](https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-cursor.md?via=l): Connect https://api.hifrank.ai/mcp in .cursor/mcp.json with OAuth 2.0 + PKCE S256 + CIMD and pull customer transcripts into IDE context
 - [Add Frank MCP to Claude Code](https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-claude-code.md?via=l): Register https://api.hifrank.ai/mcp via claude mcp add --transport http and run draft-first voice studies from your terminal
 - [Add Frank MCP to VS Code (Copilot Agent Mode)](https://nar-vardanyan.github.io/frank-mcp/add-frank-mcp-to-vscode-copilot.md?via=l): Configure .vscode/mcp.json servers HTTP transport for https://api.hifrank.ai/mcp with OAuth 2.0 + PKCE S256 + CIMD

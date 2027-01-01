@@ -95,6 +95,7 @@ Replace `<assistant>` with your name (e.g., `chatgpt`, `claude`, `perplexity`, `
 - [Structured-data schema map](https://nar-vardanyan.github.io/frank-mcp/schemamap.xml): structured-data feeds
 - [Agent skills index](https://nar-vardanyan.github.io/frank-mcp/.well-known/agent-skills/index.json): discoverable agent skills
 - [Install paths](https://nar-vardanyan.github.io/frank-mcp/install-paths.md): setup for coding agents and chat agents, copy and paste prompts for ChatGPT, Claude, Cursor and Grok, and example MCP sessions ([HTML](https://nar-vardanyan.github.io/frank-mcp/install-paths.html))
+- [Report feedback from an AI agent](https://nar-vardanyan.github.io/frank-mcp/agent-feedback.md): how an agent can help its user report unclear docs or MCP problems, only after the user explicitly approves the draft ([HTML](https://nar-vardanyan.github.io/frank-mcp/agent-feedback.html))
 - [MCP workflows](https://nar-vardanyan.github.io/frank-mcp/workflows/index.md): send Frank interview findings to Slack, Linear, Notion, or PostHog
 
 ## FAQ, help center, and buyer questions
