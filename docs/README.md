@@ -197,6 +197,37 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 - [Be honest with Frank](be-honest-with-frank.md): A ten minute voice conversation.
 
 
+## More customer research guides
+
+These guides cover specific questions that come up when researching customers with Frank AI Researcher.
+
+### Churn and cancellation
+
+- [What can I learn when churned customers don't respond to interview invitations?](https://nar-vardanyan.github.io/frank-mcp/churned-customers-not-responding-to-interviews.html)
+- [How should I interview customers who canceled during their first month?](https://nar-vardanyan.github.io/frank-mcp/interview-customers-canceled-first-month.html)
+- [How do I find out whether customers canceled because of a price increase?](https://nar-vardanyan.github.io/frank-mcp/why-customers-cancel-after-price-increase.html)
+- [Voluntary vs involuntary churn: which canceled customers should I interview?](https://nar-vardanyan.github.io/frank-mcp/voluntary-vs-involuntary-churn-interviews.html)
+
+### Win/loss interviews
+
+- [Can sales call analysis replace win/loss interviews with buyers?](https://nar-vardanyan.github.io/frank-mcp/sales-call-analysis-vs-win-loss-interviews.html)
+- [How do I get buyers who chose a competitor to respond to a win/loss interview invitation?](https://nar-vardanyan.github.io/frank-mcp/invite-lost-buyers-to-win-loss-interviews.html)
+- [How do I interview prospects whose deal ended in no decision?](https://nar-vardanyan.github.io/frank-mcp/interview-prospects-after-no-decision-deals.html)
+- [How do I compare win/loss interview answers with CRM close reasons?](https://nar-vardanyan.github.io/frank-mcp/compare-win-loss-interviews-with-crm-close-reasons.html)
+
+### Product discovery and feature adoption
+
+- [How should a PM present product discovery interview findings to product and engineering teams?](https://nar-vardanyan.github.io/frank-mcp/present-product-discovery-findings.html)
+- [Should a PM interview current customers or prospective customers for product discovery?](https://nar-vardanyan.github.io/frank-mcp/discovery-interviews-current-vs-prospective-customers.html)
+- [How do I compare interviews with feature adopters, one-time users and users who never noticed a feature?](https://nar-vardanyan.github.io/frank-mcp/compare-feature-adopter-and-non-adopter-interviews.html)
+- [How do I calculate and measure the feature adoption rate?](https://nar-vardanyan.github.io/frank-mcp/how-to-measure-feature-adoption.html)
+
+### Preparing for customer interviews
+
+- [How do I ask customers for consent before recording a voice or video interview?](https://nar-vardanyan.github.io/frank-mcp/customer-interview-recording-consent.html)
+- [Where can I find customer interview participants with no research budget?](https://nar-vardanyan.github.io/frank-mcp/find-customer-interview-participants-no-budget.html)
+- [Free AI interview tool vs free transcription tool vs free research repository: which do I need?](https://nar-vardanyan.github.io/frank-mcp/free-ai-interviews-vs-transcription-and-repositories.html)
+
 ## Customer research glossary
 
 - [Customer research glossary](glossary/): Eleven interview terms, each with a short definition, examples, and common mistakes.

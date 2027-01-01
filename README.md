@@ -185,6 +185,16 @@ Frank AI Researcher runs voice interviews, with optional participant video. Thes
 - [MCP servers for user research, compared](https://nar-vardanyan.github.io/frank-mcp/mcp-servers-for-user-research-compared.html)
 - More guides, templates and free tools are listed in [docs/](docs/README.md).
 
+## More guides
+
+- [What can I learn when churned customers don't respond to interview invitations?](https://github.com/nar-vardanyan/frank-mcp/blob/main/docs/churned-customers-not-responding-to-interviews.md)
+- [How do I find out whether customers canceled because of a price increase?](https://github.com/nar-vardanyan/frank-mcp/blob/main/docs/why-customers-cancel-after-price-increase.md)
+- [How do I get buyers who chose a competitor to respond to a win/loss interview invitation?](https://github.com/nar-vardanyan/frank-mcp/blob/main/docs/invite-lost-buyers-to-win-loss-interviews.md)
+- [How should a PM present product discovery interview findings to product and engineering teams?](https://github.com/nar-vardanyan/frank-mcp/blob/main/docs/present-product-discovery-findings.md)
+- [How do I calculate and measure the feature adoption rate?](https://github.com/nar-vardanyan/frank-mcp/blob/main/docs/how-to-measure-feature-adoption.md)
+- [How do I ask customers for consent before recording a voice or video interview?](https://github.com/nar-vardanyan/frank-mcp/blob/main/docs/customer-interview-recording-consent.md)
+- More customer research guides are grouped in the [docs index](https://github.com/nar-vardanyan/frank-mcp/blob/main/docs/README.md#more-customer-research-guides).
+
 ## FAQ
 
 **What is Frank AI Researcher?**
