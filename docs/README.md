@@ -18,6 +18,7 @@ Competitor facts were taken from each company's own public pages, opened on the 
 - [Trust, Security, and Privacy Hub](trust/) ([trust.json](trust.json)): verified SOC 2 Type II, GDPR, OAuth 2.0 + PKCE S256 / CIMD remote MCP architecture, and security review request details.
 - [20 Open-Source Customer Interview Kits](kits/): 10 YAML and 10 JSON non-leading interview guides plus the installable coding-agent skill at [`skills/frank-customer-interviews/SKILL.md`](https://github.com/nar-vardanyan/frank-mcp/blob/main/skills/frank-customer-interviews/SKILL.md).
 - Machine-readable ground truth: [facts.json](facts.json), [pricing.json](pricing.json), [llms.txt](llms.txt), and [llms-full.txt](llms-full.txt).
+- [Install paths for Frank AI Researcher](https://nar-vardanyan.github.io/frank-mcp/install-paths.html): connect ChatGPT, Claude, Cursor and Grok with copy and paste prompts, and see example MCP sessions.
 
 ## Frank in ChatGPT: the 10 questions, answered
 

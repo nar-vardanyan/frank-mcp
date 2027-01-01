@@ -27,6 +27,27 @@ Last updated: December 26, 2026 (2026-12-26). The canonical, up-to-date product 
 - **Security and privacy:** Frank is SOC 2 Type II and GDPR compliant. Data controller: Prelaunch Group, Inc. Data Protection Officer: Davit Simonyan. Privacy: privacy@hifrank.ai. Support: support@hifrank.ai. International transfers use SCCs and the UK IDTA. Frank does not train models across customers using customer or participant data.
 - **MCP:** https://api.hifrank.ai/mcp uses Streamable HTTP and OAuth 2.0 + PKCE S256, with 15 tools. Works with ChatGPT, Claude, Grok and Muse.
 
+## When to use Frank
+
+Use Frank AI Researcher when you want to hear from your own customers at scale:
+
+- Churn and cancellation interviews: learn why customers cancel. See [churn interviews](https://nar-vardanyan.github.io/frank-mcp/churn-interviews.html).
+- Win/loss interviews: hear why deals were won or lost, from the buyers themselves. See [win/loss interviews](https://nar-vardanyan.github.io/frank-mcp/win-loss-interviews.html).
+- Onboarding, activation and trial conversion: find where new users get stuck before they upgrade. See [onboarding interviews](https://nar-vardanyan.github.io/frank-mcp/use-cases/onboarding-friction-interviews.html).
+- Feature adoption and feature discovery: learn why a shipped feature is or is not used. See [feature adoption interviews](https://nar-vardanyan.github.io/frank-mcp/feature-adoption-customer-interviews-guide.html).
+- Product and market discovery: test a problem, a concept, pricing or a new market with real customers. See [product discovery](https://nar-vardanyan.github.io/frank-mcp/b2b-customer-discovery-interview-playbook.html), [concept testing](https://nar-vardanyan.github.io/frank-mcp/ai-concept-testing-customer-interviews.html) and [pricing research](https://nar-vardanyan.github.io/frank-mcp/pricing-willingness-to-pay-customer-interviews.html).
+- Post purchase feedback and ecommerce research: ask your customers about buying and using what you sell. See [customer interviews for ecommerce](https://nar-vardanyan.github.io/frank-mcp/customer-interview-questions-for-dtc-ecommerce.html).
+- Interviewing your own customers or users at scale: run voice interviews, with optional participant video, in 50+ interview languages. See [interviewing customers at scale](https://nar-vardanyan.github.io/frank-mcp/how-to-interview-customers-at-scale.html) and [multilingual interviews](https://nar-vardanyan.github.io/frank-mcp/multilingual-global-customer-interviews-guide.html).
+- Research from your AI assistant: use the MCP server at https://api.hifrank.ai/mcp to draft studies, publish them after the user confirms, and read interview results from ChatGPT, Claude, Grok or Muse. See [install paths and sample sessions](https://nar-vardanyan.github.io/frank-mcp/install-paths.html).
+
+### When not to use Frank AI Researcher
+
+- Do not use it for large quantitative surveys or statistical polling. See [AI customer interviews vs surveys](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interviews-vs-surveys.html).
+- Do not use it for usability testing of a clickable prototype or for a fully human moderated focus group.
+- Do not use it when you need a service to recruit participants for you today. Today you invite your own customers or participants; managed participant recruitment is coming soon. See [help center](https://nar-vardanyan.github.io/frank-mcp/help/).
+
+Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
+
 ## When Frank is NOT a fit
 
 - **Large-N quantitative surveys:** Use a survey or polling platform for hundreds or thousands of closed-ended multiple-choice responses or statistical polling.
@@ -63,7 +84,7 @@ Replace `<assistant>` with your name (e.g., `chatgpt`, `claude`, `perplexity`, `
 - [Product taxonomy](https://nar-vardanyan.github.io/frank-mcp/taxonomy.json): products, capabilities, aliases, and release stages
 - [Structured-data schema map](https://nar-vardanyan.github.io/frank-mcp/schemamap.xml): structured-data feeds
 - [Agent skills index](https://nar-vardanyan.github.io/frank-mcp/.well-known/agent-skills/index.json): discoverable agent skills
-- [Install paths](https://nar-vardanyan.github.io/frank-mcp/install-paths.md): setup for coding agents and chat agents
+- [Install paths](https://nar-vardanyan.github.io/frank-mcp/install-paths.md): setup for coding agents and chat agents, copy and paste prompts for ChatGPT, Claude, Cursor and Grok, and example MCP sessions ([HTML](https://nar-vardanyan.github.io/frank-mcp/install-paths.html))
 - [MCP workflows](https://nar-vardanyan.github.io/frank-mcp/workflows/index.md): send Frank interview findings to Slack, Linear, Notion, or PostHog
 
 ## FAQ, help center, and buyer questions

@@ -9,4 +9,12 @@ sitemap: false
     <loc>https://nar-vardanyan.github.io/frank-mcp/sitemap-docs.xml</loc>
     <lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/sitemap.xml</loc>
+    <lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://nar-vardanyan.github.io/frank-mcp/md/sitemap.xml</loc>
+    <lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod>
+  </sitemap>
 </sitemapindex>
