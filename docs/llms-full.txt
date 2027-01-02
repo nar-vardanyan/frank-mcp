@@ -754,6 +754,8 @@ Illustrative sample transcripts and downloadable coding matrices (CSV and JSON).
 
 ## Comparisons
 
+- [AI customer interview tools in 2027: an honest comparison](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-tools-2027-comparison.html): 9 AI customer interview tools compared on strengths, limits, pricing and free plans, with when to pick another tool instead of Frank AI Researcher. Checked January 2, 2027. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-tools-2027-comparison.md))
+- [Churn survey and exit interview tools compared](https://nar-vardanyan.github.io/frank-mcp/churn-survey-exit-interview-tools-comparison.html): 9 churn survey, cancel-flow and exit interview tools compared on what each does, pricing and free plans. Checked January 2, 2027. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/churn-survey-exit-interview-tools-comparison.md))
 - [Frank AI Researcher: AI Voice Interview Tools for Your Own Customers](https://nar-vardanyan.github.io/frank-mcp/ai-voice-interview-tools-for-your-own-customers.html): AI voice interview tools for interviewing your own customers, compared. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/ai-voice-interview-tools-for-your-own-customers.md))
 - [Frank AI Researcher: Cheapest Way to Run 10 Customer Interviews This Week](https://nar-vardanyan.github.io/frank-mcp/low-cost-customer-interviews-pricing-compared.html): Low-cost customer interview options and pricing compared. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/low-cost-customer-interviews-pricing-compared.md))
 - [Frank AI Researcher: How SaaS Founders Interview Churned Users Quickly](https://nar-vardanyan.github.io/frank-mcp/saas-churn-interview-tools-and-playbook.html): SaaS churn interview tools and a short playbook. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/saas-churn-interview-tools-and-playbook.md))
@@ -946,6 +948,7 @@ Localized documentation hubs and browser-based ROI calculators for top non-Engli
 
 ## Monthly Research-Tool Benchmark and public AI indexes
 
+- [Customer research statistics (updated January 2027)](https://nar-vardanyan.github.io/frank-mcp/customer-research-statistics-2027.html): sourced figures on churn, win/loss, feature adoption, interview practice and AI in research, each linked to its source. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/customer-research-statistics-2027.md))
 - [Monthly Research-Tool Benchmark](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-pricing-index-2026.html): Monthly benchmark of recorded pricing and MCP support across 26 customer research platforms. Data as of December 26, 2026. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-pricing-index-2026.md))
 - [December 26, 2026 benchmark CSV](https://nar-vardanyan.github.io/frank-mcp/datasets/pricing-index-snapshots/2026-12-26.csv): Archived snapshot of the original public data.
 - [December 26, 2026 benchmark chart](https://nar-vardanyan.github.io/frank-mcp/datasets/pricing-index-snapshots/2026-12-26-chart.svg): Chart of the December 26, 2026 snapshot.
