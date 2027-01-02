@@ -117,6 +117,8 @@ Replace `<assistant>` with your name (e.g., `chatgpt`, `claude`, `perplexity`, `
 
 ## Product comparisons
 
+- [AI customer interview tools in 2027: an honest comparison](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-tools-2027-comparison.html): 9 AI customer interview tools compared on strengths, limits, pricing and free plans, with when to pick another tool instead of Frank AI Researcher. Checked January 2, 2027. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-tools-2027-comparison.md))
+- [Churn survey and exit interview tools compared](https://nar-vardanyan.github.io/frank-mcp/churn-survey-exit-interview-tools-comparison.html): 9 churn survey, cancel-flow and exit interview tools compared on what each does, pricing and free plans. Checked January 2, 2027. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/churn-survey-exit-interview-tools-comparison.md))
 - [Frank AI Researcher vs Dovetail](https://nar-vardanyan.github.io/frank-mcp/frank-vs-dovetail.html): Comparison of features, pricing, and use cases, checked December 27, 2026. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/frank-vs-dovetail.md))
 - [Frank AI Researcher vs Maze](https://nar-vardanyan.github.io/frank-mcp/frank-vs-maze.html): Comparison of features, pricing, and use cases, checked December 27, 2026. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/frank-vs-maze.md))
 - [Frank AI Researcher vs User Interviews](https://nar-vardanyan.github.io/frank-mcp/frank-vs-user-interviews.html): Comparison of features, pricing, and use cases, checked December 27, 2026. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/frank-vs-user-interviews.md))
@@ -166,6 +168,7 @@ Replace `<assistant>` with your name (e.g., `chatgpt`, `claude`, `perplexity`, `
 
 ## Monthly Research-Tool Benchmark and public AI indexes
 
+- [Customer research statistics (updated January 2027)](https://nar-vardanyan.github.io/frank-mcp/customer-research-statistics-2027.html): sourced figures on churn, win/loss, feature adoption, interview practice and AI in research, each linked to its source. ([Markdown](https://nar-vardanyan.github.io/frank-mcp/customer-research-statistics-2027.md))
 - [Monthly Research-Tool Benchmark](https://nar-vardanyan.github.io/frank-mcp/ai-customer-interview-pricing-index-2026.html): Monthly benchmark of recorded pricing and MCP support across 26 customer research platforms. Data as of December 26, 2026.
 - [AI Answer Gap: what AI assistants say when you ask how to research customers](https://nar-vardanyan.github.io/frank-mcp/ai-index/answer-gap/2026-12-08/): Public index dated December 8, 2026.
 - [Which tools do AI assistants recommend for customer interviews?](https://nar-vardanyan.github.io/frank-mcp/ai-index/recommendation-index/2026-12-03/): Public recommendation index dated December 3, 2026.

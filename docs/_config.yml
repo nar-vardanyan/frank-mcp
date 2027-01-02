@@ -28,6 +28,21 @@ defaults:
       seo_title: "Report feedback from an AI agent | Frank AI Researcher"
       description: "How an AI agent can help its user report unclear Frank AI Researcher documentation or MCP problems, only after the user approves the exact draft."
   - scope:
+      path: customer-research-statistics-2027.md
+    values:
+      seo_title: "Customer research statistics (updated January 2027)"
+      description: "Sourced customer research figures on churn, win/loss, feature adoption, interview practice and AI in research, each linked to its source. Updated January 2, 2027."
+  - scope:
+      path: ai-customer-interview-tools-2027-comparison.md
+    values:
+      seo_title: "AI customer interview tools in 2027: an honest comparison"
+      description: "Nine AI customer interview tools compared on strengths, limits, pricing and free plans, with when another tool fits better than Frank AI Researcher. Checked January 2, 2027."
+  - scope:
+      path: churn-survey-exit-interview-tools-comparison.md
+    values:
+      seo_title: "Churn survey and exit interview tools compared"
+      description: "Nine churn survey, cancel-flow and exit interview tools compared on what each does, pricing and free plans, including Frank AI Researcher for customer exit interviews. Checked January 2, 2027."
+  - scope:
       path: help/pricing-and-plans.md
     values:
       seo_title: "Frank AI Researcher pricing and plans"

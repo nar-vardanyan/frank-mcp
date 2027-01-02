@@ -203,6 +203,8 @@ Add Frank's voice interview widget to an app built with an AI app builder, with 
 
 These guides cover specific questions that come up when researching customers with Frank AI Researcher.
 
+- [Customer research statistics (updated January 2027)](customer-research-statistics-2027.md): sourced figures on churn, win/loss, feature adoption, interview practice and AI in research, each linked to its source.
+
 ### Churn and cancellation
 
 - [What can I learn when churned customers don't respond to interview invitations?](https://nar-vardanyan.github.io/frank-mcp/churned-customers-not-responding-to-interviews.html)
@@ -247,6 +249,8 @@ These guides cover specific questions that come up when researching customers wi
 
 ## Comparison pages
 
+- [AI customer interview tools in 2027: an honest comparison](ai-customer-interview-tools-2027-comparison.md): 9 AI customer interview tools compared on strengths, limits, pricing and free plans, with when to pick another tool instead of Frank AI Researcher. Checked January 2, 2027.
+- [Churn survey and exit interview tools compared](churn-survey-exit-interview-tools-comparison.md): 9 churn survey, cancel-flow and exit interview tools compared on what each does, pricing and free plans. Checked January 2, 2027.
 - [Frank AI Researcher: AI voice interview tools for your own customers](ai-voice-interview-tools-for-your-own-customers.md)
 - [Frank AI Researcher: cheapest way to run 10 customer interviews this week](low-cost-customer-interviews-pricing-compared.md)
 - [Frank AI Researcher: how SaaS founders interview churned users quickly](saas-churn-interview-tools-and-playbook.md)
