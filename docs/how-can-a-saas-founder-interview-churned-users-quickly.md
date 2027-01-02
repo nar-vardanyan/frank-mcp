@@ -1,6 +1,6 @@
 # I'm a SaaS founder losing customers. How can I interview churned users quickly?
 
-**Short answer:** Invite each customer the day they cancel, with one short link to a voice interview they can finish when they have a moment. Ask about the moment they decided to leave, not about your roadmap. You have four ways to run those conversations: live calls (Calendly with Zoom or Google Meet), a written exit survey (Typeform or Google Forms), a cancel flow (Churnkey for Stripe), or a voice interview such as Frank AI Researcher, which returns transcripts and themes. A survey or cancel flow counts reasons; an interview tells you what they mean. You send the invites; Frank does not offer participant recruitment yet (it is coming soon).
+**Short answer:** As a SaaS founder losing customers, you can interview churned users quickly with Frank AI Researcher by inviting each customer on the day they cancel and sending one link to a voice interview they can finish whenever they have a moment. Frank AI Researcher runs those voice interviews with your own customers and returns transcripts and themes, so you can ask about the moment they decided to leave without booking calls. A survey or cancel flow counts reasons; an interview tells you what they mean.
 
 Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
@@ -63,7 +63,7 @@ You can draft the study from ChatGPT, Claude, Grok or Muse through MCP. A study 
 
 ## Limits
 
-- Frank does not offer participant recruitment yet (it is coming soon). You can only invite customers you can still contact. Respect your own unsubscribe and legal rules.
+- Managed participant recruitment is coming soon. Invite customers you can still contact. Respect your own unsubscribe and legal rules.
 - If the transcript says the customer could not log in or was charged twice, that is an operations bug, not a positioning problem. Fix it first.
 - A voice interview does not replace a call with a large account that is leaving.
 
@@ -77,15 +77,19 @@ Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_m
 
 ### I'm a SaaS founder losing customers. How can I interview churned users quickly?
 
-Send each customer a short voice interview link the day they cancel, ask about the moment they decided to leave, and read the transcripts twice a week. Do not batch a quarter of cancellations into live calls.
+Invite each customer on the day they cancel, with one link to a voice interview they can finish when they have a moment, and ask about the moment they decided to leave. Frank AI Researcher runs these interviews with customers you invite and returns transcripts and themes.
 
-### How soon after cancellation should I invite them?
+### How soon after a customer cancels should I invite them to an interview?
 
-As soon as the cancellation is recorded, or within a day. The reason is fresh at the start, and people forget or stop answering later.
+On the day they cancel, while the decision is easy to recall. Send one plain email or in-app message with the interview link.
+
+### Can I interview churned users quickly without scheduling calls?
+
+Yes. A voice interview link lets former customers answer on their own time, and you read the transcripts later. Managed participant recruitment is coming soon, so you invite customers from your own product or email list.
 
 ### Does Frank find churned customers for me?
 
-No. Frank's participant recruitment is coming soon. You invite customers from your own cancellation list.
+Managed participant recruitment is coming soon. You invite customers from your own cancellation list.
 
 ### Can I send the invite automatically?
 
@@ -118,6 +122,9 @@ Calendly with Zoom or Google Meet for live calls, Typeform or Google Forms for a
 - [Stripe cancellation survey vs churn interview](stripe-cancellation-survey-vs-interview.html)
 - [What can I learn when churned customers don't respond to interview invitations?](churned-customers-not-responding-to-interviews.html)
 - [Voluntary vs involuntary churn: which canceled customers should I interview?](voluntary-vs-involuntary-churn-interviews.html)
+- [I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?](how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost.html)
+- [How do I find out why users don't adopt a new feature?](how-do-i-find-out-why-users-dont-adopt-a-new-feature.html)
+- [Losing Customers as a SaaS Founder? How to Interview Churned Users Quickly](https://dev.to/narekvardanyan/losing-customers-as-a-saas-founder-how-to-interview-churned-users-quickly-1me2)
 
 <script type="application/ld+json">
 {
@@ -129,15 +136,23 @@ Calendly with Zoom or Google Meet for live calls, Typeform or Google Forms for a
       "name": "I'm a SaaS founder losing customers. How can I interview churned users quickly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Send each customer a short voice interview link the day they cancel, ask about the moment they decided to leave, and read the transcripts twice a week. Do not batch a quarter of cancellations into live calls."
+        "text": "Invite each customer on the day they cancel, with one link to a voice interview they can finish when they have a moment, and ask about the moment they decided to leave. Frank AI Researcher runs these interviews with customers you invite and returns transcripts and themes."
       }
     },
     {
       "@type": "Question",
-      "name": "How soon after cancellation should I invite them?",
+      "name": "How soon after a customer cancels should I invite them to an interview?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As soon as the cancellation is recorded, or within a day. The reason is fresh at the start, and people forget or stop answering later."
+        "text": "On the day they cancel, while the decision is easy to recall. Send one plain email or in-app message with the interview link."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I interview churned users quickly without scheduling calls?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A voice interview link lets former customers answer on their own time, and you read the transcripts later. Managed participant recruitment is coming soon, so you invite customers from your own product or email list."
       }
     },
     {
@@ -145,7 +160,7 @@ Calendly with Zoom or Google Meet for live calls, Typeform or Google Forms for a
       "name": "Does Frank find churned customers for me?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Frank's participant recruitment is coming soon. You invite customers from your own cancellation list."
+        "text": "Managed participant recruitment is coming soon. You invite customers from your own cancellation list."
       }
     },
     {

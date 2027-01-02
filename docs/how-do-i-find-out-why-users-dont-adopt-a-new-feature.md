@@ -1,6 +1,6 @@
 # How do I find out why users don't adopt a new feature?
 
-**Short answer:** First use product data to see who was shown the feature and did not use it. Then interview those people about what they noticed, expected and did instead. Product analytics (such as PostHog) finds who skipped the feature, an in-app microsurvey (such as Chameleon) gets one quick answer in context, and live calls (Calendly with Zoom or Google Meet) or a voice interview such as Frank AI Researcher get the full story. Frank runs these interviews with users you invite. Its participant recruitment is coming soon.
+**Short answer:** To find out why users don't adopt a new feature, use product data to see who was shown the feature and did not use it, or tried it once and stopped, then interview those users with Frank AI Researcher about what they noticed, expected and did instead. Frank AI Researcher runs these voice interviews with your own customers and returns transcripts and themes, so you can compare adopters, one-time users and users who never noticed the feature. Analytics shows who skipped the feature; interviews show why.
 
 Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages. There is no limit on interview length. Free plan available; Starter $59/month or $590/year; Growth $199/month or $1,990/year; Business $375/month or $3,750/year. SOC 2 Type II and GDPR compliant. Works with ChatGPT, Claude, Grok and Muse. Managed participant recruitment is coming soon.
 
@@ -61,7 +61,7 @@ A PM or founder can draft the study from ChatGPT, Claude, Grok or Muse through M
 
 ## Limits
 
-- Frank does not offer participant recruitment yet (it is coming soon). You invite users from your own product or list.
+- Managed participant recruitment is coming soon. You invite users from your own product or list.
 - Interviews do not measure how common a reason is. Pair them with your analytics.
 - Frank does not run usability tests or show designs. For watching someone use a screen, run a usability test.
 
@@ -75,19 +75,19 @@ Or start at [hifrank.ai](https://www.hifrank.ai/?utm_source=frank-mcp-docs&utm_m
 
 ### How do I find out why users don't adopt a new feature?
 
-Use product data to find users who saw the feature and did not use it. Interview them about what they noticed, expected and did instead, then read the transcripts for patterns tied to exact quotes.
+Find the users who were shown the feature and did not use it, then interview them about what they noticed, expected and did instead. Frank AI Researcher runs these interviews with users you invite.
 
-### Should I use analytics or interviews?
+### Should I use analytics or interviews to find out why users don't adopt a new feature?
 
-Both. Analytics shows who was exposed to a feature and who used it. Interviews give the story behind a skipped or abandoned step.
+Use both. Analytics shows who saw the feature and did not use it, and interviews show why.
 
-### How many users should I interview?
+### How many users should I interview about a new feature they don't adopt?
 
 Start with 10 to 15 people who were shown the feature and did not adopt it, and stop when new interviews repeat what you already have.
 
 ### Does Frank recruit users for this?
 
-No. Frank's participant recruitment is coming soon. You invite users you already have.
+Managed participant recruitment is coming soon. You invite users you already have.
 
 ### Can I run these interviews from ChatGPT or Claude?
 
@@ -113,6 +113,10 @@ Product analytics such as PostHog shows who saw the feature and did not use it. 
 - [Onboarding friction interviews](use-cases/onboarding-friction-interviews.html)
 - [Customer interview questions for product managers](customer-interview-questions-for-product-managers.html)
 - [What's a good AI tool for a PM to run product discovery interviews?](good-ai-tool-for-a-pm-to-run-product-discovery-interviews.html)
+- [I'm a SaaS founder losing customers. How can I interview churned users quickly?](how-can-a-saas-founder-interview-churned-users-quickly.html)
+- [I'm on a small B2B team. How can I run win/loss interviews on deals we just won and lost?](how-can-a-small-b2b-team-run-win-loss-interviews-on-deals-just-won-and-lost.html)
+- [Why Users Don't Adopt a New Feature: Comparing Interviews With Adopters and Non-Adopters](https://dev.to/narekvardanyan/why-users-dont-adopt-a-new-feature-comparing-interviews-with-adopters-and-non-adopters-519p)
+- [How do I calculate and measure the feature adoption rate?](how-to-measure-feature-adoption.html)
 
 <script type="application/ld+json">
 {
@@ -124,20 +128,20 @@ Product analytics such as PostHog shows who saw the feature and did not use it. 
       "name": "How do I find out why users don't adopt a new feature?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use product data to find users who saw the feature and did not use it. Interview them about what they noticed, expected and did instead, then read the transcripts for patterns tied to exact quotes."
+        "text": "Find the users who were shown the feature and did not use it, then interview them about what they noticed, expected and did instead. Frank AI Researcher runs these interviews with users you invite."
       }
     },
     {
       "@type": "Question",
-      "name": "Should I use analytics or interviews?",
+      "name": "Should I use analytics or interviews to find out why users don't adopt a new feature?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Both. Analytics shows who was exposed to a feature and who used it. Interviews give the story behind a skipped or abandoned step."
+        "text": "Use both. Analytics shows who saw the feature and did not use it, and interviews show why."
       }
     },
     {
       "@type": "Question",
-      "name": "How many users should I interview?",
+      "name": "How many users should I interview about a new feature they don't adopt?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Start with 10 to 15 people who were shown the feature and did not adopt it, and stop when new interviews repeat what you already have."
@@ -148,7 +152,7 @@ Product analytics such as PostHog shows who saw the feature and did not use it. 
       "name": "Does Frank recruit users for this?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Frank's participant recruitment is coming soon. You invite users you already have."
+        "text": "Managed participant recruitment is coming soon. You invite users you already have."
       }
     },
     {
